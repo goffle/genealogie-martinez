@@ -785,7 +785,7 @@
   {
    "sosa": 8,
    "titre": "Les Martinez Portero de Cúllar",
-   "texte": "Luis a deux sœurs connues. La famille reconnaît le prénom d'Incarnacion. C'est un indice fort en faveur de ce Luis, car le prénom est rare en France, mais pas une preuve, et cela ne dit rien de Marie Lucienne Lefèvre. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. Il reste à trouver où et quand Isabel Portero est morte, et la date d'arrivée en France. Isabel Portero n'est pas dans la table des décès de La Courneuve de 1933 à 1942 (1E027/107, vue 57) ; les Martinez de cette table, vue 48, restent à lire. Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents.",
+   "texte": "Luis a deux sœurs connues. La famille reconnaît le prénom d'Incarnacion. C'est un indice fort en faveur de ce Luis, car le prénom est rare en France, mais pas une preuve, et cela ne dit rien de Marie Lucienne Lefèvre. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. Il reste à trouver où et quand Isabel Portero est morte, et la date d'arrivée en France. Isabel Portero n'est dans aucune table des décès de La Courneuve de 1923 à 1942 (1E027/82, vue 132 ; 1E027/107, vue 57). Luis père n'y meurt pas non plus entre 1933 et 1942 : la table ne donne que deux Martinez, Martin et Robert (1E027/107, vue 49). Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents.",
    "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
   },
   {
@@ -942,5 +942,27 @@
    ]
   }
  ],
- "journaux": []
+ "journaux": [
+  {
+   "section": "Cúllar Baza, le village d'origine",
+   "articles": [
+    {
+     "sosa": 8,
+     "date": "26 mai 1933",
+     "journal": "Gringoire, page 1",
+     "titre": "Une bagarre à Cúllar Baza",
+     "texte": "L'article parle de troubles dans plusieurs villes d'Espagne. À Cúllar Baza, l'alcade, c'est-à-dire le maire, est blessé dans une bagarre. L'article ne cite pas la famille Martinez.",
+     "lien": "https://www.retronews.fr/journal/gringoire/26-mai-1933/1/1ef32974-4923-4839-9474-b7171b459572"
+    },
+    {
+     "sosa": 8,
+     "date": "3 juillet 1938",
+     "journal": "Journal officiel, page 50 du numéro",
+     "titre": "Un couple de Cúllar Baza devient français",
+     "texte": "Pierre-Joseph Sanchez, mineur, né en 1883 à Cúllar Baza, et sa femme Flavienne Martinez, née en 1903 dans le même village, vivent à Cransac, dans l'Aveyron. Aucun lien de parenté avec Luis Martinez n'est établi.",
+     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/03-juillet-1938/50/1755a888-e9d3-4d70-9c17-c6e768934cc9"
+    }
+   ]
+  }
+ ]
 }
