@@ -1,6 +1,6 @@
 # Généalogie Martinez
 
-L'arbre des ancêtres de Cécile Martinez : Cúllar, en Andalousie, La Courneuve et Aubervilliers, et l'Aisne.
+L'arbre des ancêtres de Cécile Martinez : Cúllar, en Andalousie, La Courneuve et Aubervilliers, l'Aisne, la Seine-et-Marne et le Loiret.
 
 - `index.html` : la page, en ligne sur la page GitHub du dépôt. Sept vues : l'arbre, les personnes, la carte, les faits, les journaux, les actes, et ce qui reste à trouver.
 - `arbre-martinez.json` : toutes les personnes, avec leur numéro Sosa (1 pour Cécile, le père de n est 2n, sa mère 2n+1), les actes, les faits, les articles de journaux et les pistes.

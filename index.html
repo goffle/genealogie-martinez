@@ -251,13 +251,12 @@ function cadrer(min) {
   zoomer(Math.max(min, Math.min(1, v.clientWidth / parseFloat(t.style.width), v.clientHeight / parseFloat(t.style.height))));
 }
 function depart() {
-  const etroit = window.matchMedia("(max-width: 900px)").matches;
   ouverts.clear();
-  ouvrir(1, etroit ? 3 : generation(Math.max(...gens.keys())));
+  ouvrir(1, 3);
   choisi = 1;
   planter();
   dessiner();
-  cadrer(etroit ? 0.6 : 0.1);
+  cadrer(0.6);
   centrer(1);
 }
 function toutVoir() {

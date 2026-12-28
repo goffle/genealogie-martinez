@@ -33,7 +33,7 @@
   {
    "sosa": 3,
    "prenoms": "Denise",
-   "nom": "Longuet",
+   "nom": "Foulon",
    "preuve": "famille",
    "bref": "Mère de Cécile"
   },
@@ -91,6 +91,69 @@
     },
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Nemours, 17 novembre 1997, acte n° 260",
+     "url": "https://deces.matchid.io/"
+    }
+   ]
+  },
+  {
+   "sosa": 6,
+   "prenoms": "Gabriel Pierre",
+   "nom": "Foulon",
+   "naissance": "11 mars 1911",
+   "lieu_naissance": "Lumigny, Seine-et-Marne",
+   "deces": "13 mars 1989",
+   "lieu_deces": "Villeneuve-Saint-Georges, Val-de-Marne",
+   "metier": "Bourrelier",
+   "preuve": "recoupe",
+   "bref": "Bourrelier chez le père de Suzette",
+   "note": "La famille donne le nom, Gabriel Foulon, père de Denise. Le recensement de 1936 donne un Gabriel Foulon né en 1911 à Lumigny, bourrelier employé par « Longuet à Melun ». Le père de Suzette Longuet est justement patron bourrelier à Melun. L'acte de mariage de Gabriel et Suzette n'a pas été vu. En 1926, il est ouvrier bourrelier à Rozay-en-Brie.",
+   "fratrie": "Marthe (1890), Georges (1892), Maurice (1894), Gaston (1896), Aimé (1897), Abel (1899), Pauline (1900), Francine (1903), Reine (1905)",
+   "sources": [
+    {
+     "nom": "Recensement de Lumigny, 1936, Carouge, vue 2 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
+    },
+    {
+     "nom": "Recensement de Lumigny, 1921, ménage Foulon (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/406029e00c26a23bc35ff2581e04ee0a8432f5c9"
+    },
+    {
+     "nom": "Recensement de Rozay-en-Brie, 1926 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/d364c1d28de181880cdd5c5636a4a04a099b0948"
+    },
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID)",
+     "url": "https://deces.matchid.io/"
+    },
+    {
+     "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
+     "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
+    }
+   ]
+  },
+  {
+   "sosa": 7,
+   "prenoms": "Suzette Louisette Amélie",
+   "nom": "Longuet",
+   "naissance": "11 octobre 1920",
+   "lieu_naissance": "Melun, Seine-et-Marne",
+   "deces": "25 avril 2006",
+   "lieu_deces": "Orléans, Loiret",
+   "preuve": "recoupe",
+   "bref": "Fille d'un bourrelier de Melun",
+   "note": "La famille donne son prénom, son nom et sa sœur Jacqueline. Le recensement de Melun de 1936 montre les deux sœurs chez leurs parents, avec les mêmes dates de naissance que le fichier de l'INSEE.",
+   "fratrie": "Jacqueline Paule (19 juillet 1925 à Melun, morte à Melun le 18 février 2008)",
+   "sources": [
+    {
+     "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
+    },
+    {
+     "nom": "Recensement de Melun, 1921, ménage Longuet (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/0e409dc703e1985d4c24df4c6f51dc7b649ef092"
+    },
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID)",
      "url": "https://deces.matchid.io/"
     }
    ]
@@ -188,6 +251,119 @@
    ]
   },
   {
+   "sosa": 12,
+   "prenoms": "Paul Victor",
+   "nom": "Foulon",
+   "naissance": "17 février 1862",
+   "lieu_naissance": "Pontault-Combault, Seine-et-Marne",
+   "deces": "avant 1936",
+   "mariage": "8 juin 1889 à Pontault-Combault",
+   "metier": "Manouvrier",
+   "preuve": "recoupe",
+   "bref": "Manouvrier à Lumigny",
+   "note": "Il vit encore au recensement de 1921. Sa femme est veuve en 1936.",
+   "sources": [
+    {
+     "nom": "Recensement de Lumigny, 1921, ménage Foulon (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/406029e00c26a23bc35ff2581e04ee0a8432f5c9"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    },
+    {
+     "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
+     "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
+    }
+   ]
+  },
+  {
+   "sosa": 13,
+   "prenoms": "Aline Eugénie",
+   "nom": "Pinard",
+   "naissance": "20 février 1869",
+   "lieu_naissance": "Le Plessis-Feu-Aussoux, Seine-et-Marne",
+   "deces": "1946",
+   "mariage": "8 juin 1889 à Pontault-Combault",
+   "metier": "Femme de ménage",
+   "preuve": "recoupe",
+   "bref": "Dix enfants, veuve en 1936",
+   "note": "En 1936, elle vit à Lumigny avec son fils Gabriel. Son nom s'écrit aussi Pinart.",
+   "sources": [
+    {
+     "nom": "Recensement de Lumigny, 1936, Carouge, vue 2 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
+    },
+    {
+     "nom": "Recensement de Lumigny, 1921, ménage Foulon (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/406029e00c26a23bc35ff2581e04ee0a8432f5c9"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    },
+    {
+     "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
+     "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
+    }
+   ]
+  },
+  {
+   "sosa": 14,
+   "prenoms": "Léon Paul",
+   "nom": "Longuet",
+   "naissance": "29 novembre 1890",
+   "lieu_naissance": "Yèvre-la-Ville, Loiret",
+   "deces": "27 mars 1963",
+   "lieu_deces": "Melun, Seine-et-Marne",
+   "mariage": "3 février 1919 à Labrosse, Loiret",
+   "metier": "Bourrelier, patron",
+   "preuve": "acte",
+   "bref": "Patron bourrelier, place Saint-Jean à Melun",
+   "fratrie": "Georges Fernand (1884), Pauline Fernande (1888-1946), Placide Gaspard (1894-1945), Berthilde (1899)",
+   "sources": [
+    {
+     "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
+    },
+    {
+     "nom": "Recensement de Melun, 1921, ménage Longuet (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/0e409dc703e1985d4c24df4c6f51dc7b649ef092"
+    },
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 15,
+   "prenoms": "Germaine Marie",
+   "nom": "Villain",
+   "naissance": "10 septembre 1899",
+   "lieu_naissance": "Labrosse, Loiret",
+   "deces": "17 octobre 1948",
+   "lieu_deces": "Paris 15e",
+   "mariage": "3 février 1919 à Labrosse, Loiret",
+   "preuve": "acte",
+   "bref": "Fille de cultivateurs du Loiret",
+   "note": "Son décès à Paris 15e est écrit en marge de son acte de naissance.",
+   "sources": [
+    {
+     "nom": "Acte de naissance de Germaine Marie Villain, Labrosse, 1899, n° 3 (photo sur Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
+    },
+    {
+     "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
+    },
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
    "sosa": 20,
    "prenoms": "Hippolyte Charles Auguste",
    "nom": "Lefèvre",
@@ -254,6 +430,135 @@
     {
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 24,
+   "prenoms": "Victor Napoléon",
+   "nom": "Foulon",
+   "naissance": "1837",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 25,
+   "prenoms": "Denise Louise",
+   "nom": "Turgeon",
+   "naissance": "1843",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 26,
+   "prenoms": "Charles Théophile Désiré",
+   "nom": "Pinard",
+   "naissance": "1831",
+   "deces": "1897",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 27,
+   "prenoms": "Eulalie Zétulbée",
+   "nom": "Richard",
+   "naissance": "1837",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 28,
+   "prenoms": "Maxime Léopold",
+   "nom": "Longuet",
+   "naissance": "1860",
+   "mariage": "1887",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 29,
+   "prenoms": "Jeanne Amélie",
+   "nom": "Sagot",
+   "naissance": "1er décembre 1863",
+   "lieu_naissance": "Yèvre-la-Ville, Loiret",
+   "mariage": "1887",
+   "preuve": "acte",
+   "bref": "Vit chez son fils à Melun en 1936",
+   "sources": [
+    {
+     "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
+    },
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 30,
+   "prenoms": "Gustave Marcel",
+   "nom": "Villain",
+   "naissance": "1862",
+   "lieu_naissance": "Labrosse, Loiret",
+   "deces": "après 1936",
+   "metier": "Cultivateur",
+   "preuve": "acte",
+   "bref": "Cultivateur à Labrosse",
+   "sources": [
+    {
+     "nom": "Acte de naissance de Germaine Marie Villain, Labrosse, 1899, n° 3 (photo sur Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
+    },
+    {
+     "nom": "Recensement de Labrosse, 1936 (FranceArchives, 8 M 9, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a10c33d7f65d80f1f1c74a7278562bd053f28244"
+    },
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 31,
+   "prenoms": "Marie Louise",
+   "nom": "Boucheny",
+   "naissance": "1870",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de naissance de Germaine Marie Villain, Labrosse, 1899, n° 3 (photo sur Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
+    },
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ]
   },
@@ -378,6 +683,224 @@
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 48,
+   "prenoms": "François Rose Napoléon",
+   "nom": "Foulon",
+   "naissance": "1807",
+   "deces": "1884",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 49,
+   "prenoms": "Louise Marie Madelaine",
+   "nom": "Roche",
+   "naissance": "1811",
+   "deces": "1847",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 50,
+   "prenoms": "Félix Rémi Louis",
+   "nom": "Turgeon",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 51,
+   "prenoms": "Pauline Caroline",
+   "nom": "Jutteaux",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 52,
+   "prenoms": "Noël Clovis",
+   "nom": "Pinard",
+   "naissance": "1790",
+   "deces": "1877",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 53,
+   "prenoms": "Madeleine Véronique",
+   "nom": "Camus",
+   "naissance": "1790",
+   "deces": "1831",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 54,
+   "prenoms": "Germain Romain",
+   "nom": "Richard",
+   "naissance": "1811",
+   "deces": "1897",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 55,
+   "prenoms": "Eulalie Éléonore",
+   "nom": "Cavilliers",
+   "naissance": "1815",
+   "deces": "1895",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 56,
+   "prenoms": "Louis Étienne",
+   "nom": "Longuet",
+   "naissance": "1830",
+   "deces": "1893",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 57,
+   "prenoms": "Marcelline Gabrielle",
+   "nom": "Frédet",
+   "naissance": "1831",
+   "deces": "1897",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 58,
+   "prenoms": "Henri Napoléon",
+   "nom": "Sagot",
+   "naissance": "1832",
+   "deces": "1884",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 59,
+   "prenoms": "Marie Scolastique Amélie",
+   "nom": "Barre",
+   "naissance": "1834",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 60,
+   "prenoms": "Pierre Augustin",
+   "nom": "Villain",
+   "naissance": "1830",
+   "deces": "1904",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 61,
+   "prenoms": "Marie Ursule",
+   "nom": "Marchand",
+   "naissance": "1834",
+   "deces": "1895",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 62,
+   "prenoms": "Pierre Vincent",
+   "nom": "Boucheny",
+   "naissance": "1829",
+   "deces": "1899",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 63,
+   "prenoms": "Julienne Éléonore",
+   "nom": "Boutet",
+   "naissance": "1837",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ]
   },
@@ -582,6 +1105,337 @@
    ]
   },
   {
+   "sosa": 96,
+   "prenoms": "Jean",
+   "nom": "Foulon",
+   "naissance": "1776",
+   "deces": "1856",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 97,
+   "prenoms": "Catherine Françoise",
+   "nom": "Fromont",
+   "naissance": "1775",
+   "deces": "1858",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 98,
+   "prenoms": "Hubert Nicolas",
+   "nom": "Roche",
+   "naissance": "vers 1785",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 99,
+   "prenoms": "Louise Marie Madelaine",
+   "nom": "Champy",
+   "naissance": "vers 1789",
+   "deces": "1842",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 104,
+   "prenoms": "Louis",
+   "nom": "Pinart",
+   "naissance": "1759",
+   "deces": "1838",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 105,
+   "prenoms": "Marie Henriette",
+   "nom": "Vion",
+   "naissance": "1763",
+   "deces": "1804",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 106,
+   "prenoms": "Denis Nicolas",
+   "nom": "Camus",
+   "naissance": "vers 1766",
+   "deces": "1811",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 107,
+   "prenoms": "Jeanne Louise Véronique",
+   "nom": "Lavigne",
+   "naissance": "vers 1766",
+   "deces": "1808",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 108,
+   "prenoms": "Nicolas",
+   "nom": "Richard",
+   "naissance": "1785",
+   "deces": "1838",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 109,
+   "prenoms": "Marie Quintienne",
+   "nom": "Dorbais",
+   "naissance": "1786",
+   "deces": "1860",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 110,
+   "prenoms": "Louis Joseph",
+   "nom": "Cavilliers",
+   "naissance": "1790",
+   "deces": "1872",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 111,
+   "prenoms": "Marguerite Sophie",
+   "nom": "Canappe",
+   "naissance": "1787",
+   "deces": "1874",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 112,
+   "prenoms": "Louis Étienne",
+   "nom": "Longuet",
+   "naissance": "1801",
+   "deces": "1855",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 113,
+   "prenoms": "Marie Reine",
+   "nom": "Molveau",
+   "naissance": "1804",
+   "deces": "1868",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 114,
+   "prenoms": "Jean Pierre",
+   "nom": "Frédet",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 115,
+   "prenoms": "Marcelline Gabrielle",
+   "nom": "Pasquiet",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 116,
+   "prenoms": "Étienne Nicolas Éloi",
+   "nom": "Sagot",
+   "naissance": "1795",
+   "deces": "1876",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 117,
+   "prenoms": "Marie Françoise",
+   "nom": "Beaufort",
+   "naissance": "1797",
+   "deces": "1868",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 118,
+   "prenoms": "Charles Toussaint",
+   "nom": "Barre",
+   "naissance": "1800",
+   "deces": "1859",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 119,
+   "prenoms": "Jeanne Louise",
+   "nom": "Couture",
+   "naissance": "1808",
+   "deces": "1845",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 120,
+   "prenoms": "Auguste",
+   "nom": "Villain",
+   "naissance": "1805",
+   "deces": "1844",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 121,
+   "prenoms": "Geneviève Désirée",
+   "nom": "Pouzot",
+   "naissance": "1804",
+   "deces": "1871",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 122,
+   "prenoms": "Jean",
+   "nom": "Marchand",
+   "naissance": "1799",
+   "deces": "1862",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 123,
+   "prenoms": "Marie Anne",
+   "nom": "Aubin",
+   "naissance": "1802",
+   "deces": "1876",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
    "sosa": 162,
    "prenoms": "Antoine Gervais",
    "nom": "Coquelet",
@@ -779,6 +1633,2834 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ]
+  },
+  {
+   "sosa": 192,
+   "prenoms": "Charles",
+   "nom": "Foulon",
+   "naissance": "1741",
+   "deces": "1806",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 193,
+   "prenoms": "Anne",
+   "nom": "Gouvion",
+   "naissance": "1727",
+   "deces": "1800",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ],
+   "note": "L'arbre la fait naître en 1727, et son fils Jean en 1776 : elle aurait eu 49 ans. L'une des dates est sans doute fausse."
+  },
+  {
+   "sosa": 194,
+   "prenoms": "Jean",
+   "nom": "Fromont",
+   "naissance": "vers 1741",
+   "deces": "1788",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 195,
+   "prenoms": "Jeanne",
+   "nom": "Lecray",
+   "naissance": "vers 1749",
+   "deces": "1802",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 198,
+   "prenoms": "Cyprien",
+   "nom": "Champy",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 199,
+   "prenoms": "Marie Louise",
+   "nom": "Menil",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 208,
+   "prenoms": "Georges François",
+   "nom": "Pinart",
+   "naissance": "1728",
+   "deces": "1806",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 209,
+   "prenoms": "Marie Madeleine",
+   "nom": "Le Duc",
+   "naissance": "1733",
+   "deces": "1767",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 210,
+   "prenoms": "Pierre",
+   "nom": "Vion",
+   "naissance": "vers 1717",
+   "deces": "1787",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 211,
+   "prenoms": "Marie",
+   "nom": "Vion",
+   "naissance": "vers 1723",
+   "deces": "1798",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 214,
+   "prenoms": "Louis Gabriel",
+   "nom": "Lavigne",
+   "deces": "avant 1788",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 215,
+   "prenoms": "Marie Louise",
+   "nom": "Benoist",
+   "deces": "avant 1788",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 216,
+   "prenoms": "Romain Médard",
+   "nom": "Richard",
+   "naissance": "1748",
+   "deces": "1813",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 217,
+   "prenoms": "Marie Geneviève",
+   "nom": "Pivert",
+   "naissance": "1755",
+   "deces": "1815",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 218,
+   "prenoms": "Germain",
+   "nom": "Dorbais",
+   "naissance": "1759",
+   "deces": "1820",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 219,
+   "prenoms": "Marie Anne",
+   "nom": "Raymond",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 220,
+   "prenoms": "Pierre François",
+   "nom": "Cavilliers",
+   "naissance": "1744",
+   "deces": "1808",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 221,
+   "prenoms": "Marie Madelaine",
+   "nom": "Millot",
+   "naissance": "1754",
+   "deces": "1823",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 222,
+   "prenoms": "Jean",
+   "nom": "Canappe",
+   "naissance": "vers 1749",
+   "deces": "1815",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 223,
+   "prenoms": "Marie Marguerite Honorée",
+   "nom": "Ducrocq",
+   "naissance": "1749",
+   "deces": "1816",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 226,
+   "prenoms": "Charles Denis",
+   "nom": "Molveau",
+   "naissance": "1761",
+   "deces": "1838",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 227,
+   "prenoms": "Marie Reine",
+   "nom": "Marchand",
+   "naissance": "1778",
+   "deces": "1851",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 232,
+   "prenoms": "Éloi",
+   "nom": "Sagot",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 233,
+   "prenoms": "Catherine",
+   "nom": "Cavoisi",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 234,
+   "prenoms": "André Félix",
+   "nom": "Beaufort",
+   "deces": "1796",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 235,
+   "prenoms": "Marie Thérèse",
+   "nom": "Malbranche",
+   "deces": "1798",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 236,
+   "prenoms": "Charles",
+   "nom": "Barre",
+   "naissance": "1767",
+   "deces": "1829",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 237,
+   "prenoms": "Marie Anne",
+   "nom": "Colliard",
+   "naissance": "1771",
+   "deces": "1838",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 238,
+   "prenoms": "Étienne",
+   "nom": "Couture",
+   "naissance": "1755",
+   "deces": "1818",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 239,
+   "prenoms": "Catherine",
+   "nom": "Billard",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 240,
+   "prenoms": "Pierre",
+   "nom": "Villain",
+   "naissance": "vers 1761",
+   "deces": "1817",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 241,
+   "prenoms": "Marie Françoise",
+   "nom": "Levert",
+   "naissance": "vers 1761",
+   "deces": "1833",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 242,
+   "prenoms": "Étienne",
+   "nom": "Pouzot",
+   "naissance": "1779",
+   "deces": "1814",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 243,
+   "prenoms": "Marie Jeanne",
+   "nom": "Pochon",
+   "naissance": "1773",
+   "deces": "1832",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 244,
+   "prenoms": "Jean",
+   "nom": "Marchand",
+   "naissance": "1762",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 245,
+   "prenoms": "Anne",
+   "nom": "Moreau",
+   "naissance": "1770",
+   "deces": "1826",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 246,
+   "prenoms": "Antoine",
+   "nom": "Aubin",
+   "naissance": "1756",
+   "deces": "1837",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 247,
+   "prenoms": "Marie Anne",
+   "nom": "Gauberville",
+   "naissance": "1764",
+   "deces": "1830",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 384,
+   "prenoms": "Charles",
+   "nom": "Foulon",
+   "naissance": "vers 1713",
+   "deces": "1763",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 385,
+   "prenoms": "Catherine",
+   "nom": "Picard",
+   "naissance": "1717",
+   "deces": "1787",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 386,
+   "prenoms": "Henry",
+   "nom": "Gouvion",
+   "naissance": "vers 1695",
+   "deces": "1768",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 387,
+   "prenoms": "Geneviève",
+   "nom": "Chapelain",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 416,
+   "prenoms": "François",
+   "nom": "Pinart",
+   "naissance": "1701",
+   "deces": "1770",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 417,
+   "prenoms": "Marie Madeleine",
+   "nom": "Berthault",
+   "naissance": "1693",
+   "deces": "1755",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 418,
+   "prenoms": "Jean",
+   "nom": "Le Duc",
+   "naissance": "1701",
+   "deces": "1750",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 419,
+   "prenoms": "Marie Madeleine",
+   "nom": "Serrand",
+   "naissance": "1713",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 432,
+   "prenoms": "Claude",
+   "nom": "Richard",
+   "naissance": "vers 1715",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 433,
+   "prenoms": "Marie Louise",
+   "nom": "Noel",
+   "naissance": "vers 1717",
+   "deces": "1758",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 434,
+   "prenoms": "Pierre",
+   "nom": "Pivert",
+   "naissance": "1725",
+   "deces": "1756",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 435,
+   "prenoms": "Nicole",
+   "nom": "Michel",
+   "naissance": "1729",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 436,
+   "prenoms": "Germain",
+   "nom": "Dorbais",
+   "naissance": "1736",
+   "deces": "1787",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 437,
+   "prenoms": "Marie Radegonde",
+   "nom": "Maudie",
+   "deces": "1797",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 440,
+   "prenoms": "Pierre",
+   "nom": "Cavilliers",
+   "deces": "avant 1775",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 441,
+   "prenoms": "Marie",
+   "nom": "Fouillot",
+   "naissance": "vers 1706",
+   "deces": "1772",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 442,
+   "prenoms": "Jean Pierre",
+   "nom": "Millot",
+   "naissance": "vers 1724",
+   "deces": "1796",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 443,
+   "prenoms": "Marie Anne",
+   "nom": "Aubry",
+   "naissance": "vers 1729",
+   "deces": "1773",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 444,
+   "prenoms": "Jean Marie Antoine",
+   "nom": "Canappe",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 445,
+   "prenoms": "Marie Geneviève",
+   "nom": "Defief",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 446,
+   "prenoms": "Paul Honoré",
+   "nom": "Ducrocq",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 447,
+   "prenoms": "Marie Marguerite",
+   "nom": "Brindelle",
+   "naissance": "1722",
+   "deces": "1810",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 452,
+   "prenoms": "Étienne",
+   "nom": "Molveau",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 453,
+   "prenoms": "Étiennette",
+   "nom": "Berger",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 454,
+   "prenoms": "Pierre",
+   "nom": "Marchand",
+   "deces": "1817",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 455,
+   "prenoms": "Lucie",
+   "nom": "Dabin",
+   "naissance": "1739",
+   "deces": "1816",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 472,
+   "prenoms": "Michel",
+   "nom": "Barre",
+   "naissance": "1732",
+   "deces": "1803",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 473,
+   "prenoms": "Suzanne",
+   "nom": "Vigneau",
+   "naissance": "1732",
+   "deces": "1815",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 474,
+   "prenoms": "Pierre",
+   "nom": "Colliard",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 475,
+   "prenoms": "Marie",
+   "nom": "Barthélemy",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 476,
+   "prenoms": "Étienne",
+   "nom": "Couture",
+   "naissance": "1727",
+   "deces": "1793",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 477,
+   "prenoms": "Jeanne",
+   "nom": "Catinot",
+   "deces": "1785",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 484,
+   "prenoms": "Étienne",
+   "nom": "Pouzot",
+   "naissance": "1756",
+   "deces": "1803",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 485,
+   "prenoms": "Marie Anne",
+   "nom": "Barre",
+   "naissance": "1751",
+   "deces": "1830",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 486,
+   "prenoms": "Pierre",
+   "nom": "Pochon",
+   "naissance": "vers 1727",
+   "deces": "1777",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 487,
+   "prenoms": "Angélique",
+   "nom": "Hamet",
+   "naissance": "1741",
+   "deces": "1773",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 488,
+   "prenoms": "Jacques",
+   "nom": "Marchand",
+   "naissance": "1722",
+   "deces": "1802",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 489,
+   "prenoms": "Marguerite",
+   "nom": "Lepage",
+   "naissance": "1726",
+   "deces": "1783",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 490,
+   "prenoms": "Michel Sébastien",
+   "nom": "Moreau",
+   "naissance": "1743",
+   "deces": "1805",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 491,
+   "prenoms": "Marie Anne",
+   "nom": "Moreau",
+   "naissance": "1729",
+   "deces": "1771",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 492,
+   "prenoms": "François",
+   "nom": "Aubin",
+   "naissance": "1708",
+   "deces": "1780",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 493,
+   "prenoms": "Marie Louise",
+   "nom": "Gaurat",
+   "naissance": "vers 1720",
+   "deces": "1790",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 494,
+   "prenoms": "Jean Baptiste",
+   "nom": "Gauberville",
+   "naissance": "1730",
+   "deces": "1787",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 495,
+   "prenoms": "Marie Catherine",
+   "nom": "Cisse",
+   "naissance": "1735",
+   "deces": "1802",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 768,
+   "prenoms": "Jean",
+   "nom": "Foulon",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 769,
+   "prenoms": "Marguerite",
+   "nom": "Macquin",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 770,
+   "prenoms": "Alexandre",
+   "nom": "Picard",
+   "naissance": "vers 1678",
+   "deces": "1725",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 771,
+   "prenoms": "Marie",
+   "nom": "Michel",
+   "naissance": "vers 1683",
+   "deces": "1735",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 832,
+   "prenoms": "Germain",
+   "nom": "Pinart",
+   "naissance": "1668",
+   "deces": "1744",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 833,
+   "prenoms": "Claude Marie",
+   "nom": "Jouvenon",
+   "naissance": "1671",
+   "deces": "1763",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 834,
+   "prenoms": "Noël",
+   "nom": "Berthault",
+   "naissance": "vers 1661",
+   "deces": "1733",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 835,
+   "prenoms": "Magdeleine",
+   "nom": "Pimot",
+   "naissance": "1666",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 836,
+   "prenoms": "Jean Ambroise",
+   "nom": "Le Duc",
+   "naissance": "1676",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 837,
+   "prenoms": "Louise",
+   "nom": "Doigt",
+   "deces": "1722",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 838,
+   "prenoms": "Antoine",
+   "nom": "Serrand",
+   "naissance": "1676",
+   "deces": "1738",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 839,
+   "prenoms": "Magdeleine",
+   "nom": "Platrier",
+   "naissance": "1683",
+   "deces": "1729",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 864,
+   "prenoms": "Louis",
+   "nom": "Richard",
+   "naissance": "vers 1676",
+   "deces": "1740",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 865,
+   "prenoms": "Geneviève",
+   "nom": "Noel",
+   "deces": "1752",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 866,
+   "prenoms": "Jean",
+   "nom": "Noel",
+   "naissance": "vers 1679",
+   "deces": "1749",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 867,
+   "prenoms": "Madeleine",
+   "nom": "Guillemin",
+   "naissance": "vers 1682",
+   "deces": "1747",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 868,
+   "prenoms": "Jacques",
+   "nom": "Pivert",
+   "naissance": "1702",
+   "deces": "1770",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 869,
+   "prenoms": "Marie Françoise",
+   "nom": "Guitton",
+   "naissance": "1690",
+   "deces": "1758",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 870,
+   "prenoms": "Jean Jacques",
+   "nom": "Michel",
+   "naissance": "vers 1678",
+   "deces": "1752",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 871,
+   "prenoms": "Marie Anne",
+   "nom": "Huguenin",
+   "naissance": "1701",
+   "deces": "1769",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 872,
+   "prenoms": "Jacques",
+   "nom": "Dorbais",
+   "naissance": "1707",
+   "deces": "1756",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 873,
+   "prenoms": "Anne",
+   "nom": "Bourbonneux",
+   "naissance": "1706",
+   "deces": "1748",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 874,
+   "prenoms": "Henry",
+   "nom": "Maudie",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 875,
+   "prenoms": "Radegonde",
+   "nom": "Jobert",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 884,
+   "prenoms": "Jean",
+   "nom": "Millot",
+   "naissance": "1698",
+   "deces": "après 1736",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 885,
+   "prenoms": "Marie Madeleine",
+   "nom": "Rable",
+   "naissance": "vers 1701",
+   "deces": "1771",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 886,
+   "prenoms": "Pierre",
+   "nom": "Aubry",
+   "deces": "avant 1753",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 887,
+   "prenoms": "Marie Jeanne",
+   "nom": "Quallite",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 892,
+   "prenoms": "Michel Honoré",
+   "nom": "Ducrocq",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 893,
+   "prenoms": "Jeanne",
+   "nom": "Roussel",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 894,
+   "prenoms": "Jean Pierre",
+   "nom": "Brindelle",
+   "deces": "1748",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 895,
+   "prenoms": "Marie Marguerite",
+   "nom": "Gerard",
+   "naissance": "1699",
+   "deces": "1780",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 908,
+   "prenoms": "Pierre",
+   "nom": "Marchand",
+   "naissance": "1707",
+   "deces": "1778",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 909,
+   "prenoms": "Geneviève",
+   "nom": "Lenoble",
+   "naissance": "1708",
+   "deces": "1765",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 910,
+   "prenoms": "Pierre",
+   "nom": "Dabin",
+   "naissance": "1697",
+   "deces": "1763",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 911,
+   "prenoms": "Geneviève",
+   "nom": "Faraigu",
+   "naissance": "1705",
+   "deces": "1765",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 944,
+   "prenoms": "Michel",
+   "nom": "Barre",
+   "naissance": "1700",
+   "deces": "1734",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 945,
+   "prenoms": "Louise Anne",
+   "nom": "Boudin",
+   "naissance": "1703",
+   "deces": "1774",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 946,
+   "prenoms": "Pierre François",
+   "nom": "Vigneau",
+   "naissance": "1711",
+   "deces": "1782",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 947,
+   "prenoms": "Jeanne",
+   "nom": "Boussard",
+   "naissance": "1713",
+   "deces": "1782",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 954,
+   "prenoms": "François",
+   "nom": "Catinot",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 955,
+   "prenoms": "Anne",
+   "nom": "Dindault",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 968,
+   "prenoms": "Jean",
+   "nom": "Pouzot",
+   "naissance": "vers 1724",
+   "deces": "1802",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 969,
+   "prenoms": "Marie Madeleine",
+   "nom": "Dezerville",
+   "naissance": "1733",
+   "deces": "1759",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 970,
+   "prenoms": "Louis",
+   "nom": "Barre",
+   "naissance": "1712",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 971,
+   "prenoms": "Marie Anne",
+   "nom": "Collinet",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 972,
+   "prenoms": "Jacques",
+   "nom": "Pochon",
+   "naissance": "vers 1689",
+   "deces": "1753",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 973,
+   "prenoms": "Catherine",
+   "nom": "Bouchet",
+   "naissance": "vers 1696",
+   "deces": "1756",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 974,
+   "prenoms": "Joseph Sulpice",
+   "nom": "Hamet",
+   "naissance": "1700",
+   "deces": "1750",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 975,
+   "prenoms": "Marie",
+   "nom": "Spontin",
+   "naissance": "1703",
+   "deces": "1758",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 980,
+   "prenoms": "Sébastien",
+   "nom": "Moreau",
+   "naissance": "1712",
+   "deces": "1763",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 981,
+   "prenoms": "Étiennette",
+   "nom": "Carillon",
+   "naissance": "1716",
+   "deces": "1754",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 982,
+   "prenoms": "Jean",
+   "nom": "Moreau",
+   "naissance": "vers 1689",
+   "deces": "1766",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 983,
+   "prenoms": "Hélène",
+   "nom": "Gauchet",
+   "naissance": "vers 1689",
+   "deces": "1769",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 988,
+   "prenoms": "Charles",
+   "nom": "Gauberville",
+   "naissance": "vers 1681",
+   "deces": "1752",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 989,
+   "prenoms": "Jeanne",
+   "nom": "Beauvilliers",
+   "naissance": "1696",
+   "deces": "1761",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 990,
+   "prenoms": "Denis",
+   "nom": "Cisse",
+   "naissance": "1711",
+   "deces": "1789",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 991,
+   "prenoms": "Catherine",
+   "nom": "Bonleu",
+   "naissance": "vers 1708",
+   "deces": "1753",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1540,
+   "prenoms": "Pierre",
+   "nom": "Picard",
+   "deces": "1711",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1541,
+   "prenoms": "Marguerite",
+   "nom": "Perger",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1542,
+   "prenoms": "Pierre",
+   "nom": "Michel",
+   "deces": "avant 1701",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1543,
+   "prenoms": "Marie",
+   "nom": "Barbier",
+   "deces": "1717",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1664,
+   "prenoms": "Louis",
+   "nom": "Pinart",
+   "naissance": "1632",
+   "deces": "1690",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1665,
+   "prenoms": "Angélique",
+   "nom": "Delalot",
+   "naissance": "1640",
+   "deces": "1709",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1666,
+   "prenoms": "Thierry",
+   "nom": "Jouvenon",
+   "naissance": "vers 1633",
+   "deces": "1701",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1667,
+   "prenoms": "Nicolle",
+   "nom": "Fatras",
+   "naissance": "vers 1634",
+   "deces": "1716",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1668,
+   "prenoms": "Nicolas",
+   "nom": "Berthault",
+   "naissance": "1628",
+   "deces": "1669",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1669,
+   "prenoms": "Élisabeth",
+   "nom": "Denis",
+   "deces": "1694",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1670,
+   "prenoms": "Louis, dit le Jeune",
+   "nom": "Pimot",
+   "deces": "1681",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1671,
+   "prenoms": "Marie",
+   "nom": "Habit",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1672,
+   "prenoms": "Ambroise",
+   "nom": "Le Duc",
+   "deces": "1678",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1673,
+   "prenoms": "Jeanne",
+   "nom": "Meignan",
+   "deces": "1711",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1676,
+   "prenoms": "Louis",
+   "nom": "Serrand",
+   "deces": "1717",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1677,
+   "prenoms": "Magdeleine",
+   "nom": "Fouet",
+   "naissance": "1643",
+   "deces": "1718",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1678,
+   "prenoms": "Michel",
+   "nom": "Platrier",
+   "naissance": "vers 1650",
+   "deces": "1706",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1679,
+   "prenoms": "Laurence",
+   "nom": "Darsonville",
+   "naissance": "vers 1652",
+   "deces": "1734",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1728,
+   "prenoms": "Jean",
+   "nom": "Richard",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1729,
+   "prenoms": "Louise",
+   "nom": "Rivière",
+   "naissance": "vers 1646",
+   "deces": "1709",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1736,
+   "prenoms": "Louis",
+   "nom": "Pivert",
+   "naissance": "1678",
+   "deces": "1766",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1737,
+   "prenoms": "Marie",
+   "nom": "Charpentier",
+   "deces": "1734",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1738,
+   "prenoms": "Claude",
+   "nom": "Guitton",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1739,
+   "prenoms": "Marie",
+   "nom": "Maillard",
+   "naissance": "1668",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1742,
+   "prenoms": "Sébastien",
+   "nom": "Huguenin",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1743,
+   "prenoms": "Germaine",
+   "nom": "Malvaux",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1744,
+   "prenoms": "Germain",
+   "nom": "Dorbais",
+   "naissance": "1676",
+   "deces": "avant 1741",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1745,
+   "prenoms": "Marie",
+   "nom": "Montigny",
+   "deces": "1756",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1746,
+   "prenoms": "Edme",
+   "nom": "Bourbonneux",
+   "deces": "1708",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1747,
+   "prenoms": "Marie",
+   "nom": "Boucher",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1768,
+   "prenoms": "Claude",
+   "nom": "Millot",
+   "deces": "1733",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1769,
+   "prenoms": "Jeanne",
+   "nom": "Sabot",
+   "deces": "1706",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1770,
+   "prenoms": "Louis",
+   "nom": "Rable",
+   "deces": "avant 1723",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1771,
+   "prenoms": "Madeleine",
+   "nom": "Boucher",
+   "deces": "avant 1723",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1788,
+   "prenoms": "Étienne",
+   "nom": "Brindelle",
+   "deces": "avant 1735",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1789,
+   "prenoms": "Nicolle",
+   "nom": "Lambin",
+   "deces": "1735",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1790,
+   "prenoms": "Jean",
+   "nom": "Gerard",
+   "naissance": "1669",
+   "deces": "avant 1741",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1791,
+   "prenoms": "Aymée",
+   "nom": "L'Asne",
+   "naissance": "vers 1672",
+   "deces": "1741",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ]
+  },
+  {
+   "sosa": 1816,
+   "prenoms": "Sébastien",
+   "nom": "Marchand",
+   "naissance": "1667",
+   "deces": "1743",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1817,
+   "prenoms": "Catherine",
+   "nom": "Jousse",
+   "naissance": "1675",
+   "deces": "1756",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1818,
+   "prenoms": "Pierre",
+   "nom": "Lenoble",
+   "naissance": "1671",
+   "deces": "1732",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1819,
+   "prenoms": "Mathurine Geneviève",
+   "nom": "Bergeret",
+   "naissance": "1683",
+   "deces": "1744",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1888,
+   "prenoms": "Michel",
+   "nom": "Barre",
+   "naissance": "1666",
+   "deces": "1729",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1889,
+   "prenoms": "Louise",
+   "nom": "Gourdon",
+   "naissance": "1679",
+   "deces": "1702",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1890,
+   "prenoms": "Claude",
+   "nom": "Boudin",
+   "naissance": "1675",
+   "deces": "1740",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1891,
+   "prenoms": "Louise",
+   "nom": "Le Gouas",
+   "naissance": "1683",
+   "deces": "1725",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1892,
+   "prenoms": "Jacques",
+   "nom": "Vigneau",
+   "naissance": "1668",
+   "deces": "1746",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1893,
+   "prenoms": "Catherine",
+   "nom": "Perdigeon",
+   "naissance": "1673",
+   "deces": "1757",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1894,
+   "prenoms": "Jean",
+   "nom": "Boussard",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1895,
+   "prenoms": "Marie",
+   "nom": "Tricart",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Jean Pierre Barre (Geneanet)",
+     "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
+    }
+   ]
+  },
+  {
+   "sosa": 1936,
+   "prenoms": "Léonard",
+   "nom": "Pouzot",
+   "naissance": "vers 1687",
+   "deces": "1759",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1937,
+   "prenoms": "Marie",
+   "nom": "Nochot",
+   "naissance": "vers 1690",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1944,
+   "prenoms": "Gabriel",
+   "nom": "Pochon",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1945,
+   "prenoms": "Étiennette",
+   "nom": "Billard",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1946,
+   "prenoms": "Jean",
+   "nom": "Bouchet",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1947,
+   "prenoms": "Claude",
+   "nom": "Rouan",
+   "naissance": "1656",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1960,
+   "prenoms": "Jacques",
+   "nom": "Moreau",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1961,
+   "prenoms": "Louise",
+   "nom": "Lebègue",
+   "naissance": "vers 1672",
+   "deces": "1732",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1962,
+   "prenoms": "Pierre",
+   "nom": "Carillon",
+   "naissance": "vers 1679",
+   "deces": "1751",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1963,
+   "prenoms": "Marie",
+   "nom": "Denize",
+   "naissance": "1676",
+   "deces": "1744",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1964,
+   "prenoms": "Denis",
+   "nom": "Moreau",
+   "naissance": "vers 1666",
+   "deces": "1726",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1965,
+   "prenoms": "Thérèse",
+   "nom": "Nochot",
+   "naissance": "vers 1649",
+   "deces": "1709",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1976,
+   "prenoms": "François",
+   "nom": "Gauberville",
+   "naissance": "vers 1639",
+   "deces": "1714",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1977,
+   "prenoms": "Marie",
+   "nom": "Denize",
+   "naissance": "vers 1643",
+   "deces": "1713",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1978,
+   "prenoms": "Étienne",
+   "nom": "Beauvilliers",
+   "naissance": "vers 1667",
+   "deces": "1727",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1979,
+   "prenoms": "Jeanne",
+   "nom": "Ingrain",
+   "naissance": "1670",
+   "deces": "1740",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1980,
+   "prenoms": "Jacques",
+   "nom": "Cisse",
+   "naissance": "vers 1674",
+   "deces": "1752",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1981,
+   "prenoms": "Catherine",
+   "nom": "Jardin",
+   "naissance": "vers 1683",
+   "deces": "1730",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1982,
+   "prenoms": "Charles",
+   "nom": "Bonleu",
+   "naissance": "vers 1673",
+   "deces": "1736",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
+  },
+  {
+   "sosa": 1983,
+   "prenoms": "Marie",
+   "nom": "Chaline",
+   "naissance": "vers 1674",
+   "deces": "1744",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre Les Familles du Loiret (Geneanet)",
+     "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -823,14 +4505,16 @@
    "texte": "Tous écartés, car le père de Louis s'appelait Louis : Pablo Martinez et Alexandrine Jaxel, Belisario Martinez Llaneza et France Hélène Salé, Arturo Martinez et Francisca Ramona Muñoz, Pedro Martinez et Eulalia Diez, Manuel Martinez et Julita Gil, Rufino Martinez et Léonie Garrigues. Aucun Louis ni Luis Martinez ne se marie à Aubervilliers entre 1933 et 1942 (table 1E001/296, vue 168). Les relevés de mariages de Seine-Saint-Denis sur Geneanet ne contiennent aucun Louis ni Luis Martinez à Aubervilliers : sur 93 entrées Martinez pour la commune entre 1900 et 1960, aucune ne porte ce prénom avec une épouse."
   },
   {
-   "sosa": 3,
-   "titre": "La famille de Denise Longuet",
-   "texte": "Les Longuet viennent du Loiret, dit la famille. Dans le fichier des décès de l'INSEE, 45 personnes nées dans le Loiret et 58 mortes là portent ce nom. Deux communes reviennent : Yèvre-la-Ville, 8 naissances, et Jouy-en-Pithiverais, 6 ; les deux sont près de Pithiviers. Aucune Denise parmi elles, et Geneanet n'en donne aucune dans le Loiret. Il manque sa date et sa commune de naissance, et les noms de ses parents. Sur Geneanet, 135 fiches portent le nom Denise Longuet dans toute la France depuis 1900. Aucune de celles lues n'a un Martinez pour mari, et sans date de naissance on ne peut pas la reconnaître. Pour le Loiret entre 1880 et 1960, Geneanet donne 17 fiches Longuet. Les Longuet de Boynes et de Yèvre-la-Ville, deux villages voisins près de Pithiviers, y reviennent le plus."
+   "sosa": 6,
+   "titre": "Le mariage de Gabriel Foulon et Suzette Longuet",
+   "texte": "C'est l'acte qui manque. Il dirait si le Gabriel Foulon né à Lumigny en 1911 est bien le mari de Suzette. L'indice est fort : en 1936, il travaille à Melun pour un patron nommé Longuet, bourrelier comme lui, et le père de Suzette est le patron bourrelier de la place Saint-Jean. Suzette a alors quinze ans, donc le mariage est postérieur, sans doute à Melun.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
   },
   {
-   "sosa": 3,
-   "titre": "Une famille Longuet à Jouy-en-Pithiverais",
-   "texte": "Placide Gaspard Longuet, né à Yèvre-la-Ville le 16 août 1894 et mort à Jouy-en-Pithiverais le 26 juin 1945, épouse Yvonne Sagot en 1919 (arbres Geneanet de Jean Pierre Barre et de scoubidou6). Un de ces arbres lui donne au moins quatre enfants, dont les noms sont masqués. Pauline Fernande Longuet, morte au Raincy en 1946, est sa sœur. Le fichier de l'INSEE donne cinq Longuet nés à Jouy-en-Pithiverais entre 1928 et 1936, mais pas leurs parents. Que Denise soit de cette famille n'est pas établi. Le recensement de 1946 du Loiret, à lire aux archives départementales, peut le dire : il nomme les enfants de chaque foyer."
+   "sosa": 31,
+   "titre": "Les parents de Pierre Vincent Boucheny et de Julienne Boutet",
+   "texte": "L'arbre Les Familles du Loiret s'arrête à eux. C'est le bout de cette branche.",
+   "lien": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
   }
  ],
  "parcours": [],
@@ -858,6 +4542,42 @@
   "Nemours": [
    48.2675,
    2.696
+  ],
+  "Melun": [
+   48.5397,
+   2.6608
+  ],
+  "Orléans": [
+   47.9029,
+   1.9093
+  ],
+  "Lumigny": [
+   48.7347,
+   2.953
+  ],
+  "Villeneuve-Saint-Georges": [
+   48.7323,
+   2.4497
+  ],
+  "Pontault-Combault": [
+   48.798,
+   2.607
+  ],
+  "Le Plessis-Feu-Aussoux": [
+   48.719,
+   3.041
+  ],
+  "Yèvre-la-Ville": [
+   48.146,
+   2.336
+  ],
+  "Labrosse": [
+   48.246,
+   2.399
+  ],
+  "Paris 15e": [
+   48.8417,
+   2.3
   ]
  },
  "actes": [
@@ -884,6 +4604,27 @@
    "dit": "Louis Martinez, né en 1884 en Espagne, veuf, manœuvre chez Babcock. Louis, son fils, né en 1908, célibataire, même métier, même usine. Incarnacion, sa fille, née en 1918, soudeuse à Aubervilliers. Cote D2M8/133, vue 243.",
    "fichier": "actes/1936-recensement-martinez-rue-raspail-la-courneuve.png",
    "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
+  },
+  {
+   "date": "1936",
+   "titre": "Les Longuet, place Saint-Jean, recensement",
+   "commune": "Melun",
+   "dit": "Léon Paul Longuet, né le 29 novembre 1890 à Yèvre-la-Ville, chef de ménage, bourrelier, patron. Germaine Marie Villain, sa femme, née le 10 septembre 1899 à La Brosse, Loiret. Louisette Suzette, leur fille, née le 11 octobre 1920 à Melun. Jacqueline Paule, leur fille, née le 19 juillet 1925 à Melun. Jeanne Amélie Sagot, née le 1er décembre 1863 à Yèvre-la-Ville, mère du chef. Cote 10M570, vue 71.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
+  },
+  {
+   "date": "1936",
+   "titre": "Gabriel Foulon et sa mère, recensement",
+   "commune": "Lumigny",
+   "dit": "Aline Foulon, veuve, née en 1869 au Plessis-Feu-Aussoux, femme de ménage. Gabriel Foulon, son fils, né en 1911 à Lumigny, bourrelier. Son employeur : « Longuet à Melun ». Vue 2.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
+  },
+  {
+   "date": "11 septembre 1899",
+   "titre": "Naissance de Germaine Marie Villain",
+   "commune": "Labrosse",
+   "dit": "Née le 10 septembre 1899 à sept heures du matin, fille de Gustave Marcel Villain, trente-six ans, cultivateur, et de Marie Louise Boucheny, vingt-neuf ans. En marge : décédée le 17 octobre 1948 à Paris 15e. Acte n° 3.",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
   }
  ],
  "faits": [
@@ -919,6 +4660,31 @@
      "sosa": 8,
      "titre": "En 1936, trois Martinez vivent au 26 rue Raspail",
      "texte": "Le recensement de La Courneuve compte le père, Louis, veuf, né en 1884, son fils Louis, né en 1908, et sa fille Incarnacion, née en 1918. Les deux hommes sont manœuvres chez Babcock, à La Courneuve. Incarnacion est soudeuse à Aubervilliers."
+    }
+   ]
+  },
+  {
+   "section": "Les Foulon et les Longuet",
+   "faits": [
+    {
+     "sosa": 6,
+     "titre": "Gabriel Foulon travaille chez le père de Suzette",
+     "texte": "En 1936, Gabriel, vingt-cinq ans, est bourrelier. Le recensement de Lumigny écrit le nom de son patron : « Longuet à Melun ». La même année, à Melun, Léon Paul Longuet est patron bourrelier, et sa fille Suzette a quinze ans. Un bourrelier fabrique et répare les harnais des chevaux."
+    },
+    {
+     "sosa": 14,
+     "titre": "La famille Longuet vit place Saint-Jean, à Melun",
+     "texte": "Le recensement de 1936 y compte Léon Paul, sa femme Germaine, leurs filles Suzette et Jacqueline, et la mère de Léon Paul, Jeanne Amélie. En 1921, la famille est déjà à Melun."
+    },
+    {
+     "sosa": 14,
+     "titre": "Les Longuet viennent bien du Loiret",
+     "texte": "Léon Paul naît à Yèvre-la-Ville, près de Pithiviers, et Germaine Villain à Labrosse. C'est ce que disait la famille."
+    },
+    {
+     "sosa": 13,
+     "titre": "Aline Pinard et Paul Victor Foulon ont dix enfants",
+     "texte": "L'arbre de l'association de Lumigny en donne neuf, de Marthe, née en 1890, à Reine, née en 1905. Le recensement de 1921 ajoute Gabriel, né en 1911."
     }
    ]
   },
