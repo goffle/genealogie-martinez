@@ -324,8 +324,12 @@
    "metier": "Bourrelier, patron",
    "preuve": "acte",
    "bref": "Patron bourrelier, place Saint-Jean à Melun",
-   "fratrie": "Georges Fernand (1884), Pauline Fernande (1888-1946), Placide Gaspard (1894-1945), Berthilde (1899)",
+   "fratrie": "Georges Fernand (1884-1914), mort pour la France ; Pauline Fernande (1888-1946) ; Placide Gaspard (1894-1945) ; Berthilde (1899)",
    "sources": [
+    {
+     "nom": "Acte de naissance de Léon Paul Longuet, 1890, n° 14 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
+    },
     {
      "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
@@ -494,15 +498,31 @@
    "sosa": 28,
    "prenoms": "Maxime Léopold",
    "nom": "Longuet",
-   "naissance": "1860",
-   "mariage": "1887",
-   "preuve": "arbre",
+   "naissance": "27 juin 1860",
+   "mariage": "15 novembre 1887 à Yèvre-la-Ville, Loiret",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de Léon Paul Longuet, 1890, n° 14 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
+    },
+    {
+     "nom": "Relevé des mariages de Yèvre-la-Ville, 15 novembre 1887 (Geneanet)",
+     "url": "https://www.geneanet.org/releves-collaboratifs/view/75916/594"
+    },
+    {
+     "nom": "Recensement de Yèvre-la-Ville, 1906 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/417bd5a275f1f48d1bf5cc0d3d52d21ffbb7b8c4"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_naissance": "Boynes, Loiret",
+   "metier": "Cultivateur",
+   "bref": "Cultivateur au Grand Reigneville, à Yèvre-la-Ville",
+   "note": "L'année de naissance est à vérifier : l'arbre en ligne dit 1860, mais l'acte de naissance de son fils, en 1890, lui donne vingt-six ans, soit 1864 environ."
   },
   {
    "sosa": 29,
@@ -510,10 +530,18 @@
    "nom": "Sagot",
    "naissance": "1er décembre 1863",
    "lieu_naissance": "Yèvre-la-Ville, Loiret",
-   "mariage": "1887",
+   "mariage": "15 novembre 1887 à Yèvre-la-Ville, Loiret",
    "preuve": "acte",
    "bref": "Vit chez son fils à Melun en 1936",
    "sources": [
+    {
+     "nom": "Acte de naissance de Léon Paul Longuet, 1890, n° 14 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
+    },
+    {
+     "nom": "Relevé des mariages de Yèvre-la-Ville, 15 novembre 1887 (Geneanet)",
+     "url": "https://www.geneanet.org/releves-collaboratifs/view/75916/594"
+    },
     {
      "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
@@ -802,15 +830,19 @@
    "sosa": 56,
    "prenoms": "Louis Étienne",
    "nom": "Longuet",
-   "naissance": "1830",
-   "deces": "1893",
+   "naissance": "15 janvier 1830",
+   "deces": "19 juin 1893",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "17 décembre 1851 à Boynes, Loiret",
+   "metier": "Vigneron"
   },
   {
    "sosa": 57,
@@ -824,21 +856,26 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "17 décembre 1851 à Boynes, Loiret"
   },
   {
    "sosa": 58,
    "prenoms": "Henri Napoléon",
    "nom": "Sagot",
-   "naissance": "1832",
-   "deces": "1884",
+   "naissance": "7 juillet 1832",
+   "deces": "27 octobre 1884",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_naissance": "Léouville, Loiret",
+   "lieu_deces": "Yèvre-la-Ville, Loiret",
+   "mariage": "14 décembre 1858 à Yèvre-la-Ville, Loiret",
+   "metier": "Charretier"
   },
   {
    "sosa": 59,
@@ -848,10 +885,16 @@
    "preuve": "arbre",
    "sources": [
     {
+     "nom": "Recensement de Yèvre-la-Ville, 1906 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/417bd5a275f1f48d1bf5cc0d3d52d21ffbb7b8c4"
+    },
+    {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "14 décembre 1858 à Yèvre-la-Ville, Loiret",
+   "bref": "Vit chez sa fille à Yèvre-la-Ville en 1906"
   },
   {
    "sosa": 60,
@@ -1279,15 +1322,18 @@
    "sosa": 112,
    "prenoms": "Louis Étienne",
    "nom": "Longuet",
-   "naissance": "1801",
-   "deces": "1855",
+   "naissance": "14 janvier 1801",
+   "deces": "23 mai 1855",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "12 janvier 1829 à Boynes, Loiret"
   },
   {
    "sosa": 113,
@@ -1301,7 +1347,8 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "12 janvier 1829 à Boynes, Loiret"
   },
   {
    "sosa": 114,
@@ -4582,6 +4629,18 @@
   "Paris 15e": [
    48.8417,
    2.3
+  ],
+  "Boynes": [
+   48.1169,
+   2.3603
+  ],
+  "Léouville": [
+   48.2238,
+   2.0877
+  ],
+  "Saint-Soupplets": [
+   49.0348,
+   2.7989
   ]
  },
  "actes": [
@@ -4629,6 +4688,20 @@
    "commune": "Labrosse",
    "dit": "Née le 10 septembre 1899 à sept heures du matin, fille de Gustave Marcel Villain, trente-six ans, cultivateur, et de Marie Louise Boucheny, vingt-neuf ans. En marge : décédée le 17 octobre 1948 à Paris 15e. Acte n° 3.",
    "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
+  },
+  {
+   "date": "29 novembre 1890",
+   "titre": "Naissance de Léon Paul Longuet",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Né à trois heures du matin au Grand Reigneville, fils de Maxime Léopold Longuet, vingt-six ans, cultivateur, et de Jeanne Amélie Sagot, vingt-sept ans. En marge : marié à Labrosse le 3 février 1919 avec Germaine Marie Villain ; décédé à Melun le 27 mars 1963. Acte n° 14.",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
+  },
+  {
+   "date": "6 septembre 1914",
+   "titre": "Georges Fernand Longuet, mort pour la France",
+   "commune": "Saint-Soupplets",
+   "dit": "Fiche militaire. Soldat de 2e classe au 246e régiment d'infanterie, classe 1904, recruté à Orléans. Né le 23 mars 1884 à Reigneville, commune de Yèvre-la-Ville. Tué à l'ennemi. Le tribunal de Pithiviers juge le décès le 26 juin 1919.",
+   "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54"
   }
  ],
  "faits": [
@@ -4699,6 +4772,21 @@
      "sosa": 13,
      "titre": "Aline Pinard et Paul Victor Foulon ont dix enfants",
      "texte": "L'arbre de l'association de Lumigny en donne neuf, de Marthe, née en 1890, à Reine, née en 1905. Le recensement de 1921 ajoute Gabriel, né en 1911."
+    },
+    {
+     "sosa": 14,
+     "titre": "Son frère aîné est tué au début de la bataille de la Marne",
+     "texte": "Georges Fernand Longuet, trente ans, est soldat au 246e régiment d'infanterie. Il est tué à Saint-Soupplets, en Seine-et-Marne, le 6 septembre 1914 (fiche du ministère des Armées). Son nom est sur le monument aux morts de Yèvre-la-Ville. Il avait épousé Marie Georgette Madre à Pithiviers en 1909 (arbre de Jean Pierre Barre)."
+    },
+    {
+     "sosa": 28,
+     "titre": "Trois générations sous le même toit",
+     "texte": "En 1906, à Yèvre-la-Ville, Maxime Léopold et Jeanne Amélie vivent avec leurs enfants Fernande et Placide, et avec la mère de Jeanne Amélie, Scholastique Barre (transcription automatique du recensement)."
+    },
+    {
+     "sosa": 56,
+     "titre": "Avant, les Longuet sont de Boynes",
+     "texte": "Louis Étienne Longuet, né à Boynes en 1830, y est vigneron. Son père, qui porte le même nom, y naît en 1801. Boynes est à quelques kilomètres de Yèvre-la-Ville (arbre de Jean Pierre Barre)."
     }
    ]
   },
