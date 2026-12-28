@@ -104,9 +104,9 @@
    "deces": "13 mars 1989",
    "lieu_deces": "Villeneuve-Saint-Georges, Val-de-Marne",
    "metier": "Bourrelier",
-   "preuve": "recoupe",
+   "preuve": "famille",
    "bref": "Bourrelier chez le père de Suzette",
-   "note": "La famille donne le nom, Gabriel Foulon, père de Denise. Le recensement de 1936 donne un Gabriel Foulon né en 1911 à Lumigny, bourrelier employé par « Longuet à Melun ». Le père de Suzette Longuet est justement patron bourrelier à Melun. L'acte de mariage de Gabriel et Suzette n'a pas été vu. En 1926, il est ouvrier bourrelier à Rozay-en-Brie.",
+   "note": "La famille le reconnaît : c'est bien le père de Denise. Le recensement de 1936 donne un Gabriel Foulon né en 1911 à Lumigny, bourrelier employé par « Longuet à Melun ». Le père de Suzette Longuet est justement patron bourrelier à Melun. L'acte de mariage de Gabriel et Suzette n'a pas été vu. En 1926, il est ouvrier bourrelier à Rozay-en-Brie.",
    "fratrie": "Marthe (1890), Georges (1892), Maurice (1894), Gaston (1896), Aimé (1897), Abel (1899), Pauline (1900), Francine (1903), Reine (1905)",
    "sources": [
     {
@@ -4507,7 +4507,7 @@
   {
    "sosa": 6,
    "titre": "Le mariage de Gabriel Foulon et Suzette Longuet",
-   "texte": "C'est l'acte qui manque. Il dirait si le Gabriel Foulon né à Lumigny en 1911 est bien le mari de Suzette. L'indice est fort : en 1936, il travaille à Melun pour un patron nommé Longuet, bourrelier comme lui, et le père de Suzette est le patron bourrelier de la place Saint-Jean. Suzette a alors quinze ans, donc le mariage est postérieur, sans doute à Melun.",
+   "texte": "La famille confirme que Gabriel Foulon, bourrelier né à Lumigny en 1911, est le mari de Suzette. L'acte de mariage n'a pas encore été vu. En 1936, Suzette a quinze ans : le mariage est donc postérieur, sans doute à Melun.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
   },
   {
