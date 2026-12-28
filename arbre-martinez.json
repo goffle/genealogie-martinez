@@ -233,10 +233,18 @@
    "prenoms": "Isidore Jules",
    "nom": "Lefèvre",
    "naissance": "4 avril 1885",
-   "metier": "Cultivateur, cantonnier au chemin de fer, puis marchand de vins",
+   "metier": "Manouvrier, cultivateur, cantonnier au chemin de fer, puis marchand de vins",
    "preuve": "acte",
    "bref": "Artilleur en 14-18, croix de guerre",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1885, n° 9 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/169"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore et Béatrice, Saint-Paul-aux-Bois, 1911, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7af9ed23a9e92a99/daogrp/0/13"
+    },
     {
      "nom": "Registre matricule, Laon, classe 1905, n° 369 (Geneanet)",
      "url": "https://www.geneanet.org/registres/view/887067/404"
@@ -255,19 +263,30 @@
     }
    ],
    "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
-   "note": "Il est aux armées du 8 août 1914 au 18 septembre 1919. En 1930, il habite Bichancourt."
+   "note": "Il perd son père à trois mois. Il est aux armées du 8 août 1914 au 18 septembre 1919. En 1930, il habite Bichancourt. Sa mort est notée en marge de son acte de naissance, le jour se lit mal.",
+   "deces": "octobre 1952",
+   "lieu_deces": "Bichancourt, Aisne",
+   "mariage": "30 décembre 1911 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 11,
    "prenoms": "Marie Eugénie Béatrice",
    "nom": "Tardieu",
-   "naissance": "1891",
-   "deces": "1989",
+   "naissance": "6 décembre 1891",
+   "deces": "27 juillet 1989",
    "metier": "Commerçante",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Commerçante à Bichancourt, dans l'Aisne",
-   "note": "L'acte de 1936 l'appelle Marie Joséphine Béatrice. L'arbre de Jacques Moulin la fait naître vers 1882, celui de Maryse Lemaire en 1891.",
+   "note": "Son acte de naissance écrit Béatrix. L'acte de mariage de sa fille, en 1936, l'appelle Marie Joséphine Béatrice. L'arbre de Jacques Moulin la fait naître vers 1882 : c'est faux. Sa date de mort vient de l'arbre de Maryse Lemaire, l'acte n'a pas été vu.",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1891, n° 28 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/91"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore et Béatrice, Saint-Paul-aux-Bois, 1911, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7af9ed23a9e92a99/daogrp/0/13"
+    },
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
      "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
@@ -280,7 +299,10 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Laon, Aisne",
+   "mariage": "30 décembre 1911 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 12,
@@ -437,10 +459,18 @@
    "sosa": 20,
    "prenoms": "Hippolyte Charles Auguste",
    "nom": "Lefèvre",
-   "naissance": "1856",
-   "deces": "1885",
-   "preuve": "recoupe",
+   "naissance": "17 août 1856",
+   "deces": "7 juillet 1885",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1885, n° 13 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/170"
+    },
+    {
+     "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+    },
     {
      "nom": "Registre matricule de son fils Isidore (Geneanet)",
      "url": "https://www.geneanet.org/registres/view/887067/404"
@@ -453,16 +483,33 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "27 décembre 1882 à Saint-Paul-aux-Bois",
+   "metier": "Maréchal-ferrant",
+   "bref": "Maréchal-ferrant, mort à vingt-huit ans"
   },
   {
    "sosa": 21,
    "prenoms": "Marie Julienne Victoire, dite Julienne",
    "nom": "Poittevin",
-   "naissance": "1865",
-   "deces": "1938",
-   "preuve": "recoupe",
+   "naissance": "27 janvier 1865",
+   "deces": "21 mai 1938",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1865, n° 3 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
+    },
+    {
+     "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+    },
+    {
+     "nom": "Acte de remariage, Saint-Paul-aux-Bois, 1886, n° 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/194"
+    },
     {
      "nom": "Registre matricule de son fils Isidore (Geneanet)",
      "url": "https://www.geneanet.org/registres/view/887067/404"
@@ -475,15 +522,33 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "27 décembre 1882 à Saint-Paul-aux-Bois",
+   "metier": "Maréchal en 1886, domestique en 1911",
+   "bref": "Veuve à vingt ans, maréchal après son mari",
+   "note": "Elle se remarie le 29 décembre 1886 avec Jean Baptiste, dit Pierre, Rébéquet, ouvrier maréchal. Sa date de mort vient de l'arbre de Maryse Lemaire, l'acte n'a pas été vu."
   },
   {
    "sosa": 22,
    "prenoms": "Isidore Eugène, dit Lucien",
    "nom": "Tardieu",
-   "naissance": "vers 1863",
-   "preuve": "arbre",
+   "naissance": "29 mars 1863",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1863, n° 14 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore Eugène et Clémence, Saint-Paul-aux-Bois, 1889, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore et Béatrice, Saint-Paul-aux-Bois, 1911, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7af9ed23a9e92a99/daogrp/0/13"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -492,15 +557,26 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "31 août 1889 à Saint-Paul-aux-Bois",
+   "metier": "Manouvrier, puis marchand de légumes"
   },
   {
    "sosa": 23,
    "prenoms": "Clémence Angélique",
    "nom": "Fressart",
-   "naissance": "vers 1868",
-   "preuve": "arbre",
+   "naissance": "15 janvier 1868",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1868, n° 3 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/183"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore Eugène et Clémence, Saint-Paul-aux-Bois, 1889, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -509,7 +585,10 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "31 août 1889 à Saint-Paul-aux-Bois",
+   "metier": "Manouvrière"
   },
   {
    "sosa": 24,
@@ -759,11 +838,15 @@
   },
   {
    "sosa": 40,
-   "prenoms": "Charles Onézime",
+   "prenoms": "Victor Onézime",
    "nom": "Lefèvre",
-   "naissance": "vers 1827",
-   "preuve": "arbre",
+   "naissance": "vers 1826",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -772,15 +855,21 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Cultivateur à Saint-Aubin",
+   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime."
   },
   {
    "sosa": 41,
-   "prenoms": "Rose Élisabeth",
+   "prenoms": "Rose Élisa",
    "nom": "Fressart",
    "naissance": "vers 1829",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -789,7 +878,9 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Cultivatrice à Saint-Aubin",
+   "note": "L'arbre l'appelle Rose Élisabeth. Le mariage et le décès de son fils écrivent Rose Élisa."
   },
   {
    "sosa": 42,
@@ -797,8 +888,16 @@
    "nom": "Poittevin",
    "naissance": "1836",
    "deces": "1904",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de sa fille Julienne, 1865, n° 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
+    },
+    {
+     "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -807,7 +906,8 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 43,
@@ -815,8 +915,16 @@
    "nom": "Blondeaux",
    "naissance": "1842",
    "deces": "1909",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de sa fille Julienne, 1865, n° 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
+    },
+    {
+     "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -825,7 +933,8 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Cultivatrice"
   },
   {
    "sosa": 44,
@@ -833,13 +942,22 @@
    "nom": "Tardieu",
    "naissance": "1828",
    "deces": "1895",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de son fils, 1863, n° 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore Eugène et Clémence, Saint-Paul-aux-Bois, 1889, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Chanvrier, puis cultivateur"
   },
   {
    "sosa": 45,
@@ -847,8 +965,16 @@
    "nom": "Leclerc",
    "naissance": "1829",
    "deces": "1895",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de son fils, 1863, n° 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore Eugène et Clémence, Saint-Paul-aux-Bois, 1889, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -860,26 +986,48 @@
    "prenoms": "Florentin Arsène Élisée",
    "nom": "Fressart",
    "naissance": "vers 1843",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de sa fille Clémence, 1868, n° 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/183"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore Eugène et Clémence, Saint-Paul-aux-Bois, 1889, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+    },
+    {
+     "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Scieur de long, puis manouvrier"
   },
   {
    "sosa": 47,
    "prenoms": "Marie Clémence Léontine",
-   "nom": "Marechal",
+   "nom": "Maréchal",
    "naissance": "vers 1847",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de sa fille Clémence, 1868, n° 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/183"
+    },
+    {
+     "nom": "Acte de mariage d'Isidore Eugène et Clémence, Saint-Paul-aux-Bois, 1889, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Manouvrière"
   },
   {
    "sosa": 48,
@@ -1388,27 +1536,41 @@
    "sosa": 92,
    "prenoms": "Alexis Florentin",
    "nom": "Fressart",
-   "naissance": "1815",
-   "deces": "1886",
-   "preuve": "arbre",
+   "naissance": "1er juin 1815",
+   "deces": "11 décembre 1886",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Manouvrier",
+   "note": "L'acte de décès de 1886 dit que son fils Élisée Fressart a quarante-trois ans et qu'il est manouvrier. Le prénom, l'âge et le métier sont ceux du père de Clémence. Aucun acte vu ne le dit en toutes lettres."
   },
   {
    "sosa": 93,
    "prenoms": "Angélique Julie",
    "nom": "Campagne",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "deces": "après 1886",
+   "metier": "Manouvrière"
   },
   {
    "sosa": 94,
@@ -2004,16 +2166,34 @@
    ]
   },
   {
+   "sosa": 184,
+   "prenoms": "Pierre Alexis",
+   "nom": "Fressart",
+   "deces": "avant 1886",
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
+    }
+   ]
+  },
+  {
    "sosa": 185,
    "prenoms": "Marie Élisabeth",
    "nom": "Boivin",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "deces": "avant 1886"
   },
   {
    "sosa": 188,
@@ -5118,6 +5298,14 @@
   "Bichancourt": [
    49.5787,
    3.2135
+  ],
+  "Laon": [
+   49.5711,
+   3.613
+  ],
+  "Saint-Aubin": [
+   49.5085,
+   3.1891
   ]
  },
  "actes": [
@@ -5359,6 +5547,102 @@
    "dit": "Il a vingt-neuf ans, il est garçon charretier à Malesherbes. Il est né à Gaulinville, commune d'Orveau, le 22 nivôse an VIII, soit le 12 janvier 1800. Son père, Jean Marchand, y est cultivateur. Sa mère, Anne Moreau, est morte le 30 octobre 1826. Elle a vingt-six ans, elle est née à Césarville le 8 vendémiaire an XI, soit le 30 septembre 1802, fille d'Antoine Aubin et de Marie Anne Gauberville, manouvriers à Labrosse.",
    "fichier": "actes/1829-05-19-mariage-marchand-aubin-labrosse.png",
    "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+  },
+  {
+   "date": "30 décembre 1911",
+   "titre": "Mariage d'Isidore Lefèvre et Béatrice Tardieu",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Isidore Jules a vingt-six ans et demi, il est manouvrier, né dans la commune le 4 avril 1885. Son père est mort le 7 juillet 1885. Sa mère, Julienne Victoire Poittevin, est domestique à Roucy. Marie Eugénie Béatrix Tardieu a vingt ans, elle est née dans la commune le 6 décembre 1891. Son père, Isidore Eugène, est marchand de légumes. Un contrat est passé la veille à Blérancourt. Témoins : Pierre Lucien Lemaire, beau-frère du marié, Charles Isidore Demonceaux, un ami, Alfred Élizé Fressart, oncle de la mariée et chef cantonnier, et Félix Vincent Détrez, oncle par alliance, cultivateur à Bichancourt. Cote 1E0871_015, vues 13 et 14, acte n° 23.",
+   "fichier": "actes/1911-12-30-mariage-lefevre-tardieu-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7af9ed23a9e92a99/daogrp/0/13"
+  },
+  {
+   "date": "6 décembre 1891",
+   "titre": "Naissance de Béatrice Tardieu",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Née à sept heures du soir, déclarée le lendemain. L'acte écrit Marie Eugénie Béatrix. Son père, Isidore Eugène Tardieu, vingt-huit ans, est manouvrier. Sa mère, Clémence Angélique Fressart, a vingt-trois ans. En marge : mariée dans la commune le 30 décembre 1911 avec Isidore Jules Lefèvre. Cote 5Mi1718, vue 91, acte n° 28.",
+   "fichier": "actes/1891-12-06-naissance-tardieu-beatrice-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/91"
+  },
+  {
+   "date": "31 août 1889",
+   "titre": "Mariage d'Isidore Eugène Tardieu et Clémence Fressart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a vingt-six ans, il est manouvrier, né dans la commune le 29 mars 1863, fils de Louis Alexis Élie Tardieu, cultivateur, et de Marie Rose Victoire Lecler. Elle a vingt et un ans, elle est manouvrière, née dans la commune le 15 janvier 1868, fille de Florentin Arsène Élisée Fressart, quarante-six ans, manouvrier, et de Marie Clémence Léontine Maréchal, quarante-deux ans. Pas de contrat. Parmi les témoins : Félix Vincent Détrez, beau-frère du marié, et Arsène Gustave Tardieu, son frère. Cote 5Mi1718, vues 41 et 42, acte n° 18.",
+   "fichier": "actes/1889-08-31-mariage-tardieu-fressart-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/41"
+  },
+  {
+   "date": "22 mai 1887",
+   "titre": "Décès de Julien Lefèvre, frère d'Isidore",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Julien Victor Charles meurt à trois heures et demie du matin, à trois ans et demi. Il est né le 18 décembre 1883. Son père, Hippolyte, est déjà mort. Son grand-oncle Théophile Poittevin et Pierre Rébéquet, maréchal-ferrant, déclarent la mort. Cote 5Mi1718, acte n° 17.",
+   "fichier": "actes/1887-05-22-deces-lefevre-julien-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/9"
+  },
+  {
+   "date": "29 décembre 1886",
+   "titre": "Remariage de Julienne Poittevin avec Pierre Rébéquet",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Veuve à vingt ans, elle se remarie à près de vingt-deux. L'acte la dit « exerçant la profession de maréchal ». Il est ouvrier maréchal, il a trente ans, il s'appelle Jean Baptiste, dit Pierre. Les parents de la mariée, Antoine Victor Poittevin et Marie Rose Adolphe, dite Adolphine, Blondeaux, sont cultivateurs. Un contrat est passé à Blérancourt le 24 décembre. Cote 5Mi0191, vues 193 et 194, acte n° 30.",
+   "fichier": "actes/1886-12-29-mariage-rebequet-poittevin-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/194"
+  },
+  {
+   "date": "11 décembre 1886",
+   "titre": "Décès d'Alexis Florentin Fressart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Mort chez lui à trois heures du soir, à soixante et onze ans. Il est manouvrier, né dans la commune le 1er juin 1815, fils de Pierre Alexis Fressart et de Marie Élisabeth Boivin, et mari d'Angélique Campagne. Son fils Élisée Fressart, quarante-trois ans, manouvrier, déclare la mort. Il ne sait pas signer. Cote 5Mi0191, vue 193, acte n° 28.",
+   "fichier": "actes/1886-12-11-deces-fressart-alexis-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
+  },
+  {
+   "date": "7 juillet 1885",
+   "titre": "Décès d'Hippolyte Lefèvre",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Mort chez lui à midi, à vingt-huit ans : l'acte écrit vingt-neuf. Il est maréchal-ferrant, né à Saint-Aubin le 17 août 1856, fils de Victor Onézime Lefèvre et de Rose Élisa Fressart, cultivateurs à Saint-Aubin. Il laisse Julienne Poittevin et deux garçons, Julien, un an et demi, et Isidore, trois mois. Cote 5Mi0191, vues 170 et 171, acte n° 13.",
+   "fichier": "actes/1885-07-07-deces-lefevre-hippolyte-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/170"
+  },
+  {
+   "date": "4 avril 1885",
+   "titre": "Naissance d'Isidore Jules Lefèvre",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Né à quatre heures du matin. Son père, Hippolyte Lefèvre, vingt-huit ans et demi, est maréchal-ferrant. Sa mère, Julienne Victoire Poittevin, a vingt ans. Les témoins sont Victor Poittevin, son grand-père, et Théophile Poittevin, un oncle. En marge : marié le 30 décembre 1911 avec Marie Eugénie Béatrix Tardieu, mort à Bichancourt en octobre 1952. Le jour est un seul chiffre, il se lit mal. Cote 5Mi0191, vue 169, acte n° 9.",
+   "fichier": "actes/1885-04-04-naissance-lefevre-isidore-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/169"
+  },
+  {
+   "date": "27 décembre 1882",
+   "titre": "Mariage d'Hippolyte Lefèvre et Julienne Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a vingt-six ans, il est maréchal-ferrant, né à Saint-Aubin le 17 août 1856, fils de Victor Onézime Lefèvre et de Rose Élisa Fressart, cultivateurs. Elle a dix-sept ans et onze mois, elle est née dans la commune le 27 janvier 1865, fille d'Antoine Victor Poittevin, quarante-six ans, et de Marie Rose Adolphe Blondeaux, quarante ans, cultivateurs. Un contrat est passé à Blérancourt. Parmi les témoins : Désiré François, maçon, beau-frère du marié, et Louis Victor Blondeaux, cultivateur à Champs, oncle de la mariée. Cote 5Mi0191, vues 124 et 125, acte n° 35. Le début de l'acte, vue 124, n'est pas sur l'image.",
+   "fichier": "actes/1882-12-27-mariage-lefevre-poittevin-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
+  },
+  {
+   "date": "15 janvier 1868",
+   "titre": "Naissance de Clémence Angélique Fressart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Née à trois heures du matin. Son père, Florentin Arsène Élisée Fressart, vingt-quatre ans, est scieur de long. Sa mère, Marie Clémence Léontine Maréchal, vingt ans, est manouvrière. Témoins : Pierre Eugène Théophile Fressart, oncle paternel, et un oncle Maréchal, scieur de long. Le père ne sait pas signer. Cote 5Mi0191, vue 183, acte n° 3.",
+   "fichier": "actes/1868-01-15-naissance-fressart-clemence-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/183"
+  },
+  {
+   "date": "27 janvier 1865",
+   "titre": "Naissance de Julienne Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "L'acte écrit Marie Julienne. Son père, Antoine Victor Poittevin, vingt-huit ans, est cultivateur. Sa mère, Marie Rose Adolphe, dite Adolphine, Blondeaux, a vingt-deux ans. Témoins : Louis Joseph Édouard Mouy, tisserand, et Jean Louis Désiré Gambart, manouvrier. Cote 5Mi0191, vue 112, acte n° 3.",
+   "fichier": "actes/1865-01-27-naissance-poittevin-julienne-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
+  },
+  {
+   "date": "29 mars 1863",
+   "titre": "Naissance d'Isidore Eugène Tardieu",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Né à neuf heures du soir, déclaré le lendemain. Son père, Louis Alexis Élie Tardieu, trente-quatre ans, est chanvrier : il travaille le chanvre. Sa mère, Marie Rose Victoire Leclerc, a près de trente-quatre ans. Les deux témoins, des voisins, sont aussi chanvriers. Le père signe « tardieu ». Cote 5Mi0191, vue 71, acte n° 14.",
+   "fichier": "actes/1863-03-29-naissance-tardieu-isidore-eugene-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
   }
  ],
  "faits": [
@@ -5414,6 +5698,31 @@
      "sosa": 10,
      "titre": "Cantonnier, cultivateur, puis marchand de vins",
      "texte": "Il est cantonnier à la Compagnie des chemins de fer du Nord en juin 1919, cultivateur en 1924, marchand de vins en décembre 1930. Il s'installe à Bichancourt en octobre 1930. Qu'il soit l'arrière-grand-père de Cécile dépend encore du mariage de 1936, qui n'est pas confirmé."
+    },
+    {
+     "sosa": 21,
+     "titre": "Julienne Poittevin est maréchal après la mort de son mari",
+     "texte": "Hippolyte, maréchal-ferrant, meurt le 7 juillet 1885. Elle a vingt ans et deux garçons, dont Isidore, trois mois. À son remariage, en décembre 1886, l'acte la dit « exerçant la profession de maréchal ». Elle épouse un ouvrier maréchal (acte n° 30)."
+    },
+    {
+     "sosa": 10,
+     "titre": "Isidore perd son père à trois mois et son frère à deux ans",
+     "texte": "Son père Hippolyte meurt le 7 juillet 1885. Son frère Julien meurt le 22 mai 1887, à trois ans et demi (registres de Saint-Paul-aux-Bois, actes n° 13 et 17)."
+    },
+    {
+     "sosa": 21,
+     "titre": "Trois pères se servent de témoins le même jour",
+     "texte": "Le 27 janvier 1865, trois enfants naissent à Saint-Paul-aux-Bois : Julienne Poittevin, Désiré Gambart et Eugène Mouy. Les trois pères vont à la mairie à cinq heures du soir et chacun est témoin pour les deux autres (actes n° 3, 4 et 5)."
+    },
+    {
+     "sosa": 44,
+     "titre": "Les Tardieu travaillent le chanvre",
+     "texte": "En 1863, Louis Alexis Élie Tardieu est chanvrier, comme les deux voisins qui sont ses témoins. En 1889, il est cultivateur. Son fils Isidore Eugène est marchand de légumes en 1911."
+    },
+    {
+     "sosa": 11,
+     "titre": "Béatrice et Isidore se marient un samedi, le contrat signé la veille",
+     "texte": "Le contrat est passé chez un notaire de Blérancourt, le 29 décembre 1911. Le mariage a lieu le 30, à dix heures du matin (acte n° 23)."
     }
    ]
   },
