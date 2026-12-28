@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-28",
+ "mis_a_jour": "2026-12-29",
  "personnes": [
   {
    "sosa": 1,
@@ -107,8 +107,16 @@
    "preuve": "famille",
    "bref": "Bourrelier chez le père de Suzette",
    "note": "La famille le reconnaît : c'est bien le père de Denise. Le recensement de 1936 donne un Gabriel Foulon né en 1911 à Lumigny, bourrelier employé par « Longuet à Melun ». Le père de Suzette Longuet est justement patron bourrelier à Melun. L'acte de mariage de Gabriel et Suzette n'a pas été vu. En 1926, il est ouvrier bourrelier à Rozay-en-Brie.",
-   "fratrie": "Marthe (1890), Georges (1892), Maurice (1894), Gaston (1896-1914), Aimé (1897), Abel (1899), Pauline (1900), Francine (1903), Reine (1905)",
+   "fratrie": "Marthe (1890) ; Georges (1892-1948), cheminot ; Maurice (1894) ; Gaston (1896-1914) ; Aimé (1897-1945), mort à Huelgoat ; Abel (1899) ; Pauline (1900) ; Francine (1903) ; Reine (1905-1980), morte à Laignes",
    "sources": [
+    {
+     "nom": "Arbre de François Racinet (Geneanet)",
+     "url": "https://gw.geneanet.org/fracinet?lang=fr&n=foulon&p=georges+paul"
+    },
+    {
+     "nom": "Arbre d'Eric Deschamps (Geneanet)",
+     "url": "https://gw.geneanet.org/edeschamps2?lang=fr&n=foulon&p=aime+victor"
+    },
     {
      "nom": "Recensement de Lumigny, 1936, Carouge, vue 2 (archives de Seine-et-Marne)",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
@@ -260,13 +268,25 @@
    "nom": "Foulon",
    "naissance": "17 février 1862",
    "lieu_naissance": "Pontault-Combault, Seine-et-Marne",
-   "deces": "avant 1936",
+   "deces": "entre 1921 et 1931",
    "mariage": "8 juin 1889 à Pontault-Combault",
    "metier": "Manouvrier",
    "preuve": "recoupe",
    "bref": "Manouvrier à Lumigny",
-   "note": "Il vit encore au recensement de 1921. Sa femme est veuve en 1936.",
+   "note": "Il vit encore au recensement de 1921. En 1931, sa femme est inscrite seule comme chef de ménage. Il habite Pontault en 1891 et Lumigny en 1906.",
    "sources": [
+    {
+     "nom": "Recensement de Pontault, 1891 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/0d327865afcd47babbc77f4aa9a8e35df3fdf7e2"
+    },
+    {
+     "nom": "Recensement de Lumigny, 1906 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3330e0a3c453e5186afb9a95eaf5a83ca1f655c7"
+    },
+    {
+     "nom": "Recensement de Lumigny, 1931 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/22b842dda18b1c3574cfaaf48542359e53914848"
+    },
     {
      "nom": "Recensement de Lumigny, 1921, ménage Foulon (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/406029e00c26a23bc35ff2581e04ee0a8432f5c9"
@@ -279,7 +299,8 @@
      "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
      "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
     }
-   ]
+   ],
+   "fratrie": "Joséphine Victorine, Léontine Pauline, Eugène Alphonse, Léon Georges, Louise Pauline"
   },
   {
    "sosa": 13,
@@ -294,6 +315,10 @@
    "bref": "Dix enfants, veuve en 1936",
    "note": "En 1936, elle vit à Lumigny avec son fils Gabriel. Son nom s'écrit aussi Pinart.",
    "sources": [
+    {
+     "nom": "Recensement de Lumigny, 1931 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/22b842dda18b1c3574cfaaf48542359e53914848"
+    },
     {
      "nom": "Recensement de Lumigny, 1936, Carouge, vue 2 (archives de Seine-et-Marne)",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
@@ -445,41 +470,84 @@
    "sosa": 24,
    "prenoms": "Victor Napoléon",
    "nom": "Foulon",
-   "naissance": "1837",
-   "preuve": "arbre",
+   "naissance": "27 juillet 1837",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Recensement de Pontault, 1911 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/f05ee31ee0f6a93fdc6daf2b8cb14d23b3652646"
+    },
+    {
+     "nom": "Recensement de Pontault, 1881 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/5f9e3890f3a2918a5074578eaa9d0b1f0785e355"
+    },
+    {
+     "nom": "Recensement de Pontault, 1866 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2f6ff310f7e95591ac3cb05c5220d6026b019540"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=victor+napoleon"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Châteaubleau, Seine-et-Marne",
+   "deces": "après 1911",
+   "mariage": "22 septembre 1860 à Pontault-Combault",
+   "metier": "Charretier, puis manouvrier",
+   "bref": "Charretier puis manouvrier à Pontault",
+   "fratrie": "Louise Marie (1832), Madeleine Louise (1833), Céline Rose (1835-1836), Gustave Napoléon (1842), Victor Auguste (1846)",
+   "note": "En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre à Pontault, avec sa femme."
   },
   {
    "sosa": 25,
    "prenoms": "Denise Louise",
    "nom": "Turgeon",
-   "naissance": "1843",
-   "preuve": "arbre",
+   "naissance": "15 mars 1843",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Recensement de Pontault, 1911 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/f05ee31ee0f6a93fdc6daf2b8cb14d23b3652646"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=turgeon&p=denise+louise"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Favières, Seine-et-Marne",
+   "deces": "après 1911",
+   "mariage": "22 septembre 1860 à Pontault-Combault",
+   "bref": "Vit à Pontault avec son mari en 1911"
   },
   {
    "sosa": 26,
    "prenoms": "Charles Théophile Désiré",
    "nom": "Pinard",
-   "naissance": "1831",
-   "deces": "1897",
+   "naissance": "4 avril 1831",
+   "deces": "4 août 1897",
    "preuve": "arbre",
    "sources": [
+    {
+     "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
+     "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Mortcerf, Seine-et-Marne",
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "mariage": "26 mars 1855 à Ormeaux",
+   "metier": "Manouvrier, tuilier"
   },
   {
    "sosa": 27,
@@ -492,7 +560,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "26 mars 1855 à Ormeaux"
   },
   {
    "sosa": 28,
@@ -722,29 +791,58 @@
    "sosa": 48,
    "prenoms": "François Rose Napoléon",
    "nom": "Foulon",
-   "naissance": "1807",
-   "deces": "1884",
-   "preuve": "arbre",
+   "naissance": "23 octobre 1807",
+   "deces": "2 juin 1884",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Recensement de Châteaubleau, 1846 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/012dfd687ed9feaf497f546b8484fb5617780873"
+    },
+    {
+     "nom": "Recensement de Châteaubleau, 1851 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/268c35aee77d1a1218a4fcec84adc1fd8c17f545"
+    },
+    {
+     "nom": "Recensement de Châteaubleau, 1876 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/763199e04611684b4958ce09cb68f13decc975be"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=francois+rose+napoleon"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Châteaubleau, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "3 février 1831 à Châteaubleau",
+   "metier": "Manouvrier",
+   "bref": "Manouvrier à Châteaubleau, veuf puis remarié",
+   "note": "Veuf en 1847, il se remarie avec Victoire Éléonore Bizot, avec qui il vit déjà au recensement de 1851."
   },
   {
    "sosa": 49,
    "prenoms": "Louise Marie Madelaine",
    "nom": "Roche",
-   "naissance": "1811",
-   "deces": "1847",
+   "naissance": "13 février 1811",
+   "deces": "8 novembre 1847",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=roche&p=louise+marie+madelaine"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Châteaubleau, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "3 février 1831 à Châteaubleau"
   },
   {
    "sosa": 50,
@@ -774,15 +872,22 @@
    "sosa": 52,
    "prenoms": "Noël Clovis",
    "nom": "Pinard",
-   "naissance": "1790",
-   "deces": "1877",
+   "naissance": "20 octobre 1790",
+   "deces": "4 octobre 1877",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=pinart&p=noel+clovis"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Mortcerf, Seine-et-Marne",
+   "lieu_deces": "Mortcerf, Seine-et-Marne",
+   "mariage": "24 mars 1813 à Mortcerf"
   },
   {
    "sosa": 53,
@@ -796,7 +901,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "24 mars 1813 à Mortcerf"
   },
   {
    "sosa": 54,
@@ -1155,29 +1261,53 @@
    "sosa": 96,
    "prenoms": "Jean",
    "nom": "Foulon",
-   "naissance": "1776",
-   "deces": "1856",
-   "preuve": "arbre",
+   "naissance": "14 août 1776",
+   "deces": "8 novembre 1856",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Recensement de Châteaubleau, 1836 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/f267b21a197c744e76836f1f447a742723a83a05"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=jean"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Châteaubleau, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "7 février 1798 à Nangis",
+   "metier": "Propriétaire en 1836",
+   "bref": "Propriétaire à Châteaubleau, mort à quatre-vingts ans"
   },
   {
    "sosa": 97,
    "prenoms": "Catherine Françoise",
    "nom": "Fromont",
-   "naissance": "1775",
-   "deces": "1858",
-   "preuve": "arbre",
+   "naissance": "20 juin 1775",
+   "deces": "26 février 1858",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Recensement de Châteaubleau, 1836 (FranceArchives, transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/f267b21a197c744e76836f1f447a742723a83a05"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=fromont&p=catherine+francoise"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Nangis, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "7 février 1798 à Nangis"
   },
   {
    "sosa": 98,
@@ -1190,21 +1320,24 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "27 novembre 1809 à Châteaubleau"
   },
   {
    "sosa": 99,
    "prenoms": "Louise Marie Madelaine",
    "nom": "Champy",
    "naissance": "vers 1789",
-   "deces": "1842",
+   "deces": "16 novembre 1842",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "27 novembre 1809 à Châteaubleau"
   },
   {
    "sosa": 104,
@@ -1689,22 +1822,52 @@
    "sosa": 192,
    "prenoms": "Charles",
    "nom": "Foulon",
-   "naissance": "1741",
-   "deces": "1806",
+   "naissance": "25 janvier 1741",
+   "deces": "24 février 1806",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=charles"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Fontains, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "7 juillet 1767 à Cucharmoy",
+   "fratrie": "Louis (1744-1763), Jean (1749-1797), Nicolas (1759-1831), et plusieurs enfants morts petits"
   },
   {
    "sosa": 193,
    "prenoms": "Anne",
    "nom": "Gouvion",
-   "naissance": "1727",
-   "deces": "1800",
+   "naissance": "18 septembre 1727",
+   "deces": "3 septembre 1800",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=gouvion&p=anne"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ],
+   "note": "L'arbre la fait naître en 1727, et son fils Jean en 1776 : elle aurait eu 49 ans. L'une des dates est sans doute fausse.",
+   "lieu_naissance": "Cucharmoy, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "7 juillet 1767 à Cucharmoy"
+  },
+  {
+   "sosa": 194,
+   "prenoms": "Jean",
+   "nom": "Fromont",
+   "naissance": "vers 1741",
+   "deces": "12 février 1788",
    "preuve": "arbre",
    "sources": [
     {
@@ -1712,21 +1875,7 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "note": "L'arbre la fait naître en 1727, et son fils Jean en 1776 : elle aurait eu 49 ans. L'une des dates est sans doute fausse."
-  },
-  {
-   "sosa": 194,
-   "prenoms": "Jean",
-   "nom": "Fromont",
-   "naissance": "vers 1741",
-   "deces": "1788",
-   "preuve": "arbre",
-   "sources": [
-    {
-     "nom": "Arbre d’Eric Flagey (Geneanet)",
-     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
-    }
-   ]
+   "lieu_deces": "Nangis, Seine-et-Marne"
   },
   {
    "sosa": 195,
@@ -2205,43 +2354,60 @@
    "sosa": 384,
    "prenoms": "Charles",
    "nom": "Foulon",
-   "naissance": "vers 1713",
-   "deces": "1763",
+   "naissance": "20 mai 1713",
+   "deces": "23 avril 1763",
    "preuve": "arbre",
    "sources": [
+    {
+     "nom": "Arbre de Frédéric Peyron (Geneanet)",
+     "url": "https://gw.geneanet.org/fredericpeyron?lang=fr&n=foulon&oc=1&p=charles"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Vieux-Champagne, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "24 novembre 1739 à Fontains",
+   "metier": "Manouvrier",
+   "note": "L'arbre d'Eric Flagey dit « vers 1713 ». Le jour vient de l'acte de baptême cité par Frédéric Peyron."
   },
   {
    "sosa": 385,
    "prenoms": "Catherine",
    "nom": "Picard",
-   "naissance": "1717",
-   "deces": "1787",
+   "naissance": "29 janvier 1717",
+   "deces": "17 juillet 1787",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=picard&p=catherine"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Fontains, Seine-et-Marne",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "mariage": "24 novembre 1739 à Fontains"
   },
   {
    "sosa": 386,
    "prenoms": "Henry",
    "nom": "Gouvion",
    "naissance": "vers 1695",
-   "deces": "1768",
+   "deces": "10 janvier 1768",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Cucharmoy, Seine-et-Marne"
   },
   {
    "sosa": 387,
@@ -2801,10 +2967,18 @@
    "preuve": "arbre",
    "sources": [
     {
+     "nom": "Arbre de Frédéric Peyron (Geneanet)",
+     "url": "https://gw.geneanet.org/fredericpeyron?lang=fr&n=foulon&oc=1&p=charles"
+    },
+    {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1668",
+   "deces": "23 novembre 1725",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "metier": "Laboureur"
   },
   {
    "sosa": 769,
@@ -2813,10 +2987,18 @@
    "preuve": "arbre",
    "sources": [
     {
+     "nom": "Arbre de Frédéric Peyron (Geneanet)",
+     "url": "https://gw.geneanet.org/fredericpeyron?lang=fr&n=foulon&oc=1&p=charles"
+    },
+    {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1669",
+   "deces": "14 décembre 1727",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "note": "Le prénom et le nom changent selon les actes : Marguerite ou Élisabeth, Macquin, Maquin ou Machin."
   },
   {
    "sosa": 770,
@@ -4641,6 +4823,38 @@
   "Saint-Soupplets": [
    49.0348,
    2.7989
+  ],
+  "Châteaubleau": [
+   48.584,
+   3.108
+  ],
+  "Fontains": [
+   48.5206,
+   3.0088
+  ],
+  "Nangis": [
+   48.5575,
+   3.0079
+  ],
+  "Favières": [
+   48.782,
+   2.7702
+  ],
+  "Mortcerf": [
+   48.78,
+   2.897
+  ],
+  "Cucharmoy": [
+   48.5833,
+   3.1944
+  ],
+  "Ormeaux": [
+   48.7375,
+   2.9528
+  ],
+  "Vieux-Champagne": [
+   48.5886,
+   3.1427
   ]
  },
  "actes": [
@@ -4787,6 +5001,31 @@
      "sosa": 56,
      "titre": "Avant, les Longuet sont de Boynes",
      "texte": "Louis Étienne Longuet, né à Boynes en 1830, y est vigneron. Son père, qui porte le même nom, y naît en 1801. Boynes est à quelques kilomètres de Yèvre-la-Ville (arbre de Jean Pierre Barre)."
+    },
+    {
+     "sosa": 768,
+     "titre": "Les Foulon vivent à Châteaubleau dès 1713",
+     "texte": "Jean Foulon, né vers 1668, est laboureur et meurt à Châteaubleau, près de Nangis, le 23 novembre 1725 (arbre de Frédéric Peyron). Victor Napoléon, le grand-père paternel de Gabriel, y naît encore en 1837."
+    },
+    {
+     "sosa": 384,
+     "titre": "Un baptême dans le village voisin",
+     "texte": "Charles Foulon est baptisé le 20 mai 1713 à Vieux-Champagne et non à Châteaubleau, sa paroisse : le curé de Châteaubleau vient de mourir et n'est pas remplacé. Le parrain s'appelle Pierre Foullon (acte transcrit sur Geneastar)."
+    },
+    {
+     "sosa": 24,
+     "titre": "Victor Napoléon quitte Châteaubleau pour Pontault",
+     "texte": "Il s'y marie en 1860 et y est charretier en 1866. En 1881, six enfants vivent avec lui. En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre (transcriptions automatiques des recensements)."
+    },
+    {
+     "sosa": 24,
+     "titre": "Un oncle est à Lumigny avant Paul Victor",
+     "texte": "Gustave Napoléon Foulon, le frère de Victor Napoléon, se marie à Lumigny le 6 juillet 1880. Il y est charretier au recensement de 1886. Paul Victor, son neveu, y habite en 1906."
+    },
+    {
+     "sosa": 6,
+     "titre": "Georges, le frère de Gabriel, est cheminot",
+     "texte": "Né en 1892, employé de chemin de fer dès 1919, il épouse Hélène Racinet à Pézarches cette année-là. Il meurt à Pontault-Combault en janvier 1948, encore employé de la SNCF (arbre de François Racinet)."
     }
    ]
   },
