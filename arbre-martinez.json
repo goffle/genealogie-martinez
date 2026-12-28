@@ -104,11 +104,19 @@
    "deces": "13 mars 1989",
    "lieu_deces": "Villeneuve-Saint-Georges, Val-de-Marne",
    "metier": "Bourrelier",
-   "preuve": "famille",
+   "preuve": "acte",
    "bref": "Bourrelier chez le père de Suzette",
-   "note": "La famille le reconnaît : c'est bien le père de Denise. Le recensement de 1936 donne un Gabriel Foulon né en 1911 à Lumigny, bourrelier employé par « Longuet à Melun ». Le père de Suzette Longuet est justement patron bourrelier à Melun. L'acte de mariage de Gabriel et Suzette n'a pas été vu. En 1926, il est ouvrier bourrelier à Rozay-en-Brie.",
+   "note": "La famille le reconnaît : c'est bien le père de Denise. Son acte de naissance et celui de Suzette portent la même note : ils se marient à Melun le 29 janvier 1940. En 1936, il est bourrelier chez « Longuet à Melun », le père de Suzette. En 1926, il est ouvrier bourrelier à Rozay-en-Brie. L'acte de mariage lui-même n'a pas été vu.",
    "fratrie": "Marthe (1890) ; Georges (1892-1948), cheminot ; Maurice (1894) ; Gaston (1896-1914) ; Aimé (1897-1945), mort à Huelgoat ; Abel (1899) ; Pauline (1900) ; Francine (1903) ; Reine (1905-1980), morte à Laignes",
    "sources": [
+    {
+     "nom": "Acte de naissance, Lumigny, 1911, n° 3 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739775/873:888295:14194:739775/1080/1920"
+    },
+    {
+     "nom": "Acte de naissance de Suzette, Melun, 1920, n° 604, mention du mariage",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
+    },
     {
      "nom": "Arbre de François Racinet (Geneanet)",
      "url": "https://gw.geneanet.org/fracinet?lang=fr&n=foulon&p=georges+paul"
@@ -141,7 +149,8 @@
      "nom": "Le Petit Journal, 6 juin 1914, page 2 (Retronews)",
      "url": "https://www.retronews.fr/journal/le-petit-journal/06-juin-1914/2/6cd7a990-2049-42c7-9472-931b7de520bd"
     }
-   ]
+   ],
+   "mariage": "29 janvier 1940 à Melun"
   },
   {
    "sosa": 7,
@@ -151,11 +160,15 @@
    "lieu_naissance": "Melun, Seine-et-Marne",
    "deces": "25 avril 2006",
    "lieu_deces": "Orléans, Loiret",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Fille d'un bourrelier de Melun",
-   "note": "La famille donne son prénom, son nom et sa sœur Jacqueline. Le recensement de Melun de 1936 montre les deux sœurs chez leurs parents, avec les mêmes dates de naissance que le fichier de l'INSEE.",
+   "note": "La famille donne son prénom, son nom et sa sœur Jacqueline. Son acte de naissance donne ses parents et son mariage avec Gabriel Foulon.",
    "fratrie": "Jacqueline Paule (19 juillet 1925 à Melun, morte à Melun le 18 février 2008)",
    "sources": [
+    {
+     "nom": "Acte de naissance, Melun, 1920, n° 604 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
+    },
     {
      "nom": "Recensement de Melun, 1936, place Saint-Jean, vue 71 (archives de Seine-et-Marne, 10M570)",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
@@ -168,7 +181,8 @@
      "nom": "Fichier des décès de l’INSEE (matchID)",
      "url": "https://deces.matchid.io/"
     }
-   ]
+   ],
+   "mariage": "29 janvier 1940 à Melun"
   },
   {
    "sosa": 8,
@@ -218,11 +232,15 @@
    "sosa": 10,
    "prenoms": "Isidore Jules",
    "nom": "Lefèvre",
-   "naissance": "1885",
-   "metier": "Commerçant",
-   "preuve": "recoupe",
-   "bref": "Commerçant à Bichancourt, dans l'Aisne",
+   "naissance": "4 avril 1885",
+   "metier": "Cultivateur, cantonnier au chemin de fer, puis marchand de vins",
+   "preuve": "acte",
+   "bref": "Artilleur en 14-18, croix de guerre",
    "sources": [
+    {
+     "nom": "Registre matricule, Laon, classe 1905, n° 369 (Geneanet)",
+     "url": "https://www.geneanet.org/registres/view/887067/404"
+    },
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
      "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
@@ -235,7 +253,9 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "note": "Il est aux armées du 8 août 1914 au 18 septembre 1919. En 1930, il habite Bichancourt."
   },
   {
    "sosa": 11,
@@ -271,10 +291,18 @@
    "deces": "entre 1921 et 1931",
    "mariage": "8 juin 1889 à Pontault-Combault",
    "metier": "Manouvrier",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Manouvrier à Lumigny",
    "note": "Il vit encore au recensement de 1921. En 1931, sa femme est inscrite seule comme chef de ménage. Il habite Pontault en 1891 et Lumigny en 1906.",
    "sources": [
+    {
+     "nom": "Acte de naissance, Pontault-Combault, 1862, n° 2",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Pontault-Combault, 1889, n° 11",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521385/873:888295:14306:521385/1080/1920"
+    },
     {
      "nom": "Recensement de Pontault, 1891 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/0d327865afcd47babbc77f4aa9a8e35df3fdf7e2"
@@ -308,13 +336,21 @@
    "nom": "Pinard",
    "naissance": "20 février 1869",
    "lieu_naissance": "Le Plessis-Feu-Aussoux, Seine-et-Marne",
-   "deces": "1946",
+   "deces": "2 septembre 1946",
    "mariage": "8 juin 1889 à Pontault-Combault",
-   "metier": "Femme de ménage",
-   "preuve": "recoupe",
+   "metier": "Lingère, puis femme de ménage",
+   "preuve": "acte",
    "bref": "Dix enfants, veuve en 1936",
    "note": "En 1936, elle vit à Lumigny avec son fils Gabriel. Son nom s'écrit aussi Pinart.",
    "sources": [
+    {
+     "nom": "Acte de naissance, Le Plessis-Feu-Aussoux, 1869, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142094/870:991974:18389:142094/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Pontault-Combault, 1889, n° 11",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521385/873:888295:14306:521385/1080/1920"
+    },
     {
      "nom": "Recensement de Lumigny, 1931 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/22b842dda18b1c3574cfaaf48542359e53914848"
@@ -335,7 +371,8 @@
      "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
      "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
     }
-   ]
+   ],
+   "lieu_deces": "Lumigny, Seine-et-Marne"
   },
   {
    "sosa": 14,
@@ -402,8 +439,12 @@
    "nom": "Lefèvre",
    "naissance": "1856",
    "deces": "1885",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Registre matricule de son fils Isidore (Geneanet)",
+     "url": "https://www.geneanet.org/registres/view/887067/404"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -420,8 +461,12 @@
    "nom": "Poittevin",
    "naissance": "1865",
    "deces": "1938",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Registre matricule de son fils Isidore (Geneanet)",
+     "url": "https://www.geneanet.org/registres/view/887067/404"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -471,8 +516,16 @@
    "prenoms": "Victor Napoléon",
    "nom": "Foulon",
    "naissance": "27 juillet 1837",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Châteaubleau, 1837, n° 19",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Pontault-Combault, 1860, n° 29",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+    },
     {
      "nom": "Recensement de Pontault, 1911 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/f05ee31ee0f6a93fdc6daf2b8cb14d23b3652646"
@@ -496,19 +549,27 @@
    ],
    "lieu_naissance": "Châteaubleau, Seine-et-Marne",
    "deces": "après 1911",
-   "mariage": "22 septembre 1860 à Pontault-Combault",
+   "mariage": "29 septembre 1860 à Pontault-Combault",
    "metier": "Charretier, puis manouvrier",
    "bref": "Charretier puis manouvrier à Pontault",
    "fratrie": "Louise Marie (1832), Madeleine Louise (1833), Céline Rose (1835-1836), Gustave Napoléon (1842), Victor Auguste (1846)",
-   "note": "En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre à Pontault, avec sa femme."
+   "note": "En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre à Pontault, avec sa femme. L'arbre d'Eric Flagey date le mariage du 22 septembre 1860, l'acte dit le 29."
   },
   {
    "sosa": 25,
    "prenoms": "Denise Louise",
    "nom": "Turgeon",
    "naissance": "15 mars 1843",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Favières, 1843, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Pontault-Combault, 1860, n° 29",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+    },
     {
      "nom": "Recensement de Pontault, 1911 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/f05ee31ee0f6a93fdc6daf2b8cb14d23b3652646"
@@ -524,8 +585,9 @@
    ],
    "lieu_naissance": "Favières, Seine-et-Marne",
    "deces": "après 1911",
-   "mariage": "22 septembre 1860 à Pontault-Combault",
-   "bref": "Vit à Pontault avec son mari en 1911"
+   "mariage": "29 septembre 1860 à Pontault-Combault",
+   "bref": "Vit à Pontault avec son mari en 1911",
+   "metier": "Journalière, puis manouvrière"
   },
   {
    "sosa": 26,
@@ -533,8 +595,16 @@
    "nom": "Pinard",
    "naissance": "4 avril 1831",
    "deces": "4 août 1897",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Mortcerf, 1831, n° 24",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Ormeaux, 1855, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
      "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
@@ -547,21 +617,30 @@
    "lieu_naissance": "Mortcerf, Seine-et-Marne",
    "lieu_deces": "Ormeaux, Seine-et-Marne",
    "mariage": "26 mars 1855 à Ormeaux",
-   "metier": "Manouvrier, tuilier"
+   "metier": "Tuilier, puis manouvrier",
+   "bref": "Tuilier au Plessis-Feu-Aussoux",
+   "note": "Son nom s'écrit Pinart à sa naissance. Il signe comme témoin à la naissance de son petit-fils Georges, en 1892."
   },
   {
    "sosa": 27,
    "prenoms": "Eulalie Zétulbée",
    "nom": "Richard",
-   "naissance": "1837",
-   "preuve": "arbre",
+   "naissance": "11 janvier ou 11 février 1837",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Ormeaux, 1855, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "mariage": "26 mars 1855 à Ormeaux"
+   "mariage": "26 mars 1855 à Ormeaux",
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "deces": "après 1889",
+   "note": "Son acte de mariage donne sa date de naissance, mais le mois se lit mal. Son acte de naissance n'a pas été vu."
   },
   {
    "sosa": 28,
@@ -625,13 +704,21 @@
    "sosa": 30,
    "prenoms": "Gustave Marcel",
    "nom": "Villain",
-   "naissance": "1862",
+   "naissance": "4 novembre 1862",
    "lieu_naissance": "Labrosse, Loiret",
    "deces": "après 1936",
    "metier": "Cultivateur",
    "preuve": "acte",
    "bref": "Cultivateur à Labrosse",
    "sources": [
+    {
+     "nom": "Acte de naissance, Labrosse, 1862, n° 7 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4952672"
+    },
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 1890, n° 3 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
+    },
     {
      "nom": "Acte de naissance de Germaine Marie Villain, Labrosse, 1899, n° 3 (photo sur Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
@@ -644,15 +731,20 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "mariage": "23 octobre 1890 à Aulnay-la-Rivière"
   },
   {
    "sosa": 31,
    "prenoms": "Marie Louise",
    "nom": "Boucheny",
-   "naissance": "1870",
+   "naissance": "8 mars 1870",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 1890, n° 3 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
+    },
     {
      "nom": "Acte de naissance de Germaine Marie Villain, Labrosse, 1899, n° 3 (photo sur Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
@@ -661,7 +753,9 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Aulnay-la-Rivière, Loiret",
+   "mariage": "23 octobre 1890 à Aulnay-la-Rivière"
   },
   {
    "sosa": 40,
@@ -793,8 +887,12 @@
    "nom": "Foulon",
    "naissance": "23 octobre 1807",
    "deces": "2 juin 1884",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1831, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
     {
      "nom": "Recensement de Châteaubleau, 1846 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/012dfd687ed9feaf497f546b8484fb5617780873"
@@ -819,7 +917,7 @@
    "lieu_naissance": "Châteaubleau, Seine-et-Marne",
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
    "mariage": "3 février 1831 à Châteaubleau",
-   "metier": "Manouvrier",
+   "metier": "Batteur en grange, puis manouvrier",
    "bref": "Manouvrier à Châteaubleau, veuf puis remarié",
    "note": "Veuf en 1847, il se remarie avec Victoire Éléonore Bizot, avec qui il vit déjà au recensement de 1851."
   },
@@ -829,8 +927,16 @@
    "nom": "Roche",
    "naissance": "13 février 1811",
    "deces": "8 novembre 1847",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1831, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Châteaubleau, 1847, n° 16",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=roche&p=louise+marie+madelaine"
@@ -842,31 +948,50 @@
    ],
    "lieu_naissance": "Châteaubleau, Seine-et-Marne",
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
-   "mariage": "3 février 1831 à Châteaubleau"
+   "mariage": "3 février 1831 à Châteaubleau",
+   "metier": "Couturière",
+   "bref": "Couturière, morte à trente-six ans",
+   "note": "Elle meurt trois semaines après avoir accouché d'un enfant sans vie."
   },
   {
    "sosa": 50,
    "prenoms": "Félix Rémi Louis",
    "nom": "Turgeon",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de sa fille Denise, Favières, 1843",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
+    },
+    {
+     "nom": "Acte de naissance de son petit-fils Paul Victor, 1862",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1813",
+   "metier": "Manouvrier, puis cantonnier",
+   "bref": "De Favières à Pontault"
   },
   {
    "sosa": 51,
    "prenoms": "Pauline Caroline",
    "nom": "Jutteaux",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de sa fille Denise, Favières, 1843",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1819"
   },
   {
    "sosa": 52,
@@ -874,8 +999,12 @@
    "nom": "Pinard",
    "naissance": "20 octobre 1790",
    "deces": "4 octobre 1877",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de naissance de son fils Charles, Mortcerf, 1831, n° 24",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=pinart&p=noel+clovis"
@@ -887,22 +1016,29 @@
    ],
    "lieu_naissance": "Mortcerf, Seine-et-Marne",
    "lieu_deces": "Mortcerf, Seine-et-Marne",
-   "mariage": "24 mars 1813 à Mortcerf"
+   "mariage": "24 mars 1813 à Mortcerf",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 53,
    "prenoms": "Madeleine Véronique",
    "nom": "Camus",
    "naissance": "1790",
-   "deces": "1831",
-   "preuve": "arbre",
+   "deces": "26 septembre 1831",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de son fils Charles, Ormeaux, 1855, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "mariage": "24 mars 1813 à Mortcerf"
+   "mariage": "24 mars 1813 à Mortcerf",
+   "lieu_deces": "Mortcerf, Seine-et-Marne",
+   "note": "Elle meurt moins de six mois après la naissance de son fils Charles."
   },
   {
    "sosa": 54,
@@ -910,13 +1046,18 @@
    "nom": "Richard",
    "naissance": "1811",
    "deces": "1897",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille Eulalie, Ormeaux, 1855, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Propriétaire"
   },
   {
    "sosa": 55,
@@ -924,8 +1065,12 @@
    "nom": "Cavilliers",
    "naissance": "1815",
    "deces": "1895",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille Eulalie, Ormeaux, 1855, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -1006,29 +1151,52 @@
    "sosa": 60,
    "prenoms": "Pierre Augustin",
    "nom": "Villain",
-   "naissance": "1830",
+   "naissance": "11 février 1830",
    "deces": "1904",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 1859, n° 2 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
+    },
+    {
+     "nom": "Premier mariage, Labrosse, 1852 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967068"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Manchecourt, Loiret",
+   "mariage": "25 août 1859 à Labrosse",
+   "metier": "Manouvrier, maçon, puis cultivateur",
+   "bref": "Veuf, il se remarie à Labrosse en 1859"
   },
   {
    "sosa": 61,
    "prenoms": "Marie Ursule",
    "nom": "Marchand",
-   "naissance": "1834",
-   "deces": "1895",
-   "preuve": "arbre",
+   "naissance": "8 novembre 1834",
+   "deces": "16 novembre 1895",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Labrosse, 1834 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967050"
+    },
+    {
+     "nom": "Acte de décès, Labrosse, 1895, n° 5 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967045"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Labrosse, Loiret",
+   "lieu_deces": "Labrosse, Loiret",
+   "mariage": "25 août 1859 à Labrosse"
   },
   {
    "sosa": 62,
@@ -1036,21 +1204,30 @@
    "nom": "Boucheny",
    "naissance": "1829",
    "deces": "1899",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille, Aulnay-la-Rivière, 1890 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 63,
    "prenoms": "Julienne Éléonore",
    "nom": "Boutet",
    "naissance": "1837",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille, Aulnay-la-Rivière, 1890 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -1266,6 +1443,10 @@
    "preuve": "recoupe",
    "sources": [
     {
+     "nom": "Acte de mariage de son fils, Châteaubleau, 1831, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
+    {
      "nom": "Recensement de Châteaubleau, 1836 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/f267b21a197c744e76836f1f447a742723a83a05"
     },
@@ -1293,6 +1474,10 @@
    "preuve": "recoupe",
    "sources": [
     {
+     "nom": "Acte de mariage de son fils, Châteaubleau, 1831, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
+    {
      "nom": "Recensement de Châteaubleau, 1836 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/f267b21a197c744e76836f1f447a742723a83a05"
     },
@@ -1314,14 +1499,19 @@
    "prenoms": "Hubert Nicolas",
    "nom": "Roche",
    "naissance": "vers 1785",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille, Châteaubleau, 1831, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "mariage": "27 novembre 1809 à Châteaubleau"
+   "mariage": "27 novembre 1809 à Châteaubleau",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 99,
@@ -1329,8 +1519,12 @@
    "nom": "Champy",
    "naissance": "vers 1789",
    "deces": "16 novembre 1842",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille, Châteaubleau, 1831, n° 4",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -1568,23 +1762,33 @@
    "prenoms": "Auguste",
    "nom": "Villain",
    "naissance": "1805",
-   "deces": "1844",
-   "preuve": "arbre",
+   "deces": "11 septembre 1844",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de son fils, Labrosse, 1859, n° 2 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Manchecourt, Loiret",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 121,
-   "prenoms": "Geneviève Désirée",
+   "prenoms": "Marie Geneviève Désirée",
    "nom": "Pouzot",
    "naissance": "1804",
    "deces": "1871",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de son fils, Labrosse, 1859, n° 2 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -1595,29 +1799,50 @@
    "sosa": 122,
    "prenoms": "Jean",
    "nom": "Marchand",
-   "naissance": "1799",
+   "naissance": "12 janvier 1800",
    "deces": "1862",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 1829 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Orveau-Bellesauve, Loiret",
+   "mariage": "19 mai 1829 à Labrosse",
+   "metier": "Garçon charretier, puis cultivateur",
+   "note": "Né au hameau de Gaulinville. L'arbre le fait naître en 1799 ; son acte de mariage dit le 22 nivôse an VIII, soit le 12 janvier 1800."
   },
   {
    "sosa": 123,
    "prenoms": "Marie Anne",
    "nom": "Aubin",
-   "naissance": "1802",
-   "deces": "1876",
-   "preuve": "arbre",
+   "naissance": "30 septembre 1802",
+   "deces": "9 janvier 1876",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 1829 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+    },
+    {
+     "nom": "Acte de décès, Labrosse, 1876, n° 1 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967084"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Césarville-Dossainville, Loiret",
+   "lieu_deces": "Labrosse, Loiret",
+   "mariage": "19 mai 1829 à Labrosse",
+   "metier": "Cultivatrice",
+   "note": "Son acte de mariage la dit née à Césarville, son acte de décès à Labrosse. Le premier donne la date exacte, il est plus sûr."
   },
   {
    "sosa": 162,
@@ -2300,22 +2525,31 @@
    "prenoms": "Jean",
    "nom": "Marchand",
    "naissance": "1762",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de son fils, Labrosse, 1829 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "metier": "Cultivateur à Gaulinville"
   },
   {
    "sosa": 245,
    "prenoms": "Anne",
    "nom": "Moreau",
    "naissance": "1770",
-   "deces": "1826",
-   "preuve": "arbre",
+   "deces": "30 octobre 1826",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de son fils, Labrosse, 1829 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -2328,13 +2562,18 @@
    "nom": "Aubin",
    "naissance": "1756",
    "deces": "1837",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille, Labrosse, 1829 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "metier": "Manouvrier à Labrosse"
   },
   {
    "sosa": 247,
@@ -2342,8 +2581,12 @@
    "nom": "Gauberville",
    "naissance": "1764",
    "deces": "1830",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille, Labrosse, 1829 (Geneanet)",
+     "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -4740,8 +4983,8 @@
   {
    "sosa": 6,
    "titre": "Le mariage de Gabriel Foulon et Suzette Longuet",
-   "texte": "La famille confirme que Gabriel Foulon, bourrelier né à Lumigny en 1911, est le mari de Suzette. L'acte de mariage n'a pas encore été vu. En 1936, Suzette a quinze ans : le mariage est donc postérieur, sans doute à Melun.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
+   "texte": "Ils se marient à Melun le 29 janvier 1940 : la mention est en marge de leurs deux actes de naissance. L'acte de mariage lui-même n'a pas été vu.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
   },
   {
    "sosa": 31,
@@ -4855,6 +5098,26 @@
   "Vieux-Champagne": [
    48.5886,
    3.1427
+  ],
+  "Aulnay-la-Rivière": [
+   48.2078,
+   2.3753
+  ],
+  "Manchecourt": [
+   48.2392,
+   2.3417
+  ],
+  "Orveau-Bellesauve": [
+   48.2828,
+   2.3297
+  ],
+  "Césarville-Dossainville": [
+   48.2633,
+   2.2866
+  ],
+  "Bichancourt": [
+   49.5787,
+   3.2135
   ]
  },
  "actes": [
@@ -4894,28 +5157,208 @@
    "titre": "Gabriel Foulon et sa mère, recensement",
    "commune": "Lumigny",
    "dit": "Aline Foulon, veuve, née en 1869 au Plessis-Feu-Aussoux, femme de ménage. Gabriel Foulon, son fils, né en 1911 à Lumigny, bourrelier. Son employeur : « Longuet à Melun ». Vue 2.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440",
+   "fichier": "actes/1936-recensement-foulon-lumigny.png"
   },
   {
    "date": "11 septembre 1899",
    "titre": "Naissance de Germaine Marie Villain",
    "commune": "Labrosse",
    "dit": "Née le 10 septembre 1899 à sept heures du matin, fille de Gustave Marcel Villain, trente-six ans, cultivateur, et de Marie Louise Boucheny, vingt-neuf ans. En marge : décédée le 17 octobre 1948 à Paris 15e. Acte n° 3.",
-   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960902"
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960902",
+   "fichier": "actes/1899-09-10-naissance-villain-labrosse.png"
   },
   {
    "date": "29 novembre 1890",
    "titre": "Naissance de Léon Paul Longuet",
    "commune": "Yèvre-la-Ville",
    "dit": "Né à trois heures du matin au Grand Reigneville, fils de Maxime Léopold Longuet, vingt-six ans, cultivateur, et de Jeanne Amélie Sagot, vingt-sept ans. En marge : marié à Labrosse le 3 février 1919 avec Germaine Marie Villain ; décédé à Melun le 27 mars 1963. Acte n° 14.",
-   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960927",
+   "fichier": "actes/1890-11-29-naissance-longuet-yevre-la-ville.png"
   },
   {
    "date": "6 septembre 1914",
    "titre": "Georges Fernand Longuet, mort pour la France",
    "commune": "Saint-Soupplets",
    "dit": "Fiche militaire. Soldat de 2e classe au 246e régiment d'infanterie, classe 1904, recruté à Orléans. Né le 23 mars 1884 à Reigneville, commune de Yèvre-la-Ville. Tué à l'ennemi. Le tribunal de Pithiviers juge le décès le 26 juin 1919.",
-   "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54"
+   "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54",
+   "fichier": "actes/1914-09-06-longuet-georges-fernand-mort-pour-la-france.png"
+  },
+  {
+   "date": "11 octobre 1920",
+   "titre": "Naissance de Suzette Longuet",
+   "commune": "Melun",
+   "dit": "Suzette Louisette Amélie naît à neuf heures au 9 rue de l'hôpital. Son père, Léon Paul Longuet, vingt-neuf ans, est bourrelier. Sa mère, Germaine Marie Villain, a vingt et un ans. Ils habitent 15 place Saint-Jean. En marge : mariée à Melun le 29 janvier 1940 avec Gabriel Foulon. Cote 6E306/126, vue 133, acte n° 604.",
+   "fichier": "actes/1920-10-11-naissance-longuet-suzette-melun.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
+  },
+  {
+   "date": "11 mars 1911",
+   "titre": "Naissance de Gabriel Foulon",
+   "commune": "Lumigny",
+   "dit": "Gabriel Pierre naît à trois heures et demie du soir. Son père, Paul Victor Foulon, quarante-neuf ans, est manouvrier. Sa mère, Aline Eugénie Pinard, a quarante-deux ans. Le maire qui signe est le marquis Adrien de Mun. En marge : marié à Melun le 29 janvier 1940 avec Suzette Louisette Amélie Longuet. Cote 6E281/13, vue 2, acte n° 3.",
+   "fichier": "actes/1911-03-11-naissance-foulon-gabriel-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739775/873:888295:14194:739775/1080/1920"
+  },
+  {
+   "date": "4 avril 1885",
+   "titre": "Isidore Jules Lefèvre, fiche militaire",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Né le 4 avril 1885 à Saint-Paul-aux-Bois, cultivateur, fils d'Hippolyte, déjà mort, et de Julienne Victoire Poittevin. 1,78 m, yeux gris. Cuirassier de 1906 à 1908. Aux armées du 8 août 1914 au 18 septembre 1919, dans l'artillerie. Citation et croix de guerre : dans la nuit du 15 au 16 août 1917, il dégage un caisson avec ses camarades, « sous un violent bombardement et sous une nappe de gaz toxique ». Cantonnier à la Compagnie des chemins de fer du Nord en 1919, cultivateur en 1924, marchand de vins en 1930, à Bichancourt. Registre 20R110, Laon, matricule 369, vue 404.",
+   "fichier": "actes/1885-fiche-militaire-lefevre-isidore.png",
+   "lien": "https://www.geneanet.org/registres/view/887067/404"
+  },
+  {
+   "date": "1er mars 1892",
+   "titre": "Naissance de Georges Foulon, frère de Gabriel",
+   "commune": "Pontault-Combault",
+   "dit": "Georges Paul est le fils de Paul Victor Foulon, trente ans, manouvrier, et d'Aline Eugénie Pinard, vingt-trois ans, lingère. Les deux témoins sont ses grands-pères : Victor Napoléon Foulon, cinquante-quatre ans, et Désiré Charles Pinard, soixante ans, tous deux manouvriers dans la commune. En marge : mort à Pontault-Combault le 18 janvier 1948. Cote 6E392/11, vues 7 et 8, acte n° 8.",
+   "fichier": "actes/1892-03-01-naissance-foulon-georges-pontault-combault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521386/873:888295:14306:521386/1080/1920"
+  },
+  {
+   "date": "8 juin 1889",
+   "titre": "Mariage de Paul Victor Foulon et Aline Eugénie Pinard",
+   "commune": "Pontault-Combault",
+   "dit": "Il a vingt-sept ans, il est manouvrier à Servon. Elle a vingt ans, elle est lingère. Les quatre parents sont manouvriers et présents : Victor Napoléon Foulon, Denise Louise Turgeon, Charles Désiré Pinard, Eulalie Zétulbée Richard. Pas de contrat de mariage. Parmi les témoins : Pierre Antoine Adolphe Turgeon, soixante-quatorze ans, manouvrier à Favières, grand-oncle du marié, et Albert Cabot, scieur de long à Ormeaux, beau-frère. La mère du marié ne sait pas signer. Cote 6E392/10, vues 79 et 80, acte n° 11.",
+   "fichier": "actes/1889-06-08-mariage-foulon-pinard-pontault-combault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521385/873:888295:14306:521385/1080/1920"
+  },
+  {
+   "date": "20 février 1869",
+   "titre": "Naissance d'Aline Eugénie Pinard",
+   "commune": "Le Plessis-Feu-Aussoux",
+   "dit": "Née à sept heures du soir. Son père, Charles Désiré Pinart, trente-sept ans, est tuilier. Sa mère, Eulalie Zétulbée Richard, a trente et un ans. En marge : morte à Lumigny le 2 septembre 1946. Cote 5MI5433, vues 107 et 108, acte n° 4.",
+   "fichier": "actes/1869-02-20-naissance-pinard-aline-le-plessis-feu-aussoux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142094/870:991974:18389:142094/1080/1920"
+  },
+  {
+   "date": "17 février 1862",
+   "titre": "Naissance de Paul Victor Foulon",
+   "commune": "Pontault-Combault",
+   "dit": "Né à une heure du matin. Son père, Victor Napoléon Foulon, vingt-quatre ans, est charretier. Sa mère, Denise Louise Turgeon, a dix-huit ans. Témoins : Félix Rémy Louis Turgeon, quarante-huit ans, cantonnier, et Auguste Eugène Pique, vingt-cinq ans, manouvrier. Cote 5MI6685, vue 153, acte n° 2.",
+   "fichier": "actes/1862-02-17-naissance-foulon-paul-victor-pontault-combault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+  },
+  {
+   "date": "29 septembre 1860",
+   "titre": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon",
+   "commune": "Pontault-Combault",
+   "dit": "Il a vingt-trois ans, il est charretier à la ferme des Bordes, à Chennevières-sur-Marne. Elle a dix-sept ans et demi, elle est journalière. Le père du marié, François Rose Napoléon Foulon, est présent. Sa mère, Louise Madeleine Roche, est morte à Châteaubleau le 8 novembre 1847. Les parents de la mariée, Félix Rémi Louis Turgeon et Pauline Caroline Jutteaux, vivent à Pontault. Témoins : Louis Foulon, manouvrier à Châteaubleau, oncle, et deux oncles Jutteau, l'un cantonnier, l'autre manouvrier à Mortcerf. Cote 5MI6685, vues 119 et 120, acte n° 29.",
+   "fichier": "actes/1860-09-29-mariage-foulon-turgeon-pontault-combault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+  },
+  {
+   "date": "26 mars 1855",
+   "titre": "Mariage de Charles Pinard et Eulalie Richard",
+   "commune": "Ormeaux",
+   "dit": "Charles Théophile Désiré Pinart a vingt-quatre ans selon l'acte, il est tuilier au Plessis-Feu-Aussoux. Il est né à Mortcerf le 4 avril 1831, fils de Noël Clovis, manouvrier, et de Madeleine Véronique Camus, morte à Mortcerf le 26 septembre 1831. Eulalie Zétulbée Richard a dix-huit ans, elle est née à Ormeaux en 1837, fille de Germain Romain Richard, propriétaire, quarante-quatre ans, et d'Eulalie Éléonore Cavillier, trente-neuf ans. Un contrat de mariage est passé le 1er mars 1855. Cote 5MI5538, vues 71 et 72, acte n° 7.",
+   "fichier": "actes/1855-03-26-mariage-pinard-richard-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+  },
+  {
+   "date": "9 novembre 1847",
+   "titre": "Décès de Louise Marie Madeleine Roche",
+   "commune": "Châteaubleau",
+   "dit": "Morte chez elle la veille, à onze heures du soir, à trente-six ans environ. Elle est la fille d'Hubert Nicolas Roche et de Louise Marie Madeleine Champy, et la femme de François Rose Napoléon Foulon, manouvrier. Ses deux beaux-frères, Auguste et Charles Foulon, manouvriers, déclarent la mort. Trois semaines plus tôt, sur la même page, elle avait accouché d'un enfant sans vie. Cote 5MI2816, vue 240, acte n° 16.",
+   "fichier": "actes/1847-11-09-deces-roche-louise-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+  },
+  {
+   "date": "15 mars 1843",
+   "titre": "Naissance de Denise Louise Turgeon",
+   "commune": "Favières",
+   "dit": "Née à trois heures du soir. Son père, Félix Rémi Louis Turgeon, trente ans, est manouvrier à Favières. Sa mère, Pauline Caroline Jutteaux, a vingt-quatre ans. Cote 5MI5143, vue 67, acte n° 7.",
+   "fichier": "actes/1843-03-15-naissance-turgeon-denise-favieres.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
+  },
+  {
+   "date": "27 juillet 1837",
+   "titre": "Naissance de Victor Napoléon Foulon",
+   "commune": "Châteaubleau",
+   "dit": "Né à deux heures du matin chez ses parents. Son père, François Rose Napoléon Foulon, est manouvrier. Sa mère est Louise Madeleine Roche. Témoins : François Fleury, batteur en grange, et Eugène Letteron, cultivateur. Le père signe. Cote 5MI2816, vue 139, acte n° 19.",
+   "fichier": "actes/1837-07-27-naissance-foulon-victor-napoleon-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+  },
+  {
+   "date": "4 avril 1831",
+   "titre": "Naissance de Charles Théophile Désiré Pinard",
+   "commune": "Mortcerf",
+   "dit": "Né à quatre heures du soir. Son père, Noël Clovis Pinart, quarante et un ans, est manouvrier. Sa mère est Madeleine Véronique Camus. Un des témoins, Jean Toussaint Brulfert, est membre de la Légion d'honneur. Le père signe « Clovis Pinart ». Cote 5MI3245, vue 189, acte n° 24.",
+   "fichier": "actes/1831-04-04-naissance-pinard-charles-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
+  },
+  {
+   "date": "3 février 1831",
+   "titre": "Mariage de François Rose Napoléon Foulon et Louise Roche",
+   "commune": "Châteaubleau",
+   "dit": "Il est batteur en grange, né à Châteaubleau le 23 octobre 1807, fils de Jean Foulon, cinquante-quatre ans, et de Catherine Françoise Fromont, cinquante-cinq ans, propriétaires. Elle est couturière, née à Châteaubleau le 13 février 1811, fille d'Hubert Nicolas Roche, quarante-six ans, manouvrier, et de Louise Marie Madeleine Champy, quarante-deux ans. Les témoins sont ses deux frères, Jean Auguste et Charles, et deux parents de la mariée. Cote 5MI2816, vues 81 et 82, acte n° 4.",
+   "fichier": "actes/1831-02-03-mariage-foulon-roche-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+  },
+  {
+   "date": "16 novembre 1895",
+   "titre": "Décès de Marie Ursule Marchand",
+   "commune": "Labrosse",
+   "dit": "Morte chez elle à cinq heures et quart du soir, à soixante et un ans. Ses fils Charles, trente-cinq ans, et Gustave, trente-trois ans, cultivateurs, déclarent la mort. Son mari, Pierre Augustin Villain, vit encore. Acte n° 5.",
+   "fichier": "actes/1895-11-16-deces-marchand-marie-ursule-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967045"
+  },
+  {
+   "date": "23 octobre 1890",
+   "titre": "Mariage de Gustave Villain et Marie Louise Boucheny",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il a vingt-sept ans, il est cultivateur à Labrosse. Elle a vingt ans, elle est née à Aulnay-la-Rivière le 8 mars 1870, fille de Vincent Boucheny, soixante et un ans, cultivateur, et d'Éléonore Julienne Boutet. Témoins : deux frères du marié, Charles, cultivateur, et Léopold, boulanger, un frère de la mariée, Alcide, et un beau-frère, Alphonse Crapeau, cultivateur à Ondreville. Un contrat est passé à Puiseaux le 12 octobre 1890. Acte n° 3.",
+   "fichier": "actes/1890-10-23-mariage-villain-boucheny-aulnay-la-riviere.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
+  },
+  {
+   "date": "9 janvier 1876",
+   "titre": "Décès de Marie Anne Aubin",
+   "commune": "Labrosse",
+   "dit": "Morte chez elle à six heures du soir, à soixante-treize ans, cultivatrice, veuve de Jean Marchand. Elle est la fille d'Antoine Aubin et de Marie Anne Gauberville. Son gendre, Auguste Villain, quarante-six ans, cultivateur, déclare la mort. L'acte la dit née à Labrosse. Son acte de mariage dit Césarville. Acte n° 1.",
+   "fichier": "actes/1876-01-09-deces-aubin-marie-anne-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967084"
+  },
+  {
+   "date": "4 novembre 1862",
+   "titre": "Naissance de Gustave Marcel Villain",
+   "commune": "Labrosse",
+   "dit": "Né à trois heures du matin. Son père, Pierre Augustin Villain, trente-deux ans, est maçon. Sa mère, Marie Ursule Marchand, a vingt-huit ans. Acte n° 7.",
+   "fichier": "actes/1862-11-04-naissance-villain-gustave-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4952672"
+  },
+  {
+   "date": "25 août 1859",
+   "titre": "Mariage de Pierre Augustin Villain et Marie Ursule Marchand",
+   "commune": "Labrosse",
+   "dit": "Il a vingt-neuf ans, il est veuf. Il est né à Manchecourt le 11 février 1830, fils d'Auguste Villain, cultivateur, mort à Manchecourt le 11 septembre 1844, et de Marie Geneviève Désirée Pouzot. Elle a vingt-quatre ans, elle est née à Labrosse le 8 novembre 1834, fille de Jean Marchand, cultivateur, et de Marie Anne Aubin. Témoins : son frère Charles Jacques Villain, l'instituteur Pierre Eutrope Pochon, Spire Marchand et Charles Denis Nivet. Acte n° 2.",
+   "fichier": "actes/1859-08-25-mariage-villain-marchand-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
+  },
+  {
+   "date": "10 mai 1852",
+   "titre": "Premier mariage de Pierre Augustin Villain",
+   "commune": "Labrosse",
+   "dit": "Il est manouvrier et vit à Mainvilliers. Il épouse Aimée Désirée Adèle Pouzot, fille de Jacques Pouzot, maçon. Elle meurt avant 1859, puisqu'il se remarie alors comme veuf. Un contrat est passé chez maître Penot, notaire à Malesherbes.",
+   "fichier": "actes/1852-05-10-mariage-villain-pouzot-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967068"
+  },
+  {
+   "date": "8 novembre 1834",
+   "titre": "Naissance de Marie Ursule Marchand",
+   "commune": "Labrosse",
+   "dit": "Née à huit heures du matin. Son père, Jean Marchand, trente-cinq ans, est cultivateur. Sa mère, Marie Anne Aubin, a trente ans.",
+   "fichier": "actes/1834-11-08-naissance-marchand-marie-ursule-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967050"
+  },
+  {
+   "date": "19 mai 1829",
+   "titre": "Mariage de Jean Marchand et Marie Anne Aubin",
+   "commune": "Labrosse",
+   "dit": "Il a vingt-neuf ans, il est garçon charretier à Malesherbes. Il est né à Gaulinville, commune d'Orveau, le 22 nivôse an VIII, soit le 12 janvier 1800. Son père, Jean Marchand, y est cultivateur. Sa mère, Anne Moreau, est morte le 30 octobre 1826. Elle a vingt-six ans, elle est née à Césarville le 8 vendémiaire an XI, soit le 30 septembre 1802, fille d'Antoine Aubin et de Marie Anne Gauberville, manouvriers à Labrosse.",
+   "fichier": "actes/1829-05-19-mariage-marchand-aubin-labrosse.png",
+   "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
   }
  ],
  "faits": [
@@ -4951,6 +5394,26 @@
      "sosa": 8,
      "titre": "En 1936, trois Martinez vivent au 26 rue Raspail",
      "texte": "Le recensement de La Courneuve compte le père, Louis, veuf, né en 1884, son fils Louis, né en 1908, et sa fille Incarnacion, née en 1918. Les deux hommes sont manœuvres chez Babcock, à La Courneuve. Incarnacion est soudeuse à Aubervilliers."
+    }
+   ]
+  },
+  {
+   "section": "Les Lefèvre",
+   "faits": [
+    {
+     "sosa": 10,
+     "titre": "Isidore Lefèvre reçoit la croix de guerre",
+     "texte": "Dans la nuit du 15 au 16 août 1917, il dégage un caisson avec ses camarades, « sous un violent bombardement et sous une nappe de gaz toxique ». Il est cité de nouveau pour les ravitaillements du 29 mai au 5 juin 1918 (registre matricule, Laon, n° 369)."
+    },
+    {
+     "sosa": 10,
+     "titre": "Il part quand sa fille va naître",
+     "texte": "Isidore rejoint les armées le 8 août 1914. Marie Lucienne naît le 27 août. Il n'est libéré de la campagne que le 18 septembre 1919."
+    },
+    {
+     "sosa": 10,
+     "titre": "Cantonnier, cultivateur, puis marchand de vins",
+     "texte": "Il est cantonnier à la Compagnie des chemins de fer du Nord en juin 1919, cultivateur en 1924, marchand de vins en décembre 1930. Il s'installe à Bichancourt en octobre 1930. Qu'il soit l'arrière-grand-père de Cécile dépend encore du mariage de 1936, qui n'est pas confirmé."
     }
    ]
   },
@@ -5026,6 +5489,51 @@
      "sosa": 6,
      "titre": "Georges, le frère de Gabriel, est cheminot",
      "texte": "Né en 1892, employé de chemin de fer dès 1919, il épouse Hélène Racinet à Pézarches cette année-là. Il meurt à Pontault-Combault en janvier 1948, encore employé de la SNCF (arbre de François Racinet)."
+    },
+    {
+     "sosa": 6,
+     "titre": "Gabriel et Suzette se marient à Melun pendant la guerre",
+     "texte": "Le 29 janvier 1940, cinq mois après la déclaration de guerre. Il a vingt-huit ans, elle en a dix-neuf. La date est écrite en marge de leurs deux actes de naissance."
+    },
+    {
+     "sosa": 6,
+     "titre": "Un marquis déclare la naissance de Gabriel",
+     "texte": "Le maire de Lumigny qui signe son acte de naissance, en 1911, est le marquis Adrien de Mun. Son père est manouvrier : il se loue à la journée."
+    },
+    {
+     "sosa": 12,
+     "titre": "Les deux grands-pères sont témoins en 1892",
+     "texte": "À la naissance de Georges, à Pontault-Combault, Victor Napoléon Foulon et Désiré Charles Pinard signent tous les deux comme témoins. Ils ont cinquante-quatre et soixante ans (acte n° 8)."
+    },
+    {
+     "sosa": 26,
+     "titre": "Charles Pinard fabrique des tuiles",
+     "texte": "Il est tuilier au Plessis-Feu-Aussoux à son mariage, en 1855, et encore à la naissance d'Aline, en 1869. En 1889, il est manouvrier à Pontault-Combault."
+    },
+    {
+     "sosa": 24,
+     "titre": "Victor Napoléon travaille dans une ferme avant de se marier",
+     "texte": "En 1860, il est charretier à la ferme des Bordes, à Chennevières-sur-Marne (acte de mariage)."
+    },
+    {
+     "sosa": 49,
+     "titre": "Louise Roche meurt à trente-six ans",
+     "texte": "Le 14 octobre 1847, elle accouche d'un enfant sans vie. Elle meurt le 8 novembre, à onze heures du soir. Son fils Victor Napoléon a dix ans (registre de Châteaubleau, 1847, actes n° 14 et 16)."
+    },
+    {
+     "sosa": 48,
+     "titre": "François Rose Napoléon bat le blé",
+     "texte": "À son mariage, en 1831, il est batteur en grange. Ses parents, Jean Foulon et Catherine Fromont, sont propriétaires, et il vit encore chez eux (acte n° 4)."
+    },
+    {
+     "sosa": 60,
+     "titre": "Pierre Augustin Villain se marie deux fois à Labrosse",
+     "texte": "En 1852, il épouse Aimée Désirée Adèle Pouzot, qui porte le même nom que sa mère. Veuf, il épouse Marie Ursule Marchand en 1859 (actes de mariage)."
+    },
+    {
+     "sosa": 61,
+     "titre": "Ses deux fils déclarent sa mort",
+     "texte": "Marie Ursule Marchand meurt à Labrosse le 16 novembre 1895. Charles et Gustave vont à la mairie le soir même (acte n° 5)."
     }
    ]
   },
