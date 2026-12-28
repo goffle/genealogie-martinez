@@ -1,0 +1,946 @@
+{
+ "mis_a_jour": "2026-12-28",
+ "personnes": [
+  {
+   "sosa": 1,
+   "prenoms": "Cécile",
+   "nom": "Martinez",
+   "lieu_naissance": "Près de Paris",
+   "preuve": "famille",
+   "bref": "Née près de Paris"
+  },
+  {
+   "sosa": 2,
+   "prenoms": "Louis Lucien",
+   "nom": "Martinez",
+   "naissance": "7 novembre 1937",
+   "lieu_naissance": "Aubervilliers, Seine",
+   "deces": "19 mars 2026",
+   "lieu_deces": "Créteil, Val-de-Marne",
+   "preuve": "famille",
+   "bref": "Né à Aubervilliers",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID)",
+     "url": "https://deces.matchid.io/"
+    },
+    {
+     "nom": "Registre des naissances d’Aubervilliers, 1937, pas en ligne (archives de Seine-Saint-Denis, 1E001/269)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaab3f16806645b886"
+    }
+   ]
+  },
+  {
+   "sosa": 3,
+   "prenoms": "Denise",
+   "nom": "Longuet",
+   "preuve": "famille",
+   "bref": "Mère de Cécile"
+  },
+  {
+   "sosa": 4,
+   "prenoms": "Luis",
+   "nom": "Martinez",
+   "naissance": "18 juillet 1908",
+   "lieu_naissance": "Cúllar, Grenade, Espagne",
+   "mariage": "29 août 1936 à La Courneuve, Seine",
+   "metier": "Manœuvre",
+   "preuve": "recoupe",
+   "bref": "Né à Cúllar de Baza, marié à La Courneuve",
+   "note": "Vit au 26 rue Raspail à La Courneuve en 1936, comme son père. L'acte est sûr. Qu'il soit le père de Louis Lucien est une déduction, pas un fait établi. La famille reconnaît le prénom de sa sœur Incarnacion, ce qui la renforce. Le recensement de 1936 l'appelle Louis, comme la famille. Il travaille avec son père chez Babcock.",
+   "sources": [
+    {
+     "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Acte de mariage n° 18, La Courneuve, 23 février 1935, vue 4 (archives de Seine-Saint-Denis, 1E027/87)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4"
+    },
+    {
+     "nom": "Recensement de La Courneuve, 1936, rue Raspail, vue 243 (archives de Seine-Saint-Denis, D2M8/133)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
+    }
+   ],
+   "fratrie": "Maria (1914), Incarnacion (1918)"
+  },
+  {
+   "sosa": 5,
+   "prenoms": "Marie Lucienne Juliette",
+   "nom": "Lefèvre",
+   "naissance": "27 août 1914",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "deces": "17 novembre 1997",
+   "lieu_deces": "Nemours, Seine-et-Marne",
+   "mariage": "29 août 1936 à La Courneuve, Seine",
+   "preuve": "recoupe",
+   "bref": "Née dans l'Aisne, morte à Nemours",
+   "note": "L'acte de mariage est sûr. Qu'elle soit la mère de Louis Lucien est une déduction. Le fichier de l'INSEE donne sa mort à Nemours, acte n° 260.",
+   "sources": [
+    {
+     "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), Nemours, 17 novembre 1997, acte n° 260",
+     "url": "https://deces.matchid.io/"
+    }
+   ]
+  },
+  {
+   "sosa": 8,
+   "prenoms": "Luis",
+   "nom": "Martinez",
+   "metier": "Manœuvre",
+   "preuve": "recoupe",
+   "bref": "Né en Espagne, manœuvre à La Courneuve",
+   "note": "Veuf en 1936. Il vit au 26 rue Raspail avec son fils Luis et sa fille Incarnacion, et travaille chez Babcock à La Courneuve. L'acte de 1935 le dit chef d'usine, le recensement et l'acte de 1936 le disent manœuvre.",
+   "sources": [
+    {
+     "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Acte de mariage n° 18, La Courneuve, 23 février 1935, vue 4 (archives de Seine-Saint-Denis, 1E027/87)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4"
+    },
+    {
+     "nom": "Recensement de La Courneuve, 1936, rue Raspail, vue 243 (archives de Seine-Saint-Denis, D2M8/133)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
+    }
+   ],
+   "naissance": "1884",
+   "lieu_naissance": "Espagne"
+  },
+  {
+   "sosa": 9,
+   "prenoms": "Isabel",
+   "nom": "Portero",
+   "deces": "avant 1935",
+   "preuve": "recoupe",
+   "bref": "Déjà morte au mariage de sa fille, en 1935",
+   "note": "Déjà décédée le 23 février 1935, au mariage de sa fille Maria.",
+   "sources": [
+    {
+     "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Acte de mariage n° 18, La Courneuve, 23 février 1935, vue 4 (archives de Seine-Saint-Denis, 1E027/87)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4"
+    }
+   ]
+  },
+  {
+   "sosa": 10,
+   "prenoms": "Isidore Jules",
+   "nom": "Lefèvre",
+   "naissance": "1885",
+   "metier": "Commerçant",
+   "preuve": "recoupe",
+   "bref": "Commerçant à Bichancourt, dans l'Aisne",
+   "sources": [
+    {
+     "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 11,
+   "prenoms": "Marie Eugénie Béatrice",
+   "nom": "Tardieu",
+   "naissance": "1891",
+   "deces": "1989",
+   "metier": "Commerçante",
+   "preuve": "recoupe",
+   "bref": "Commerçante à Bichancourt, dans l'Aisne",
+   "note": "L'acte de 1936 l'appelle Marie Joséphine Béatrice. L'arbre de Jacques Moulin la fait naître vers 1882, celui de Maryse Lemaire en 1891.",
+   "sources": [
+    {
+     "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
+     "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 20,
+   "prenoms": "Hippolyte Charles Auguste",
+   "nom": "Lefèvre",
+   "naissance": "1856",
+   "deces": "1885",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 21,
+   "prenoms": "Marie Julienne Victoire, dite Julienne",
+   "nom": "Poittevin",
+   "naissance": "1865",
+   "deces": "1938",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 22,
+   "prenoms": "Isidore Eugène, dit Lucien",
+   "nom": "Tardieu",
+   "naissance": "vers 1863",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 23,
+   "prenoms": "Clémence Angélique",
+   "nom": "Fressart",
+   "naissance": "vers 1868",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 40,
+   "prenoms": "Charles Onézime",
+   "nom": "Lefèvre",
+   "naissance": "vers 1827",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 41,
+   "prenoms": "Rose Élisabeth",
+   "nom": "Fressart",
+   "naissance": "vers 1829",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 42,
+   "prenoms": "Antoine Victor, dit Victor",
+   "nom": "Poittevin",
+   "naissance": "1836",
+   "deces": "1904",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 43,
+   "prenoms": "Marie Rose Adolphe, dite Adolphine",
+   "nom": "Blondeaux",
+   "naissance": "1842",
+   "deces": "1909",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 44,
+   "prenoms": "Louis Alexis Élie",
+   "nom": "Tardieu",
+   "naissance": "1828",
+   "deces": "1895",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 45,
+   "prenoms": "Marie Rose Victoire",
+   "nom": "Leclerc",
+   "naissance": "1829",
+   "deces": "1895",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 46,
+   "prenoms": "Florentin Arsène Élisée",
+   "nom": "Fressart",
+   "naissance": "vers 1843",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 47,
+   "prenoms": "Marie Clémence Léontine",
+   "nom": "Marechal",
+   "naissance": "vers 1847",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 80,
+   "prenoms": "Joseph Éloi",
+   "nom": "Lefèvre",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 81,
+   "prenoms": "Claudine",
+   "nom": "Coquelet",
+   "deces": "1875",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 82,
+   "prenoms": "Antoine Timothée",
+   "nom": "Fressart",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 83,
+   "prenoms": "Marguerite Euphrasine",
+   "nom": "Rousselle",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 84,
+   "prenoms": "François Victor",
+   "nom": "Poittevin",
+   "naissance": "1811",
+   "deces": "1862",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 85,
+   "prenoms": "Marie Margueritte Rozalie",
+   "nom": "Leroy",
+   "naissance": "1814",
+   "deces": "1899",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 86,
+   "prenoms": "Louis Frédéric",
+   "nom": "Blondeaux",
+   "naissance": "1810",
+   "deces": "1879",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 87,
+   "prenoms": "Marie Louise Octavie",
+   "nom": "Henon",
+   "naissance": "1816",
+   "deces": "1843",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 88,
+   "prenoms": "Alexis Ferdinand",
+   "nom": "Tardieu",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 89,
+   "prenoms": "Julie Hyacinthe",
+   "nom": "Boidart",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 91,
+   "prenoms": "Marie Louise Sophie, dite Didine",
+   "nom": "Leclerc",
+   "naissance": "vers 1795",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 92,
+   "prenoms": "Alexis Florentin",
+   "nom": "Fressart",
+   "naissance": "1815",
+   "deces": "1886",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 93,
+   "prenoms": "Angélique Julie",
+   "nom": "Campagne",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 94,
+   "prenoms": "Pierre Alexandre",
+   "nom": "Marechal",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 95,
+   "prenoms": "Marie Adèle",
+   "nom": "Laire",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 162,
+   "prenoms": "Antoine Gervais",
+   "nom": "Coquelet",
+   "naissance": "1767",
+   "deces": "1842",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 163,
+   "prenoms": "Prudencienne",
+   "nom": "Mouy",
+   "naissance": "1767",
+   "deces": "1854",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    },
+    {
+     "nom": "Arbre de Jacques Moulin (Geneanet)",
+     "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 168,
+   "prenoms": "Jean Pierre Eustache, dit Pierre",
+   "nom": "Poittevin",
+   "naissance": "1790",
+   "deces": "1869",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 169,
+   "prenoms": "Marie Élisabeth Marguerite",
+   "nom": "Nouvian",
+   "naissance": "vers 1792",
+   "deces": "1856",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 170,
+   "prenoms": "Antoine",
+   "nom": "Leroy",
+   "deces": "1831",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 171,
+   "prenoms": "Marie Margueritte Rosalie",
+   "nom": "Dumenil",
+   "naissance": "1782",
+   "deces": "1862",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 172,
+   "prenoms": "Antoine Patrice Laurent, dit Louis",
+   "nom": "Blondeaux",
+   "naissance": "1779",
+   "deces": "1834",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 173,
+   "prenoms": "Marie Catherine",
+   "nom": "Bayart",
+   "naissance": "1773",
+   "deces": "1832",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 174,
+   "prenoms": "Antoine",
+   "nom": "Henon",
+   "naissance": "1773",
+   "deces": "1835",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 175,
+   "prenoms": "Marie Thérèse",
+   "nom": "Goudemand",
+   "naissance": "vers 1783",
+   "deces": "1868",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 183,
+   "prenoms": "Marie Louise Clothilde",
+   "nom": "Leclerc",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 185,
+   "prenoms": "Marie Élisabeth",
+   "nom": "Boivin",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 188,
+   "prenoms": "Emmanuel",
+   "nom": "Marechal",
+   "naissance": "1773",
+   "deces": "1849",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  },
+  {
+   "sosa": 189,
+   "prenoms": "Marie Élisabeth",
+   "nom": "Duchemin",
+   "naissance": "1770",
+   "deces": "1837",
+   "preuve": "arbre",
+   "sources": [
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ]
+  }
+ ],
+ "pistes": [
+  {
+   "sosa": 8,
+   "titre": "Les Martinez Portero de Cúllar",
+   "texte": "Luis a deux sœurs connues. La famille reconnaît le prénom d'Incarnacion. C'est un indice fort en faveur de ce Luis, car le prénom est rare en France, mais pas une preuve, et cela ne dit rien de Marie Lucienne Lefèvre. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. Il reste à trouver où et quand Isabel Portero est morte, et la date d'arrivée en France. Isabel Portero n'est pas dans la table des décès de La Courneuve de 1933 à 1942 (1E027/107, vue 57) ; les Martinez de cette table, vue 48, restent à lire. Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents.",
+   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
+  },
+  {
+   "sosa": 8,
+   "titre": "Ce que devient Incarnacion",
+   "texte": "Elle ne se marie pas à La Courneuve entre 1933 et 1944 : elle n'est ni dans la table de 1933 à 1942 (1E027/106, vue 51), ni dans les tables de 1943 et 1944. Elle ne se marie pas non plus à Aubervilliers entre 1933 et 1942 (1E001/296, vue 168). Le fichier de l'INSEE, qui commence en 1970, ne donne aucune Incarnacion ou Encarnacion Martinez née en 1918 à Cúllar. Elena Martinez, mariée à La Courneuve le 5 octobre 1940, n'est pas sa sœur : elle est née à Molina, d'un Julian Martinez. Restent les mariages après 1944 et ceux des communes voisines.",
+   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta8d5dc5a028c49ad3/daogrp/0/51"
+  },
+  {
+   "sosa": 4,
+   "titre": "L'acte de décès de Louis Lucien devrait nommer ses parents",
+   "texte": "C'est le document le plus accessible, et il devrait donner le père et la mère de Louis Lucien. Il dirait si ce sont bien Luis Martinez et Marie Lucienne Lefèvre, ce qu'aucun acte vu n'écrit. L'article 79 du code civil prévoit que l'acte porte les prénoms, noms, professions et domiciles des père et mère, « autant qu'on pourra le savoir » : si le déclarant ne les connaissait pas, ils peuvent manquer. Louis Lucien est mort le 19 mars 2026 à Créteil, donc l'acte est à la mairie de Créteil. Toute personne peut le demander, sans justifier de son identité ni de son lien, et c'est gratuit : service-public.gouv.fr, fiche F1444. Créteil renvoie elle-même à ce téléservice. Il faut donner le nom, les prénoms, la date du décès et la commune.",
+   "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1444"
+  },
+  {
+   "sosa": 4,
+   "titre": "Le recensement de 1936 de la rue du Landy",
+   "texte": "Le recensement de 1936 d'Aubervilliers est en ligne, coté D2M8/124 à 127, classé par rue et non par nom. La rue du Landy est dans le volume 3, coté D2M8/126, vues 19 à 36, du numéro 1 au numéro 90. Elle est lue en entier, sauf la dernière ligne de quelques pages des vues 21 à 29. Un seul ménage Martinez y figure, au numéro 27 : Belisario, né vers 1900 en Espagne, monteur, France, née en 1906 dans la Seine, concierge, et deux enfants. C'est le couple Belisario Martinez Llaneza et France Hélène Salé, déjà écarté. Aucun Louis ni Luis Martinez. Les autres rues d'Aubervilliers ne sont pas lues.",
+   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaf664def0c361afa9/daogrp/0/23"
+  },
+  {
+   "sosa": 2,
+   "titre": "L'acte de naissance de Louis, 1937",
+   "texte": "C'est la pièce qui nomme ses deux parents. Le registre des naissances d'Aubervilliers de 1937 existe, coté 1E001/269, 89 vues. Les Archives de Seine-Saint-Denis ne le mettent pas en ligne : leur notice dit qu'il se consulte en salle de lecture. Ses enfants peuvent en demander une copie intégrale gratuite à la mairie d'Aubervilliers. La copie donne le nom, le prénom, l'âge, le métier et l'adresse du père et de la mère, et la mention de leur mariage en marge."
+  },
+  {
+   "sosa": 2,
+   "titre": "Les couples Martinez d'Aubervilliers déjà regardés",
+   "texte": "Tous écartés, car le père de Louis s'appelait Louis : Pablo Martinez et Alexandrine Jaxel, Belisario Martinez Llaneza et France Hélène Salé, Arturo Martinez et Francisca Ramona Muñoz, Pedro Martinez et Eulalia Diez, Manuel Martinez et Julita Gil, Rufino Martinez et Léonie Garrigues. Aucun Louis ni Luis Martinez ne se marie à Aubervilliers entre 1933 et 1942 (table 1E001/296, vue 168). Les relevés de mariages de Seine-Saint-Denis sur Geneanet ne contiennent aucun Louis ni Luis Martinez à Aubervilliers : sur 93 entrées Martinez pour la commune entre 1900 et 1960, aucune ne porte ce prénom avec une épouse."
+  },
+  {
+   "sosa": 3,
+   "titre": "La famille de Denise Longuet",
+   "texte": "Les Longuet viennent du Loiret, dit la famille. Dans le fichier des décès de l'INSEE, 45 personnes nées dans le Loiret et 58 mortes là portent ce nom. Deux communes reviennent : Yèvre-la-Ville, 8 naissances, et Jouy-en-Pithiverais, 6 ; les deux sont près de Pithiviers. Aucune Denise parmi elles, et Geneanet n'en donne aucune dans le Loiret. Il manque sa date et sa commune de naissance, et les noms de ses parents. Sur Geneanet, 135 fiches portent le nom Denise Longuet dans toute la France depuis 1900. Aucune de celles lues n'a un Martinez pour mari, et sans date de naissance on ne peut pas la reconnaître. Pour le Loiret entre 1880 et 1960, Geneanet donne 17 fiches Longuet. Les Longuet de Boynes et de Yèvre-la-Ville, deux villages voisins près de Pithiviers, y reviennent le plus. Une d'elles, Pauline Fernande Longuet, est née à Yèvre-la-Ville en 1888 et morte en 1946 au Raincy, en Seine-Saint-Denis. Son lien avec Denise n'est pas établi."
+  }
+ ],
+ "parcours": [],
+ "lieux": {
+  "Aubervilliers": [
+   48.9177,
+   2.3876
+  ],
+  "Créteil": [
+   48.7806,
+   2.4549
+  ],
+  "La Courneuve": [
+   48.9287,
+   2.3896
+  ],
+  "Cúllar": [
+   37.585,
+   -2.577
+  ],
+  "Saint-Paul-aux-Bois": [
+   49.532,
+   3.243
+  ],
+  "Nemours": [
+   48.2675,
+   2.696
+  ]
+ },
+ "actes": [
+  {
+   "date": "29 août 1936",
+   "titre": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre",
+   "commune": "La Courneuve",
+   "dit": "Luis, manœuvre, est né à Cullar Baza (Espagne) le 18 juillet 1908. Il est fils de Luis Martinez, manœuvre au 26 rue Raspail à La Courneuve, et d'Isabel Portero, décédée. Marie Lucienne Juliette Lefèvre est née à Saint-Paul-aux-Bois (Aisne) le 27 août 1914. Elle est fille d'Isidore Jules Lefèvre et de Marie Joséphine Béatrice Tardieu, commerçants à Bichancourt. Témoins : Carlos Visintainer, manœuvre à Aubervilliers, et Berthe Villain, concierge à Saint-Gobain. Cote 1E027/88, vue 16, acte 91.",
+   "fichier": "actes/1936-08-29-mariage-martinez-lefevre-la-courneuve.png",
+   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+  },
+  {
+   "date": "23 février 1935",
+   "titre": "Mariage de Maria Martinez et Charles Visintainer",
+   "commune": "La Courneuve",
+   "dit": "Maria, soudeuse, est née à Cullar-Baza (Espagne) le 8 février 1914. Elle est fille de Luis Martinez, chef d'usine au 26 rue Raspail, et d'Isabel Portero, décédée. Charles Joseph Marie Visintainer, manœuvre à Aubervilliers, est né à Cles (Italie) le 12 avril 1907. Témoins : Giovanni Cuher et Louis Martinez, chef d'équipe, 26 rue Raspail. Cote 1E027/87, vue 4, acte 18.",
+   "fichier": "actes/1935-02-23-mariage-visintainer-martinez-la-courneuve.png",
+   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4"
+  },
+  {
+   "date": "1936",
+   "titre": "Les Martinez au 26 rue Raspail, recensement",
+   "commune": "La Courneuve",
+   "dit": "Louis Martinez, né en 1884 en Espagne, veuf, manœuvre chez Babcock. Louis, son fils, né en 1908, célibataire, même métier, même usine. Incarnacion, sa fille, née en 1918, soudeuse à Aubervilliers. Cote D2M8/133, vue 243.",
+   "fichier": "actes/1936-recensement-martinez-rue-raspail-la-courneuve.png",
+   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
+  }
+ ],
+ "faits": [
+  {
+   "section": "L'Espagne",
+   "faits": [
+    {
+     "sosa": 4,
+     "titre": "La famille raconte que Louis a fui Franco",
+     "texte": "C'est ce que dit la famille. Mais Luis Martinez, son père et ses sœurs vivent déjà à La Courneuve le 23 février 1935, dix-sept mois avant le coup d'État militaire de juillet 1936. Si c'est bien lui, il est venu en France avant Franco. La date de leur arrivée n'est pas connue."
+    },
+    {
+     "sosa": 4,
+     "titre": "Luis Martinez naît à Cúllar de Baza, en Andalousie, en 1908",
+     "texte": "Son acte de mariage le dit né à « Cullar Baza (Espagne) » le 18 juillet 1908. La commune s'appelle aujourd'hui Cúllar, dans la province de Grenade. Qu'il soit le grand-père de Cécile n'est pas prouvé."
+    },
+    {
+     "sosa": 4,
+     "titre": "Aubervilliers avait déjà un quartier espagnol",
+     "texte": "La Petite Espagne existait depuis le début du siècle, le long de la rue du Landy, à cheval sur Saint-Denis et Aubervilliers. Environ 8 000 Espagnols y vivaient entre les deux guerres. Rien ne dit encore que Louis y habitait."
+    },
+    {
+     "sosa": 4,
+     "titre": "La famille est à Aubervilliers avant l'exode de 1939",
+     "texte": "Louis Lucien naît à Aubervilliers le 7 novembre 1937. La Retirada, le grand exode des républicains espagnols vers la France, a lieu au début de 1939. Sa mère était donc déjà en France, et sans doute son père. La date d'arrivée du père n'est pas connue."
+    },
+    {
+     "sosa": 5,
+     "titre": "Luis Martinez épouse une fille de commerçants de l'Aisne",
+     "texte": "Le 29 août 1936, à La Courneuve, il épouse Marie Lucienne Juliette Lefèvre, vingt-deux ans. Ses parents tiennent un commerce à Bichancourt, dans l'Aisne."
+    },
+    {
+     "sosa": 8,
+     "titre": "En 1936, trois Martinez vivent au 26 rue Raspail",
+     "texte": "Le recensement de La Courneuve compte le père, Louis, veuf, né en 1884, son fils Louis, né en 1908, et sa fille Incarnacion, née en 1918. Les deux hommes sont manœuvres chez Babcock, à La Courneuve. Incarnacion est soudeuse à Aubervilliers."
+    }
+   ]
+  },
+  {
+   "section": "Les naissances",
+   "faits": [
+    {
+     "sosa": 2,
+     "titre": "Louis Martinez naît à Aubervilliers en 1937",
+     "texte": "Louis Lucien est inscrit le 7 novembre 1937 dans la table des naissances de la ville."
+    }
+   ]
+  },
+  {
+   "section": "Le nom Martinez",
+   "faits": [
+    {
+     "sosa": 2,
+     "titre": "Treize enfants Martinez naissent à Aubervilliers entre 1933 et 1942",
+     "texte": "Louis est l'un d'eux. Rien ne dit que les autres sont de la même famille."
+    }
+   ]
+  },
+  {
+   "section": "Les décès",
+   "faits": [
+    {
+     "sosa": 2,
+     "titre": "Louis Martinez meurt à Créteil à quatre-vingt-huit ans, en 2026",
+     "texte": "Il meurt le 19 mars 2026 (fichier des décès de l'INSEE)."
+    }
+   ]
+  }
+ ],
+ "journaux": []
+}
