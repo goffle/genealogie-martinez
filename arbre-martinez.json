@@ -107,7 +107,7 @@
    "preuve": "famille",
    "bref": "Bourrelier chez le père de Suzette",
    "note": "La famille le reconnaît : c'est bien le père de Denise. Le recensement de 1936 donne un Gabriel Foulon né en 1911 à Lumigny, bourrelier employé par « Longuet à Melun ». Le père de Suzette Longuet est justement patron bourrelier à Melun. L'acte de mariage de Gabriel et Suzette n'a pas été vu. En 1926, il est ouvrier bourrelier à Rozay-en-Brie.",
-   "fratrie": "Marthe (1890), Georges (1892), Maurice (1894), Gaston (1896), Aimé (1897), Abel (1899), Pauline (1900), Francine (1903), Reine (1905)",
+   "fratrie": "Marthe (1890), Georges (1892), Maurice (1894), Gaston (1896-1914), Aimé (1897), Abel (1899), Pauline (1900), Francine (1903), Reine (1905)",
    "sources": [
     {
      "nom": "Recensement de Lumigny, 1936, Carouge, vue 2 (archives de Seine-et-Marne)",
@@ -128,6 +128,10 @@
     {
      "nom": "Arbre Histoire et Patrimoine de Lumigny-Nesles-Ormeaux (Geneanet)",
      "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
+    },
+    {
+     "nom": "Le Petit Journal, 6 juin 1914, page 2 (Retronews)",
+     "url": "https://www.retronews.fr/journal/le-petit-journal/06-juin-1914/2/6cd7a990-2049-42c7-9472-931b7de520bd"
     }
    ]
   },
@@ -4672,6 +4676,16 @@
      "texte": "En 1936, Gabriel, vingt-cinq ans, est bourrelier. Le recensement de Lumigny écrit le nom de son patron : « Longuet à Melun ». La même année, à Melun, Léon Paul Longuet est patron bourrelier, et sa fille Suzette a quinze ans. Un bourrelier fabrique et répare les harnais des chevaux."
     },
     {
+     "sosa": 6,
+     "titre": "Gabriel a trois ans quand son frère Gaston meurt",
+     "texte": "Début juin 1914, un mur s'écroule sur ses frères Gaston et Abel, ouvriers maçons, dans une ferme d'Hautefeuille. Gaston, né le 31 mars 1896, meurt à dix-huit ans. Dix journaux au moins en parlent les 6 et 7 juin."
+    },
+    {
+     "sosa": 12,
+     "titre": "Abel Foulon survit à l'accident",
+     "texte": "Le Journal dit son état « presque désespéré ». Il se marie pourtant le 9 février 1924 à Mouroux, avec Marguerite Albertine Olivier (arbre de l'association de Lumigny)."
+    },
+    {
      "sosa": 14,
      "titre": "La famille Longuet vit place Saint-Jean, à Melun",
      "texte": "Le recensement de 1936 y compte Léon Paul, sa femme Germaine, leurs filles Suzette et Jacqueline, et la mère de Léon Paul, Jeanne Amélie. En 1921, la famille est déjà à Melun."
@@ -4720,6 +4734,29 @@
   }
  ],
  "journaux": [
+  {
+   "section": "L'accident des frères Foulon, juin 1914",
+   "articles": [
+    {
+     "sosa": 12,
+     "date": "6 juin 1914",
+     "journal": "Le Petit Journal, page 2",
+     "titre": "Deux jeunes gens ont été ensevelis sous un mur écroulé",
+     "texte": "Gaston et Abel Foulon, ouvriers maçons, démolissent un vieux mur de la ferme d'Hautefeuille, près de Coulommiers. Le mur s'écroule sur eux. Gaston, dix-huit ans, est mort. Abel est blessé à la tête et a un bras cassé. Ils sont ramenés à Lumigny, chez leurs parents, « qui ont encore sept autres enfants à leur charge ». Ces parents sont Paul Victor Foulon et Aline Pinard, les arrière-grands-parents de Cécile.",
+     "fichier": "journaux/1914-06-06-petit-journal-freres-foulon.png",
+     "lien": "https://www.retronews.fr/journal/le-petit-journal/06-juin-1914/2/6cd7a990-2049-42c7-9472-931b7de520bd"
+    },
+    {
+     "sosa": 12,
+     "date": "6 juin 1914",
+     "journal": "Le Journal, page 2",
+     "titre": "Un mur s'effondre",
+     "texte": "Le récit est plus détaillé. Vers six heures du matin, deux passants entendent des gémissements dans une ferme inoccupée. Ils dégagent Abel, quinze ans, qui respire encore. Ils cherchent ensuite son frère aîné et trouvent Gaston mort. Le mur faisait près de deux mètres de haut. Le maire fait prévenir la famille à Lumigny.",
+     "fichier": "journaux/1914-06-06-le-journal-freres-foulon.png",
+     "lien": "https://www.retronews.fr/journal/le-journal/06-juin-1914/2/b7d0c420-54e7-4e99-b458-1defd90ed801"
+    }
+   ]
+  },
   {
    "section": "Cúllar Baza, le village d'origine",
    "articles": [
