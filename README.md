@@ -10,4 +10,6 @@ Le champ `preuve` d'une personne dit d'où vient le lien : `acte` (lu dans un ac
 
 Un fait porte le lien de son document (`lien`, `document`), ou la raison pour laquelle il n'en a pas (`manque`).
 
+Les images viennent des archives départementales (la cote est dans le texte du document), de la base Léonore des Archives nationales et d'Aurelia, la bibliothèque numérique d'Orléans. Les articles lus sur Retronews ont seulement un lien : ses conditions interdisent de reproduire l'image.
+
 Ce dépôt est public : aucune date, adresse ni image sur une personne vivante.
