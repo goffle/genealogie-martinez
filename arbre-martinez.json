@@ -47,7 +47,7 @@
    "metier": "Manœuvre",
    "preuve": "recoupe",
    "bref": "Né à Cúllar de Baza, marié à La Courneuve",
-   "note": "Vit au 26 rue Raspail à La Courneuve en 1936, comme son père. L'acte est sûr. Qu'il soit le père de Louis Lucien est une déduction, pas un fait établi. La famille reconnaît le prénom de sa sœur Incarnacion, ce qui la renforce. Le recensement de 1936 l'appelle Louis, comme la famille. Il travaille avec son père chez Babcock.",
+   "note": "Vit au 26 rue Raspail à La Courneuve en 1936, comme son père. L'acte est sûr. Qu'il soit le père de Louis Lucien est une déduction, pas un fait établi. La famille reconnaît le prénom de sa sœur Incarnacion, ce qui la renforce. Le recensement de 1936 l'appelle Louis, comme la famille. Il travaille avec son père chez Babcock. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
@@ -75,7 +75,7 @@
    "mariage": "29 août 1936 à La Courneuve, Seine",
    "preuve": "recoupe",
    "bref": "Née dans l'Aisne, morte à Nemours",
-   "note": "L'acte de mariage est sûr. Qu'elle soit la mère de Louis Lucien est une déduction. Le fichier de l'INSEE donne sa mort à Nemours, acte n° 260.",
+   "note": "L'acte de mariage est sûr. Qu'elle soit la mère de Louis Lucien est une déduction. Le fichier de l'INSEE donne sa mort à Nemours, acte n° 260. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
@@ -191,7 +191,7 @@
    "metier": "Manœuvre",
    "preuve": "recoupe",
    "bref": "Né en Espagne, manœuvre à La Courneuve",
-   "note": "Veuf en 1936. Il vit au 26 rue Raspail avec son fils Luis et sa fille Incarnacion, et travaille chez Babcock à La Courneuve. L'acte de 1935 le dit chef d'usine, le recensement et l'acte de 1936 le disent manœuvre.",
+   "note": "Veuf en 1936. Il vit au 26 rue Raspail avec son fils Luis et sa fille Incarnacion, et travaille chez Babcock à La Courneuve. L'acte de 1935 le dit chef d'usine, le recensement et l'acte de 1936 le disent manœuvre. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
@@ -216,7 +216,7 @@
    "deces": "avant 1935",
    "preuve": "recoupe",
    "bref": "Déjà morte au mariage de sa fille, en 1935",
-   "note": "Déjà décédée le 23 février 1935, au mariage de sa fille Maria.",
+   "note": "Déjà décédée le 23 février 1935, au mariage de sa fille Maria. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
@@ -1141,10 +1141,14 @@
    "sosa": 45,
    "prenoms": "Marie Rose Victoire",
    "nom": "Leclerc",
-   "naissance": "1829",
+   "naissance": "11 avril 1829",
    "deces": "21 janvier 1895",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Naissance de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 11 avril 1829",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102"
+    },
     {
      "nom": "Acte de décès de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 1895, n° 3",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159"
@@ -1165,7 +1169,7 @@
    "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
    "metier": "Ménagère",
-   "note": "Son acte de décès la dit fille naturelle : son père n'est pas nommé."
+   "note": "Ses actes de naissance et de décès la disent fille naturelle : son père n'est pas nommé."
   },
   {
    "sosa": 46,
@@ -2010,6 +2014,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Naissance de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 11 avril 1829",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102"
+    },
+    {
      "nom": "Acte de décès de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 1895, n° 3",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159"
     },
@@ -2018,7 +2026,7 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "note": "L'acte de décès de sa fille l'appelle Marie Rose Sophie Leclère. Il ne nomme pas de père."
+   "note": "Elle a trente-trois ans en 1829. L'acte de décès de sa fille l'appelle Marie Rose Sophie Leclère. Elle est elle-même fille naturelle : son père n'est pas nommé."
   },
   {
    "sosa": 92,
@@ -2742,10 +2750,14 @@
    "sosa": 118,
    "prenoms": "Charles Toussaint",
    "nom": "Barre",
-   "naissance": "1800",
+   "naissance": "17 juin 1800",
    "deces": "12 octobre 1859",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, Yèvre-la-Ville, 14 février 1831",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Charles Toussaint Barre, Yèvre-la-Ville, 1859, n° 20 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2761,16 +2773,21 @@
    ],
    "metier": "Cultivateur au Grand Reigneville",
    "lieu_naissance": "Yèvre-la-Ville, Loiret",
-   "lieu_deces": "Yèvre-la-Ville, Loiret"
+   "lieu_deces": "Yèvre-la-Ville, Loiret",
+   "mariage": "14 février 1831 à Yèvre-la-Ville"
   },
   {
    "sosa": 119,
    "prenoms": "Marie Anne Amélie",
    "nom": "Couture",
-   "naissance": "1808",
+   "naissance": "30 juin 1808",
    "deces": "10 octobre 1845",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, Yèvre-la-Ville, 14 février 1831",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Marie Anne Émélie Couture, Yèvre-la-Ville, 1845, n° 13 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2785,7 +2802,10 @@
     }
    ],
    "lieu_deces": "Yèvre-la-Ville, Loiret",
-   "note": "L'arbre l'appelle Jeanne Louise. Son acte de décès écrit Marie Anne Émélie."
+   "note": "Son acte de mariage l'appelle Jeanne Louise Comélie. L'arbre dit Jeanne Louise. Son acte de décès écrit Marie Anne Émélie.",
+   "lieu_naissance": "Nancray-sur-Rimarde, Loiret",
+   "mariage": "14 février 1831 à Yèvre-la-Ville",
+   "metier": "Domestique en 1831"
   },
   {
    "sosa": 120,
@@ -3255,8 +3275,12 @@
    "sosa": 183,
    "prenoms": "Marie Louise Clothilde",
    "nom": "Leclerc",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Naissance de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 11 avril 1829",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102"
+    },
     {
      "nom": "Décès de Marie Louise Clotilde Leclerc, Saint-Paul-aux-Bois, 20 mai 1834",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/12"
@@ -3271,7 +3295,7 @@
    "deces": "mai 1834",
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
    "metier": "Fileuse",
-   "note": "Le prénom, le nom et la commune correspondent. Aucun acte lu ne dit encore qu'elle est la mère de Marie Louise Sophie."
+   "note": "L'acte de naissance de sa petite-fille, en 1829, la dit mère de Marie Louise Sophie."
   },
   {
    "sosa": 184,
@@ -4337,10 +4361,14 @@
    "sosa": 236,
    "prenoms": "Charles",
    "nom": "Barre",
-   "naissance": "1767",
-   "deces": "1829",
+   "naissance": "vers 1765",
+   "deces": "15 novembre 1829",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Charles Barre, vigneron, Yèvre-la-Ville, 15 novembre 1829",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Charles Toussaint Barre, Yèvre-la-Ville, 1859, n° 20 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4349,16 +4377,24 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Yèvre-la-Ville, Loiret",
+   "metier": "Vigneron à Reigneville",
+   "note": "Il est né au hameau de Mousseaux. Son âge à son décès donne vers 1765. L'arbre dit 1767."
   },
   {
    "sosa": 237,
    "prenoms": "Marie Anne",
    "nom": "Colliard",
-   "naissance": "1771",
-   "deces": "1838",
+   "naissance": "vers 1769",
+   "deces": "18 avril 1838",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Anne Colliard, Yèvre-la-Ville, 18 avril 1838",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Charles Toussaint Barre, Yèvre-la-Ville, 1859, n° 20 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4367,16 +4403,25 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Yèvre-la-Ville, Loiret"
   },
   {
    "sosa": 238,
    "prenoms": "Étienne",
    "nom": "Couture",
-   "naissance": "1755",
-   "deces": "1818",
+   "naissance": "vers 1755",
+   "deces": "26 mars 1818",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès d'Étienne Couture, cultivateur, Nancray-sur-Rimarde, 26 mars 1818",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, Yèvre-la-Ville, 14 février 1831",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Marie Anne Émélie Couture, Yèvre-la-Ville, 1845, n° 13 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4385,7 +4430,9 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Nancray-sur-Rimarde, Loiret",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 239,
@@ -4393,6 +4440,10 @@
    "nom": "Billard",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, Yèvre-la-Ville, 14 février 1831",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Marie Anne Émélie Couture, Yèvre-la-Ville, 1845, n° 13 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4914,7 +4965,7 @@
    "sosa": 366,
    "prenoms": "Jean",
    "nom": "Leclerc",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "metier": "Manouvrier à Bourguignon",
    "deces": "avant 1834",
    "sources": [
@@ -4928,7 +4979,7 @@
    "sosa": 367,
    "prenoms": "Marie Louise Gabrielle",
    "nom": "Graux",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "deces": "avant 1834",
    "sources": [
     {
@@ -5132,6 +5183,10 @@
    "deces": "16 juillet 1787",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Catherine Picard, Fontains, 30 janvier 1717",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142060/870:991974:18207:142060/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Fontains, 24 novembre 1739",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
@@ -5486,23 +5541,9 @@
    "preuve": "acte",
    "sources": [
     {
-     "nom": "Acte de décès de Marie Madeleine Millot, Lumigny, 1823, n° 17",
-     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+     "nom": "Mariage de Jean Millot et Marie Anne Aubry, Lumigny, 27 novembre 1753",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
     },
-    {
-     "nom": "Arbre d’Eric Flagey (Geneanet)",
-     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
-    }
-   ]
-  },
-  {
-   "sosa": 443,
-   "prenoms": "Marie Anne",
-   "nom": "Aubry",
-   "naissance": "vers 1729",
-   "deces": "1773",
-   "preuve": "acte",
-   "sources": [
     {
      "nom": "Acte de décès de Marie Madeleine Millot, Lumigny, 1823, n° 17",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
@@ -5512,7 +5553,31 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "note": "L'acte de décès de sa fille écrit Aubri."
+   "mariage": "27 novembre 1753 à Lumigny"
+  },
+  {
+   "sosa": 443,
+   "prenoms": "Marie Anne",
+   "nom": "Aubry",
+   "naissance": "vers octobre 1728",
+   "deces": "1773",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Marie Anne Aubry, Lumigny, 27 novembre 1753",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
+    {
+     "nom": "Acte de décès de Marie Madeleine Millot, Lumigny, 1823, n° 17",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ],
+   "note": "L'acte de décès de sa fille écrit Aubri.",
+   "mariage": "27 novembre 1753 à Lumigny"
   },
   {
    "sosa": 444,
@@ -5678,53 +5743,96 @@
    "sosa": 472,
    "prenoms": "Michel",
    "nom": "Barre",
-   "naissance": "1732",
-   "deces": "1803",
-   "preuve": "arbre",
+   "naissance": "vers 1732",
+   "deces": "11 février 1803",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Suzanne Vigneau, Boynes, 17 janvier 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Michel Barre, vigneron, Boynes, 12 février 1803",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Charles Barre, vigneron, Yèvre-la-Ville, 15 novembre 1829",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "17 janvier 1761 à Boynes",
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret",
+   "metier": "Vigneron"
   },
   {
    "sosa": 473,
    "prenoms": "Suzanne",
    "nom": "Vigneau",
-   "naissance": "1732",
-   "deces": "1815",
-   "preuve": "arbre",
+   "naissance": "vers 1731",
+   "deces": "22 février 1815",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Suzanne Vigneau, Boynes, 17 janvier 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Suzanne Vigneau, Boynes, 22 février 1815",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Charles Barre, vigneron, Yèvre-la-Ville, 15 novembre 1829",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "17 janvier 1761 à Boynes",
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret",
+   "note": "Veuve de François Arrault, elle se remarie avec Michel Barre."
   },
   {
    "sosa": 474,
-   "prenoms": "Pierre",
+   "prenoms": "Jacques",
    "nom": "Colliard",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Anne Colliard, Yèvre-la-Ville, 18 avril 1838",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "deces": "avant le 18 avril 1838",
+   "note": "L'arbre l'appelle Pierre. L'acte de décès de sa fille l'appelle Jacques."
   },
   {
    "sosa": 475,
    "prenoms": "Marie",
    "nom": "Barthélemy",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Anne Colliard, Yèvre-la-Ville, 18 avril 1838",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "deces": "avant le 18 avril 1838"
   },
   {
    "sosa": 476,
@@ -5732,26 +5840,46 @@
    "nom": "Couture",
    "naissance": "1727",
    "deces": "1793",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès d'Étienne Couture, cultivateur, Nancray-sur-Rimarde, 26 mars 1818",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de François Catinot et Catherine Favereau, Nancray-sur-Rimarde, 12 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "avant le 12 janvier 1751",
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 477,
    "prenoms": "Jeanne",
    "nom": "Catinot",
    "deces": "1785",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès d'Étienne Couture, cultivateur, Nancray-sur-Rimarde, 26 mars 1818",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de François Catinot et Catherine Favereau, Nancray-sur-Rimarde, 12 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "avant le 12 janvier 1751",
+   "note": "L'année de décès vient de l'arbre."
   },
   {
    "sosa": 484,
@@ -6035,6 +6163,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Catherine Cisse, Ramoulu, 16 février 1735",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -6050,7 +6182,7 @@
    "lieu_naissance": "Ramoulu, Loiret",
    "lieu_deces": "Césarville-Dossainville, Loiret",
    "mariage": "7 janvier 1758 à Césarville",
-   "note": "Sa naissance et son décès viennent de l'arbre."
+   "note": "Son décès vient de l'arbre."
   },
   {
    "sosa": 768,
@@ -6117,6 +6249,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Sépulture de Pierre Picard, manouvrier, Fontains, 4 mars 1711",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
+    {
+     "nom": "Mariage de Pierre Picard et Jeanne Malabre, Fontains, 12 février 1711",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
+    {
+     "nom": "Baptême de Catherine Picard, Fontains, 30 janvier 1717",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142060/870:991974:18207:142060/1080/1920"
+    },
+    {
      "nom": "Acte de mariage, Fontains, 24 novembre 1739",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
     },
@@ -6134,6 +6278,14 @@
    "deces": "1735",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Pierre Michel, Fontains, 31 janvier 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
+    {
+     "nom": "Baptême de Catherine Picard, Fontains, 30 janvier 1717",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142060/870:991974:18207:142060/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Fontains, 24 novembre 1739",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
@@ -6192,10 +6344,14 @@
    "sosa": 834,
    "prenoms": "Noël",
    "nom": "Berthault",
-   "naissance": "vers 1661",
+   "naissance": "13 août 1662 (baptême)",
    "deces": "4 décembre 1733",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Noël Berthault, Couilly-Pont-aux-Dames, 13 août 1662",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
     {
      "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
@@ -6211,15 +6367,20 @@
    ],
    "mariage": "26 août 1686 à Couilly",
    "lieu_deces": "Couilly-Pont-aux-Dames, Seine-et-Marne",
-   "metier": "Notaire royal"
+   "metier": "Notaire royal",
+   "lieu_naissance": "Couilly-Pont-aux-Dames, Seine-et-Marne"
   },
   {
    "sosa": 835,
    "prenoms": "Magdeleine",
    "nom": "Pimot",
-   "naissance": "1666",
+   "naissance": "3 juin 1666 (baptême)",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Magdeleine Pimot, Couilly-Pont-aux-Dames, 3 juin 1666",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
     {
      "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
@@ -6230,15 +6391,20 @@
     }
    ],
    "mariage": "26 août 1686 à Couilly",
-   "deces": "après 1725"
+   "deces": "après 1725",
+   "lieu_naissance": "Couilly-Pont-aux-Dames, Seine-et-Marne"
   },
   {
    "sosa": 836,
    "prenoms": "Jean Ambroise",
    "nom": "Le Duc",
-   "naissance": "1676",
+   "naissance": "28 juin 1676 (baptême)",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Ambroise Le Duc, Villenoy, 28 juin 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Baptême de Jean Le Duc, Villenoy, 12 septembre 1701",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
@@ -6251,7 +6417,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villenoy, Seine-et-Marne"
   },
   {
    "sosa": 837,
@@ -6274,10 +6441,14 @@
    "sosa": 838,
    "prenoms": "Antoine",
    "nom": "Serrand",
-   "naissance": "1676",
+   "naissance": "19 avril 1676 (baptême)",
    "deces": "1738",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême d'Antoine Serrand, Villenoy, 19 avril 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Baptême de Marie Madeleine Serrand, Villenoy, 24 février 1713",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
@@ -6286,16 +6457,21 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villenoy, Seine-et-Marne"
   },
   {
    "sosa": 839,
    "prenoms": "Magdeleine",
    "nom": "Platrier",
-   "naissance": "1683",
+   "naissance": "16 septembre 1683",
    "deces": "1729",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Magdeleine Platrier, Villenoy, 17 septembre 1683",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Baptême de Marie Madeleine Serrand, Villenoy, 24 février 1713",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
@@ -6304,7 +6480,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villenoy, Seine-et-Marne"
   },
   {
    "sosa": 864,
@@ -6514,7 +6691,7 @@
    ],
    "lieu_naissance": "Villegruis, Seine-et-Marne",
    "mariage": "7 février 1730 à Villegruis",
-   "note": "Aucun acte lu ne dit que le Germain Dorbais marié à Marie Radegonde Maudier est son fils. Mais en 1756, il a bien un fils qui s'appelle Germain.",
+   "note": "Aucun acte lu ne dit que le Germain Dorbais marié à Marie Radegonde Maudier est son fils. Mais en 1756, il a bien un fils qui s'appelle Germain. Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755.",
    "lieu_deces": "Villegruis, Seine-et-Marne",
    "metier": "Charron"
   },
@@ -6545,7 +6722,7 @@
    ],
    "lieu_naissance": "Villegruis, Seine-et-Marne",
    "mariage": "7 février 1730 à Villegruis",
-   "note": "Aucun acte lu ne dit que le Germain Dorbais marié à Marie Radegonde Maudier est son fils."
+   "note": "Aucun acte lu ne dit que le Germain Dorbais marié à Marie Radegonde Maudier est son fils. Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
    "sosa": 874,
@@ -6580,6 +6757,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Millot et Marie Anne Aubry, Lumigny, 27 novembre 1753",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
+    {
      "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
     },
@@ -6604,6 +6785,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Millot et Marie Anne Aubry, Lumigny, 27 novembre 1753",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
+    {
      "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
     },
@@ -6623,21 +6808,30 @@
    "sosa": 886,
    "prenoms": "Pierre",
    "nom": "Aubry",
-   "deces": "avant 1753",
-   "preuve": "arbre",
+   "deces": "avant le 27 novembre 1753",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Marie Anne Aubry, Lumigny, 27 novembre 1753",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Manouvrier au Champlet"
   },
   {
    "sosa": 887,
    "prenoms": "Marie Jeanne",
    "nom": "Quallite",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Marie Anne Aubry, Lumigny, 27 novembre 1753",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -6729,6 +6923,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Marchand et Geneviève Lenoble, Barville-en-Gâtinais, 20 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Sépulture de Pierre Marchand, vigneron, Barville-en-Gâtinais, 11 mai 1778",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -6743,7 +6941,8 @@
    ],
    "lieu_deces": "Barville-en-Gâtinais, Loiret",
    "metier": "Vigneron",
-   "note": "L'année de naissance vient de l'arbre."
+   "note": "L'année de naissance vient de l'arbre.",
+   "mariage": "20 juillet 1733 à Barville-en-Gâtinais"
   },
   {
    "sosa": 909,
@@ -6754,6 +6953,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Marchand et Geneviève Lenoble, Barville-en-Gâtinais, 20 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -6762,7 +6965,8 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "note": "Elle est vivante au mariage de son fils, le 11 janvier 1763. Les années de naissance et de décès viennent de l'arbre."
+   "note": "Elle est vivante au mariage de son fils, le 11 janvier 1763. Les années de naissance et de décès viennent de l'arbre.",
+   "mariage": "20 juillet 1733 à Barville-en-Gâtinais"
   },
   {
    "sosa": 910,
@@ -6808,13 +7012,23 @@
    "nom": "Barre",
    "naissance": "1700",
    "deces": "1734",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Michel Barre et Suzanne Vigneau, Boynes, 17 janvier 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "27 novembre 1724 à Boynes",
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 945,
@@ -6822,13 +7036,23 @@
    "nom": "Boudin",
    "naissance": "1703",
    "deces": "1774",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Michel Barre et Suzanne Vigneau, Boynes, 17 janvier 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "27 novembre 1724 à Boynes",
+   "note": "Les actes l'appellent Louise. Veuve, elle se remarie avec Jacques de la Cour. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 946,
@@ -6836,13 +7060,27 @@
    "nom": "Vigneau",
    "naissance": "1711",
    "deces": "1782",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre François Vigneau et Jeanne Boussard, Boynes, 14 février 1730",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Michel Barre et Suzanne Vigneau, Boynes, 17 janvier 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Suzanne Vigneau, Boynes, 22 février 1815",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "14 février 1730 à Boynes",
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 947,
@@ -6850,37 +7088,57 @@
    "nom": "Boussard",
    "naissance": "1713",
    "deces": "1782",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre François Vigneau et Jeanne Boussard, Boynes, 14 février 1730",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Suzanne Vigneau, Boynes, 22 février 1815",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "mariage": "14 février 1730 à Boynes",
+   "note": "L'acte de décès de sa fille l'appelle Marie Jeanne. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 954,
    "prenoms": "François",
    "nom": "Catinot",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de François Catinot et Catherine Favereau, Nancray-sur-Rimarde, 12 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "deces": "avant le 12 janvier 1751"
   },
   {
    "sosa": 955,
    "prenoms": "Anne",
    "nom": "Dindault",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de François Catinot et Catherine Favereau, Nancray-sur-Rimarde, 12 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "deces": "avant le 12 janvier 1751"
   },
   {
    "sosa": 968,
@@ -6939,13 +7197,19 @@
    "prenoms": "Louis",
    "nom": "Barre",
    "naissance": "1712",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Barre et Marianne Collinet, Boynes, 17 février 1744",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "mariage": "17 février 1744 à Boynes",
+   "note": "L'année de naissance vient de l'arbre."
   },
   {
    "sosa": 971,
@@ -6953,6 +7217,10 @@
    "nom": "Collinet",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Barre et Marianne Collinet, Boynes, 17 février 1744",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Mariage d'Étienne Pouzot et Marianne Barre, Labrosse, 11 janvier 1779",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -6962,7 +7230,8 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Elle est vivante au mariage de sa fille, en 1779."
+   "note": "Veuve de Jacques Villeau, elle se remarie avec Louis Barre. Elle est vivante au mariage de sa fille, en 1779.",
+   "mariage": "17 février 1744 à Boynes"
   },
   {
    "sosa": 972,
@@ -7253,6 +7522,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Catherine Cisse, Ramoulu, 16 février 1735",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Nicolas Delouche et Catherine Cisse, Ramoulu, 6 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Barbier et Geneviève Cisse, Ramoulu, 27 avril 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -7261,7 +7542,8 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Les années de naissance et de décès viennent de l'arbre."
+   "note": "Les années de naissance et de décès viennent de l'arbre.",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 991,
@@ -7271,6 +7553,10 @@
    "deces": "1753",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Catherine Cisse, Ramoulu, 16 février 1735",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -7286,52 +7572,83 @@
    "sosa": 1540,
    "prenoms": "Pierre",
    "nom": "Picard",
-   "deces": "1711",
-   "preuve": "arbre",
+   "deces": "3 mars 1711",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Pierre Picard, manouvrier, Fontains, 4 mars 1711",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
+    {
+     "nom": "Mariage de Pierre Picard et Jeanne Malabre, Fontains, 12 février 1711",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1649",
+   "lieu_deces": "Fontains, Seine-et-Marne",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 1541,
    "prenoms": "Marguerite",
-   "nom": "Perger",
-   "preuve": "arbre",
+   "nom": "Pesché",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Picard et Jeanne Malabre, Fontains, 12 février 1711",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Pierre Picard, manouvrier, Fontains, 4 mars 1711",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "deces": "après le 4 mars 1711",
+   "note": "L'arbre écrit Perger. Le mariage de son fils Pierre écrit Pesché."
   },
   {
    "sosa": 1542,
    "prenoms": "Pierre",
    "nom": "Michel",
    "deces": "avant 1701",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Pierre Michel, Fontains, 31 janvier 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Sa femme est déjà remariée en 1713. Son décès avant 1701 vient de l'arbre."
   },
   {
    "sosa": 1543,
    "prenoms": "Marie",
    "nom": "Barbier",
    "deces": "1717",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Pierre Michel, Fontains, 31 janvier 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Elle s'est remariée. L'année de décès vient de l'arbre."
   },
   {
    "sosa": 1664,
@@ -7411,13 +7728,23 @@
    "nom": "Berthault",
    "naissance": "1628",
    "deces": "1669",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Noël Berthault, Couilly-Pont-aux-Dames, 13 août 1662",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
+    {
+     "nom": "Nicolas Berthault, notaire royal, parrain à Couilly, Couilly-Pont-aux-Dames, 14 octobre 1660",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Notaire royal à Couilly",
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1669,
@@ -7426,6 +7753,10 @@
    "deces": "1694",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Noël Berthault, Couilly-Pont-aux-Dames, 13 août 1662",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
     {
      "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
@@ -7441,13 +7772,18 @@
    "prenoms": "Louis, dit le Jeune",
    "nom": "Pimot",
    "deces": "1681",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Magdeleine Pimot, Couilly-Pont-aux-Dames, 3 juin 1666",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'année de décès vient de l'arbre."
   },
   {
    "sosa": 1671,
@@ -7455,6 +7791,10 @@
    "nom": "Habit",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Magdeleine Pimot, Couilly-Pont-aux-Dames, 3 juin 1666",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+    },
     {
      "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
@@ -7471,39 +7811,54 @@
    "prenoms": "Ambroise",
    "nom": "Le Duc",
    "deces": "1678",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Ambroise Le Duc, Villenoy, 28 juin 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'année de décès vient de l'arbre."
   },
   {
    "sosa": 1673,
    "prenoms": "Jeanne",
    "nom": "Meignan",
    "deces": "1711",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Ambroise Le Duc, Villenoy, 28 juin 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'année de décès vient de l'arbre."
   },
   {
    "sosa": 1676,
    "prenoms": "Louis",
    "nom": "Serrand",
    "deces": "1717",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême d'Antoine Serrand, Villenoy, 19 avril 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'année de décès vient de l'arbre."
   },
   {
    "sosa": 1677,
@@ -7511,13 +7866,18 @@
    "nom": "Fouet",
    "naissance": "1643",
    "deces": "1718",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême d'Antoine Serrand, Villenoy, 19 avril 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Le baptême de son fils écrit Foué. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1678,
@@ -7525,13 +7885,18 @@
    "nom": "Platrier",
    "naissance": "vers 1650",
    "deces": "1706",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Magdeleine Platrier, Villenoy, 17 septembre 1683",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1679,
@@ -7539,13 +7904,18 @@
    "nom": "Darsonville",
    "naissance": "vers 1652",
    "deces": "1734",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Magdeleine Platrier, Villenoy, 17 septembre 1683",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Le baptême de sa fille écrit Garsonville. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1728,
@@ -7715,7 +8085,8 @@
    ],
    "lieu_naissance": "Villegruis, Seine-et-Marne",
    "mariage": "27 novembre 1703 à Villegruis",
-   "metier": "Charron"
+   "metier": "Charron",
+   "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
    "sosa": 1745,
@@ -7738,7 +8109,8 @@
     }
    ],
    "mariage": "27 novembre 1703 à Villegruis",
-   "lieu_deces": "Villegruis, Seine-et-Marne"
+   "lieu_deces": "Villegruis, Seine-et-Marne",
+   "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
    "sosa": 1746,
@@ -7755,7 +8127,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
    "sosa": 1747,
@@ -7772,7 +8145,8 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "deces": "avant 1730"
+   "deces": "avant 1730",
+   "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
    "sosa": 1768,
@@ -7922,13 +8296,18 @@
    "nom": "Marchand",
    "naissance": "1667",
    "deces": "1743",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Geneviève Lenoble, Barville-en-Gâtinais, 20 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1817,
@@ -7936,27 +8315,41 @@
    "nom": "Jousse",
    "naissance": "1675",
    "deces": "1756",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Geneviève Lenoble, Barville-en-Gâtinais, 20 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1818,
    "prenoms": "Pierre",
    "nom": "Lenoble",
-   "naissance": "1671",
-   "deces": "1732",
-   "preuve": "arbre",
+   "naissance": "vers 1672",
+   "deces": "mai 1732",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Geneviève Lenoble, Barville-en-Gâtinais, 20 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Pierre Lenoble, Barville-en-Gâtinais, 5 mai 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Barville-en-Gâtinais, Loiret"
   },
   {
    "sosa": 1819,
@@ -7964,27 +8357,37 @@
    "nom": "Bergeret",
    "naissance": "1683",
    "deces": "1744",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Geneviève Lenoble, Barville-en-Gâtinais, 20 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Le mariage de sa fille l'appelle Geneviève. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1888,
    "prenoms": "Michel",
    "nom": "Barre",
    "naissance": "1666",
-   "deces": "1729",
-   "preuve": "arbre",
+   "deces": "après le 27 novembre 1724",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Il est présent au mariage de son fils. L'arbre donne 1666 et 1729."
   },
   {
    "sosa": 1889,
@@ -7992,13 +8395,18 @@
    "nom": "Gourdon",
    "naissance": "1679",
    "deces": "1702",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Elle est déjà morte au mariage de son fils, en 1724. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1890,
@@ -8006,13 +8414,18 @@
    "nom": "Boudin",
    "naissance": "1675",
    "deces": "1740",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1891,
@@ -8020,13 +8433,18 @@
    "nom": "Le Gouas",
    "naissance": "1683",
    "deces": "1725",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1892,
@@ -8034,13 +8452,18 @@
    "nom": "Vigneau",
    "naissance": "1668",
    "deces": "1746",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre François Vigneau et Jeanne Boussard, Boynes, 14 février 1730",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1893,
@@ -8048,37 +8471,52 @@
    "nom": "Perdigeon",
    "naissance": "1673",
    "deces": "1757",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre François Vigneau et Jeanne Boussard, Boynes, 14 février 1730",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1894,
    "prenoms": "Jean",
    "nom": "Boussard",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre François Vigneau et Jeanne Boussard, Boynes, 14 février 1730",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "deces": "après le 14 février 1730"
   },
   {
    "sosa": 1895,
    "prenoms": "Marie",
-   "nom": "Tricart",
-   "preuve": "arbre",
+   "nom": "Tricard",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre François Vigneau et Jeanne Boussard, Boynes, 14 février 1730",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "L'arbre écrit Tricart."
   },
   {
    "sosa": 1936,
@@ -8125,6 +8563,35 @@
    ],
    "deces": "avant le 13 février 1753",
    "note": "Le mariage de sa fille Marie Anne la nomme et la dit morte. L'année de naissance vient de l'arbre."
+  },
+  {
+   "sosa": 1940,
+   "prenoms": "Jean",
+   "nom": "Barre",
+   "deces": "avant le 17 février 1744",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Barre et Marianne Collinet, Boynes, 17 février 1744",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 1941,
+   "prenoms": "Élisabeth",
+   "nom": "Couture",
+   "naissance": "vers 1677",
+   "deces": "19 février 1744",
+   "lieu_deces": "Boynes, Loiret",
+   "note": "Veuve de Jean Barre, elle se remarie avec Antoine Chain. Elle meurt deux jours après le mariage de son fils.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Barre et Marianne Collinet, Boynes, 17 février 1744",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
   },
   {
    "sosa": 1944,
@@ -8319,27 +8786,46 @@
    "nom": "Cisse",
    "naissance": "vers 1674",
    "deces": "1752",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Delouche et Catherine Cisse, Ramoulu, 6 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Barbier et Geneviève Cisse, Ramoulu, 27 avril 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "metier": "Manouvrier",
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1981,
    "prenoms": "Catherine",
    "nom": "Jardin",
    "naissance": "vers 1683",
-   "deces": "1730",
-   "preuve": "arbre",
+   "deces": "avant le 27 avril 1733",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Delouche et Catherine Cisse, Ramoulu, 6 juillet 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Barbier et Geneviève Cisse, Ramoulu, 27 avril 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "L'arbre la fait mourir en 1730. L'année de naissance vient de l'arbre."
   },
   {
    "sosa": 1982,
@@ -8479,7 +8965,8 @@
      "nom": "Baptême de Germain Dorbais, le plus ancien, Villegruis, 4 février 1676",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
     }
-   ]
+   ],
+   "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
    "sosa": 3489,
@@ -8490,6 +8977,21 @@
     {
      "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    }
+   ],
+   "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
+  },
+  {
+   "sosa": 3782,
+   "prenoms": "Pierre",
+   "nom": "Le Gouas",
+   "deces": "après le 27 novembre 1724",
+   "note": "Il assiste au mariage de sa petite-fille Louise Boudin. La grand-mère présente s'appelle Barbe Arrault. L'acte ne dit pas si elle est sa femme.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
   }
@@ -8823,6 +9325,10 @@
   "Nangeville": [
    48.3174,
    2.3276
+  ],
+  "Nancray-sur-Rimarde": [
+   48.0661,
+   2.3239
   ]
  },
  "actes": [
@@ -11149,6 +11655,230 @@
    "dit": "Elle est née le jour même, fille de Joseph Sulpice Hamet et de Marie Spontin. Son parrain est Étienne Lancelot et sa marraine Marie Anne Métoyé, sa femme. Ils ne savent pas signer. Archives du Loiret, cote 358 O-SUPPL GG/7, image 105, à droite.",
    "fichier": "actes/1741-05-21-bapteme-hamet-nibelle.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 avril 1676",
+   "titre": "Baptême d'Antoine Serrand",
+   "commune": "Villenoy",
+   "dit": "Il est le fils de Louis Serrand et de Magdeleine Foué. Son parrain, Antoine Serrand, signe. Sa marraine est Marie Mutel. Archives de Seine-et-Marne, cote 5MI2792, page 82, à gauche.",
+   "fichier": "actes/1676-04-19-bapteme-serrand-villenoy.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+  },
+  {
+   "date": "28 juin 1676",
+   "titre": "Baptême de Jean Ambroise Le Duc",
+   "commune": "Villenoy",
+   "dit": "Il est le fils d'Ambroise Le Duc et de Jeanne Meignan. Son parrain est Jean de Mouy et sa marraine Magdelaine Mansion. Tous les deux signent. Archives de Seine-et-Marne, cote 5MI2792, page 83, à gauche.",
+   "fichier": "actes/1676-06-28-bapteme-le-duc-villenoy.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+  },
+  {
+   "date": "17 septembre 1683",
+   "titre": "Baptême de Magdeleine Platrier",
+   "commune": "Villenoy",
+   "dit": "Elle est née la veille, fille de Michel Plattrier et de Laurence Garsonville. Son parrain est Jean Guérin et sa marraine Magdeleine Serrand. Ils ne savent pas signer. Archives de Seine-et-Marne, cote 5MI2792, page 138, à gauche.",
+   "fichier": "actes/1683-09-17-bapteme-platrier-villenoy.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370119/870:991974:18550:370119/1080/1920"
+  },
+  {
+   "date": "3 juin 1666",
+   "titre": "Baptême de Magdeleine Pimot",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Elle est la fille de Louis Pimot et de Marie Aby. Son parrain est Pierre Pimot et sa marraine Magdeleine Aby. Tous les deux signent. Archives de Seine-et-Marne, cote 5MI2908, page 39, à droite.",
+   "fichier": "actes/1666-06-03-bapteme-pimot-couilly.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+  },
+  {
+   "date": "13 août 1662",
+   "titre": "Baptême de Noël Berthault",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il est le fils de maître Nicolas Berthault et d'Élisabeth Denis. Son parrain est Noël Ducharne, de Couilly. Sa marraine est Marguerite de Lutain, de Crécy. Archives de Seine-et-Marne, cote 5MI2908, page 29, à droite.",
+   "fichier": "actes/1662-08-13-bapteme-berthault-couilly.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+  },
+  {
+   "date": "14 octobre 1660",
+   "titre": "Nicolas Berthault, notaire royal, parrain à Couilly",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Nicolas Berthault est le parrain de Nicolas Benoist. L'acte le dit notaire royal à Couilly. Il signe. Archives de Seine-et-Marne, cote 5MI2908, page 26, à gauche.",
+   "fichier": "actes/1660-10-14-parrain-berthault-notaire-couilly.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139569/870:991974:18135:139569/1080/1920"
+  },
+  {
+   "date": "27 novembre 1753",
+   "titre": "Mariage de Jean Millot et Marie Anne Aubry",
+   "commune": "Lumigny",
+   "dit": "Il a vingt-neuf ans et neuf mois. Son père, Jean Millot le jeune, est maréchal à Lumigny. Elle a vingt-cinq ans et six semaines. Son père, Pierre Aubry, manouvrier au Champlet, est mort. Sa mère est Marie Jeanne Quallité. Le marié signe, la mariée ne sait pas signer. Archives de Seine-et-Marne, cote 5MI5541, page 7, à droite.",
+   "fichier": "actes/1753-11-27-mariage-millot-aubry-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+  },
+  {
+   "date": "4 mars 1711",
+   "titre": "Sépulture de Pierre Picard, manouvrier",
+   "commune": "Fontains",
+   "dit": "Il est mort la veille, à environ soixante-deux ans. Sa femme et ses fils Alexandre et Pierre sont présents. Alexandre signe. Archives de Seine-et-Marne, cote 5MI5398, page 34, à droite.",
+   "fichier": "actes/1711-03-04-sepulture-picard-fontains.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+  },
+  {
+   "date": "12 février 1711",
+   "titre": "Mariage de Pierre Picard et Jeanne Malabre",
+   "commune": "Fontains",
+   "dit": "Il a environ vingt-six ans, elle vingt-trois. Il est le fils de Pierre Picard, manouvrier, et de Marguerite Pesché. Son frère Alexandre Picard l'assiste et signe. Archives de Seine-et-Marne, cote 5MI5398, page 34, à droite.",
+   "fichier": "actes/1711-02-12-mariage-picard-malabre-fontains.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+  },
+  {
+   "date": "31 janvier 1713",
+   "titre": "Sépulture de Pierre Michel",
+   "commune": "Fontains",
+   "dit": "Il est mort la veille, à environ vingt-huit ans. Il est le fils de feu Pierre Michel et de Marie Barbier. Son beau-père, ses frères, ses sœurs et son beau-frère sont présents. Son beau-frère Alexandre signe seul. Archives de Seine-et-Marne, cote 5MI5398, page 38, à droite.",
+   "fichier": "actes/1713-01-31-sepulture-michel-fontains.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
+  },
+  {
+   "date": "30 janvier 1717",
+   "titre": "Baptême de Catherine Picard",
+   "commune": "Fontains",
+   "dit": "Elle est née la veille, fille d'Alexandre Picard et de Marie Michée. Son parrain, Edme Fortier, signe. Archives de Seine-et-Marne, cote 5MI5399, page 10, à droite.",
+   "fichier": "actes/1717-01-30-bapteme-picard-fontains.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142060/870:991974:18207:142060/1080/1920"
+  },
+  {
+   "date": "11 avril 1829",
+   "titre": "Naissance de Marie Rose Victoire Leclerc",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle naît à dix heures du matin chez sa grand-mère. Sa mère est Marie Louise Sophie, dite Didine, trente-trois ans. L'acte dit la mère elle aussi fille naturelle de Marie Louise Leclerc, soixante-quatre ans. La sage-femme, Véronique Lefort, déclare la naissance. Acte n° 14. Archives de l'Aisne, cote 5Mi0190, vue 102.",
+   "fichier": "actes/1829-04-11-naissance-leclerc-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102"
+  },
+  {
+   "date": "18 avril 1838",
+   "titre": "Décès de Marie Anne Colliard",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Elle est veuve de Charles Barre et a soixante-neuf ans. Elle meurt à onze heures du matin chez son fils, à Reigneville. Elle est la fille de Jacques Colliard et de Marie Barthélemy, morts tous les deux. Son fils Charles Toussaint déclare le décès. Acte n° 5. Archives du Loiret, cote EC 4744, images 36 et 37.",
+   "fichier": "actes/1838-04-18-deces-colliard-yevre.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 novembre 1829",
+   "titre": "Décès de Charles Barre, vigneron",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Il meurt à neuf heures du matin à Reigneville, à soixante-quatre ans. Il est né à Mousseaux, hameau de Boynes. Il est le fils de Michel Barre et de Suzanne Vigneau, morts tous les deux, et le mari de Marie Anne Colliard. Acte n° 12. Archives du Loiret, cote 4 NUM 348/1, image 69.",
+   "fichier": "actes/1829-11-15-deces-barre-charles-yevre.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "14 février 1831",
+   "titre": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Il est vigneron et a trente ans. Il est né le 28 prairial an VIII, soit le 17 juin 1800. Elle est domestique à Boynes. Elle est née à Nancray le 30 juin 1808, fille d'Étienne Couture, mort, et de Catherine Billard. Les deux mères sont présentes. Acte n° 1. Archives du Loiret, cote 4 NUM 348/1, images 67 et 68.",
+   "fichier": "actes/1831-02-14-mariage-barre-couture-yevre.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 mars 1818",
+   "titre": "Décès d'Étienne Couture, cultivateur",
+   "commune": "Nancray-sur-Rimarde",
+   "dit": "Il meurt chez lui à deux heures de l'après-midi, à soixante-trois ans. Il est le mari de Catherine Billard. Il est le fils d'Étienne Couture et de Jeanne Catinot. Son fils Jean Pierre déclare le décès et signe. Acte n° 11. Archives du Loiret, cote 4 NUM 220/9, image 48.",
+   "fichier": "actes/1818-03-26-deces-couture-nancray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "12 janvier 1751",
+   "titre": "Mariage de François Catinot et Catherine Favereau",
+   "commune": "Nancray-sur-Rimarde",
+   "dit": "Il est le fils de François Catinot et d'Anne Dindault, morts tous les deux. Ses sœurs l'assistent avec leurs maris : Jeanne Catinot avec Étienne Couture, et Jeanne Radegonde Catinot avec Antoine Gibert. Archives du Loiret, cote 364 O-SUPPL GG/7, image 65, à gauche.",
+   "fichier": "actes/1751-01-12-mariage-catinot-favereau-nancray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "22 février 1815",
+   "titre": "Décès de Suzanne Vigneau",
+   "commune": "Boynes",
+   "dit": "Elle meurt à onze heures du matin chez elle, à Mousseaux, à quatre-vingt-quatre ans. Elle est la fille de Pierre Vigneau et de Marie Jeanne Boussard. Elle est veuve de François Arrault, puis de Michel Barre. Ses fils Michel et Jean déclarent le décès. Acte n° 7. Archives du Loiret, cote 4 NUM 50/9, image 35, à gauche.",
+   "fichier": "actes/1815-02-22-deces-vigneau-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "12 février 1803",
+   "titre": "Décès de Michel Barre, vigneron",
+   "commune": "Boynes",
+   "dit": "Il est mort la veille à trois heures de l'après-midi, à soixante et onze ans. Il est né à Boynes, fils de Michel Barre. Il est le mari de Suzanne Vigneau. Quatre de ses fils sont présents : Jacques, Louis Eutrope, Jean et Charles. Acte n° 36, du 23 pluviôse an XI. Archives du Loiret, cote 4 NUM 50/6, image 14, à gauche.",
+   "fichier": "actes/1803-02-12-deces-barre-michel-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "17 janvier 1761",
+   "titre": "Mariage de Michel Barre et Suzanne Vigneau",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Michel Barre et de Louise Boudin. Elle est veuve de François Arrault. Michel est le parrain d'un enfant de Suzanne. Il leur faut une dispense de l'archevêque. Pierre Vigneau, père de la mariée, et Jacques de la Cour, beau-père du marié, signent. Archives du Loiret, cote 3 NUM 50/12, image 186, à droite.",
+   "fichier": "actes/1761-01-17-mariage-barre-vigneau-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "17 février 1744",
+   "titre": "Mariage de Louis Barre et Marianne Collinet",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Jean Barre, mort, et d'Élisabeth Couture. Elle est veuve de Jacques Villeau, de La Neuville. Antoine Chain, beau-père du marié, signe. Juste en dessous, l'enterrement d'Élisabeth Couture, le 20 février. Elle est morte la veille, à soixante-sept ans. Archives du Loiret, cote 3 NUM 50/11, image 31, à droite.",
+   "fichier": "actes/1744-02-17-mariage-barre-collinet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "27 novembre 1724",
+   "titre": "Mariage de Michel Barre et Louise Boudin",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Michel Barre, présent, et de Louise Gourdon, morte. Elle est la fille de Claude Boudin et de Louise Le Gouas. Son père, son grand-père Pierre Le Gouas et sa grand-mère Barbe Arrault l'assistent. Archives du Loiret, cote 3 NUM 50/9, image 120, à droite.",
+   "fichier": "actes/1724-11-27-mariage-barre-boudin-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "14 février 1730",
+   "titre": "Mariage de Pierre François Vigneau et Jeanne Boussard",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Jacques Vigneau et de Catherine Perdigeon. Elle est la fille de Jean Boussard et de Marie Tricard. Tous sont de Boynes. Les parents du marié et le père de la mariée sont présents. Le marié signe. Archives du Loiret, cote 3 NUM 50/9, image 266.",
+   "fichier": "actes/1730-02-14-mariage-vigneau-boussard-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 juillet 1733",
+   "titre": "Mariage de Pierre Marchand et Geneviève Lenoble",
+   "commune": "Barville-en-Gâtinais",
+   "dit": "Il est le fils de Sébastien Marchand, présent, et de Catherine Jousse. Elle est la fille de Pierre Lenoble, mort, et de Geneviève Bergeret. Charles Villain et Jean Picar, oncles de la mariée, sont là. Le marié signe. Archives du Loiret, cote 607 O-SUPPL GG/3, image 119, à droite.",
+   "fichier": "actes/1733-07-20-mariage-marchand-lenoble-barville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "5 mai 1732",
+   "titre": "Sépulture de Pierre Lenoble",
+   "commune": "Barville-en-Gâtinais",
+   "dit": "Il a environ soixante ans. Son frère et ses beaux-frères Jean Picar et Charles Villain sont présents. Archives du Loiret, cote 607 O-SUPPL GG/3, image 113, à gauche.",
+   "fichier": "actes/1732-05-05-sepulture-lenoble-barville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "16 février 1735",
+   "titre": "Baptême de Marie Catherine Cisse",
+   "commune": "Ramoulu",
+   "dit": "Elle est née le jour même, fille de Denis Cisse, manouvrier, et de Catherine Bonleu. Sa marraine, Marie Lesage, signe. Archives du Loiret, cote 380 O-SUPPL GG/3, image 38, à droite.",
+   "fichier": "actes/1735-02-16-bapteme-cisse-ramoulu.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "6 juillet 1733",
+   "titre": "Mariage de Nicolas Delouche et Catherine Cisse",
+   "commune": "Ramoulu",
+   "dit": "Elle est la fille de Jacques Cisse, manouvrier, et de Catherine Jardin, morte. Son père et son frère Denis Cisse sont témoins et signent. Archives du Loiret, cote 380 O-SUPPL GG/3, image 31, à gauche.",
+   "fichier": "actes/1733-07-06-mariage-delouche-cisse-ramoulu.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "27 avril 1733",
+   "titre": "Mariage de Pierre Barbier et Geneviève Cisse",
+   "commune": "Ramoulu",
+   "dit": "Il est berger, à Guigneville. Elle est la fille de Jacques Cisse, manouvrier, et de Catherine Jardin, morte. Son père et son frère Denis Cisse sont témoins et signent. Archives du Loiret, cote 380 O-SUPPL GG/3, image 30, à droite.",
+   "fichier": "actes/1733-04-27-mariage-barbier-cisse-ramoulu.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -12129,6 +12859,41 @@
      "texte": "Placide est le frère de Léon Paul Longuet. Un éclat d'obus le blesse à Vauquois en avril 1915. Il repart au front en juillet. Il disparaît le 25 septembre et reste prisonnier en Allemagne jusqu'en décembre 1918.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
      "document": "Fiche militaire de Placide Gaspard Longuet, 1914"
+    },
+    {
+     "sosa": 472,
+     "titre": "Il épouse la mère de son filleul",
+     "texte": "Michel Barre est le parrain d'un enfant de Suzanne Vigneau. Elle devient veuve. Pour l'Église, ce lien interdit le mariage. L'archevêque leur donne une dispense, et ils se marient le 17 janvier 1761 à Boynes.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Michel Barre et Suzanne Vigneau, 17 janvier 1761"
+    },
+    {
+     "sosa": 1941,
+     "titre": "Elle meurt deux jours après le mariage de son fils",
+     "texte": "Le 17 février 1744, Louis Barre se marie à Boynes. Sa mère, Élisabeth Couture, meurt le 19 février, à soixante-sept ans. Les deux actes se suivent sur la même page.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744"
+    },
+    {
+     "sosa": 91,
+     "titre": "Trois générations de femmes à une naissance",
+     "texte": "Marie Rose Victoire naît le 11 avril 1829 chez sa grand-mère, à Saint-Paul-aux-Bois. Sa mère, dite Didine, n'est pas mariée. L'acte dit que Didine est, elle aussi, la fille naturelle de Marie Louise Leclerc.",
+     "lien": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102",
+     "document": "Naissance de Marie Rose Victoire Leclerc, 11 avril 1829"
+    },
+    {
+     "sosa": 945,
+     "titre": "Ses grands-parents sont à son mariage",
+     "texte": "Louise Boudin épouse Michel Barre le 27 novembre 1724 à Boynes. Son grand-père Pierre Le Gouas et sa grand-mère Barbe Arrault sont présents.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Michel Barre et Louise Boudin, 27 novembre 1724"
+    },
+    {
+     "sosa": 1980,
+     "titre": "Deux filles mariées en dix semaines",
+     "texte": "En 1733, à Ramoulu, Jacques Cisse marie sa fille Geneviève le 27 avril, puis sa fille Catherine le 6 juillet. Il signe les deux actes avec son fils Denis.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Nicolas Delouche et Catherine Cisse, 6 juillet 1733"
     }
    ]
   },
