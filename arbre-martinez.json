@@ -1816,6 +1816,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Naissance de Marie Louise Claudine Coquelet, Saint-Aubin, 22 août 1795",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
     },
@@ -1828,8 +1832,9 @@
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "naissance": "vers 1794",
-   "metier": "Tisseuse"
+   "naissance": "21 août 1795",
+   "metier": "Tisseuse",
+   "lieu_naissance": "Saint-Aubin, Aisne"
   },
   {
    "sosa": 82,
@@ -2996,8 +3001,12 @@
    "nom": "Coquelet",
    "naissance": "2 février 1767 (baptême)",
    "deces": "1842",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Naissance de Marie Louise Claudine Coquelet, Saint-Aubin, 22 août 1795",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
+    },
     {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
@@ -3017,7 +3026,8 @@
    ],
    "lieu_naissance": "Saint-Aubin, Aisne",
    "mariage": "23 avril 1793 à Saint-Aubin",
-   "note": "L'acte de baptême l'appelle Antoine, l'acte de mariage Gervais. Les parents sont les mêmes."
+   "note": "Son baptême l'appelle Antoine, son mariage Gervais. La naissance de sa fille, en 1795, écrit Antoine Gervais.",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 163,
@@ -3025,8 +3035,12 @@
    "nom": "Mouy",
    "naissance": "14 janvier 1767",
    "deces": "1854",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Naissance de Marie Louise Claudine Coquelet, Saint-Aubin, 22 août 1795",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
+    },
     {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
@@ -4032,6 +4046,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+    },
+    {
      "nom": "Acte de décès de Jean Canape, Lumigny, 1815",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
     },
@@ -4046,16 +4064,25 @@
    ],
    "lieu_naissance": "Fublaines, Seine-et-Marne",
    "lieu_deces": "Lumigny, Seine-et-Marne",
-   "metier": "Maréchal-ferrant"
+   "metier": "Maréchal-ferrant",
+   "mariage": "21 janvier 1772 à Saint-Jean-les-Deux-Jumeaux"
   },
   {
    "sosa": 223,
    "prenoms": "Marie Marguerite Honorée",
    "nom": "Ducrocq",
-   "naissance": "1749",
+   "naissance": "6 janvier 1749",
    "deces": "26 mai 1816",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 7 janvier 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+    },
+    {
+     "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+    },
     {
      "nom": "Acte de décès de Marie Marguerite Ducrocq, Lumigny, 1816",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
@@ -4070,7 +4097,9 @@
     }
    ],
    "lieu_naissance": "Saint-Jean-les-Deux-Jumeaux, Seine-et-Marne",
-   "lieu_deces": "Lumigny, Seine-et-Marne"
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "mariage": "21 janvier 1772 à Saint-Jean-les-Deux-Jumeaux",
+   "note": "Son baptême et son mariage écrivent Marie Marguerite. Le prénom Honorée vient de l'arbre."
   },
   {
    "sosa": 224,
@@ -4589,7 +4618,7 @@
    "sosa": 324,
    "prenoms": "Laurent",
    "nom": "Coquelet",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "metier": "Tisserand, puis manouvrier",
    "sources": [
     {
@@ -4606,7 +4635,7 @@
    "sosa": 325,
    "prenoms": "Barbe",
    "nom": "Fressart",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
     {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
@@ -4622,7 +4651,7 @@
    "sosa": 326,
    "prenoms": "Lucien",
    "nom": "Mouy",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "metier": "Laboureur",
    "sources": [
     {
@@ -4639,7 +4668,7 @@
    "sosa": 327,
    "prenoms": "Marguerite",
    "nom": "Laloue",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
     {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
@@ -5458,37 +5487,56 @@
    "sosa": 444,
    "prenoms": "Jean Marie Antoine",
    "nom": "Canappe",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Le mariage de son fils, en 1772, l'écrit Jean Marc Antoine. L'arbre l'appelle Jean Marie Antoine."
   },
   {
    "sosa": 445,
    "prenoms": "Marie Geneviève",
    "nom": "Defief",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Le mariage de son fils, en 1772, écrit son nom « de Fief »."
   },
   {
    "sosa": 446,
    "prenoms": "Paul Honoré",
    "nom": "Ducrocq",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 7 janvier 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Maréchal-ferrant"
   },
   {
    "sosa": 447,
@@ -5496,13 +5544,22 @@
    "nom": "Brindelle",
    "naissance": "1722",
    "deces": "1810",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 7 janvier 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 452,
@@ -6472,14 +6529,30 @@
    "sosa": 894,
    "prenoms": "Jean Pierre",
    "nom": "Brindelle",
-   "deces": "1748",
-   "preuve": "arbre",
+   "deces": "29 février 1748",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Pierre Brindelle, aubergiste, Saint-Jean-les-Deux-Jumeaux, 1er mars 1748",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Claude Brindelle, noyé dans la Marne, Saint-Jean-les-Deux-Jumeaux, 18 mai 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Nicole Lambin, veuve Brindelle, Saint-Jean-les-Deux-Jumeaux, 31 janvier 1735",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1700",
+   "lieu_deces": "Saint-Jean-les-Deux-Jumeaux, Seine-et-Marne",
+   "metier": "Aubergiste et marchand",
+   "note": "Les actes l'appellent Pierre, l'arbre Jean Pierre."
   },
   {
    "sosa": 895,
@@ -6487,13 +6560,22 @@
    "nom": "Gerard",
    "naissance": "1699",
    "deces": "1780",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Claude Brindelle, noyé dans la Marne, Saint-Jean-les-Deux-Jumeaux, 18 mai 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+    },
+    {
+     "nom": "Sépulture d'Aimée Lane, veuve Gérard, Saint-Jean-les-Deux-Jumeaux, 13 mai 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "La sépulture de son fils Claude, en 1749, la nomme Marguerite Gérard. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 908,
@@ -7415,26 +7497,37 @@
    "prenoms": "Étienne",
    "nom": "Brindelle",
    "deces": "avant 1735",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Nicole Lambin, veuve Brindelle, Saint-Jean-les-Deux-Jumeaux, 31 janvier 1735",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Laboureur"
   },
   {
    "sosa": 1789,
-   "prenoms": "Nicolle",
+   "prenoms": "Nicole",
    "nom": "Lambin",
-   "deces": "1735",
-   "preuve": "arbre",
+   "deces": "janvier 1735",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Nicole Lambin, veuve Brindelle, Saint-Jean-les-Deux-Jumeaux, 31 janvier 1735",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1667",
+   "lieu_deces": "Saint-Jean-les-Deux-Jumeaux, Seine-et-Marne"
   },
   {
    "sosa": 1790,
@@ -7442,27 +7535,38 @@
    "nom": "Gerard",
    "naissance": "1669",
    "deces": "avant 1741",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture d'Aimée Lane, veuve Gérard, Saint-Jean-les-Deux-Jumeaux, 13 mai 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'année de naissance vient de l'arbre."
   },
   {
    "sosa": 1791,
    "prenoms": "Aymée",
    "nom": "L'Asne",
-   "naissance": "vers 1672",
-   "deces": "1741",
-   "preuve": "arbre",
+   "naissance": "vers 1671",
+   "deces": "mai 1741",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture d'Aimée Lane, veuve Gérard, Saint-Jean-les-Deux-Jumeaux, 13 mai 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Jean-les-Deux-Jumeaux, Seine-et-Marne",
+   "note": "Sa sépulture l'écrit Aimée Lane."
   },
   {
    "sosa": 1816,
@@ -10299,15 +10403,17 @@
    "date": "1881",
    "titre": "Gustave Foulon au recensement de Lumigny",
    "commune": "Lumigny",
-   "dit": "Gustave Foulon, trente-huit ans, est charretier. Il vit avec sa femme Eugénie et leur fille Céline. Lu dans une transcription automatique de FranceArchives, l'image n'est pas vue.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/7dbd7006a6d349874854cfe4f07dee177191e1dc"
+   "dit": "Gustave Foulon, trente-huit ans, est charretier. Il vit avec sa femme, Eugénie Fassier, vingt-quatre ans. Céline Fassier, quatre ans, est inscrite « sa fille ». Archives de Seine-et-Marne, recensement de 1881, vue 6, maison 7.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/937417/1003719:1039859:1003936:1003937:1038385:17979:206423:937417/1080/1920",
+   "fichier": "actes/1881-recensement-foulon-gustave-lumigny.png"
   },
   {
    "date": "1886",
    "titre": "Gustave Foulon, charretier à Lumigny",
    "commune": "Lumigny",
-   "dit": "Le recensement de 1886 confirme son métier de charretier. Il est chef de ménage et l'âge transcrit est quarante-deux ans. Sa femme s'appelle Eugénie Fassier et leur fille Céline vit avec eux. L'acte de mariage de 1880 n'est pas retrouvé. Lu dans une transcription automatique de FranceArchives, l'image n'est pas vue.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/3edd10ab322f9e0a4866081b1601b0d56b3dba30"
+   "dit": "Gustave Foulon, quarante-deux ans, est charretier et chef de ménage. Il vit avec Eugénie Fassier, vingt-sept ans, et Céline Fassier, huit ans. Archives de Seine-et-Marne, recensement de 1886, vue 6.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/938361/1003719:1039859:1003936:1003937:1038385:17979:206464:938361/1080/1920",
+   "fichier": "actes/1886-recensement-foulon-gustave-lumigny.png"
   },
   {
    "date": "1888",
@@ -10353,15 +10459,17 @@
    "date": "1931",
    "titre": "Georges Foulon, employé de la Compagnie de l'Est",
    "commune": "Pontault-Combault",
-   "dit": "Le recensement de 1931 l'inscrit comme employé à la Compagnie de l'Est. Lu dans une transcription automatique de FranceArchives, l'image n'est pas vue.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/730eb0736554a40ba0f1ebb0c3a6e56ce8918f84"
+   "dit": "Georges Foulon, né en 1892, est chef de ménage et employé de chemin de fer à la Compagnie de l'Est. Il vit avec sa femme Hélène, née en 1895 à Pézarches. Archives de Seine-et-Marne, recensement de 1931, vue 51.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942516/1003719:1039859:1003936:1003937:1038385:17981:400776:942516/1080/1920",
+   "fichier": "actes/1931-recensement-foulon-georges-pontault.png"
   },
   {
    "date": "1936",
    "titre": "Georges et Hélène Foulon au recensement",
    "commune": "Pontault-Combault",
-   "dit": "Georges Foulon, né en 1892, est employé des chemins de fer. Il vit avec sa femme Hélène. Lu dans une transcription automatique de FranceArchives, l'image n'est pas vue.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/43dc19923bf1309c829a2509a282b1e6e0c0f8ff"
+   "dit": "Georges Foulon, né en 1892, est employé de chemin de fer à la Compagnie de l'Est. Il vit avec sa femme Hélène, née en 1895. Archives de Seine-et-Marne, recensement de 1936, vue 49.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943048/1003719:1039859:1003936:1003937:1038385:17981:400808:943048/1080/1920",
+   "fichier": "actes/1936-recensement-foulon-georges-pontault.png"
   },
   {
    "date": "1931",
@@ -10383,6 +10491,70 @@
    "commune": "Saint-Paul-aux-Bois et Saint-Aubin",
    "dit": "Quatre ans après la guerre, l'annuaire du commerce Didot-Bottin écrit « Village détruit » sous le nom de Saint-Aubin et sous celui de Saint-Paul-aux-Bois. Il annonce 525 habitants à Saint-Paul et 305 à Saint-Aubin. Les deux communes ont reçu la croix de guerre en octobre 1920.",
    "lien": "https://www.google.fr/books/edition/Annuaire_du_commerce_Didot_Bottin/3YmHTNq9JdEC?gbpv=1&pg=RA18-PA62"
+  },
+  {
+   "date": "6 juillet 1880",
+   "titre": "Mariage de Gustave Napoléon Foulon et Eugénie Fassier",
+   "commune": "Lumigny",
+   "dit": "Le mariage a lieu à sept heures du soir. Gustave a trente-sept ans, il est charretier, né à Maison-Rouge le 24 décembre 1842. Il est fils de François Napoléon Foulon, manouvrier à Châteaubleau, et de Louise Marie Magdeleine Roché, morte à Châteaubleau le 8 novembre 1847. Eugénie a vingt et un ans, elle est journalière, fille de Jean Louis Fassier, berger, et de Françoise Eugénie Charmois. Archives de Seine-et-Marne, cote 6E281/8, vues 88 et 89, acte n° 13.",
+   "fichier": "actes/1880-07-06-mariage-foulon-fassier-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/522641/873:888295:14194:522641/1080/1920"
+  },
+  {
+   "date": "21 janvier 1772",
+   "titre": "Mariage de Jean Canappe et Marie Marguerite Ducrocq",
+   "commune": "Saint-Jean-les-Deux-Jumeaux",
+   "dit": "Jean est maréchal à Lumigny. Il est fils de Jean Marc Antoine Canape et de Marie Geneviève de Fief, de Fublaines. Marie Marguerite est encore mineure, fille de Paul Honoré Ducrocq, maréchal, et de Marie Marguerite Brindelle. Les deux pères et Paul Canape, frère du marié, sont présents. La mariée ne sait pas signer. Archives de Seine-et-Marne, cote 5MI1543, page 123, à gauche.",
+   "fichier": "actes/1772-01-21-mariage-canappe-ducrocq.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
+  },
+  {
+   "date": "7 janvier 1749",
+   "titre": "Baptême de Marie Marguerite Ducrocq",
+   "commune": "Saint-Jean-les-Deux-Jumeaux",
+   "dit": "Elle est née la veille, fille de Paul Honoré Ducrocq, maréchal, et de Marie Marguerite Brindelle. Son parrain, François Honoré Ducrocq, est aussi maréchal, à Saint-Christophe de Meaux. Sa marraine est Geneviève Brindelle. Archives de Seine-et-Marne, cote 5MI1541, page 70, à droite.",
+   "fichier": "actes/1749-01-07-bapteme-ducrocq.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+  },
+  {
+   "date": "1er mars 1748",
+   "titre": "Sépulture de Pierre Brindelle, aubergiste",
+   "commune": "Saint-Jean-les-Deux-Jumeaux",
+   "dit": "Il est mort la veille, à quarante-huit ans. Son fils Antoine, son gendre Paul Honoré Ducrocq et son beau-frère Jean Gérard sont présents et signent. Archives de Seine-et-Marne, cote 5MI1541, page 61, à gauche.",
+   "fichier": "actes/1748-03-01-sepulture-brindelle-pierre.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+  },
+  {
+   "date": "18 mai 1749",
+   "titre": "Sépulture de Claude Brindelle, noyé dans la Marne",
+   "commune": "Saint-Jean-les-Deux-Jumeaux",
+   "dit": "On l'a trouvé noyé dans la Marne. Il a environ vingt-trois ans. Il est fils de feu Pierre Brindelle et de Marguerite Gérard, dont le nom est en partie sous une tache d'encre. Son frère Antoine, son beau-frère Paul Honoré Ducrocq et son oncle Jean Gérard sont présents. Archives de Seine-et-Marne, cote 5MI1541, page 67, à gauche.",
+   "fichier": "actes/1749-05-18-sepulture-brindelle-claude.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
+  },
+  {
+   "date": "13 mai 1741",
+   "titre": "Sépulture d'Aimée Lane, veuve Gérard",
+   "commune": "Saint-Jean-les-Deux-Jumeaux",
+   "dit": "Elle a environ soixante-dix ans et elle est veuve de Jean Gérard. Son fils Jean Gérard, menuisier, son gendre Pierre Brindelle, marchand, et son neveu Jean Baptiste Vigreux, laboureur, sont présents. Archives de Seine-et-Marne, cote 5MI1540, page 194, à droite.",
+   "fichier": "actes/1741-05-13-sepulture-lane-aimee.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+  },
+  {
+   "date": "31 janvier 1735",
+   "titre": "Sépulture de Nicole Lambin, veuve Brindelle",
+   "commune": "Saint-Jean-les-Deux-Jumeaux",
+   "dit": "Elle a environ soixante-huit ans et elle est veuve d'Étienne Brindelle, laboureur. Son fils Pierre Brindelle, marchand, et son gendre Claude Riche, marchand, sont présents. Archives de Seine-et-Marne, cote 5MI1540, page 115, à droite.",
+   "fichier": "actes/1735-01-31-sepulture-lambin-nicole.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138339/870:991974:18443:138339/1080/1920"
+  },
+  {
+   "date": "22 août 1795",
+   "titre": "Naissance de Marie Louise Claudine Coquelet",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte est du 5 fructidor an III et elle est née la veille à neuf heures du matin. Elle est fille d'Antoine Gervais Coquelet, manouvrier, et de Prudencienne Mouy. L'acte écrit les deux prénoms du père ensemble. Archives départementales de l'Aisne, cote 5Mi0188, vue 129, à droite.",
+   "fichier": "actes/1795-08-22-naissance-coquelet-claudine.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
   }
  ],
  "faits": [
@@ -10731,8 +10903,8 @@
      "sosa": 24,
      "titre": "Un oncle est à Lumigny avant Paul Victor",
      "texte": "Gustave Napoléon Foulon, le frère de Victor Napoléon, se marie à Lumigny le 6 juillet 1880. Il y est charretier au recensement de 1886. Paul Victor, son neveu, y habite en 1906.",
-     "lien": "https://francearchives.gouv.fr/fr/basedenoms/3edd10ab322f9e0a4866081b1601b0d56b3dba30",
-     "document": "Recensement de Lumigny, 1886, transcription automatique. L'acte de mariage n'est pas retrouvé"
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/522641/873:888295:14194:522641/1080/1920",
+     "document": "Mariage de Gustave Napoléon Foulon et Eugénie Fassier, 6 juillet 1880"
     },
     {
      "sosa": 6,
@@ -11272,6 +11444,20 @@
      "texte": "Nicolas Richard et Marie Quintienne Dorbais ont une croix de fer de deux mètres au cimetière d'Ormeaux. L'association locale la dit la plus ancienne du cimetière.",
      "lien": "https://histoireetpatrimoine-lno.asso-web.com/uploaded/Panneaux_historiques_2017/cimetia-re-ormeaux-doc-final.pdf",
      "document": "Tombe de Nicolas Richard et de Marie Quintienne Dorbais, 3 août 1838"
+    },
+    {
+     "sosa": 894,
+     "titre": "Un fils de l'aubergiste se noie dans la Marne",
+     "texte": "Pierre Brindelle est aubergiste à Saint-Jean-les-Deux-Jumeaux et meurt en février 1748. Quinze mois plus tard, on trouve son fils Claude noyé dans la Marne. Il a environ vingt-trois ans.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920",
+     "document": "Sépulture de Claude Brindelle, noyé dans la Marne, 18 mai 1749"
+    },
+    {
+     "sosa": 222,
+     "titre": "Un maréchal-ferrant épouse la fille d'un maréchal-ferrant",
+     "texte": "Jean Canappe est maréchal à Lumigny. En 1772, il épouse Marie Marguerite Ducrocq. Son père à elle est maréchal, et son parrain aussi.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920",
+     "document": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, 21 janvier 1772"
     }
    ]
   },
