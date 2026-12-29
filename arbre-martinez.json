@@ -107,7 +107,7 @@
    "preuve": "acte",
    "bref": "Bourrelier chez le père de Suzette",
    "note": "La famille le reconnaît : c'est bien le père de Denise. Son acte de naissance et celui de Suzette portent la même note : ils se marient à Melun le 29 janvier 1940. En 1936, il est bourrelier chez « Longuet à Melun », le père de Suzette. En 1926, il est ouvrier bourrelier à Rozay-en-Brie. L'acte de mariage lui-même n'a pas été vu.",
-   "fratrie": "Marthe (1890) ; Georges (1892-1948), cheminot ; Maurice (1894) ; Gaston (1896-1914) ; Aimé (1897-1945), mort à Huelgoat ; Abel (1899) ; Pauline (1900) ; Francine (1903) ; Reine (1905-1980), morte à Laignes",
+   "fratrie": "Marthe (1890) ; Georges (1892-1948), cheminot ; Maurice (1894) ; Gaston (1896-1914) ; Aimé (1897-1945), mort à Huelgoat ; Abel (1899-1977), mort à Meaux ; Pauline (1900) ; Francine (1903) ; Reine (1905-1980), morte à Laignes",
    "sources": [
     {
      "nom": "Acte de naissance, Lumigny, 1911, n° 3 (archives de Seine-et-Marne)",
@@ -639,16 +639,16 @@
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
     },
     {
-     "nom": "Recensement de Pontault, 1911 (FranceArchives, transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/f05ee31ee0f6a93fdc6daf2b8cb14d23b3652646"
+     "nom": "Recensement de Pontault, 1911, page 8 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920"
     },
     {
-     "nom": "Recensement de Pontault, 1881 (FranceArchives, transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/5f9e3890f3a2918a5074578eaa9d0b1f0785e355"
+     "nom": "Recensement de Pontault, 1881, page 8 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/937779/1003719:1039859:1003936:1003937:1038385:17981:206444:937779/1080/1920"
     },
     {
-     "nom": "Recensement de Pontault, 1866 (FranceArchives, transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/2f6ff310f7e95591ac3cb05c5220d6026b019540"
+     "nom": "Recensement de Pontault, 1866, page 7 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/936142/1003719:1039859:1003936:1003937:1038385:17981:206354:936142/1080/1920"
     },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
@@ -688,8 +688,8 @@
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
     },
     {
-     "nom": "Recensement de Pontault, 1911 (FranceArchives, transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/f05ee31ee0f6a93fdc6daf2b8cb14d23b3652646"
+     "nom": "Recensement de Pontault, 1911, page 8 (archives de Seine-et-Marne)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920"
     },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
@@ -9595,8 +9595,14 @@
   },
   {
    "sosa": 484,
-   "titre": "Les actes du Loiret et de l'Essonne avant 1800",
-   "texte": "Les dates des Marchand, Dabin, Pouzot, Barre, Pochon, Hamet, Lepage, Moreau, Aubin, Gaurat, Gauberville et Cisse viennent d'arbres en ligne. L'arbre Les Familles du Loiret donne le lien vers beaucoup de leurs actes. Ils ne sont pas encore lus : le site du Loiret affiche une page contre les robots, et celui de l'Essonne demande d'accepter des conditions qui interdisent de diffuser ses images."
+   "titre": "Les derniers ancêtres connus seulement par un arbre",
+   "texte": "La plupart des actes du Loiret d'avant 1800 sont maintenant lus. Restent François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, ainsi que Gabriel Pochon, Denis Moreau et François Gauberville. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images."
+  },
+  {
+   "sosa": 872,
+   "titre": "Le mariage de Germain Dorbais et Marie Radegonde Maudier",
+   "texte": "Cet acte nommerait les parents de Germain, et dirait s'il est le fils de Jacques Dorbais. Leur fils est baptisé à Beauchery le 1er novembre 1759, donc le mariage est sans doute de peu avant. Il n'est pas à Beauchery de janvier 1757 à novembre 1759. Il n'a pas été vu à Villegruis de janvier 1757 à juillet 1759, mais le bas de plusieurs pages est taché et ne se lit pas. Restent les villages voisins, d'où pouvait venir Marie Radegonde.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
   }
  ],
  "parcours": [],
@@ -9931,7 +9937,7 @@
    "date": "6 septembre 1914",
    "titre": "Georges Fernand Longuet, mort pour la France",
    "commune": "Saint-Soupplets",
-   "dit": "Fiche militaire. Soldat de 2e classe au 246e régiment d'infanterie, classe 1904, recruté à Orléans. Né le 23 mars 1884 à Reigneville, commune de Yèvre-la-Ville. Tué à l'ennemi. Le tribunal de Pithiviers juge le décès le 26 juin 1919.",
+   "dit": "Fiche militaire. Soldat de 2e classe au 246e régiment d'infanterie, classe 1904, recruté à Orléans. Né le 23 mars 1884 à Reigneville, commune de Yèvre-la-Ville. Tué à l'ennemi. Le tribunal de Pithiviers juge le décès le 26 juin 1919. Le registre du recrutement dit le 12 septembre.",
    "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54",
    "fichier": "actes/1914-09-06-longuet-georges-fernand-mort-pour-la-france.png"
   },
@@ -12415,7 +12421,7 @@
    "date": "27 avril 1733",
    "titre": "Mariage de Pierre Barbier et Geneviève Cisse",
    "commune": "Ramoulu",
-   "dit": "Il est berger, à Guigneville. Elle est la fille de Jacques Cisse, manouvrier, et de Catherine Jardin, morte. Son père et son frère Denis Cisse sont témoins et signent. Archives du Loiret, cote 380 O-SUPPL GG/3, image 30, à droite.",
+   "dit": "Il est berger, à Guigneville. Elle est la fille de Jacques Cisse, manouvrier, et de Catherine Jardin, morte. Son père et son frère Denis Cisse sont témoins et signent. Archives du Loiret, cote 380 O-SUPPL GG/3, image 30, à gauche et à droite.",
    "fichier": "actes/1733-04-27-mariage-barbier-cisse-ramoulu.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
@@ -12618,6 +12624,62 @@
    "dit": "Il meurt chez lui, ruelle de Gaubertin, à dix heures du matin. Il a soixante-neuf ans et dix mois. Il est cultivateur et né à Boynes. Il est le fils de feu Jacques Pasquiet et de feue Catherine Berthier. Veuf de Marie Louise Toussine Guérin, il s'est remarié avec Marguerite Taffoureau. Ses fils Louis Sébastien et Savinien Sébastien déclarent sa mort et signent. Acte n° 43. Archives du Loiret, cote EC 3618, images 61 et 62.",
    "fichier": "actes/1837-11-09-deces-pasquiet-louis-boynes.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 juin 1914",
+   "titre": "Décès de Gaston Alphonse Foulon",
+   "commune": "Hautefeuille",
+   "dit": "Ouvrier maçon à Lumigny, célibataire, il est né à La Queue-en-Brie le 31 mars 1896. Il est le fils de Paul Victor Foulon, manouvrier, et d'Aline Eugénie Pinard. Il meurt à dix heures et demie du matin. Son patron, Albert Vignon, et un garde, Alphonse Debussy, déclarent le décès. L'acte ne dit pas la cause. Archives de Seine-et-Marne, cote 6E237/7, page 49, acte n° 3.",
+   "fichier": "actes/1914-06-04-deces-foulon-gaston-hautefeuille.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/740587/873:888295:14144:740587/1080/1920"
+  },
+  {
+   "date": "14 mars 1899",
+   "titre": "Naissance d'Abel Marcel Foulon",
+   "commune": "Ormeaux",
+   "dit": "Il est le fils de Paul Victor Foulon, cultivateur, trente-sept ans, et d'Aline Eugénie Pinard, trente ans. En marge : mariage à Mouroux le 9 février 1924 avec Marguerite Albertine Olivier, et mort à Meaux en novembre 1977. Archives de Seine-et-Marne, cote 6E364/6, page 62, acte n° 1.",
+   "fichier": "actes/1899-03-14-naissance-foulon-abel-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+  },
+  {
+   "date": "1904",
+   "titre": "Fiche militaire de Georges Fernand Longuet",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Il est cultivateur, fils de Maxime Léopold Longuet et de Jeanne Amélie Sagot. Il fait son service à partir du 10 octobre 1905 et reçoit un certificat de bonne conduite. En novembre 1909, il habite 13 rue de Boynes à Pithiviers. Il est rappelé le 2 août 1914. La fiche le dit tué le 12 septembre 1914 près de Saint-Soupplets. Archives du Loiret, cote 1 R 61533, n° 77, image 98.",
+   "fichier": "actes/1904-fiche-militaire-longuet-georges-fernand.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires"
+  },
+  {
+   "date": "11 janvier 1763",
+   "titre": "Mariage de Jean Robin et Marie Anne Marchand",
+   "commune": "Barville-en-Gâtinais",
+   "dit": "Elle est la fille de Pierre Marchand et de Geneviève Lenoble, et la sœur de Pierre, marié le même jour. Il est le fils d'Étienne Robin, mort, et habite Auxy. Archives du Loiret, cote 607 O-SUPPL GG/5, image 42, à gauche.",
+   "fichier": "actes/1763-01-11-mariage-robin-marchand-barville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1866",
+   "titre": "Les Foulon au recensement",
+   "commune": "Pontault-Combault",
+   "dit": "Victor Foulon, charretier, vingt-huit ans, sa femme Louise Denise, vingt-trois ans, et leurs enfants Paul Victor, quatre ans, Joséphine, trois ans, et Léontine, un bébé. Un nourrisson de huit jours, Charles Henry, vit avec eux. Archives de Seine-et-Marne, recensement de 1866, page 7.",
+   "fichier": "actes/1866-recensement-foulon-pontault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/936142/1003719:1039859:1003936:1003937:1038385:17981:206354:936142/1080/1920"
+  },
+  {
+   "date": "1881",
+   "titre": "Les Foulon au recensement",
+   "commune": "Pontault-Combault",
+   "dit": "Victor Napoléon Foulon, manouvrier, sa femme et six enfants : Paul Victor, Joséphine Victorine, Léontine, Léon Georges, Eugène Alphonse et Louise Pauline. Ils habitent rue du Château-Gaillard. Archives de Seine-et-Marne, recensement de 1881, page 8.",
+   "fichier": "actes/1881-recensement-foulon-pontault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/937779/1003719:1039859:1003936:1003937:1038385:17981:206444:937779/1080/1920"
+  },
+  {
+   "date": "1911",
+   "titre": "Victor Foulon et la veuve Louise Foulon au recensement",
+   "commune": "Pontault-Combault",
+   "dit": "Victor Foulon, né en 1837 à Châteaubleau, est manouvrier. Sa femme, Louise Turgeon, est née en 1843 à Favières. Plus bas sur la même page, Louise Foulon, veuve, née en 1876, est manouvrière. L'image réunit deux extraits de la page. Archives de Seine-et-Marne, recensement de 1911, page 8, n° 403, 404 et 413 à 417.",
+   "fichier": "actes/1911-recensement-foulon-pontault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920"
   }
  ],
  "faits": [
@@ -13642,10 +13704,17 @@
     {
      "sosa": 6,
      "titre": "Gabriel a trois ans quand son frère Gaston meurt",
-     "texte": "Début juin 1914, un mur s'écroule sur ses frères Gaston et Abel, ouvriers maçons, dans une ferme d'Hautefeuille. Gaston, né le 31 mars 1896, meurt à dix-huit ans. Dix journaux au moins en parlent les 6 et 7 juin.",
-     "confiance": 40,
-     "pourquoi": "L'accident n'est raconté que par les journaux. Ils n'ont pas été relus pour fixer ce pourcentage.",
+     "texte": "Gaston, ouvrier maçon, meurt à Hautefeuille le 4 juin 1914. Il a dix-huit ans. Les journaux racontent qu'un mur s'est écroulé sur lui et sur son frère Abel, dans une ferme. Dix journaux au moins en parlent les 6 et 7 juin.",
+     "confiance": 88,
+     "pourquoi": "L'acte de décès donne le jour, le lieu et le métier. Il ne dit pas comment Gaston est mort. Le mur vient des journaux, qui n'ont pas été rouverts pour ce contrôle.",
      "sources": [
+      {
+       "document": "Décès de Gaston Alphonse Foulon",
+       "date": "1914-06-04",
+       "archives": "Archives départementales de Seine-et-Marne, cote 6E237/7, page 49, acte n° 3",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/740587/873:888295:14144:740587/1080/1920",
+       "passage": "Foulon Gaston Alphonse, né à La Queue en Brie […] ouvrier maçon domicilié à Lumigny […] célibataire est décédé à Hautefeuille"
+      },
       {
        "document": "Le Petit Journal, « Deux jeunes gens ont été ensevelis sous un mur écroulé »",
        "date": "1914-06-06",
@@ -13686,11 +13755,45 @@
     },
     {
      "sosa": 12,
-     "titre": "Abel Foulon survit à l'accident",
-     "texte": "Le Journal dit son état « presque désespéré ». Il se marie pourtant le 9 février 1924 à Mouroux, avec Marguerite Albertine Olivier (arbre de l'association de Lumigny).",
-     "confiance": 38,
-     "pourquoi": "La fiche militaire montre qu'Abel est vivant après 1914. Son état et son mariage viennent d'un journal et d'un arbre non relus.",
+     "titre": "Le patron de Gaston déclare sa mort",
+     "texte": "Gaston meurt à dix heures et demie du matin. À onze heures, l'acte est déjà dressé. Albert Vignon, entrepreneur de maçonnerie à Lumigny, est son patron. Il vient déclarer la mort avec un garde particulier d'Hautefeuille.",
+     "confiance": 96,
+     "pourquoi": "L'acte est lu en entier. L'heure de la mort est écrite en marge, après une première heure rayée.",
      "sources": [
+      {
+       "document": "Décès de Gaston Alphonse Foulon",
+       "date": "1914-06-04",
+       "archives": "Archives départementales de Seine-et-Marne, cote 6E237/7, page 49, acte n° 3",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/740587/873:888295:14144:740587/1080/1920",
+       "passage": "dix heures trente du matin […] Dressé le quatre Juin […] à onze heures sur la déclaration de Vignon Albert, âgé de trente quatre ans entrepreneur de maçonnerie à Lumigny patron du défunt et de Debussy Alphonse, cinquante quatre ans, garde particulier"
+      }
+     ],
+     "cle": "le-patron-de-gaston-declare-sa-mort",
+     "image": "actes/1914-06-04-deces-foulon-gaston-hautefeuille.png",
+     "legende": "Décès de Gaston Alphonse Foulon, 4 juin 1914",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E237/7, page 49, acte n° 3",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/740587/873:888295:14144:740587/1080/1920"
+    },
+    {
+     "sosa": 12,
+     "titre": "Abel Foulon survit à l'accident",
+     "texte": "En juin 1914, Le Journal dit son état « presque désespéré ». Abel a quinze ans. Il survit et se marie à Mouroux le 9 février 1924, avec Marguerite Albertine Olivier. Il meurt à Meaux le 13 novembre 1977, à soixante-dix-huit ans.",
+     "confiance": 88,
+     "pourquoi": "Le mariage et la mort sont en marge de son acte de naissance. Le jour de la mort se lit mal, mais le fichier de l'INSEE le confirme. L'état « presque désespéré » vient d'un journal qui n'a pas été rouvert.",
+     "sources": [
+      {
+       "document": "Naissance d'Abel Marcel Foulon",
+       "date": "1899-03-14",
+       "archives": "Archives départementales de Seine-et-Marne, cote 6E364/6, page 62, acte n° 1",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920",
+       "passage": "A contracté mariage à Mouroux le 9 février 1924 avec Marguerite Albertine Olivier […] Décédé à Meaux"
+      },
+      {
+       "document": "Fichier des décès de l'INSEE, Abel Marcel Foulon",
+       "date": "1977-11-13",
+       "archives": "matchID, Meaux, acte n° 766",
+       "lien": "https://deces.matchid.io/id/3N3k4I6T_Bqb"
+      },
       {
        "document": "Le Journal, « Un mur s'effondre »",
        "date": "1914-06-06",
@@ -13703,16 +13806,13 @@
        "archives": "Archives départementales de Seine-et-Marne, cote 1R1493, n° 40",
        "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1493&fichier=frad077_1r1493_0040",
        "passage": "Foulon Abel Marcel Né le 14 mars 1899 à Ormeaux […] Incorporé à compter du 18 Avril 1918"
-      },
-      {
-       "document": "Arbre de l'association de Lumigny"
       }
      ],
      "cle": "abel-foulon-survit-a-l-accident",
-     "image": "actes/1919-fiche-militaire-foulon-abel-marcel.png",
-     "legende": "Fiche militaire d'Abel Marcel Foulon, 1919",
-     "credit": "Archives départementales de Seine-et-Marne, cote 1R1493, n° 40",
-     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1493&fichier=frad077_1r1493_0040"
+     "image": "actes/1899-03-14-naissance-foulon-abel-ormeaux.png",
+     "legende": "Naissance d'Abel Marcel Foulon, 14 mars 1899",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E364/6, page 62, acte n° 1",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
     },
     {
      "sosa": 14,
@@ -13803,10 +13903,10 @@
     },
     {
      "sosa": 14,
-     "titre": "Son frère aîné est tué au début de la bataille de la Marne",
-     "texte": "Georges Fernand Longuet, trente ans, est soldat au 246e régiment d'infanterie. Il est tué à Saint-Soupplets, en Seine-et-Marne, le 6 septembre 1914 (fiche du ministère des Armées). Son nom est sur le monument aux morts de Yèvre-la-Ville. Il avait épousé Marie Georgette Madre à Pithiviers en 1909 (arbre de Jean Pierre Barre).",
-     "confiance": 45,
-     "pourquoi": "La fiche militaire et l'acte de mariage des parents sont lus. Le monument et le mariage de 1909 ne le sont pas.",
+     "titre": "Son frère aîné est tué pendant la bataille de la Marne",
+     "texte": "Georges Fernand Longuet, trente ans, est soldat au 246e régiment d'infanterie. Il est rappelé le 2 août 1914. Il est tué cinq ou six semaines plus tard à Saint-Soupplets, en Seine-et-Marne. Le ministère des Armées dit le 6 septembre. Le registre du recrutement dit le 12.",
+     "confiance": 95,
+     "pourquoi": "Sa fiche du ministère et sa fiche du recrutement sont lues toutes les deux. Elles sont d'accord sur le lieu, mais pas sur le jour.",
      "sources": [
       {
        "document": "Georges Fernand Longuet, mort pour la France",
@@ -13814,6 +13914,13 @@
        "archives": "Ministère des Armées, Mémoire des hommes",
        "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54",
        "passage": "LONGUET Georges Fernand 2e classe 246e R. Infanterie […] Septembre 1914 à Saint Soupplets (Seine et Marne) Tué à l'ennemi Né le 23 Mars 1884"
+      },
+      {
+       "document": "Fiche militaire de Georges Fernand Longuet",
+       "date": "1904",
+       "archives": "Archives départementales du Loiret, cote 1 R 61533, n° 77, image 98",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
+       "passage": "Tué à l'ennemi le 12 septembre 1914 région de St Soupplets"
       },
       {
        "document": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot",
@@ -13826,9 +13933,6 @@
        "document": "Georges Fernand Longuet sur la liste des morts de Pithiviers",
        "archives": "Geneawiki, liste des morts de Pithiviers",
        "lien": "https://fr.geneawiki.com/wiki/45252_-_Pithiviers_-_Morts_aux_guerres"
-      },
-      {
-       "document": "Arbre de Jean Pierre Barre"
       }
      ],
      "cle": "son-frere-aine-est-tue-au-debut-de-la-bataille-de-la-marne",
@@ -13836,6 +13940,27 @@
      "legende": "Georges Fernand Longuet, mort pour la France, 6 septembre 1914",
      "credit": "Ministère des Armées, Mémoire des hommes",
      "credit_url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54"
+    },
+    {
+     "sosa": 14,
+     "titre": "Georges Longuet a une fossette au menton",
+     "texte": "La fiche militaire du frère aîné de Suzette donne son portrait. Il mesure un mètre soixante-quatre. Il a les yeux châtains, la bouche grande et une fossette au menton. Il est cultivateur.",
+     "confiance": 96,
+     "pourquoi": "La fiche est lue. Elle nomme ses parents, Maxime Léopold Longuet et Jeanne Amélie Sagot.",
+     "sources": [
+      {
+       "document": "Fiche militaire de Georges Fernand Longuet",
+       "date": "1904",
+       "archives": "Archives départementales du Loiret, cote 1 R 61533, n° 77, image 98",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
+       "passage": "yeux châtains, front ordinaire nez moyen, bouche grande menton à fossette, visage plein […] 1 m. 64 […] fils de Maxime, Léopold et de Sagot, Jeanne, Amélie"
+      }
+     ],
+     "cle": "georges-longuet-a-une-fossette-au-menton",
+     "image": "actes/1904-fiche-militaire-longuet-georges-fernand.png",
+     "legende": "Fiche militaire de Georges Fernand Longuet, classe 1904",
+     "credit": "Archives départementales du Loiret, cote 1 R 61533, n° 77, image 98",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires"
     },
     {
      "sosa": 28,
@@ -13980,16 +14105,30 @@
     {
      "sosa": 24,
      "titre": "Victor Napoléon quitte Châteaubleau pour Pontault",
-     "texte": "Il s'y marie en 1860 et y est charretier en 1866. En 1881, six enfants vivent avec lui. En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre (transcriptions automatiques des recensements).",
-     "confiance": 48,
-     "pourquoi": "Le mariage de 1860 et la fiche du recensement de 1881 sont lus. Les recensements de 1866 et de 1911 n'ont pas été relus.",
+     "texte": "Il se marie à Pontault en 1860 et il y est charretier en 1866. En 1881, six enfants vivent avec lui. En 1911, à soixante-treize ans, il est encore inscrit comme manouvrier.",
+     "confiance": 96,
+     "pourquoi": "L'acte de mariage et les recensements de 1866, 1881 et 1911 sont lus sur les pages elles-mêmes.",
      "sources": [
       {
-       "document": "Recensement de Pontault-Combault, transcription automatique",
+       "document": "Recensement de Pontault-Combault",
+       "date": "1866",
+       "archives": "Archives départementales de Seine-et-Marne, page 7, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/936142/1003719:1039859:1003936:1003937:1038385:17981:206354:936142/1080/1920",
+       "passage": "Foulon Victor charretier chef de ménage 28 / Foulon Louise Denise sa femme 23 / Foulon Paul Victor leur fils 4 / Foulon Joséphine leur fille 3 / Foulon Léontine […] / Henry Charles nourrisson 8 jours"
+      },
+      {
+       "document": "Recensement de Pontault-Combault",
        "date": "1881",
-       "archives": "FranceArchives, page 8-1, ligne 2",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f9e3890f3a2918a5074578eaa9d0b1f0785e355",
-       "passage": "Foulon, Victor Napoléon […] 44 […] chef de ménage"
+       "archives": "Archives départementales de Seine-et-Marne, page 8, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/937779/1003719:1039859:1003936:1003937:1038385:17981:206444:937779/1080/1920",
+       "passage": "Foulon Victor Napoléon 44 manouvrier chef de ménage / Turgeon Louise Denise […] son épouse / Foulon Paul Victor 19 […] / Léontine 16 / […] / Eugène Alphonse 11 / Joséphine Victorine 18 […] / Louise Pauline 5"
+      },
+      {
+       "document": "Recensement de Pontault-Combault",
+       "date": "1911",
+       "archives": "Archives départementales de Seine-et-Marne, page 8, à droite, n° 403 et 404",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920",
+       "passage": "Foulon Victor 1837 Châteaubleau […] chef de ménage manouvrier / Turgeon Louise 1843 Favières […] sa femme"
       },
       {
        "document": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon",
@@ -14011,6 +14150,55 @@
      "legende": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon, 29 septembre 1860",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI6685, vues 119 et 120, acte n° 29",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
+    },
+    {
+     "sosa": 25,
+     "titre": "Un nourrisson de huit jours chez les Foulon",
+     "texte": "En 1866, Denise Louise Turgeon a vingt-trois ans et trois enfants. La petite Léontine n'a que quelques mois. Un autre bébé vit chez elle : Charles Henry, huit jours, inscrit comme nourrisson. Il est sans doute en nourrice.",
+     "confiance": 86,
+     "pourquoi": "Le recensement est lu. Les parents du bébé ne sont pas nommés, et la nourrice est une déduction.",
+     "sources": [
+      {
+       "document": "Recensement de Pontault-Combault",
+       "date": "1866",
+       "archives": "Archives départementales de Seine-et-Marne, page 7, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/936142/1003719:1039859:1003936:1003937:1038385:17981:206354:936142/1080/1920",
+       "passage": "Foulon Victor charretier chef de ménage 28 / Foulon Louise Denise sa femme 23 / Foulon Paul Victor leur fils 4 / Foulon Joséphine leur fille 3 / Foulon Léontine […] / Henry Charles nourrisson 8 jours"
+      }
+     ],
+     "cle": "un-nourrisson-de-huit-jours-chez-les-foulon",
+     "image": "actes/1866-recensement-foulon-pontault.png",
+     "legende": "Les Foulon au recensement de Pontault, 1866",
+     "credit": "Archives départementales de Seine-et-Marne, recensement de 1866, page 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/936142/1003719:1039859:1003936:1003937:1038385:17981:206354:936142/1080/1920"
+    },
+    {
+     "sosa": 24,
+     "titre": "Louise, veuve, habite près de ses parents",
+     "texte": "En 1911, une Louise Foulon, veuve, est manouvrière à Pontault avec quatre enfants. Elle est née en 1876 à Pontault. Elle est inscrite sur la même page que Victor Napoléon et sa femme, dix lignes plus bas. C'est très probablement leur fille Louise Pauline, qui avait cinq ans en 1881.",
+     "confiance": 80,
+     "pourquoi": "Les deux recensements sont lus. Le lien est déduit du nom, de l'âge et du lieu : aucun acte lu ne nomme les parents de cette veuve.",
+     "sources": [
+      {
+       "document": "Recensement de Pontault-Combault",
+       "date": "1911",
+       "archives": "Archives départementales de Seine-et-Marne, page 8, à droite, n° 413 à 417",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920",
+       "passage": "Foulon Vve […] Louise 1876 Pontault-Combault […] chef de ménage manouvrière"
+      },
+      {
+       "document": "Recensement de Pontault-Combault",
+       "date": "1881",
+       "archives": "Archives départementales de Seine-et-Marne, page 8, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/937779/1003719:1039859:1003936:1003937:1038385:17981:206444:937779/1080/1920",
+       "passage": "Louise Pauline 5"
+      }
+     ],
+     "cle": "louise-veuve-habite-pres-de-ses-parents",
+     "image": "actes/1911-recensement-foulon-pontault.png",
+     "legende": "Victor Foulon, sa femme et la veuve Louise Foulon au recensement de Pontault, 1911 (deux extraits de la même page)",
+     "credit": "Archives départementales de Seine-et-Marne, recensement de 1911, page 8",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920"
     },
     {
      "sosa": 24,
@@ -14057,9 +14245,9 @@
     {
      "sosa": 6,
      "titre": "Georges, le frère de Gabriel, est cheminot",
-     "texte": "Né en 1892, employé de chemin de fer dès 1919, il épouse Hélène Racinet à Pézarches cette année-là. Il meurt à Pontault-Combault en janvier 1948, encore employé de la SNCF (arbre de François Racinet).",
-     "confiance": 50,
-     "pourquoi": "Le mariage et le décès sont lus. Qu'il travaille encore à la SNCF en 1948 vient seulement d'un arbre.",
+     "texte": "Né en 1892, il est employé de chemin de fer en 1919, quand il épouse Hélène Racinet à Pézarches. Il l'est encore en 1931 et en 1936, à la Compagnie de l'Est. Il meurt à Pontault-Combault le 18 janvier 1948.",
+     "confiance": 96,
+     "pourquoi": "Le mariage, les deux recensements et la mention du décès sont lus. L'emploi à la SNCF en 1948, donné par un arbre, est retiré.",
      "sources": [
       {
        "document": "Mariage de Georges Paul Foulon et d'Hélène Antoinette Racinet",
@@ -14076,7 +14264,16 @@
        "passage": "Décédé à Pontault-Combault le 18 Janvier 1948"
       },
       {
-       "document": "Arbre de François Racinet"
+       "document": "Georges Foulon, employé de la Compagnie de l'Est",
+       "date": "1931",
+       "archives": "Archives départementales de Seine-et-Marne, recensement de 1931, vue 51",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942516/1003719:1039859:1003936:1003937:1038385:17981:400776:942516/1080/1920"
+      },
+      {
+       "document": "Georges et Hélène Foulon au recensement",
+       "date": "1936",
+       "archives": "Archives départementales de Seine-et-Marne, recensement de 1936, vue 49",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943048/1003719:1039859:1003936:1003937:1038385:17981:400808:943048/1080/1920"
       }
      ],
      "cle": "georges-le-frere-de-gabriel-est-cheminot",
@@ -16444,8 +16641,8 @@
      "sosa": 454,
      "titre": "Un frère et une sœur se marient le même jour",
      "texte": "Le 11 janvier 1763, à Barville, Pierre Marchand épouse Lucie Dabin. Le même jour, sa sœur Marie Anne épouse Jean Robin.",
-     "confiance": 45,
-     "pourquoi": "Le mariage de Pierre se lit bien, mais celui de sa sœur n'est pas sur l'image : il vient d'un simple résumé.",
+     "confiance": 97,
+     "pourquoi": "Les deux actes se suivent dans le registre et portent la même date. Ils nomment les mêmes parents.",
      "sources": [
       {
        "document": "Mariage de Pierre Marchand et Lucie Dabin",
@@ -16453,6 +16650,13 @@
        "archives": "Archives départementales du Loiret, cote 607 O-SUPPL GG/5, images 41 et 42",
        "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
        "passage": "L'an 1763 le 11 Janvier […] entre pierre marchand fils de pierre Marchand et de Genevieve Le noble D'une part, & Lucie Dabin fille de pierre Dabin"
+      },
+      {
+       "document": "Mariage de Jean Robin et Marie Anne Marchand",
+       "date": "1763-01-11",
+       "archives": "Archives départementales du Loiret, cote 607 O-SUPPL GG/5, image 42, à gauche",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+       "passage": "L'an 1763. Le 11. de Janvier […] entre Jean Robin […] Et Marie-anne Marchand fille de Pierre marchand et genevieve Le noble"
       }
      ],
      "cle": "un-frere-et-une-soeur-se-marient-le-meme-jour",
@@ -16654,8 +16858,8 @@
      "sosa": 1980,
      "titre": "Deux filles mariées en dix semaines",
      "texte": "En 1733, à Ramoulu, Jacques Cisse marie sa fille Geneviève le 27 avril, puis sa fille Catherine le 6 juillet. Il signe les deux actes avec son fils Denis.",
-     "confiance": 58,
-     "pourquoi": "Les deux actes et les signatures se lisent, mais la date du premier mariage n'est pas sur l'image : elle vient d'un résumé.",
+     "confiance": 97,
+     "pourquoi": "Les deux dates et les signatures se lisent sur les deux actes.",
      "sources": [
       {
        "document": "Mariage de Nicolas Delouche et Catherine Cisse",
@@ -16667,9 +16871,9 @@
       {
        "document": "Mariage de Pierre Barbier et Geneviève Cisse",
        "date": "1733-04-27",
-       "archives": "Archives départementales du Loiret, cote 380 O-SUPPL GG/3, image 30, à droite",
+       "archives": "Archives départementales du Loiret, cote 380 O-SUPPL GG/3, image 30, à gauche et à droite",
        "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-       "passage": "genevieve Cisse fille de jacques Cisse manoeuvrier […] jacques Cisse son pere denis Cisse son frere […] lesquels ont signé"
+       "passage": "L'an 1733 le vingt septiesme jour d'Avril […] geneviefve Cisse fille de jacques cisse manoeuvrier […] jacques Cisse son pere denis Cisse son frere […] lesquels ont signé"
       }
      ],
      "cle": "deux-filles-mariees-en-dix-semaines",
@@ -16682,22 +16886,22 @@
      "sosa": 30,
      "titre": "Un frère cultivateur et un frère boulanger",
      "texte": "Au mariage de Gustave Villain, en 1890, ses deux frères sont témoins. Charles est cultivateur et Léopold est boulanger. Le contrat est passé à Puiseaux onze jours plus tôt.",
-     "confiance": 42,
-     "pourquoi": "Seule la première page de l'acte est sur l'image : les témoins et le contrat sont sur la suite, qui n'a pas pu être relue.",
+     "confiance": 97,
+     "pourquoi": "L'acte complet est lu, avec les quatre témoins et la date du contrat.",
      "sources": [
       {
        "document": "Mariage de Gustave Villain et Marie Louise Boucheny",
        "date": "1890-10-23",
-       "archives": "Geneanet, acte n° 3",
-       "lien": "https://www.geneanet.org/archives/actes/view?idacte=4952669",
-       "passage": "quatre vingt dix le jeudi vingt trois octobre […] le sieur Villain Gustave Marcel agé de vingt sept ans […] demoiselle Boucheny Marie Louise"
+       "archives": "Archives départementales du Loiret, cote EC 109382, images 43 et 44, acte n° 3",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+       "passage": "contrat de mariage […] notaire à Puiseaux le douze octobre mil huit cent quatre vingt dix […] de Villain Charles cultivateur à Labrosse frère du futur […] et de Villain Léopold boulanger"
       }
      ],
      "cle": "un-frere-cultivateur-et-un-frere-boulanger",
      "image": "actes/1890-10-23-mariage-villain-boucheny-aulnay-la-riviere.png",
      "legende": "Mariage de Gustave Villain et Marie Louise Boucheny, 23 octobre 1890",
-     "credit": "Geneanet, acte n° 3",
-     "credit_url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
+     "credit": "Archives départementales du Loiret, cote EC 109382, images 43 et 44, acte n° 3",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 12,
