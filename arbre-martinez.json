@@ -4268,15 +4268,28 @@
    "sosa": 228,
    "prenoms": "Christophe",
    "nom": "Frédet",
-   "metier": "Cultivateur",
+   "metier": "Vigneron, cultivateur",
    "note": "Présent au mariage de son fils en 1827.",
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Christophe Frédet et Marie Anne Laroche, Boynes, 26 novembre 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Christophe Frédet, Boynes, 20 décembre 1836",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
     }
-   ]
+   ],
+   "naissance": "vers 1765",
+   "lieu_naissance": "Boynes, Loiret",
+   "deces": "20 décembre 1836",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "26 novembre 1793 à Boynes"
   },
   {
    "sosa": 229,
@@ -4286,24 +4299,48 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Christophe Frédet et Marie Anne Laroche, Boynes, 26 novembre 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Christophe Frédet, Boynes, 20 décembre 1836",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
     }
-   ]
+   ],
+   "naissance": "vers 1768",
+   "deces": "entre 1827 et 1836",
+   "mariage": "26 novembre 1793 à Boynes"
   },
   {
    "sosa": 230,
    "prenoms": "Louis Sébastien",
    "nom": "Pasquiet",
    "metier": "Cultivateur",
-   "note": "Présent au mariage de sa fille en 1827.",
+   "note": "Présent au mariage de sa fille en 1827. Veuf en 1830, il se remarie avec Marguerite Taffoureau.",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, Boynes, 4 février 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Louis Sébastien Pasquiet, Boynes, 9 novembre 1837",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
     }
-   ]
+   ],
+   "naissance": "vers janvier 1768",
+   "lieu_naissance": "Boynes, Loiret",
+   "deces": "9 novembre 1837",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "4 février 1793 à Boynes"
   },
   {
    "sosa": 231,
@@ -4313,10 +4350,23 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, Boynes, 4 février 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Marie Louise Toussine Guérin, Boynes, 20 août 1830",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
     }
-   ]
+   ],
+   "naissance": "vers 1762",
+   "lieu_naissance": "Boynes, Loiret",
+   "deces": "20 août 1830",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "4 février 1793 à Boynes"
   },
   {
    "sosa": 232,
@@ -5863,6 +5913,138 @@
    "lieu_deces": "Barville-en-Gâtinais, Loiret",
    "mariage": "11 janvier 1763 à Barville-en-Gâtinais",
    "note": "Sa naissance et son décès viennent de l'arbre."
+  },
+  {
+   "sosa": 456,
+   "prenoms": "Pierre",
+   "nom": "Frédet",
+   "deces": "avant novembre 1793",
+   "note": "Il est mort avant le mariage de son fils.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Christophe Frédet et Marie Anne Laroche, Boynes, 26 novembre 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Christophe Frédet, Boynes, 20 décembre 1836",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 457,
+   "prenoms": "Marie Anne",
+   "nom": "Vacher",
+   "deces": "entre 1793 et 1836",
+   "note": "Présente au mariage de son fils en 1793. L'acte de mariage écrit Vaché.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Christophe Frédet et Marie Anne Laroche, Boynes, 26 novembre 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Christophe Frédet, Boynes, 20 décembre 1836",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 458,
+   "prenoms": "Pierre",
+   "nom": "Laroche",
+   "deces": "après novembre 1793",
+   "note": "Présent au mariage de sa fille en 1793.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Christophe Frédet et Marie Anne Laroche, Boynes, 26 novembre 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 459,
+   "prenoms": "Marie Anne",
+   "nom": "Mainferme",
+   "deces": "après novembre 1793",
+   "note": "Présente au mariage de sa fille en 1793.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Christophe Frédet et Marie Anne Laroche, Boynes, 26 novembre 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 460,
+   "prenoms": "Jacques",
+   "nom": "Pasquiet",
+   "deces": "entre 1793 et 1837",
+   "metier": "Laboureur",
+   "note": "Présent au mariage de son fils en 1793.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, Boynes, 4 février 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Louis Sébastien Pasquiet, Boynes, 9 novembre 1837",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 461,
+   "prenoms": "Catherine",
+   "nom": "Berthier",
+   "deces": "avant novembre 1837",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Décès de Louis Sébastien Pasquiet, Boynes, 9 novembre 1837",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 462,
+   "prenoms": "Pierre Simon",
+   "nom": "Guérin",
+   "deces": "après février 1793",
+   "note": "Présent au mariage de sa fille en 1793.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, Boynes, 4 février 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Marie Louise Toussine Guérin, Boynes, 20 août 1830",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 463,
+   "prenoms": "Marie Louise",
+   "nom": "Jatteau",
+   "deces": "après février 1793",
+   "note": "Présente au mariage de sa fille en 1793.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, Boynes, 4 février 1793",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Marie Louise Toussine Guérin, Boynes, 20 août 1830",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
   },
   {
    "sosa": 472,
@@ -12396,6 +12578,46 @@
    "dit": "Il meurt chez lui, Grande Rue, à cinq heures du matin. Il est vigneron. L'acte lui donne quatre-vingts ans. Il est le fils de feu Pierre Longuet et de Thérèse Minet. Il est veuf de Suzanne Delacour et il a épousé ensuite Catherine Laureau. Ses fils Benoît et Louis Étienne déclarent sa mort et ne savent pas signer. Acte n° 13. Archives du Loiret, cote 4 NUM 50/12, image 109, à droite.",
    "fichier": "actes/1830-04-10-deces-longuet-louis-pierre-boynes.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 février 1793",
+   "titre": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin",
+   "commune": "Boynes",
+   "dit": "Il est majeur, fils de Jacques Pasquiet, laboureur. Elle est majeure, fille de Simon Guérin et de Marie Louise Jatteau. Les deux pères et la mère de la mariée sont présents. Le maire les marie, à dix heures du matin. Acte n° 5. Archives du Loiret, cote 4 NUM 50/2, image 6.",
+   "fichier": "actes/1793-02-04-mariage-pasquiet-guerin-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 novembre 1793",
+   "titre": "Mariage de Christophe Frédet et Marie Anne Laroche",
+   "commune": "Boynes",
+   "dit": "L'acte est daté du 6 frimaire an II. Il est vigneron et il a vingt-sept ans. Il est le fils de feu Pierre Frédet et de Marie Anne Vaché. Elle a vingt-cinq ans. Elle est la fille de Pierre Laroche et de Marie Anne Mainferme. Les parents de la mariée et la mère du marié sont présents. Acte n° 34. Archives du Loiret, cote 4 NUM 50/2, image 24, à droite.",
+   "fichier": "actes/1793-11-26-mariage-fredet-laroche-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 août 1830",
+   "titre": "Décès de Marie Louise Toussine Guérin",
+   "commune": "Boynes",
+   "dit": "Elle meurt chez elle, rue et porte de Barville, à dix heures du soir. Elle a soixante-huit ans et elle est née à Boynes. Elle est la fille de Pierre Simon Guérin et de Marie Louise Jatteau. Son fils Louis Sébastien Pasquiet et son gendre Louis Sébastien Lamirault déclarent sa mort le lendemain et signent. Acte n° 21. Archives du Loiret, cote 4 NUM 50/12, image 111, à droite.",
+   "fichier": "actes/1830-08-20-deces-guerin-marie-louise-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 décembre 1836",
+   "titre": "Décès de Christophe Frédet",
+   "commune": "Boynes",
+   "dit": "Il meurt chez lui, rue Neuve du Bois, à huit heures du matin. Il a soixante-douze ans. Il est vigneron et né à Boynes. Il est le fils de feu Pierre Frédet et de feue Marie Anne Vacher. Il est veuf de Marie Anne Laroche, que l'acte appelle Roche. Son fils Jean Pierre déclare sa mort et ne sait pas signer. Acte n° 39. Archives du Loiret, cote EC 3618, image 47, à droite.",
+   "fichier": "actes/1836-12-20-deces-fredet-christophe-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "9 novembre 1837",
+   "titre": "Décès de Louis Sébastien Pasquiet",
+   "commune": "Boynes",
+   "dit": "Il meurt chez lui, ruelle de Gaubertin, à dix heures du matin. Il a soixante-neuf ans et dix mois. Il est cultivateur et né à Boynes. Il est le fils de feu Jacques Pasquiet et de feue Catherine Berthier. Veuf de Marie Louise Toussine Guérin, il s'est remarié avec Marguerite Taffoureau. Ses fils Louis Sébastien et Savinien Sébastien déclarent sa mort et signent. Acte n° 43. Archives du Loiret, cote EC 3618, images 61 et 62.",
+   "fichier": "actes/1837-11-09-deces-pasquiet-louis-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -14531,6 +14753,30 @@
      "image": "actes/1728-08-04-mariage-delacour-minet-boynes.png",
      "legende": "Mariage de Jacques Delacour et Marie Anne Minet, 4 août 1728",
      "credit": "Archives départementales du Loiret, cote 3 NUM 50/9, image 210, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 230,
+     "titre": "En 1793, le maire marie les deux couples",
+     "texte": "Louis Pasquiet épouse Marie Louise Toussine Guérin le 4 février 1793. Christophe Frédet épouse Marie Anne Laroche le 26 novembre. Le maire de Boynes fait les deux mariages. En 1827, le fils des Frédet épouse la fille des Pasquiet.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, 4 février 1793",
+     "cle": "en-1793-le-maire-marie-les-deux-couples",
+     "image": "actes/1793-02-04-mariage-pasquiet-guerin-boynes.png",
+     "legende": "Mariage de Louis Pasquiet et Marie Louise Toussine Guérin, 4 février 1793",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/2, image 6",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 228,
+     "titre": "Le 6 frimaire an II",
+     "texte": "L'acte de mariage de Christophe Frédet ne dit pas « 26 novembre 1793 ». Il porte la date du calendrier de la Révolution : le 6 frimaire an II.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Christophe Frédet et Marie Anne Laroche, 26 novembre 1793",
+     "cle": "le-6-frimaire-an-ii",
+     "image": "actes/1793-11-26-mariage-fredet-laroche-boynes.png",
+     "legende": "Mariage de Christophe Frédet et Marie Anne Laroche, 26 novembre 1793",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/2, image 24, à droite",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
