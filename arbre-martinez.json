@@ -315,8 +315,24 @@
    "metier": "Manouvrier",
    "preuve": "acte",
    "bref": "Manouvrier à Lumigny",
-   "note": "Il vit encore au recensement de 1921. En 1931, sa femme est inscrite seule comme chef de ménage. Il habite Pontault en 1891 et Lumigny en 1906.",
+   "note": "Il vit encore au recensement de 1921. En mars 1931, sa femme est inscrite comme veuve et vit seule. Il habite Pontault en 1891, Ormeaux de 1897 à 1903 et Lumigny en 1906.",
    "sources": [
+    {
+     "nom": "Paul Victor Foulon et ses derniers enfants, recensement de Lumigny, 1921",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/941125/1003719:1039859:1003936:1003937:1038385:17979:400696:941125/1080/1920"
+    },
+    {
+     "nom": "Aline Pinard est veuve, recensement de Lumigny, 1931",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942492/1003719:1039859:1003936:1003937:1038385:17979:400775:942492/1080/1920"
+    },
+    {
+     "nom": "Onze Foulon dans une maison, recensement de Lumigny, 1906",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920"
+    },
+    {
+     "nom": "Neuf Foulon dans une maison, recensement de Ormeaux, 1901",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939538/1003719:1039859:1003936:1003937:1038385:17979:400606:939538/1080/1920"
+    },
     {
      "nom": "Acte de naissance, Pontault-Combault, 1862, n° 2",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
@@ -365,6 +381,14 @@
    "bref": "Dix enfants, veuve en 1936",
    "note": "En 1936, elle vit à Lumigny avec son fils Gabriel. Son nom s'écrit aussi Pinart.",
    "sources": [
+    {
+     "nom": "Aline Pinard est veuve, recensement de Lumigny, 1931",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942492/1003719:1039859:1003936:1003937:1038385:17979:400775:942492/1080/1920"
+    },
+    {
+     "nom": "Neuf Foulon dans une maison, recensement de Ormeaux, 1901",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939538/1003719:1039859:1003936:1003937:1038385:17979:400606:939538/1080/1920"
+    },
     {
      "nom": "Acte de naissance, Le Plessis-Feu-Aussoux, 1869, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142094/870:991974:18389:142094/1080/1920"
@@ -603,6 +627,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Pontault-Combault, 19 mai 1912, n° 11",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/731784/873:888295:14306:731784/1080/1920"
+    },
+    {
      "nom": "Acte de naissance, Châteaubleau, 1837, n° 19",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
     },
@@ -632,12 +660,13 @@
     }
    ],
    "lieu_naissance": "Châteaubleau, Seine-et-Marne",
-   "deces": "après 1911",
+   "deces": "19 mai 1912",
    "mariage": "29 septembre 1860 à Pontault-Combault",
    "metier": "Charretier, puis manouvrier",
    "bref": "Charretier puis manouvrier à Pontault",
    "fratrie": "Louise Marie (1832), Madeleine Louise (1833), Céline Rose (1835-1836), Gustave Napoléon (1842), Victor Auguste (1846)",
-   "note": "En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre à Pontault, avec sa femme. L'arbre d'Eric Flagey date le mariage du 22 septembre 1860, l'acte dit le 29."
+   "note": "L'arbre d'Eric Flagey date le mariage du 22 septembre 1860, l'acte dit le 29.",
+   "lieu_deces": "Pontault-Combault, Seine-et-Marne"
   },
   {
    "sosa": 25,
@@ -646,6 +675,10 @@
    "naissance": "15 mars 1843",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Pontault-Combault, 12 septembre 1914, n° 25",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/731784/873:888295:14306:731784/1080/1920"
+    },
     {
      "nom": "Acte de naissance, Favières, 1843, n° 7",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
@@ -668,10 +701,11 @@
     }
    ],
    "lieu_naissance": "Favières, Seine-et-Marne",
-   "deces": "après 1911",
+   "deces": "12 septembre 1914",
    "mariage": "29 septembre 1860 à Pontault-Combault",
-   "bref": "Vit à Pontault avec son mari en 1911",
-   "metier": "Journalière, puis manouvrière"
+   "bref": "Meurt chez elle, rue du Four à Pontault",
+   "metier": "Journalière, puis manouvrière",
+   "lieu_deces": "Pontault-Combault, Seine-et-Marne"
   },
   {
    "sosa": 26,
@@ -681,6 +715,18 @@
    "deces": "4 août 1897",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Ormeaux, 4 août 1897, n° 15",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+    },
+    {
+     "nom": "Les Pinart à Mortcerf, recensement de Mortcerf, 1836",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/933019/1003719:1039859:1003936:1003937:1038385:17979:206181:933019/1080/1920"
+    },
+    {
+     "nom": "Germain Richard chez sa fille, recensement de Ormeaux, 1896",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939008/1003719:1039859:1003936:1003937:1038385:17979:400574:939008/1080/1920"
+    },
     {
      "nom": "Acte de naissance, Mortcerf, 1831, n° 24",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
@@ -713,6 +759,22 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Ormeaux, 1er décembre 1903, n° 17",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+    },
+    {
+     "nom": "Zétulbée Richard chez sa grand-mère, recensement de Ormeaux, 1851",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934209/1003719:1039859:1003936:1003937:1038385:17979:206245:934209/1080/1920"
+    },
+    {
+     "nom": "Germain Richard chez sa fille, recensement de Ormeaux, 1896",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939008/1003719:1039859:1003936:1003937:1038385:17979:400574:939008/1080/1920"
+    },
+    {
+     "nom": "Neuf Foulon dans une maison, recensement de Ormeaux, 1901",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939538/1003719:1039859:1003936:1003937:1038385:17979:400606:939538/1080/1920"
+    },
+    {
      "nom": "Acte de naissance, Ormeaux, 1837, n° 2",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
     },
@@ -727,7 +789,9 @@
    ],
    "mariage": "26 mars 1855 à Ormeaux",
    "lieu_naissance": "Ormeaux, Seine-et-Marne",
-   "deces": "après 1889"
+   "deces": "1er décembre 1903",
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "metier": "Couturière à quatorze ans"
   },
   {
    "sosa": 28,
@@ -737,6 +801,14 @@
    "mariage": "15 novembre 1887 à Yèvre-la-Ville, Loiret",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Maxime Léopold Longuet, recensement de Yèvre-la-Ville, 1911",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Amélie Sagot est chef de ménage, recensement de Yèvre-la-Ville, 1921",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
     {
      "nom": "Acte de naissance, Boynes, 1864, n° 16 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -765,7 +837,8 @@
    "lieu_naissance": "Boynes, Loiret",
    "metier": "Cultivateur",
    "bref": "Cultivateur au Grand Reigneville, à Yèvre-la-Ville",
-   "note": "L'arbre en ligne le fait naître en 1860. Son acte de naissance dit 1864."
+   "note": "L'arbre en ligne le fait naître en 1860. Son acte de naissance dit 1864. Il est recensé à Yèvre-la-Ville en 1911. En 1921, sa femme est chef de ménage et il n'est plus là. L'état civil du Loiret en ligne s'arrête en 1902.",
+   "deces": "entre 1911 et 1921"
   },
   {
    "sosa": 29,
@@ -777,6 +850,18 @@
    "preuve": "acte",
    "bref": "Vit chez son fils à Melun en 1936",
    "sources": [
+    {
+     "nom": "Amélie Sagot à deux ans, recensement de Yèvre-la-Ville, 1866",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Amélie Sagot à dix-huit ans, recensement de Yèvre-la-Ville, 1881",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Amélie Sagot est chef de ménage, recensement de Yèvre-la-Ville, 1921",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
     {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1887, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -797,7 +882,10 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "deces": "après 1936",
+   "fratrie": "Albert (vers 1861) ; Célestine (vers 1873)",
+   "metier": "Cultivatrice"
   },
   {
    "sosa": 30,
@@ -810,6 +898,10 @@
    "preuve": "acte",
    "bref": "Cultivateur à Labrosse",
    "sources": [
+    {
+     "nom": "Gustave Villain et Marie Louise Boucheny, recensement de Labrosse, 1936",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
     {
      "nom": "Acte de naissance, Labrosse, 1862, n° 7 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4952672"
@@ -841,6 +933,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Marie Louise Boucheny à onze ans, recensement de Aulnay-la-Rivière, 1881",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Gustave Villain et Marie Louise Boucheny, recensement de Labrosse, 1936",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 1890, n° 3 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
     },
@@ -854,7 +954,9 @@
     }
    ],
    "lieu_naissance": "Aulnay-la-Rivière, Loiret",
-   "mariage": "23 octobre 1890 à Aulnay-la-Rivière"
+   "mariage": "23 octobre 1890 à Aulnay-la-Rivière",
+   "deces": "après 1936",
+   "fratrie": "Armand (vers 1862) ; Alcide (1865) ; Augustin (vers 1874) ; Augustine (1877)"
   },
   {
    "sosa": 40,
@@ -863,6 +965,10 @@
    "naissance": "19 décembre 1827",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Aubin, 30 septembre 1889, n° 13",
+     "url": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/159"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
@@ -881,9 +987,11 @@
     }
    ],
    "metier": "Tisseur en coton, puis cultivateur",
-   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime.",
+   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime. Son acte de décès appelle son père Joseph Victor, et non Joseph Éloi.",
    "lieu_naissance": "Saint-Aubin, Aisne",
-   "mariage": "13 décembre 1848 à Saint-Aubin, Aisne"
+   "mariage": "13 décembre 1848 à Saint-Aubin, Aisne",
+   "deces": "30 septembre 1889",
+   "lieu_deces": "Saint-Aubin, Aisne"
   },
   {
    "sosa": 41,
@@ -892,6 +1000,10 @@
    "naissance": "10 août 1829",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Aubin, 31 mai 1890, n° 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/168"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
@@ -912,7 +1024,9 @@
    "metier": "Tisseuse en coton, puis cultivatrice",
    "note": "L'arbre l'appelle Rose Élisabeth. Le mariage et le décès de son fils écrivent Rose Élisa.",
    "lieu_naissance": "Saint-Aubin, Aisne",
-   "mariage": "13 décembre 1848 à Saint-Aubin, Aisne"
+   "mariage": "13 décembre 1848 à Saint-Aubin, Aisne",
+   "deces": "31 mai 1890",
+   "lieu_deces": "Saint-Aubin, Aisne"
   },
   {
    "sosa": 42,
@@ -1240,6 +1354,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Les Pinart à Mortcerf, recensement de Mortcerf, 1836",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/933019/1003719:1039859:1003936:1003937:1038385:17979:206181:933019/1080/1920"
+    },
+    {
      "nom": "Acte de mariage, Mortcerf, 1813",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
     },
@@ -1301,9 +1419,25 @@
    "prenoms": "Germain Romain",
    "nom": "Richard",
    "naissance": "27 janvier 1811",
-   "deces": "1897",
+   "deces": "4 décembre 1897",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Ormeaux, 4 décembre 1897, n° 19",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+    },
+    {
+     "nom": "Les Richard à Ormeaux, recensement de Ormeaux, 1846",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934097/1003719:1039859:1003936:1003937:1038385:17979:206238:934097/1080/1920"
+    },
+    {
+     "nom": "Germain Richard et Eulalie Cavillier, recensement de Ormeaux, 1891",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/938481/1003719:1039859:1003936:1003937:1038385:17979:206467:938481/1080/1920"
+    },
+    {
+     "nom": "Germain Richard chez sa fille, recensement de Ormeaux, 1896",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939008/1003719:1039859:1003936:1003937:1038385:17979:400574:939008/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Lumigny, 1835, n° 20",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
@@ -1323,16 +1457,26 @@
    ],
    "metier": "Manouvrier, puis propriétaire",
    "mariage": "10 septembre 1835 à Lumigny",
-   "note": "Son acte de mariage semble le dire né à Bernay. Le nom de la commune se lit mal, mais sa mère y est née."
+   "note": "Son acte de décès le dit né à Bernay, le village de sa mère.",
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "lieu_naissance": "Bernay-Vilbert, Seine-et-Marne"
   },
   {
    "sosa": 55,
    "prenoms": "Eulalie Éléonore",
    "nom": "Cavilliers",
    "naissance": "28 septembre 1815",
-   "deces": "1895",
+   "deces": "11 mai 1895",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Ormeaux, 11 mai 1895, n° 7",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+    },
+    {
+     "nom": "Germain Richard et Eulalie Cavillier, recensement de Ormeaux, 1891",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/938481/1003719:1039859:1003936:1003937:1038385:17979:206467:938481/1080/1920"
+    },
     {
      "nom": "Acte de naissance, Lumigny, 1815",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
@@ -1355,7 +1499,8 @@
     }
    ],
    "lieu_naissance": "Lumigny, Seine-et-Marne",
-   "mariage": "10 septembre 1835 à Lumigny"
+   "mariage": "10 septembre 1835 à Lumigny",
+   "lieu_deces": "Ormeaux, Seine-et-Marne"
   },
   {
    "sosa": 56,
@@ -1425,6 +1570,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Amélie Sagot à deux ans, recensement de Yèvre-la-Ville, 1866",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Amélie Sagot à dix-huit ans, recensement de Yèvre-la-Ville, 1881",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -1450,6 +1603,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Amélie Sagot à dix-huit ans, recensement de Yèvre-la-Ville, 1881",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Les Longuet et la grand-mère Barre, recensement de Yèvre-la-Ville, 1906",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Maxime Léopold Longuet, recensement de Yèvre-la-Ville, 1911",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -1463,9 +1628,10 @@
     }
    ],
    "mariage": "14 décembre 1858 à Yèvre-la-Ville, Loiret",
-   "bref": "Vit chez sa fille à Yèvre-la-Ville en 1906",
+   "bref": "Vit seule à côté de sa fille en 1911",
    "lieu_naissance": "Yèvre-la-Ville, Loiret",
-   "metier": "Domestique, puis cultivatrice"
+   "metier": "Domestique, puis cultivatrice",
+   "deces": "après 1911"
   },
   {
    "sosa": 60,
@@ -1531,6 +1697,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Marie Louise Boucheny à onze ans, recensement de Aulnay-la-Rivière, 1881",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Les Boucheny et deux petites-filles, recensement de Aulnay-la-Rivière, 1896",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -1560,6 +1734,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Marie Louise Boucheny à onze ans, recensement de Aulnay-la-Rivière, 1881",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
+     "nom": "Éléonore Boutet à côté de sa fille, recensement de Aulnay-la-Rivière, 1906",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -1578,7 +1760,8 @@
    ],
    "lieu_naissance": "Aulnay-la-Rivière, Loiret",
    "mariage": "25 juin 1857 à Aulnay-la-Rivière",
-   "note": "Son acte de naissance l'appelle Éléonore Julienne."
+   "note": "Son acte de naissance l'appelle Éléonore Julienne. En 1911, elle n'est plus chez sa fille, au bourg d'Aulnay.",
+   "deces": "après 1906"
   },
   {
    "sosa": 80,
@@ -2159,6 +2342,14 @@
    "deces": "7 mai 1860",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Les Richard à Ormeaux, recensement de Ormeaux, 1846",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934097/1003719:1039859:1003936:1003937:1038385:17979:206238:934097/1080/1920"
+    },
+    {
+     "nom": "Zétulbée Richard chez sa grand-mère, recensement de Ormeaux, 1851",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934209/1003719:1039859:1003936:1003937:1038385:17979:206245:934209/1080/1920"
+    },
     {
      "nom": "Acte de décès de Marie Quintienne Dorbais, Ormeaux, 1860, n° 5",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
@@ -6407,6 +6598,11 @@
    "titre": "La naissance de Félix Turgeon, à Mortagne",
    "texte": "Il naît vers 1813, sans doute à Mortagne, dans l'Orne, d'où vient son père. Le nom de sa mère manque encore. Les Archives de l'Orne ne mettent plus leurs registres en ligne avant mars 2027.",
    "lien": "https://archives.orne.fr/"
+  },
+  {
+   "sosa": 12,
+   "titre": "La mort de Paul Victor Foulon",
+   "texte": "Il vit à Lumigny en 1921, et sa femme est veuve en mars 1931. Il n'est pas dans la table des décès de Lumigny de 1913 à 1922. Le registre suivant, coté 6E281/14, est annoncé en ligne mais ne s'affiche pas. L'acte peut se demander à la mairie de Lumigny."
   }
  ],
  "parcours": [],
@@ -7643,6 +7839,222 @@
    "dit": "Veuf, il meurt chez lui à quatre-vingt-quatre ans. Son gendre Jean Marchand déclare le décès avec un ami, François Poirée. Cote EC 4023, images 9 et 10.",
    "fichier": "actes/1837-07-10-deces-aubin-labrosse.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 mai 1912",
+   "titre": "Décès de Victor Napoléon Foulon",
+   "commune": "Pontault-Combault",
+   "dit": "Journalier, il meurt chez lui à une heure de l'après-midi, à soixante-quatorze ans. L'acte rappelle sa naissance à Châteaubleau le 27 juillet 1837 et ses parents, François Napoléon Foulon et Louise Madeleine Roche. Denise Louise Turgeon, sa femme, a soixante-neuf ans. Auguste Pique, son beau-frère, journalier, et Eugène Félix Pique, son neveu, maître maçon, déclarent le décès. Vues 81 et 82, acte n° 11.",
+   "fichier": "actes/1912-05-19-deces-foulon-pontault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/731784/873:888295:14306:731784/1080/1920"
+  },
+  {
+   "date": "12 septembre 1914",
+   "titre": "Décès de Denise Louise Turgeon",
+   "commune": "Pontault-Combault",
+   "dit": "Veuve de Victor Foulon, elle meurt chez elle, rue du Four, à une heure de l'après-midi. Elle est née à Favières le 15 mars 1843, fille de Félix Rémi Louis Turgeon et de Pauline Caroline Jutteaux. Le garde champêtre, Adrien Filleau, et l'instituteur, Alcide Auguste Guerreau, déclarent le décès. Vue 118, acte n° 25.",
+   "fichier": "actes/1914-09-12-deces-turgeon-pontault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/731784/873:888295:14306:731784/1080/1920"
+  },
+  {
+   "date": "1er décembre 1903",
+   "titre": "Décès d'Eulalie Zétulbée Richard",
+   "commune": "Ormeaux",
+   "dit": "Veuve de Charles Théophile Pinard, elle meurt chez elle à quatre heures du matin, à soixante-six ans. Elle est née à Ormeaux le 11 janvier 1837, fille de Romain Richard et d'Eulalie Éléonore Cavillier. Paul Foulon, son gendre, manouvrier, et Auguste Cabot, scieur de long, déclarent le décès. Vues 102 et 103, acte n° 17.",
+   "fichier": "actes/1903-12-01-deces-richard-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+  },
+  {
+   "date": "4 août 1897",
+   "titre": "Décès de Charles Théophile Désiré Pinard",
+   "commune": "Ormeaux",
+   "dit": "Il meurt chez lui à sept heures du matin, à soixante-six ans. L'acte rappelle sa naissance à Mortcerf le 4 avril 1831 et ses parents, Noël Clovis Pinart et Madeleine Véronique Camus. Paul Victor Foulon, trente-cinq ans, et Léon Foulon, trente ans, manouvriers et gendres du mort, déclarent le décès. En haut de la même page, Aimé Victor Foulon, son petit-fils, naît le 14 juillet. Acte n° 15.",
+   "fichier": "actes/1897-08-04-deces-pinard-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+  },
+  {
+   "date": "4 décembre 1897",
+   "titre": "Décès de Germain Romain Richard",
+   "commune": "Ormeaux",
+   "dit": "Propriétaire, il meurt chez lui à quatre heures du soir, à quatre-vingt-six ans et dix mois. Il est né à Bernay le 27 janvier 1811, fils de Nicolas Richard et de Marie Quintienne Dorbais. Il est veuf d'Eulalie Éléonore Cavilliers. Paul Foulon, son petit-gendre, et Émile Cordellier déclarent le décès. Acte n° 19.",
+   "fichier": "actes/1897-12-04-deces-richard-germain-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+  },
+  {
+   "date": "11 mai 1895",
+   "titre": "Décès d'Eulalie Éléonore Cavilliers",
+   "commune": "Ormeaux",
+   "dit": "Rentière, elle meurt chez elle à dix heures du soir, à soixante-dix-neuf ans. Elle est née à Lumigny le 28 septembre 1815, fille de Louis Joseph Cavilliers et de Marguerite Sophie Canappe. Son mari, Germain Romain Richard, rentier, quatre-vingt-quatre ans, déclare le décès avec un ami. Vue 28, acte n° 7.",
+   "fichier": "actes/1895-05-11-deces-cavilliers-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
+  },
+  {
+   "date": "30 septembre 1889",
+   "titre": "Décès de Victor Onézime Lefèvre",
+   "commune": "Saint-Aubin",
+   "dit": "Cultivateur, il meurt chez lui à six heures du soir. L'acte lui donne soixante-deux ans, il en a soixante et un. Il est le mari de Rose Élisa Fressart, ménagère, soixante ans, et le fils de Joseph Victor Lefèvre et de Marie Louise Claudine Cocquelet, morts tous les deux. Denis Albin Fressart, son beau-frère, manouvrier, déclare le décès avec un voisin. Vue 159, acte n° 13.",
+   "fichier": "actes/1889-09-30-deces-lefevre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/159"
+  },
+  {
+   "date": "31 mai 1890",
+   "titre": "Décès de Rose Élisa Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Cultivatrice, veuve de Victor Onézime Lefèvre, elle meurt chez elle à neuf heures du matin, à soixante ans. Elle est née à Saint-Aubin le 10 août 1829, fille de Thimoté Fressart et de Marie Euphrasine Roussel, morts tous les deux. Son frère Albin Denis Fressart, manouvrier, et son beau-frère Félix Lefèvre, cultivateur, déclarent le décès et signent. Vue 168, acte n° 5.",
+   "fichier": "actes/1890-05-31-deces-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/168"
+  },
+  {
+   "date": "1836",
+   "titre": "Les Pinart à Mortcerf, recensement",
+   "commune": "Mortcerf",
+   "dit": "L'encre est pâle et les prénoms se lisent mal. Noël Clovis Pinart, manouvrier, vit avec sa seconde femme, Marie Jeanne Testard. Six enfants Pinart sont avec eux. Le plus jeune a l'âge de Charles Théophile Désiré, le grand-père d'Aline. Une fille de la femme, d'un premier mariage, vit aussi là. Vue 8 sur 17.",
+   "fichier": "actes/1836-recensement-pinart-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/933019/1003719:1039859:1003936:1003937:1038385:17979:206181:933019/1080/1920"
+  },
+  {
+   "date": "1846",
+   "titre": "Les Richard à Ormeaux, recensement",
+   "commune": "Ormeaux",
+   "dit": "Maison 5 : Germain Richard, cultivateur, sa femme Eulalie Cavillier et leur fille Zétulbée, neuf ans. Maison 6 : la veuve Richard, née Dorbais, propriétaire. C'est la mère de Germain. Vue 2.",
+   "fichier": "actes/1846-recensement-richard-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934097/1003719:1039859:1003936:1003937:1038385:17979:206238:934097/1080/1920"
+  },
+  {
+   "date": "1851",
+   "titre": "Zétulbée Richard chez sa grand-mère, recensement",
+   "commune": "Ormeaux",
+   "dit": "Rue du Village. Maison 7 : Marie Quintienne Dorbais, rentière, soixante-cinq ans, et sa petite-fille Zétulbée Richard, quatorze ans, couturière. Maison 24 : Germain Romain Richard, journalier et propriétaire, quarante ans, et Eulalie Cavillier, trente-six ans, les parents de Zétulbée. Vues 2 et 5.",
+   "fichier": "actes/1851-recensement-richard-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934209/1003719:1039859:1003936:1003937:1038385:17979:206245:934209/1080/1920"
+  },
+  {
+   "date": "1891",
+   "titre": "Germain Richard et Eulalie Cavillier, recensement",
+   "commune": "Ormeaux",
+   "dit": "Rue du Village, maison 8 : Germain Richard, propriétaire, quatre-vingts ans, et Eulalie Cavillier, soixante-quinze ans. Ils vivent seuls. Page de droite, vue 2.",
+   "fichier": "actes/1891-recensement-richard-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/938481/1003719:1039859:1003936:1003937:1038385:17979:206467:938481/1080/1920"
+  },
+  {
+   "date": "1896",
+   "titre": "Germain Richard chez sa fille, recensement",
+   "commune": "Ormeaux",
+   "dit": "Rue du Village, maison 6 : Désiré Pinart, propriétaire, sa femme Zétulbée Richard, cinquante-neuf ans, et Germain Richard, le père de Zétulbée. Il est veuf depuis un an. Page de droite, vue 2.",
+   "fichier": "actes/1896-recensement-pinart-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939008/1003719:1039859:1003936:1003937:1038385:17979:400574:939008/1080/1920"
+  },
+  {
+   "date": "1901",
+   "titre": "Neuf Foulon dans une maison, recensement",
+   "commune": "Ormeaux",
+   "dit": "Rue du Village, maison 16 : Paul Foulon, cultivateur, Aline Pinard et sept enfants, Marthe, Georges, Maurice, Gaston, Aimé, Abel et Pauline, qui a quelques mois. Zétulbée Richard, la mère d'Aline, vit seule dans la même rue, maison 12. Page de gauche, vue 3.",
+   "fichier": "actes/1901-recensement-foulon-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939538/1003719:1039859:1003936:1003937:1038385:17979:400606:939538/1080/1920"
+  },
+  {
+   "date": "1906",
+   "titre": "Onze Foulon dans une maison, recensement",
+   "commune": "Lumigny",
+   "dit": "Quartier de Champlet, maison 3 : Paul Victor Foulon, manouvrier, Aline Pinard, lingère, et neuf enfants, de Marthe, née en 1890, à Reine, née en 1905. Page de gauche, vue 7.",
+   "fichier": "actes/1906-recensement-foulon-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920"
+  },
+  {
+   "date": "1911",
+   "titre": "Les Foulon au Carouge, recensement",
+   "commune": "Lumigny",
+   "dit": "Maison 8 : Paul Victor Foulon, sa femme et cinq enfants, Georges, Abel, Pauline, Francine et Reine. Gabriel n'est pas encore né. Page de gauche, vue 2.",
+   "fichier": "actes/1911-recensement-foulon-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940594/1003719:1039859:1003936:1003937:1038385:17979:400666:940594/1080/1920"
+  },
+  {
+   "date": "1921",
+   "titre": "Paul Victor Foulon et ses derniers enfants, recensement",
+   "commune": "Lumigny",
+   "dit": "Quartier de la Vignotte, maison 1 : Paul Victor Foulon, né en 1862, manouvrier, sa femme, ménagère, trois filles domestiques, Pauline, Francine et Reine, et Gabriel, né en 1911. L'agent écrit « Gabrielle ». C'est le dernier document qui montre Paul Victor vivant. Vue 3.",
+   "fichier": "actes/1921-recensement-foulon-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/941125/1003719:1039859:1003936:1003937:1038385:17979:400696:941125/1080/1920"
+  },
+  {
+   "date": "1931",
+   "titre": "Aline Pinard est veuve, recensement",
+   "commune": "Lumigny",
+   "dit": "Au Carouge, « Foulon veuve Aline », née en 1869, vit seule. Elle est femme de ménage. Page de droite, vue 3.",
+   "fichier": "actes/1931-recensement-foulon-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942492/1003719:1039859:1003936:1003937:1038385:17979:400775:942492/1080/1920"
+  },
+  {
+   "date": "1866",
+   "titre": "Amélie Sagot à deux ans, recensement",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Au Grand Reigneville : Henri Sagot, cultivateur, trente-quatre ans, Scholastique Barre, trente et un ans, Albert, quatre ans, et Amélie, deux ans. Image 11, page de gauche.",
+   "fichier": "actes/1866-recensement-sagot-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1881",
+   "titre": "Amélie Sagot à dix-huit ans, recensement",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Au Grand Reigneville, maison 82 : Henri Sagot, cultivateur, quarante-neuf ans, Scholastique Barre, quarante-sept ans, et leurs enfants, Albert, vingt ans, Amélie, dix-huit ans, et Célestine, huit ans. Image 6, page de gauche.",
+   "fichier": "actes/1881-recensement-sagot-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1906",
+   "titre": "Les Longuet et la grand-mère Barre, recensement",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Au Grand Reigneville, maison 10 : Léopold Longuet, né à Boynes en 1864, cultivateur, sa femme Amélie Sagot, leurs enfants Fernande et Placide, et Scholastique Barre, la mère d'Amélie. Images 8 et 9.",
+   "fichier": "actes/1906-recensement-longuet-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1911",
+   "titre": "Maxime Léopold Longuet, dernier recensement",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Au Grand Reigneville, maison 19 : Léopold Longuet, cultivateur patron, Amélie, Placide, qui travaille avec son père, et Suzanne, née en 1908. Maison 20 : Scholastique, la mère d'Amélie, vit seule. Pages 14 et 15.",
+   "fichier": "actes/1911-recensement-longuet-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1921",
+   "titre": "Amélie Sagot est chef de ménage, recensement",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Au Grand Reigneville, maison 20 : Jeanne Longuet, née en 1863, chef de ménage, et Suzanne, née en 1908. C'est Jeanne Amélie Sagot sous le nom de son mari. Il n'est plus là. Maison 21 : son fils Placide, cultivateur patron, et sa femme Yvonne. Page 14.",
+   "fichier": "actes/1921-recensement-longuet-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1881",
+   "titre": "Marie Louise Boucheny à onze ans, recensement",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Au bourg, maison 25 : Vincent Boucheny, cultivateur, cinquante-deux ans, Éléonore Boutet, quarante-quatre ans, et cinq enfants, Armand, dix-neuf ans, Alcide, seize ans, Louise, onze ans, Augustin, sept ans, et Augustine, cinq ans. Images 3 et 4.",
+   "fichier": "actes/1881-recensement-boucheny-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1896",
+   "titre": "Les Boucheny et deux petites-filles, recensement",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Au bourg, maison 15 : Vincent Boucheny, agriculteur fermier, soixante-six ans, Julienne Boutet, cinquante-huit ans, leur fille Augustine et deux petites-filles, Alice Villain et Aline Boucheny. Image 2, page de droite.",
+   "fichier": "actes/1896-recensement-boucheny-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1906",
+   "titre": "Éléonore Boutet à côté de sa fille, recensement",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Au bourg, maison 16 : Léopold Luche, cultivateur, Augustine Boucheny et leur fille Jeanne. Dans la même maison, Éléonore Boutet, née en 1837, forme un ménage à elle seule. Image 2, page de droite.",
+   "fichier": "actes/1906-recensement-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "1936",
+   "titre": "Gustave Villain et Marie Louise Boucheny, recensement",
+   "commune": "Labrosse",
+   "dit": "Au bourg, maison 41 : Gustave Villain, né à Labrosse en 1862, rentier, et Marie, sa femme, née à Aulnay-la-Rivière en 1870. Page 4.",
+   "fichier": "actes/1936-recensement-villain-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
   }
  ],
  "faits": [
@@ -7748,6 +8160,16 @@
      "sosa": 43,
      "titre": "Adolphine Blondeaux perd sa mère à un an",
      "texte": "Elle naît le 31 août 1842. Sa mère, Marie Louise Octavie Hénon, meurt le 29 décembre 1843 (acte de mariage de 1863, n° 48)."
+    },
+    {
+     "sosa": 40,
+     "titre": "Victor Onézime Lefèvre meurt à Saint-Aubin en 1889",
+     "texte": "Il est cultivateur et meurt chez lui le 30 septembre, à six heures du soir. Son beau-frère Denis Albin Fressart déclare le décès (acte n° 13)."
+    },
+    {
+     "sosa": 41,
+     "titre": "Rose Élisa Fressart meurt huit mois après son mari",
+     "texte": "Elle meurt à Saint-Aubin le 31 mai 1890. Son frère Albin Denis, qui a déjà déclaré la mort de son mari, déclare aussi la sienne. Il a perdu sa propre femme, Émélie Cosson, le 7 mars (actes n° 4 et 5)."
     }
    ]
   },
@@ -7782,7 +8204,7 @@
     {
      "sosa": 13,
      "titre": "Aline Pinard et Paul Victor Foulon ont dix enfants",
-     "texte": "L'arbre de l'association de Lumigny en donne neuf, de Marthe, née en 1890, à Reine, née en 1905. Le recensement de 1921 ajoute Gabriel, né en 1911."
+     "texte": "Neuf vivent avec eux en 1906, de Marthe, née en 1890, à Reine, née en 1905. Gabriel naît en 1911 (recensements de Lumigny)."
     },
     {
      "sosa": 14,
@@ -7792,7 +8214,7 @@
     {
      "sosa": 28,
      "titre": "Trois générations sous le même toit",
-     "texte": "En 1906, à Yèvre-la-Ville, Maxime Léopold et Jeanne Amélie vivent avec leurs enfants Fernande et Placide, et avec la mère de Jeanne Amélie, Scholastique Barre (transcription automatique du recensement)."
+     "texte": "En 1906, à Yèvre-la-Ville, Maxime Léopold et Jeanne Amélie vivent avec leurs enfants Fernande et Placide, et avec la mère de Jeanne Amélie, Scholastique Barre (recensement, images 8 et 9)."
     },
     {
      "sosa": 56,
@@ -8038,6 +8460,71 @@
      "sosa": 212,
      "titre": "Un garde-vente dans la famille",
      "texte": "Denis Camus surveille les coupes de bois à Amillis. C'est l'acte de décès de sa veuve qui donne son métier, en 1809."
+    },
+    {
+     "sosa": 26,
+     "titre": "Deux frères Foulon épousent deux sœurs Pinard",
+     "texte": "Le 4 août 1897, à Ormeaux, Paul Victor et Léon Foulon déclarent ensemble la mort de Charles Pinard. L'acte les dit tous les deux « gendres du défunt » (acte n° 15)."
+    },
+    {
+     "sosa": 26,
+     "titre": "Un petit-fils naît trois semaines avant sa mort",
+     "texte": "Aimé Victor Foulon naît à Ormeaux le 14 juillet 1897. Son grand-père Charles Pinard meurt le 4 août. Les deux actes sont sur la même page du registre."
+    },
+    {
+     "sosa": 54,
+     "titre": "Paul Victor Foulon déclare trois morts de la famille de sa femme",
+     "texte": "À Ormeaux, il déclare son beau-père en août 1897, le grand-père de sa femme en décembre, puis sa belle-mère en décembre 1903 (actes n° 15, 19 et 17)."
+    },
+    {
+     "sosa": 54,
+     "titre": "Germain Richard finit ses jours chez sa fille",
+     "texte": "En 1891, à quatre-vingts ans, il vit avec sa femme. Elle meurt en mai 1895. En 1896, il habite chez sa fille Zétulbée et son gendre. Il meurt en décembre 1897, quatre mois après ce gendre (recensements et acte de décès)."
+    },
+    {
+     "sosa": 27,
+     "titre": "Zétulbée Richard est couturière à quatorze ans",
+     "texte": "En 1851, à Ormeaux, elle vit chez sa grand-mère Marie Quintienne Dorbais. Ses parents habitent le même village (recensement)."
+    },
+    {
+     "sosa": 12,
+     "titre": "Neuf, puis onze Foulon sous le même toit",
+     "texte": "À Ormeaux en 1901, Paul Victor et Aline vivent avec sept enfants. À Lumigny en 1906, ils en ont neuf avec eux. En 1931, Aline est veuve et vit seule (recensements)."
+    },
+    {
+     "sosa": 24,
+     "titre": "Victor Napoléon Foulon meurt à Pontault en 1912",
+     "texte": "Il a soixante-quatorze ans et il est encore dit journalier. Sa femme meurt vingt-huit mois après lui, le 12 septembre 1914 (actes n° 11 et 25)."
+    },
+    {
+     "sosa": 28,
+     "titre": "Les Longuet se passent la ferme de Yèvre-la-Ville",
+     "texte": "En 1911, Maxime Léopold est cultivateur patron et son fils Placide travaille avec lui. En 1921, le père n'est plus là et Placide est patron à son tour. La mère habite la maison voisine (recensements)."
+    },
+    {
+     "sosa": 59,
+     "titre": "Scholastique Barre reste auprès de sa fille",
+     "texte": "En 1906, elle vit chez sa fille Amélie. En 1911, elle vit seule dans la maison d'à côté (recensements de Yèvre-la-Ville)."
+    },
+    {
+     "sosa": 31,
+     "titre": "Marie Louise Boucheny a quatre frères et sœurs",
+     "texte": "Armand, Alcide, Augustin et Augustine. En 1881, elle a onze ans et ses parents cultivent à Aulnay-la-Rivière (recensement)."
+    },
+    {
+     "sosa": 63,
+     "titre": "Éléonore Boutet garde ses petites-filles",
+     "texte": "En 1896, deux petites-filles vivent chez elle, à Aulnay-la-Rivière : Alice Villain et Aline Boucheny. En 1906, veuve, elle partage la maison de sa fille Augustine (recensements)."
+    },
+    {
+     "sosa": 30,
+     "titre": "Gustave Villain et Marie Louise Boucheny vivent encore en 1936",
+     "texte": "Ils habitent au bourg de Labrosse. Il a soixante-treize ans, elle en a soixante-six. Il est rentier (recensement)."
+    },
+    {
+     "sosa": 52,
+     "titre": "Neuf personnes chez Noël Clovis Pinart en 1836",
+     "texte": "Veuf, il s'est remarié. Six enfants Pinart et une fille de sa seconde femme vivent avec eux à Mortcerf (recensement)."
     }
    ]
   },
