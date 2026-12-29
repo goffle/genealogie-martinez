@@ -1110,6 +1110,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de naissance, Châteaubleau, 23 octobre 1807, n° 11",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Recensement de Châteaubleau, 1846",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934021/1003719:1039859:1003936:1003937:1038385:17985:206234:934021/1080/1920"
+    },
+    {
      "nom": "Acte de mariage, Châteaubleau, 1831, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
     },
@@ -1149,6 +1157,10 @@
    "deces": "8 novembre 1847",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Châteaubleau, 13 février 1811",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Châteaubleau, 1831, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
@@ -1514,10 +1526,18 @@
    "sosa": 62,
    "prenoms": "Pierre Vincent",
    "nom": "Boucheny",
-   "naissance": "1829",
+   "naissance": "1er août 1829",
    "deces": "1899",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Bromeilles, 1er août 1829, 558 O-SUPPL 1 E/10, image 52",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de sa fille, Aulnay-la-Rivière, 1890 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
@@ -1527,15 +1547,26 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "lieu_naissance": "Bromeilles, Loiret",
+   "mariage": "25 juin 1857 à Aulnay-la-Rivière",
+   "note": "Il est né au hameau de Bainvilliers. L'acte de mariage dit qu'il a été remplacé au service militaire en 1855."
   },
   {
    "sosa": 63,
    "prenoms": "Julienne Éléonore",
    "nom": "Boutet",
-   "naissance": "1837",
-   "preuve": "recoupe",
+   "naissance": "31 juillet 1837",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Aulnay-la-Rivière, 31 juillet 1837, EC 3490, image 48",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de sa fille, Aulnay-la-Rivière, 1890 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
@@ -1544,7 +1575,10 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Aulnay-la-Rivière, Loiret",
+   "mariage": "25 juin 1857 à Aulnay-la-Rivière",
+   "note": "Son acte de naissance l'appelle Éléonore Julienne."
   },
   {
    "sosa": 80,
@@ -1832,8 +1866,24 @@
    "nom": "Foulon",
    "naissance": "14 août 1776",
    "deces": "8 novembre 1856",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Nangis, 7 février 1798",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Châteaubleau, 15 août 1776",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Châteaubleau, 8 novembre 1856, n° 12",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
+    {
+     "nom": "Recensement de Châteaubleau, 1856",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/935141/1003719:1039859:1003936:1003937:1038385:17985:206299:935141/1080/1920"
+    },
     {
      "nom": "Acte de mariage de son fils, Châteaubleau, 1831, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
@@ -1854,7 +1904,7 @@
    "lieu_naissance": "Châteaubleau, Seine-et-Marne",
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
    "mariage": "7 février 1798 à Nangis",
-   "metier": "Propriétaire en 1836",
+   "metier": "Charron, propriétaire en 1836, rentier en 1856",
    "bref": "Propriétaire à Châteaubleau, mort à quatre-vingts ans"
   },
   {
@@ -1863,8 +1913,20 @@
    "nom": "Fromont",
    "naissance": "20 juin 1775",
    "deces": "26 février 1858",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Nangis, 7 février 1798",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Nangis, 20 juin 1775",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Châteaubleau, 26 février 1858, n° 5",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+    },
     {
      "nom": "Acte de mariage de son fils, Châteaubleau, 1831, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
@@ -1890,9 +1952,17 @@
    "sosa": 98,
    "prenoms": "Hubert Nicolas",
    "nom": "Roche",
-   "naissance": "vers 1785",
-   "preuve": "recoupe",
+   "naissance": "17 septembre 1783",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Vieux-Champagne, 18 septembre 1783",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    },
     {
      "nom": "Acte de mariage de sa fille, Châteaubleau, 1831, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
@@ -1903,16 +1973,25 @@
     }
    ],
    "mariage": "27 novembre 1809 à Châteaubleau",
-   "metier": "Manouvrier"
+   "metier": "Charretier, puis manouvrier",
+   "lieu_naissance": "Vieux-Champagne, Seine-et-Marne"
   },
   {
    "sosa": 99,
    "prenoms": "Louise Marie Madelaine",
    "nom": "Champy",
-   "naissance": "vers 1789",
+   "naissance": "25 mai 1789",
    "deces": "16 novembre 1842",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Châteaubleau, 25 mai 1789",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Acte de mariage de sa fille, Châteaubleau, 1831, n° 4",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
@@ -1923,7 +2002,9 @@
     }
    ],
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
-   "mariage": "27 novembre 1809 à Châteaubleau"
+   "mariage": "27 novembre 1809 à Châteaubleau",
+   "lieu_naissance": "Châteaubleau, Seine-et-Marne",
+   "note": "Son acte de mariage la fait naître en 1787. Son baptême est du 25 mai 1789."
   },
   {
    "sosa": 100,
@@ -1998,9 +2079,17 @@
    "prenoms": "Denis Nicolas",
    "nom": "Camus",
    "naissance": "vers 1766",
-   "deces": "1811",
+   "deces": "28 avril 1811",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Amillis, 28 avril 1811",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+    },
+    {
+     "nom": "Acte de décès de Louise Sablon, Amillis, 16 janvier 1809",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Mortcerf, 1813",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
@@ -2010,16 +2099,22 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "lieu_deces": "Amillis, Seine-et-Marne"
+   "lieu_deces": "Amillis, Seine-et-Marne",
+   "metier": "Journalier, puis manouvrier",
+   "note": "Les actes d'Amillis l'appellent Nicolas Denis. Il se remarie après 1808."
   },
   {
    "sosa": 107,
    "prenoms": "Jeanne Louise Véronique",
    "nom": "Lavigne",
    "naissance": "vers 1766",
-   "deces": "1808",
+   "deces": "8 novembre 1808",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Amillis, 8 novembre 1808",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Mortcerf, 1813",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
@@ -2154,6 +2249,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de naissance de Louis Étienne Longuet, Boynes, 24 nivôse an IX, 4 NUM 50/1, image 209",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
     },
@@ -2175,10 +2274,18 @@
    "sosa": 113,
    "prenoms": "Marie Reine",
    "nom": "Molveau",
-   "naissance": "27 juillet 1804",
-   "deces": "1868",
+   "naissance": "26 juillet 1804",
+   "deces": "19 janvier 1868",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de Marie Reine Molveau, Boynes, 8 thermidor an XII, 4 NUM 50/4, image 33",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Table des décès de Boynes, 1863-1872, EC 52653, image 20",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
@@ -2190,7 +2297,9 @@
    ],
    "mariage": "12 janvier 1829 à Boynes, Loiret",
    "metier": "Vigneronne",
-   "note": "Les actes l'appellent Marie Reine ou Marie Anne, Molveau ou Molvot."
+   "note": "Les actes l'appellent Marie Reine ou Marie Anne, Molveau ou Molvot.",
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret"
   },
   {
    "sosa": 114,
@@ -2251,10 +2360,14 @@
    "sosa": 116,
    "prenoms": "Étienne Nicolas Éloi",
    "nom": "Sagot",
-   "naissance": "1795",
+   "naissance": "24 septembre 1795",
    "deces": "1876",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2265,16 +2378,22 @@
     }
    ],
    "metier": "Cultivateur",
-   "note": "L'arbre en ligne le fait mourir en 1876. Il n'est pas dans la table des décès de Yèvre-la-Ville cette année-là."
+   "note": "L'arbre en ligne le fait mourir en 1876. Il n'est pas dans la table des décès de Yèvre-la-Ville cette année-là.",
+   "lieu_naissance": "Léouville, Loiret",
+   "mariage": "31 mai 1824 à Léouville"
   },
   {
    "sosa": 117,
    "prenoms": "Marie Françoise",
    "nom": "Beaufort",
-   "naissance": "1797",
+   "naissance": "26 mai 1797",
    "deces": "1868",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2285,7 +2404,9 @@
     }
    ],
    "metier": "Cultivatrice",
-   "note": "L'arbre en ligne la fait mourir en 1868. Elle n'est pas dans la table des décès de Yèvre-la-Ville cette année-là."
+   "note": "L'arbre en ligne la fait mourir en 1868. Elle n'est pas dans la table des décès de Yèvre-la-Ville cette année-là.",
+   "lieu_naissance": "Guignonville, Loiret",
+   "mariage": "31 mai 1824 à Léouville"
   },
   {
    "sosa": 118,
@@ -2340,10 +2461,14 @@
    "sosa": 120,
    "prenoms": "Auguste",
    "nom": "Villain",
-   "naissance": "1805",
+   "naissance": "14 novembre 1805",
    "deces": "11 septembre 1844",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 28 mai 1827, 4 NUM 57/2, images 38 et 39",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Auguste Villain, Manchecourt, 1844, n° 11 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2362,16 +2487,22 @@
     }
    ],
    "lieu_deces": "Manchecourt, Loiret",
-   "metier": "Vigneron, puis manouvrier"
+   "metier": "Vigneron, puis manouvrier",
+   "lieu_naissance": "Manchecourt, Loiret",
+   "mariage": "28 mai 1827 à Labrosse"
   },
   {
    "sosa": 121,
    "prenoms": "Marie Geneviève Désirée",
    "nom": "Pouzot",
-   "naissance": "1804",
+   "naissance": "6 décembre 1804",
    "deces": "1871",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 28 mai 1827, 4 NUM 57/2, images 38 et 39",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Auguste Villain, Manchecourt, 1844, n° 11 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2389,7 +2520,9 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "L'acte de naissance de son fils, en 1830, l'appelle Geneviève Sophie. L'acte de décès de son mari, en 1844, écrit Marie Geneviève Désirée. Son décès de 1871 n'est pas vérifié."
+   "note": "L'acte de naissance de son fils, en 1830, l'appelle Geneviève Sophie. L'acte de décès de son mari, en 1844, écrit Marie Geneviève Désirée. Son décès de 1871 n'est pas vérifié.",
+   "lieu_naissance": "Labrosse, Loiret",
+   "mariage": "28 mai 1827 à Labrosse"
   },
   {
    "sosa": 122,
@@ -2439,6 +2572,82 @@
    "mariage": "19 mai 1829 à Labrosse",
    "metier": "Cultivatrice",
    "note": "Son acte de mariage la dit née à Césarville, son acte de décès à Labrosse. Le premier donne la date exacte, il est plus sûr."
+  },
+  {
+   "sosa": 124,
+   "prenoms": "Victor Séverin",
+   "nom": "Boucheny",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Bromeilles, 1er août 1829, 558 O-SUPPL 1 E/10, image 52",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "naissance": "vers 1800",
+   "metier": "Vigneron, puis cultivateur à Bainvilliers",
+   "deces": "après 1857"
+  },
+  {
+   "sosa": 125,
+   "prenoms": "Marie Michelle",
+   "nom": "Fouquet",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Bromeilles, 1er août 1829, 558 O-SUPPL 1 E/10, image 52",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "naissance": "vers 1801",
+   "deces": "après 1857"
+  },
+  {
+   "sosa": 126,
+   "prenoms": "Étienne Pierre, dit Pierre",
+   "nom": "Boutet",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 24 novembre 1856, EC 3492, image 21",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "naissance": "vers 1796",
+   "deces": "24 novembre 1856",
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "metier": "Cultivateur"
+  },
+  {
+   "sosa": 127,
+   "prenoms": "Apolline",
+   "nom": "Aussenard",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Aulnay-la-Rivière, 31 juillet 1837, EC 3490, image 48",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "naissance": "vers 1799",
+   "deces": "après 1857",
+   "metier": "Cultivatrice"
   },
   {
    "sosa": 160,
@@ -2696,8 +2905,20 @@
    "nom": "Foulon",
    "naissance": "25 janvier 1741",
    "deces": "24 février 1806",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Cucharmoy, 7 juillet 1767",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Fontains, 26 janvier 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142062/870:991974:18207:142062/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Châteaubleau, 24 février 1806, n° 10",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=charles"
@@ -2710,16 +2931,25 @@
    "lieu_naissance": "Fontains, Seine-et-Marne",
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
    "mariage": "7 juillet 1767 à Cucharmoy",
-   "fratrie": "Louis (1744-1763), Jean (1749-1797), Nicolas (1759-1831), et plusieurs enfants morts petits"
+   "fratrie": "Louis (1744-1763), Jean (1749-1797), Nicolas (1759-1831), et plusieurs enfants morts petits",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 193,
    "prenoms": "Anne",
    "nom": "Gouvion",
-   "naissance": "18 septembre 1727",
+   "naissance": "vers 1735",
    "deces": "3 septembre 1800",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Cucharmoy, 7 juillet 1767",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Châteaubleau, an VIII, n° 6",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=gouvion&p=anne"
@@ -2729,7 +2959,7 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "note": "L'arbre la fait naître en 1727, et son fils Jean en 1776 : elle aurait eu 49 ans. L'une des dates est sans doute fausse.",
+   "note": "L'arbre la fait naître en 1727. Son acte de décès lui donne soixante-cinq ans en 1800, donc une naissance vers 1735.",
    "lieu_naissance": "Cucharmoy, Seine-et-Marne",
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
    "mariage": "7 juillet 1767 à Cucharmoy"
@@ -2740,14 +2970,23 @@
    "nom": "Fromont",
    "naissance": "vers 1741",
    "deces": "12 février 1788",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Nangis, 7 février 1798",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Nangis, 12 février 1788",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140950/870:991974:18349:140950/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "lieu_deces": "Nangis, Seine-et-Marne"
+   "lieu_deces": "Nangis, Seine-et-Marne",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 195,
@@ -2755,32 +2994,89 @@
    "nom": "Lecray",
    "naissance": "vers 1749",
    "deces": "1802",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Nangis, 7 février 1798",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ]
+  },
+  {
+   "sosa": 196,
+   "prenoms": "Nicolas",
+   "nom": "Roche",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême de son fils, Vieux-Champagne, 1783",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    }
+   ],
+   "naissance": "vers 1753",
+   "deces": "après 1809",
+   "metier": "Charretier à Vieux-Champagne"
+  },
+  {
+   "sosa": 197,
+   "prenoms": "Geneviève",
+   "nom": "Bridou",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême de son fils, Vieux-Champagne, 1783",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    }
+   ],
+   "deces": "avant 1809"
   },
   {
    "sosa": 198,
    "prenoms": "Cyprien",
    "nom": "Champy",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême de sa fille, Châteaubleau, 25 mai 1789",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Manouvrier et bûcheron"
   },
   {
    "sosa": 199,
    "prenoms": "Marie Louise",
    "nom": "Menil",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême de sa fille, Châteaubleau, 25 mai 1789",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -2887,6 +3183,36 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ]
+  },
+  {
+   "sosa": 212,
+   "prenoms": "Denis",
+   "nom": "Camus",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès de Louise Sablon, Amillis, 16 janvier 1809",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+    }
+   ],
+   "deces": "avant 1809",
+   "metier": "Garde-vente à Amillis"
+  },
+  {
+   "sosa": 213,
+   "prenoms": "Louise",
+   "nom": "Sablon",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès de Louise Sablon, Amillis, 16 janvier 1809",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+    }
+   ],
+   "naissance": "vers 1742",
+   "deces": "16 janvier 1809",
+   "lieu_deces": "Amillis, Seine-et-Marne",
+   "note": "Veuve de Denis Camus, elle épouse Jean Louis Genty."
   },
   {
    "sosa": 214,
@@ -3097,6 +3423,10 @@
    "note": "Présent au mariage de son fils en 1829.",
    "sources": [
     {
+     "nom": "Acte de naissance de Louis Étienne Longuet, Boynes, 24 nivôse an IX, 4 NUM 50/1, image 209",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
     },
@@ -3104,7 +3434,8 @@
      "nom": "Acte de décès de Louis Étienne Longuet, Boynes, 1855, n° 11",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
-   ]
+   ],
+   "metier": "Vigneron à Boynes"
   },
   {
    "sosa": 225,
@@ -3114,6 +3445,10 @@
    "lieu_deces": "Boynes, Loiret",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de Louis Étienne Longuet, Boynes, 24 nivôse an IX, 4 NUM 50/1, image 209",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
@@ -3129,9 +3464,17 @@
    "prenoms": "Charles Denis",
    "nom": "Molveau",
    "naissance": "1761",
-   "deces": "1838",
+   "deces": "22 mars 1838",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Charles Denis Molveau, Boynes, 22 mars 1838, EC 3618",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance de Marie Reine Molveau, Boynes, 8 thermidor an XII, 4 NUM 50/4, image 33",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
@@ -3141,16 +3484,27 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "metier": "Vigneron"
+   "metier": "Vigneron",
+   "lieu_naissance": "Dadonville, Loiret",
+   "lieu_deces": "Boynes, Loiret",
+   "note": "Marie Reine Marchand est sa troisième femme (acte de décès)."
   },
   {
    "sosa": 227,
    "prenoms": "Marie Reine",
    "nom": "Marchand",
    "naissance": "1778",
-   "deces": "1851",
+   "deces": "5 mai 1851",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de Marie Reine Molveau, Boynes, 8 thermidor an XII, 4 NUM 50/4, image 33",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Table des décès de Boynes, 1843-1852, EC 3619, image 22",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
@@ -3159,7 +3513,8 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Boynes, Loiret"
   },
   {
    "sosa": 228,
@@ -3219,20 +3574,29 @@
    "sosa": 232,
    "prenoms": "Éloi",
    "nom": "Sagot",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "metier": "Cultivateur à Léouville"
   },
   {
    "sosa": 233,
    "prenoms": "Catherine",
    "nom": "Cavoisi",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -3243,27 +3607,38 @@
    "sosa": 234,
    "prenoms": "André Félix",
    "nom": "Beaufort",
-   "deces": "1796",
-   "preuve": "arbre",
+   "deces": "20 octobre 1796",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Guignonville, Loiret",
+   "metier": "Cordonnier"
   },
   {
    "sosa": 235,
    "prenoms": "Marie Thérèse",
    "nom": "Malbranche",
-   "deces": "1798",
-   "preuve": "arbre",
+   "deces": "1er novembre 1798",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Guignonville, Loiret"
   },
   {
    "sosa": 236,
@@ -3388,14 +3763,24 @@
    "prenoms": "Étienne",
    "nom": "Pouzot",
    "naissance": "1779",
-   "deces": "1814",
-   "preuve": "arbre",
+   "deces": "28 janvier 1814",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 28 mai 1827, 4 NUM 57/2, images 38 et 39",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Labrosse, 28 janvier 1814, 4 NUM 57/3, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Labrosse, Loiret",
+   "metier": "Maçon"
   },
   {
    "sosa": 243,
@@ -3403,8 +3788,12 @@
    "nom": "Pochon",
    "naissance": "1773",
    "deces": "1832",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Labrosse, 28 mai 1827, 4 NUM 57/2, images 38 et 39",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -3416,8 +3805,12 @@
    "prenoms": "Jean",
    "nom": "Marchand",
    "naissance": "1762",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de son fils, Labrosse, 1829 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
@@ -3435,8 +3828,12 @@
    "nom": "Moreau",
    "naissance": "1770",
    "deces": "30 octobre 1826",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de son fils, Labrosse, 1829 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
@@ -3451,10 +3848,18 @@
    "sosa": 246,
    "prenoms": "Antoine",
    "nom": "Aubin",
-   "naissance": "1756",
-   "deces": "1837",
-   "preuve": "recoupe",
+   "naissance": "vers 1753",
+   "deces": "10 juillet 1837",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Labrosse, 10 juillet 1837, EC 4023, images 9 et 10",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de sa fille, Labrosse, 1829 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
@@ -3464,16 +3869,26 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "metier": "Manouvrier à Labrosse"
+   "metier": "Manouvrier à Labrosse",
+   "lieu_deces": "Labrosse, Loiret",
+   "note": "L'arbre le fait naître en 1756. Son acte de décès lui donne quatre-vingt-quatre ans."
   },
   {
    "sosa": 247,
    "prenoms": "Marie Anne",
    "nom": "Gauberville",
-   "naissance": "1764",
-   "deces": "1830",
-   "preuve": "recoupe",
+   "naissance": "vers 1762",
+   "deces": "26 août 1830",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Labrosse, 26 août 1830, 4 NUM 57/3, image 39",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de sa fille, Labrosse, 1829 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
@@ -3482,7 +3897,35 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Labrosse, Loiret",
+   "note": "L'arbre la fait naître en 1764. Son acte de décès lui donne soixante-huit ans."
+  },
+  {
+   "sosa": 252,
+   "prenoms": "Jacques",
+   "nom": "Boutet",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 24 novembre 1856, EC 3492, image 21",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "deces": "avant 1856"
+  },
+  {
+   "sosa": 253,
+   "prenoms": "Catherine",
+   "nom": "Lebègue",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 24 novembre 1856, EC 3492, image 21",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "deces": "avant 1856"
   },
   {
    "sosa": 384,
@@ -3490,8 +3933,20 @@
    "nom": "Foulon",
    "naissance": "20 mai 1713",
    "deces": "23 avril 1763",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Fontains, 24 novembre 1739",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Vieux-Champagne, 20 mai 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141532/870:991974:18532:141532/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Châteaubleau, 23 avril 1763",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Arbre de Frédéric Peyron (Geneanet)",
      "url": "https://gw.geneanet.org/fredericpeyron?lang=fr&n=foulon&oc=1&p=charles"
@@ -3504,7 +3959,7 @@
    "lieu_naissance": "Vieux-Champagne, Seine-et-Marne",
    "lieu_deces": "Châteaubleau, Seine-et-Marne",
    "mariage": "24 novembre 1739 à Fontains",
-   "metier": "Manouvrier",
+   "metier": "Laboureur, puis manouvrier",
    "note": "L'arbre d'Eric Flagey dit « vers 1713 ». Le jour vient de l'acte de baptême cité par Frédéric Peyron."
   },
   {
@@ -3512,9 +3967,17 @@
    "prenoms": "Catherine",
    "nom": "Picard",
    "naissance": "29 janvier 1717",
-   "deces": "17 juillet 1787",
-   "preuve": "arbre",
+   "deces": "16 juillet 1787",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Fontains, 24 novembre 1739",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+    },
+    {
+     "nom": "Acte d’inhumation, Châteaubleau, 17 juillet 1787",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=picard&p=catherine"
@@ -3534,21 +3997,34 @@
    "nom": "Gouvion",
    "naissance": "vers 1695",
    "deces": "10 janvier 1768",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Cucharmoy, 7 juillet 1767",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+    },
+    {
+     "nom": "Acte d’inhumation, Cucharmoy, 10 janvier 1768",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "lieu_deces": "Cucharmoy, Seine-et-Marne"
+   "lieu_deces": "Cucharmoy, Seine-et-Marne",
+   "metier": "Maître cordonnier"
   },
   {
    "sosa": 387,
    "prenoms": "Geneviève",
    "nom": "Chapelain",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Cucharmoy, 7 juillet 1767",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -3817,8 +4293,12 @@
    "sosa": 452,
    "prenoms": "Étienne",
    "nom": "Molveau",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Charles Denis Molveau, Boynes, 22 mars 1838, EC 3618",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -3829,8 +4309,12 @@
    "sosa": 453,
    "prenoms": "Étiennette",
    "nom": "Berger",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Charles Denis Molveau, Boynes, 22 mars 1838, EC 3618",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -4115,8 +4599,16 @@
    "sosa": 768,
    "prenoms": "Jean",
    "nom": "Foulon",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Fontains, 24 novembre 1739",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+    },
+    {
+     "nom": "Acte d’inhumation, Châteaubleau, 23 novembre 1725",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920"
+    },
     {
      "nom": "Arbre de Frédéric Peyron (Geneanet)",
      "url": "https://gw.geneanet.org/fredericpeyron?lang=fr&n=foulon&oc=1&p=charles"
@@ -4135,8 +4627,16 @@
    "sosa": 769,
    "prenoms": "Marguerite",
    "nom": "Macquin",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Fontains, 24 novembre 1739",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+    },
+    {
+     "nom": "Acte d’inhumation, Châteaubleau, 14 décembre 1727",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920"
+    },
     {
      "nom": "Arbre de Frédéric Peyron (Geneanet)",
      "url": "https://gw.geneanet.org/fredericpeyron?lang=fr&n=foulon&oc=1&p=charles"
@@ -4157,8 +4657,12 @@
    "nom": "Picard",
    "naissance": "vers 1678",
    "deces": "1725",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Fontains, 24 novembre 1739",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -4171,8 +4675,12 @@
    "nom": "Michel",
    "naissance": "vers 1683",
    "deces": "1735",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Fontains, 24 novembre 1739",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5895,10 +6403,10 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
   },
   {
-   "sosa": 31,
-   "titre": "Les parents de Pierre Vincent Boucheny et de Julienne Boutet",
-   "texte": "L'arbre Les Familles du Loiret s'arrête à eux. C'est le bout de cette branche.",
-   "lien": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+   "sosa": 50,
+   "titre": "La naissance de Félix Turgeon, à Mortagne",
+   "texte": "Il naît vers 1813, sans doute à Mortagne, dans l'Orne, d'où vient son père. Le nom de sa mère manque encore. Les Archives de l'Orne ne mettent plus leurs registres en ligne avant mars 2027.",
+   "lien": "https://archives.orne.fr/"
   }
  ],
  "parcours": [],
@@ -6066,6 +6574,18 @@
   "Saint-Jean-les-Deux-Jumeaux": [
    48.9381,
    3.0291
+  ],
+  "Bromeilles": [
+   48.1855,
+   2.4906
+  ],
+  "Dadonville": [
+   48.1483,
+   2.2663
+  ],
+  "Guignonville": [
+   48.1936,
+   2.1155
   ]
  },
  "actes": [
@@ -6795,6 +7315,334 @@
    "dit": "Elle meurt le 1er brumaire an XIII, à deux heures du soir, à quarante et un ans. Elle est née à La Celle, fille de Pierre Vion et de Marie Vion. Son mari, Louis Pinart, et son frère Pierre Louis Vion, vigneron à La Celle, déclarent le décès et signent. Cote 5MI3243, vue 104.",
    "fichier": "actes/1804-10-23-deces-vion-mortcerf.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
+  },
+  {
+   "date": "15 août 1776",
+   "titre": "Baptême de Jean Foulon",
+   "commune": "Châteaubleau",
+   "dit": "Né la veille, il est le fils de Charles Foulon et d'Anne Gouvion. Vue 102.",
+   "fichier": "actes/1776-08-15-bapteme-foulon-jean-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "8 novembre 1856",
+   "titre": "Décès de Jean Foulon",
+   "commune": "Châteaubleau",
+   "dit": "Il meurt chez lui à deux heures du matin, à quatre-vingts ans. L'acte rappelle sa naissance le 14 août 1776 et ses parents, Charles Foulon et Anne Gouvion. Sa femme, Catherine Françoise Fromont, lui survit. Ses fils Auguste et Charles Médard, manouvriers, déclarent le décès et signent. Vues 330 et 331, acte n° 12.",
+   "fichier": "actes/1856-11-08-deces-foulon-jean-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+  },
+  {
+   "date": "26 février 1858",
+   "titre": "Décès de Catherine Françoise Fromont",
+   "commune": "Châteaubleau",
+   "dit": "Veuve de Jean Foulon, elle meurt à quatre-vingt-deux ans. Elle est née à Nangis le 20 juin 1775, fille de Jean Fromont et de Jeanne Lecray. Ses fils Auguste et Charles Médard déclarent le décès. Vue 341, acte n° 5.",
+   "fichier": "actes/1858-02-26-deces-fromont-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
+  },
+  {
+   "date": "23 octobre 1807",
+   "titre": "Naissance de François Rose Napoléon Foulon",
+   "commune": "Châteaubleau",
+   "dit": "Son père, Jean Foulon, est charron. Sa mère a trente-deux ans. Vue 125, acte n° 11.",
+   "fichier": "actes/1807-10-23-naissance-foulon-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+  },
+  {
+   "date": "24 février 1806",
+   "titre": "Décès de Charles Foulon",
+   "commune": "Châteaubleau",
+   "dit": "Veuf d'Anne Gouvion, il meurt à soixante-cinq ans dans la maison de son fils. Il est né à Fontains, fils de Charles Foulon et de Catherine Picard. Vue 109, acte n° 10.",
+   "fichier": "actes/1806-02-24-deces-foulon-charles-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+  },
+  {
+   "date": "3 septembre 1800",
+   "titre": "Décès d'Anne Gouvion",
+   "commune": "Châteaubleau",
+   "dit": "Elle meurt à six heures du soir, à soixante-cinq ans. Son mari Charles, manouvrier, et son fils Jean signent. L'officier avait d'abord écrit « Catherine », puis il a corrigé en « Anne ». L'acte est du 17 fructidor an VIII. Vue 29, acte n° 6.",
+   "fichier": "actes/1800-09-03-deces-gouvion-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+  },
+  {
+   "date": "23 avril 1763",
+   "titre": "Décès de Charles Foulon, le père",
+   "commune": "Châteaubleau",
+   "dit": "Il meurt vers cinquante ans. Sa femme est Catherine Picard, ses fils sont présents. Sur la même page, son fils Louis meurt le 10 mai, à vingt et un ans environ. L'acte de Louis dit que son père était laboureur. Vue 51.",
+   "fichier": "actes/1763-04-23-deces-foulon-charles-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "17 juillet 1787",
+   "titre": "Inhumation de Catherine Picard",
+   "commune": "Châteaubleau",
+   "dit": "Elle a environ soixante-huit ans selon l'acte. Elle est veuve en secondes noces de Louis Joseph Debled. Ses fils Foulon sont présents. Vue 146.",
+   "fichier": "actes/1787-07-17-inhumation-picard-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "23 novembre 1776",
+   "titre": "Décès de Louis Joseph Debled, second mari de Catherine Picard",
+   "commune": "Châteaubleau",
+   "dit": "Manouvrier, il meurt vers cinquante-cinq ans. Charles Foulon, son beau-fils, signe l'acte. Vue 102.",
+   "fichier": "actes/1776-11-23-deces-debled-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "27 novembre 1809",
+   "titre": "Mariage de Hubert Nicolas Roche et Marie Magdelaine Louise Champy",
+   "commune": "Châteaubleau",
+   "dit": "Il est charretier à Vieux-Champagne, fils de Nicolas Roche, charretier, cinquante-six ans, et de Geneviève Bridou, déjà morte. Elle est la fille de Cyprien Champy, manouvrier, et de Louise Menil, morts tous les deux. Témoins : Hubert Garnier, membre de la Légion d'honneur et parrain du marié, et Charles Menil, cultivateur, oncle de la mariée. L'acte la fait naître en 1787, son baptême est de 1789. Vues 146 et 147, acte n° 14.",
+   "fichier": "actes/1809-11-27-mariage-roche-champy-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+  },
+  {
+   "date": "25 mai 1789",
+   "titre": "Baptême de Marie Louise Magdelaine Champy",
+   "commune": "Châteaubleau",
+   "dit": "Elle est la fille de Cyprien Champy, manouvrier, et de Marie Louise Menil. Sa marraine est Marie Madeleine Robert. Vue 154.",
+   "fichier": "actes/1789-05-25-bapteme-champy-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "13 février 1811",
+   "titre": "Naissance de Louise Magdeleine Roche",
+   "commune": "Châteaubleau",
+   "dit": "Elle naît à une heure du matin. Son père, Hubert Nicolas Roche, est charretier. Huit jours plus tard, son oncle Louis Champy, bûcheron, se marie : l'acte est sur la même page. Vue 159.",
+   "fichier": "actes/1811-02-13-naissance-roche-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
+  },
+  {
+   "date": "23 novembre 1725",
+   "titre": "Inhumation de Jean Foulon, laboureur",
+   "commune": "Châteaubleau",
+   "dit": "Il a cinquante-huit ans environ. Ses enfants sont présents, avec Louis Gautrin, son beau-frère. Vue 85.",
+   "fichier": "actes/1725-11-23-inhumation-foulon-jean-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920"
+  },
+  {
+   "date": "14 décembre 1727",
+   "titre": "Inhumation de Marguerite Macquin",
+   "commune": "Châteaubleau",
+   "dit": "Le curé l'appelle Élisabeth Machin. Elle est veuve de Jean Foulon et a cinquante-huit ans environ. Elle est enterrée dans l'église, ses enfants sont présents. Vue 91.",
+   "fichier": "actes/1727-12-14-inhumation-macquin-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920"
+  },
+  {
+   "date": "7 février 1798",
+   "titre": "Mariage de Jean Foulon et Catherine Françoise Fromont",
+   "commune": "Nangis",
+   "dit": "Il est garçon charron et habite chez Simon Colas, charron. Il est le fils de Charles Foulon, manouvrier à Châteaubleau, et d'Anne Gouvion. Elle a vingt-deux ans, fille de Jean Fromont, manouvrier, déjà mort, et de Jeanne Lecray. L'acte est du 19 pluviôse an VI. Vue 443.",
+   "fichier": "actes/1798-02-07-mariage-foulon-fromont-nangis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
+  },
+  {
+   "date": "20 juin 1775",
+   "titre": "Baptême de Catherine Françoise Fromont",
+   "commune": "Nangis",
+   "dit": "L'encre est presque effacée. L'acte se trouve en bas de la page de gauche. Vue 340.",
+   "fichier": "actes/1775-06-20-bapteme-fromont-nangis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+  },
+  {
+   "date": "12 février 1788",
+   "titre": "Décès de Jean Fromont",
+   "commune": "Nangis",
+   "dit": "Il meurt à quarante-sept ans et il est enterré le lendemain au cimetière. Deux cousins sont présents, dont François Charles Fromond. Jean Claude Mignot, maître d'école, signe. Vue 323.",
+   "fichier": "actes/1788-02-12-deces-fromont-jean-nangis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140950/870:991974:18349:140950/1080/1920"
+  },
+  {
+   "date": "24 novembre 1739",
+   "titre": "Mariage de Charles Foulon et Catherine Picard",
+   "commune": "Fontains",
+   "dit": "Il a vingt-six ans et demi. Ses parents, Jean Foulon, laboureur, et Marguerite Macquin, de Châteaubleau, sont morts. Elle a vingt-trois ans, fille d'Alexandre Picard, laboureur, et de Marie Michel, morts aussi. Étienne et Pierre Foulon, frères du marié, ne savent pas signer. Pierre Picard, frère de la mariée, signe. Vue 26.",
+   "fichier": "actes/1739-11-24-mariage-foulon-picard-fontains.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142061/870:991974:18207:142061/1080/1920"
+  },
+  {
+   "date": "26 janvier 1741",
+   "titre": "Baptême de Charles Foulon",
+   "commune": "Fontains",
+   "dit": "Fils de Charles Foulon et de Catherine Picard, il est né la veille. L'image du registre est très sombre. Vue 16.",
+   "fichier": "actes/1741-01-26-bapteme-foulon-charles-fontains.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142062/870:991974:18207:142062/1080/1920"
+  },
+  {
+   "date": "7 juillet 1767",
+   "titre": "Mariage de Charles Foulon et Anne Gouvion",
+   "commune": "Cucharmoy",
+   "dit": "Il est manouvrier. Elle est la fille d'Henry Gouvion, maître cordonnier, et de Geneviève Chapellain, déjà morte. Les deux mariés signent. Vue 207.",
+   "fichier": "actes/1767-07-07-mariage-foulon-gouvion-cucharmoy.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+  },
+  {
+   "date": "10 janvier 1768",
+   "titre": "Inhumation d'Henry Gouvion",
+   "commune": "Cucharmoy",
+   "dit": "Cordonnier, il a environ soixante-treize ans. Charles Foulon, son gendre, signe. Son frère Jacques et trois neveux sont présents. Vue 212.",
+   "fichier": "actes/1768-01-10-inhumation-gouvion-cucharmoy.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
+  },
+  {
+   "date": "20 mai 1713",
+   "titre": "Baptême de Charles Foulon",
+   "commune": "Vieux-Champagne",
+   "dit": "Il est le fils de Jean Foulon et d'Élisabeth Maquin, de Châteaubleau. On le porte à Vieux-Champagne parce que le curé de Châteaubleau est mort et n'est pas remplacé. Son parrain est Pierre Foulon, sa marraine Magdelaine Chappelain. Vue 58.",
+   "fichier": "actes/1713-05-20-bapteme-foulon-charles-vieux-champagne.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141532/870:991974:18532:141532/1080/1920"
+  },
+  {
+   "date": "18 septembre 1783",
+   "titre": "Baptême de Hubert Nicolas Roche",
+   "commune": "Vieux-Champagne",
+   "dit": "Né la veille, il est le fils de Nicolas Roche, charretier, et de Geneviève Bridoux. Son parrain, Hubert Garnier, signe. Vue 83.",
+   "fichier": "actes/1783-09-18-bapteme-roche-vieux-champagne.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+  },
+  {
+   "date": "8 novembre 1808",
+   "titre": "Décès de Véronique Lavigne",
+   "commune": "Amillis",
+   "dit": "Elle meurt à six heures du matin, à quarante-deux ans, dans la maison n° 64. Son mari, Nicolas Denis Camus, journalier, quarante-deux ans, signe l'acte. Vue 93.",
+   "fichier": "actes/1808-11-08-deces-lavigne-amillis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+  },
+  {
+   "date": "16 janvier 1809",
+   "titre": "Décès de Louise Sablon",
+   "commune": "Amillis",
+   "dit": "Elle meurt à cinq heures du matin, à soixante-sept ans. Elle était veuve de Denis Camus, garde-vente à Amillis, puis elle a épousé Jean Louis Genty. Son fils Nicolas Denis Camus déclare le décès. Vue 104.",
+   "fichier": "actes/1809-01-16-deces-sablon-amillis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+  },
+  {
+   "date": "28 avril 1811",
+   "titre": "Décès de Nicolas Denis Camus",
+   "commune": "Amillis",
+   "dit": "Manouvrier, il meurt à dix heures du soir, à quarante-cinq ans, dans la maison n° 64. Il s'était remarié : sa femme s'appelle Élisabeth, son nom se lit mal. Vue 161.",
+   "fichier": "actes/1811-04-28-deces-camus-amillis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
+  },
+  {
+   "date": "1846",
+   "titre": "Les Foulon et les Roche, recensement",
+   "commune": "Châteaubleau",
+   "dit": "Maison 45 : Napoléon Foulon, manouvrier, trente-huit ans, sa femme Magdeleine Roche et leurs quatre enfants. Maison suivante : un Roche, manouvrier, veuf, soixante-deux ans. C'est l'âge du père de Magdeleine. Sur la page de droite, Jean Foulon, propriétaire, soixante-dix ans, vit avec sa femme Catherine Fromont. Vue 4 sur 7.",
+   "fichier": "actes/1846-recensement-foulon-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934021/1003719:1039859:1003936:1003937:1038385:17985:206234:934021/1080/1920"
+  },
+  {
+   "date": "1856",
+   "titre": "Jean Foulon et Catherine Fromont, recensement",
+   "commune": "Châteaubleau",
+   "dit": "Jean Foulon, rentier, a quatre-vingts ans. Catherine Fromont en a quatre-vingt-un. Suzanne Foulon, trente-neuf ans, habite la maison suivante avec son mari et ses enfants. Vue 5 sur 8.",
+   "fichier": "actes/1856-recensement-foulon-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/935141/1003719:1039859:1003936:1003937:1038385:17985:206299:935141/1080/1920"
+  },
+  {
+   "date": "31 mai 1824",
+   "titre": "Mariage de Nicolas Éloi Sagot et Marie Françoise Beaufort",
+   "commune": "Léouville",
+   "dit": "Il est vigneron, né à Léouville le 24 septembre 1795, fils d'Éloi Sagot, cultivateur, présent, et de Catherine Cavoisi. Elle a vingt-six ans et habite chez un fermier de Châtillon. Elle est née à Guignonville le 26 mai 1797, fille d'André Félix Beaufort, cordonnier, et de Marie Thérèse Malbranche. Son père est mort le 20 octobre 1796 et sa mère le 1er novembre 1798. Son oncle François Beaufort, aubergiste à Guignonville, est témoin. Cote 4 NUM 181/11, images 5 et 6, acte n° 1.",
+   "fichier": "actes/1824-05-31-mariage-sagot-beaufort-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "14 janvier 1801",
+   "titre": "Naissance de Louis Étienne Longuet, le père",
+   "commune": "Boynes",
+   "dit": "Il naît à onze heures du soir. Son père, Pierre Longuet, est vigneron à Chalmont, commune de Boynes. Sa mère est Suzanne Delacour. La sage-femme, Anne Delaborde, déclare la naissance. L'acte est du 24 nivôse an IX. Cote 4 NUM 50/1, image 209, acte n° 20.",
+   "fichier": "actes/1801-01-14-naissance-longuet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 juillet 1804",
+   "titre": "Naissance de Marie Reine Molveau",
+   "commune": "Boynes",
+   "dit": "Elle est née à huit heures du soir, l'acte est écrit le lendemain, 8 thermidor an XII. Son père, Charles Denis Molveau, vigneron, ne sait pas signer. Sa mère est Marie Reine Marchand. Cote 4 NUM 50/4, image 33, acte n° 48.",
+   "fichier": "actes/1804-07-26-naissance-molveau-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "22 mars 1838",
+   "titre": "Décès de Charles Denis Molveau",
+   "commune": "Boynes",
+   "dit": "Vigneron, il meurt chez lui à cinq heures du soir, à soixante-seize ans. Il est né à Dadonville, fils d'Étienne Molveau et d'Étiennette Berger. Marie Reine Marchand est sa troisième femme. Étienne Longuet, son gendre, trente-sept ans, déclare le décès avec les fils et signe. Cote EC 3618, image 70, acte n° 19.",
+   "fichier": "actes/1838-03-22-deces-molveau-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "25 juin 1857",
+   "titre": "Mariage de Pierre Vincent Boucheny et Julienne Éléonore Boutet",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il a vingt-sept ans, cultivateur à Bainvilliers, commune de Bromeilles. Ses parents, Victor Séverin Boucheny, cultivateur, et Marie Michelle Fouquet, sont présents. Elle a dix-neuf ans, fille de Pierre Boutet, mort le 24 novembre 1856, et d'Apolline Aussenard, cultivatrice, présente. Un contrat de mariage est passé à Puiseaux le 17 juin. Les mariés signent, les deux mères ne savent pas. Cote EC 3492, images 31 et 32, acte n° 3.",
+   "fichier": "actes/1857-06-25-mariage-boucheny-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1er août 1829",
+   "titre": "Naissance de Pierre Vincent Boucheny",
+   "commune": "Bromeilles",
+   "dit": "Il naît au hameau de Bainvilliers. Son père, Séverin Victor Boucheny, vigneron, vingt-neuf ans, signe. Sa mère, Marie Michelle Fouquet, a vingt-huit ans. Le maire s'appelle Jean Boucheny. Cote 558 O-SUPPL 1 E/10, image 52, acte n° 12.",
+   "fichier": "actes/1829-08-01-naissance-boucheny-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "31 juillet 1837",
+   "titre": "Naissance de Julienne Éléonore Boutet",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Elle naît à huit heures du matin. L'acte l'appelle Éléonore Julienne. Son père, Pierre Boutet, cultivateur, a quarante-deux ans. Sa mère, Apoline Aussenard, en a trente-huit. Cote EC 3490, image 48, acte n° 5.",
+   "fichier": "actes/1837-07-31-naissance-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "24 novembre 1856",
+   "titre": "Décès d'Étienne Pierre Boutet",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Cultivateur, il meurt au bourg à une heure du matin, à soixante ans. Il est le fils de Jacques Boutet et de Catherine Lebègue, morts tous les deux. Deux voisins déclarent le décès. Cote EC 3492, image 21, acte n° 19.",
+   "fichier": "actes/1856-11-24-deces-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "Janvier à mars 1857",
+   "titre": "Trois enfants Boutet meurent en sept semaines",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Eugène Henri, treize ans, meurt le 24 janvier. Simon Pierre, dix-sept ans, cultivateur, meurt le 3 février. Apoline Isabelle, vingt-deux ans, meurt le 12 mars. Leur père était mort en novembre. Cote EC 3492, images 24 et 25, actes n° 4, 5 et 7.",
+   "fichier": "actes/1857-deces-enfants-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "28 mai 1827",
+   "titre": "Mariage d'Auguste Villain et Geneviève Désirée Pouzot",
+   "commune": "Labrosse",
+   "dit": "Il est vigneron, né à Manchecourt le 14 novembre 1805, fils de Pierre Villain, mort en 1817, et de Marie Françoise Levert, de Douzonville. Elle est née à Labrosse le 6 décembre 1804, fille d'Étienne Pouzot, mort le 28 janvier 1814, et de Marie Jeanne Pochon. Les deux mères sont présentes. Le marié signe, la mariée ne sait pas. Cote 4 NUM 57/2, images 38 et 39.",
+   "fichier": "actes/1827-05-28-mariage-villain-pouzot-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "28 janvier 1814",
+   "titre": "Décès d'Étienne Pouzot",
+   "commune": "Labrosse",
+   "dit": "Maçon, il meurt chez lui à sept heures du matin, à trente-cinq ans. Il est le mari de Marie Jeanne Pochon. Son frère Jacques Alexandre et son beau-frère Germain Deforge, vignerons, déclarent le décès. Cote 4 NUM 57/3, image 6, acte n° 2.",
+   "fichier": "actes/1814-01-28-deces-pouzot-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 août 1830",
+   "titre": "Décès de Marie Anne Gauberville",
+   "commune": "Labrosse",
+   "dit": "Elle meurt à dix heures du matin, à soixante-huit ans. Son mari, Antoine Aubin, manouvrier, soixante-dix-sept ans, et son gendre Jean Marchand déclarent le décès et signent. Cote 4 NUM 57/3, image 39.",
+   "fichier": "actes/1830-08-26-deces-gauberville-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 juillet 1837",
+   "titre": "Décès d'Antoine Aubin",
+   "commune": "Labrosse",
+   "dit": "Veuf, il meurt chez lui à quatre-vingt-quatre ans. Son gendre Jean Marchand déclare le décès avec un ami, François Poirée. Cote EC 4023, images 9 et 10.",
+   "fichier": "actes/1837-07-10-deces-aubin-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -6954,12 +7802,12 @@
     {
      "sosa": 768,
      "titre": "Les Foulon vivent à Châteaubleau dès 1713",
-     "texte": "Jean Foulon, né vers 1668, est laboureur et meurt à Châteaubleau, près de Nangis, le 23 novembre 1725 (arbre de Frédéric Peyron). Victor Napoléon, le grand-père paternel de Gabriel, y naît encore en 1837."
+     "texte": "Jean Foulon, né vers 1668, est laboureur. Il est enterré à Châteaubleau, près de Nangis, le 23 novembre 1725 (registre de Châteaubleau). Victor Napoléon, le grand-père paternel de Gabriel, y naît encore en 1837."
     },
     {
      "sosa": 384,
      "titre": "Un baptême dans le village voisin",
-     "texte": "Charles Foulon est baptisé le 20 mai 1713 à Vieux-Champagne et non à Châteaubleau, sa paroisse : le curé de Châteaubleau vient de mourir et n'est pas remplacé. Le parrain s'appelle Pierre Foullon (acte transcrit sur Geneastar)."
+     "texte": "Charles Foulon est baptisé le 20 mai 1713 à Vieux-Champagne et non à Châteaubleau, sa paroisse : le curé de Châteaubleau vient de mourir et n'est pas remplacé. Le parrain s'appelle Pierre Foulon (registre de Vieux-Champagne)."
     },
     {
      "sosa": 24,
@@ -7115,6 +7963,81 @@
      "sosa": 120,
      "titre": "Auguste Villain signe, ses frères non",
      "texte": "Il est vigneron et signe la naissance de son fils en 1830. Il meurt manouvrier en 1844, à trente-neuf ans. Ses deux frères ne savent pas signer (actes de Manchecourt)."
+    },
+    {
+     "sosa": 63,
+     "titre": "Quatre morts chez les Boutet, puis un mariage",
+     "texte": "À Aulnay-la-Rivière, le père meurt le 24 novembre 1856. Trois de ses enfants, treize, dix-sept et vingt-deux ans, meurent entre le 24 janvier et le 12 mars 1857. Julienne, leur sœur, se marie le 25 juin (actes de décès et de mariage)."
+    },
+    {
+     "sosa": 62,
+     "titre": "Pierre Vincent Boucheny est remplacé à l'armée",
+     "texte": "Il a tiré au sort avec la classe de 1849. Un autre homme fait le service à sa place à partir de janvier 1855 (acte de mariage, 1857)."
+    },
+    {
+     "sosa": 117,
+     "titre": "Marie Françoise Beaufort naît après la mort de son père",
+     "texte": "André Félix Beaufort, cordonnier à Guignonville, meurt en octobre 1796. Elle naît sept mois plus tard. Sa mère meurt quand elle a dix-sept mois (acte de mariage, 1824)."
+    },
+    {
+     "sosa": 226,
+     "titre": "Charles Denis Molveau se marie trois fois",
+     "texte": "Vigneron à Boynes, il meurt en 1838. Son gendre Étienne Longuet déclare le décès avec ses fils (acte n° 19)."
+    },
+    {
+     "sosa": 112,
+     "titre": "Une sage-femme déclare la naissance de Louis Étienne Longuet",
+     "texte": "Le 14 janvier 1801, à Boynes, c'est Anne Delaborde, veuve d'un vigneron, qui vient à la mairie. Les Longuet sont déjà vignerons (acte n° 20)."
+    },
+    {
+     "sosa": 242,
+     "titre": "Un maçon à Labrosse",
+     "texte": "Étienne Pouzot est maçon et meurt à trente-cinq ans, le 28 janvier 1814. Sa fille Désirée a neuf ans (acte n° 2)."
+    },
+    {
+     "sosa": 385,
+     "titre": "Catherine Picard perd son mari et son fils en dix-sept jours",
+     "texte": "Charles Foulon meurt à Châteaubleau le 23 avril 1763. Leur fils Louis meurt le 10 mai, à vingt et un ans. Elle se remarie avec Louis Joseph Debled (registre de Châteaubleau)."
+    },
+    {
+     "sosa": 385,
+     "titre": "Catherine Picard baptise un bébé en danger",
+     "texte": "Début avril 1763, à Châteaubleau, elle ondoie un nouveau-né avant l'arrivée du prêtre. Son fils Charles est le parrain (registre de Châteaubleau)."
+    },
+    {
+     "sosa": 769,
+     "titre": "Marguerite Macquin est enterrée dans l'église",
+     "texte": "Veuve du laboureur Jean Foulon, elle est enterrée dans l'église de Châteaubleau le 14 décembre 1727. Le curé écrit son nom « Élisabeth Machin »."
+    },
+    {
+     "sosa": 386,
+     "titre": "Le cordonnier meurt six mois après la noce",
+     "texte": "Henry Gouvion, maître cordonnier à Cucharmoy, marie sa fille Anne le 7 juillet 1767. Il est enterré le 10 janvier 1768. Son gendre Charles Foulon signe les deux actes."
+    },
+    {
+     "sosa": 98,
+     "titre": "Un parrain décoré de la Légion d'honneur",
+     "texte": "Hubert Garnier est le parrain d'Hubert Nicolas Roche en 1783. En 1809, il est témoin à son mariage, et l'acte le dit membre de la Légion d'honneur."
+    },
+    {
+     "sosa": 96,
+     "titre": "Jean Foulon apprend le métier de charron",
+     "texte": "À son mariage, en 1798, il habite à Nangis chez le charron Simon Colas. Son père était manouvrier. Il finit propriétaire, puis rentier (mariage, recensements de 1846 et 1856)."
+    },
+    {
+     "sosa": 48,
+     "titre": "Le gendre et le beau-père sont voisins",
+     "texte": "Au recensement de 1846, à Châteaubleau, un Roche veuf de soixante-deux ans habite la maison à côté de Napoléon Foulon et de Magdeleine Roche. C'est l'âge du père de Magdeleine."
+    },
+    {
+     "sosa": 106,
+     "titre": "La maison n° 64 à Amillis",
+     "texte": "Véronique Lavigne y meurt en novembre 1808. Sa belle-mère Louise Sablon meurt deux mois plus tard. Son mari, Nicolas Denis Camus, se remarie et meurt dans la même maison en 1811 (actes d'Amillis)."
+    },
+    {
+     "sosa": 212,
+     "titre": "Un garde-vente dans la famille",
+     "texte": "Denis Camus surveille les coupes de bois à Amillis. C'est l'acte de décès de sa veuve qui donne son métier, en 1809."
     }
    ]
   },
