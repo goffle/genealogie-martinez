@@ -411,6 +411,10 @@
    "fratrie": "Georges Fernand (1884-1914), mort pour la France ; Pauline Fernande (1888-1946) ; Placide Gaspard (1894-1945) ; Berthilde (1899)",
    "sources": [
     {
+     "nom": "Table du recrutement d'Orléans, classe 1910, vue 14 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires"
+    },
+    {
      "nom": "Acte de naissance de Léon Paul Longuet, 1890, n° 14 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
     },
@@ -426,7 +430,8 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Il est exempté du service militaire, et maintenu exempté en octobre 1914 et en 1917. La raison n'est pas écrite."
   },
   {
    "sosa": 15,
@@ -704,9 +709,13 @@
    "sosa": 27,
    "prenoms": "Eulalie Zétulbée",
    "nom": "Richard",
-   "naissance": "11 janvier ou 11 février 1837",
+   "naissance": "11 janvier 1837",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Ormeaux, 1837, n° 2",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Ormeaux, 1855, n° 7",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
@@ -718,17 +727,24 @@
    ],
    "mariage": "26 mars 1855 à Ormeaux",
    "lieu_naissance": "Ormeaux, Seine-et-Marne",
-   "deces": "après 1889",
-   "note": "Son acte de mariage donne sa date de naissance, mais le mois se lit mal. Son acte de naissance n'a pas été vu."
+   "deces": "après 1889"
   },
   {
    "sosa": 28,
    "prenoms": "Maxime Léopold",
    "nom": "Longuet",
-   "naissance": "27 juin 1860",
+   "naissance": "27 juin 1864",
    "mariage": "15 novembre 1887 à Yèvre-la-Ville, Loiret",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Boynes, 1864, n° 16 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1887, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de naissance de Léon Paul Longuet, 1890, n° 14 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
@@ -749,7 +765,7 @@
    "lieu_naissance": "Boynes, Loiret",
    "metier": "Cultivateur",
    "bref": "Cultivateur au Grand Reigneville, à Yèvre-la-Ville",
-   "note": "L'année de naissance est à vérifier : l'arbre en ligne dit 1860, mais l'acte de naissance de son fils, en 1890, lui donne vingt-six ans, soit 1864 environ."
+   "note": "L'arbre en ligne le fait naître en 1860. Son acte de naissance dit 1864."
   },
   {
    "sosa": 29,
@@ -761,6 +777,10 @@
    "preuve": "acte",
    "bref": "Vit chez son fils à Melun en 1936",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1887, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de naissance de Léon Paul Longuet, 1890, n° 14 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
@@ -840,9 +860,13 @@
    "sosa": 40,
    "prenoms": "Victor Onézime",
    "nom": "Lefèvre",
-   "naissance": "vers 1826",
-   "preuve": "recoupe",
+   "naissance": "19 décembre 1827",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    },
     {
      "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
      "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
@@ -856,16 +880,22 @@
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Cultivateur à Saint-Aubin",
-   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime."
+   "metier": "Tisseur en coton, puis cultivateur",
+   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime.",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "13 décembre 1848 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 41,
    "prenoms": "Rose Élisa",
    "nom": "Fressart",
-   "naissance": "vers 1829",
-   "preuve": "recoupe",
+   "naissance": "10 août 1829",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    },
     {
      "nom": "Acte de mariage d'Hippolyte et Julienne, Saint-Paul-aux-Bois, 1882, n° 35",
      "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/125"
@@ -879,17 +909,31 @@
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Cultivatrice à Saint-Aubin",
-   "note": "L'arbre l'appelle Rose Élisabeth. Le mariage et le décès de son fils écrivent Rose Élisa."
+   "metier": "Tisseuse en coton, puis cultivatrice",
+   "note": "L'arbre l'appelle Rose Élisabeth. Le mariage et le décès de son fils écrivent Rose Élisa.",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "13 décembre 1848 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 42,
    "prenoms": "Antoine Victor, dit Victor",
    "nom": "Poittevin",
-   "naissance": "1836",
-   "deces": "1904",
-   "preuve": "recoupe",
+   "naissance": "20 juillet 1836",
+   "deces": "29 juillet 1904",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1836, n° 27",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/81"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
+    },
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1904, n° 18",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/372"
+    },
     {
      "nom": "Acte de naissance de sa fille Julienne, 1865, n° 3",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
@@ -907,16 +951,27 @@
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Manouvrier, puis cultivateur",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "30 septembre 1863 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 43,
    "prenoms": "Marie Rose Adolphe, dite Adolphine",
    "nom": "Blondeaux",
-   "naissance": "1842",
+   "naissance": "31 août 1842",
    "deces": "1909",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Saint-Paul-aux-Bois, 1842, n° 33",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/248"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
+    },
     {
      "nom": "Acte de naissance de sa fille Julienne, 1865, n° 3",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
@@ -934,16 +989,23 @@
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Cultivatrice"
+   "metier": "Cultivatrice",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "30 septembre 1863 à Saint-Paul-aux-Bois",
+   "note": "Sa mère meurt quand elle a un an."
   },
   {
    "sosa": 44,
    "prenoms": "Louis Alexis Élie",
    "nom": "Tardieu",
    "naissance": "1828",
-   "deces": "1895",
-   "preuve": "recoupe",
+   "deces": "14 juillet 1895",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Louis Alexis Élie Tardieu, Saint-Paul-aux-Bois, 1895, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
+    },
     {
      "nom": "Acte de naissance de son fils, 1863, n° 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
@@ -957,16 +1019,22 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Chanvrier, puis cultivateur"
+   "metier": "Chanvrier, pépiniériste, puis cultivateur",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 45,
    "prenoms": "Marie Rose Victoire",
    "nom": "Leclerc",
    "naissance": "1829",
-   "deces": "1895",
-   "preuve": "recoupe",
+   "deces": "21 janvier 1895",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 1895, n° 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159"
+    },
     {
      "nom": "Acte de naissance de son fils, 1863, n° 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
@@ -979,7 +1047,11 @@
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Ménagère",
+   "note": "Son acte de décès la dit fille naturelle : son père n'est pas nommé."
   },
   {
    "sosa": 46,
@@ -1108,6 +1180,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage de Félix Turgeon père, Favières, 1839, n° 16",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    },
+    {
      "nom": "Acte de naissance de sa fille Denise, Favières, 1843",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
     },
@@ -1122,7 +1198,8 @@
    ],
    "naissance": "vers 1813",
    "metier": "Manouvrier, puis cantonnier",
-   "bref": "De Favières à Pontault"
+   "bref": "De Favières à Pontault",
+   "note": "En mai 1839, il a vingt-cinq ans et habite Neufmoutiers. L'acte de mariage de son père ne nomme pas sa mère."
   },
   {
    "sosa": 51,
@@ -1139,7 +1216,8 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "naissance": "vers 1819"
+   "naissance": "vers 1819",
+   "note": "Ses parents ne sont pas connus. Son mariage avec Félix n'est pas à Favières de 1839 à 1842, ni à Neufmoutiers de 1838 à 1842."
   },
   {
    "sosa": 52,
@@ -1147,8 +1225,16 @@
    "nom": "Pinard",
    "naissance": "20 octobre 1790",
    "deces": "4 octobre 1877",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Mortcerf, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Mortcerf, 1877, n° 36",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139911/870:991974:18339:139911/1080/1920"
+    },
     {
      "nom": "Acte de naissance de son fils Charles, Mortcerf, 1831, n° 24",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
@@ -1165,16 +1251,25 @@
    "lieu_naissance": "Mortcerf, Seine-et-Marne",
    "lieu_deces": "Mortcerf, Seine-et-Marne",
    "mariage": "24 mars 1813 à Mortcerf",
-   "metier": "Manouvrier"
+   "metier": "Manouvrier",
+   "note": "Veuf en 1831, il se remarie avec Marie Jeanne Testard. Les actes écrivent Pinart."
   },
   {
    "sosa": 53,
    "prenoms": "Madeleine Véronique",
    "nom": "Camus",
-   "naissance": "1790",
+   "naissance": "3 mai 1790",
    "deces": "26 septembre 1831",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Madeleine Véronique Camus, Mortcerf, 1831, n° 44",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Mortcerf, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
     {
      "nom": "Acte de mariage de son fils Charles, Ormeaux, 1855, n° 7",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
@@ -1186,16 +1281,25 @@
    ],
    "mariage": "24 mars 1813 à Mortcerf",
    "lieu_deces": "Mortcerf, Seine-et-Marne",
-   "note": "Elle meurt moins de six mois après la naissance de son fils Charles."
+   "note": "Elle meurt moins de six mois après la naissance de son fils Charles.",
+   "lieu_naissance": "Hautefeuille, Seine-et-Marne"
   },
   {
    "sosa": 54,
    "prenoms": "Germain Romain",
    "nom": "Richard",
-   "naissance": "1811",
+   "naissance": "27 janvier 1811",
    "deces": "1897",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
+    {
+     "nom": "Acte de naissance, Ormeaux, 1837, n° 2",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
     {
      "nom": "Acte de mariage de sa fille Eulalie, Ormeaux, 1855, n° 7",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
@@ -1205,16 +1309,26 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "metier": "Propriétaire"
+   "metier": "Manouvrier, puis propriétaire",
+   "mariage": "10 septembre 1835 à Lumigny",
+   "note": "Son acte de mariage semble le dire né à Bernay. Le nom de la commune se lit mal."
   },
   {
    "sosa": 55,
    "prenoms": "Eulalie Éléonore",
    "nom": "Cavilliers",
-   "naissance": "1815",
+   "naissance": "septembre 1815",
    "deces": "1895",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
+    {
+     "nom": "Acte de naissance, Ormeaux, 1837, n° 2",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
     {
      "nom": "Acte de mariage de sa fille Eulalie, Ormeaux, 1855, n° 7",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
@@ -1223,7 +1337,10 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Lumigny, Seine-et-Marne",
+   "mariage": "10 septembre 1835 à Lumigny",
+   "note": "Le jour de sa naissance se lit mal : le 23 ou le 28."
   },
   {
    "sosa": 56,
@@ -1231,8 +1348,20 @@
    "nom": "Longuet",
    "naissance": "15 janvier 1830",
    "deces": "19 juin 1893",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Boynes, 1830, n° 4",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Boynes, 1851, n° 10 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
+    },
+    {
+     "nom": "Acte de décès, Boynes, 1893, n° 20",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -1241,22 +1370,36 @@
    "lieu_naissance": "Boynes, Loiret",
    "lieu_deces": "Boynes, Loiret",
    "mariage": "17 décembre 1851 à Boynes, Loiret",
-   "metier": "Vigneron"
+   "metier": "Vigneron, puis cultivateur"
   },
   {
    "sosa": 57,
-   "prenoms": "Marcelline Gabrielle",
+   "prenoms": "Marceline Gabrielle",
    "nom": "Frédet",
-   "naissance": "1831",
-   "deces": "1897",
-   "preuve": "arbre",
+   "naissance": "31 janvier 1831",
+   "deces": "31 mai 1897",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Boynes, 1831, n° 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Boynes, 1851, n° 10 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
+    },
+    {
+     "nom": "Acte de décès de Marceline Gabrielle Frédet, Boynes, 1897, n° 14",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "mariage": "17 décembre 1851 à Boynes, Loiret"
+   "mariage": "17 décembre 1851 à Boynes, Loiret",
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret"
   },
   {
    "sosa": 58,
@@ -1264,8 +1407,16 @@
    "nom": "Sagot",
    "naissance": "7 juillet 1832",
    "deces": "27 octobre 1884",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Yèvre-la-Ville, 1884, n° 14",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -1278,11 +1429,15 @@
   },
   {
    "sosa": 59,
-   "prenoms": "Marie Scolastique Amélie",
+   "prenoms": "Marie Scholastique Amélie",
    "nom": "Barre",
-   "naissance": "1834",
-   "preuve": "arbre",
+   "naissance": "8 septembre 1834",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Recensement de Yèvre-la-Ville, 1906 (FranceArchives, transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/417bd5a275f1f48d1bf5cc0d3d52d21ffbb7b8c4"
@@ -1293,7 +1448,9 @@
     }
    ],
    "mariage": "14 décembre 1858 à Yèvre-la-Ville, Loiret",
-   "bref": "Vit chez sa fille à Yèvre-la-Ville en 1906"
+   "bref": "Vit chez sa fille à Yèvre-la-Ville en 1906",
+   "lieu_naissance": "Yèvre-la-Ville, Loiret",
+   "metier": "Domestique, puis cultivatrice"
   },
   {
    "sosa": 60,
@@ -1386,8 +1543,12 @@
    "sosa": 80,
    "prenoms": "Joseph Éloi",
    "nom": "Lefèvre",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -1396,15 +1557,21 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1797",
+   "metier": "Tisseur en coton"
   },
   {
    "sosa": 81,
-   "prenoms": "Claudine",
+   "prenoms": "Marie Louise Claudine",
    "nom": "Coquelet",
    "deces": "1875",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -1413,59 +1580,90 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1794",
+   "metier": "Tisseuse"
   },
   {
    "sosa": 82,
    "prenoms": "Antoine Timothée",
    "nom": "Fressart",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1800",
+   "metier": "Sabotier"
   },
   {
    "sosa": 83,
    "prenoms": "Marguerite Euphrasine",
    "nom": "Rousselle",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1798"
   },
   {
    "sosa": 84,
    "prenoms": "François Victor",
    "nom": "Poittevin",
    "naissance": "1811",
-   "deces": "1862",
-   "preuve": "arbre",
+   "deces": "21 août 1862",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de François Victor Poittevin, Saint-Paul-aux-Bois, 1862, n° 24",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/56"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 85,
-   "prenoms": "Marie Margueritte Rozalie",
+   "prenoms": "Marie Marguerite Rosalie",
    "nom": "Leroy",
    "naissance": "1814",
-   "deces": "1899",
-   "preuve": "arbre",
+   "deces": "10 juillet 1899",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Marguerite Rosalie Leroy, Saint-Paul-aux-Bois, 1899, n° 19",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Bichancourt, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Cultivatrice"
   },
   {
    "sosa": 86,
@@ -1473,22 +1671,31 @@
    "nom": "Blondeaux",
    "naissance": "1810",
    "deces": "1879",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 87,
    "prenoms": "Marie Louise Octavie",
-   "nom": "Henon",
+   "nom": "Hénon",
    "naissance": "1816",
-   "deces": "1843",
-   "preuve": "arbre",
+   "deces": "29 décembre 1843",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -1499,38 +1706,54 @@
    "sosa": 88,
    "prenoms": "Alexis Ferdinand",
    "nom": "Tardieu",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Louis Alexis Élie Tardieu, Saint-Paul-aux-Bois, 1895, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "deces": "avant 1895"
   },
   {
    "sosa": 89,
    "prenoms": "Julie Hyacinthe",
    "nom": "Boidart",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Louis Alexis Élie Tardieu, Saint-Paul-aux-Bois, 1895, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "deces": "avant 1895",
+   "note": "L'acte de décès de son fils écrit Boidard."
   },
   {
    "sosa": 91,
    "prenoms": "Marie Louise Sophie, dite Didine",
    "nom": "Leclerc",
    "naissance": "vers 1795",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Rose Victoire Leclerc, Saint-Paul-aux-Bois, 1895, n° 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "note": "L'acte de décès de sa fille l'appelle Marie Rose Sophie Leclère. Il ne nomme pas de père."
   },
   {
    "sosa": 92,
@@ -1696,18 +1919,41 @@
    "mariage": "27 novembre 1809 à Châteaubleau"
   },
   {
+   "sosa": 100,
+   "prenoms": "Félix",
+   "nom": "Turgeon",
+   "naissance": "vers 1779",
+   "lieu_naissance": "Mortagne-au-Perche, Orne",
+   "deces": "après 1839",
+   "metier": "Tisserand à Favières",
+   "preuve": "acte",
+   "bref": "Venu de Mortagne, dans l'Orne",
+   "note": "En 1839, à soixante ans, il épouse Marguerite Bierry. L'acte ne nomme pas la mère de ses deux fils.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Félix Turgeon père, Favières, 1839, n° 16",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    }
+   ]
+  },
+  {
    "sosa": 104,
    "prenoms": "Louis",
    "nom": "Pinart",
    "naissance": "1759",
    "deces": "1838",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Mortcerf, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Propriétaire"
   },
   {
    "sosa": 105,
@@ -1715,8 +1961,12 @@
    "nom": "Vion",
    "naissance": "1763",
    "deces": "1804",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Mortcerf, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -1729,13 +1979,18 @@
    "nom": "Camus",
    "naissance": "vers 1766",
    "deces": "1811",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Mortcerf, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Amillis, Seine-et-Marne"
   },
   {
    "sosa": 107,
@@ -1743,27 +1998,42 @@
    "nom": "Lavigne",
    "naissance": "vers 1766",
    "deces": "1808",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Mortcerf, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Amillis, Seine-et-Marne"
   },
   {
    "sosa": 108,
    "prenoms": "Nicolas",
    "nom": "Richard",
    "naissance": "1785",
-   "deces": "1838",
-   "preuve": "arbre",
+   "deces": "3 août 1838",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Nicolas Richard, Ormeaux, 1838, n° 6",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "metier": "Manouvrier, propriétaire"
   },
   {
    "sosa": 109,
@@ -1771,8 +2041,16 @@
    "nom": "Dorbais",
    "naissance": "1786",
    "deces": "1860",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
+    {
+     "nom": "Acte de décès de Nicolas Richard, Ormeaux, 1838, n° 6",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -1785,8 +2063,12 @@
    "nom": "Cavilliers",
    "naissance": "1790",
    "deces": "1872",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -1799,13 +2081,18 @@
    "nom": "Canappe",
    "naissance": "1787",
    "deces": "1874",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'acte de mariage de sa fille écrit Canape."
   },
   {
    "sosa": 112,
@@ -1813,8 +2100,16 @@
    "nom": "Longuet",
    "naissance": "14 janvier 1801",
    "deces": "23 mai 1855",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+    },
+    {
+     "nom": "Acte de décès de Louis Étienne Longuet, Boynes, 1855, n° 11",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -1822,41 +2117,66 @@
    ],
    "lieu_naissance": "Boynes, Loiret",
    "lieu_deces": "Boynes, Loiret",
-   "mariage": "12 janvier 1829 à Boynes, Loiret"
+   "mariage": "12 janvier 1829 à Boynes, Loiret",
+   "metier": "Vigneron, puis cultivateur"
   },
   {
    "sosa": 113,
    "prenoms": "Marie Reine",
    "nom": "Molveau",
-   "naissance": "1804",
+   "naissance": "27 juillet 1804",
    "deces": "1868",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "mariage": "12 janvier 1829 à Boynes, Loiret"
+   "mariage": "12 janvier 1829 à Boynes, Loiret",
+   "metier": "Vigneronne",
+   "note": "Les actes l'appellent Marie Reine ou Marie Anne, Molveau ou Molvot."
   },
   {
    "sosa": 114,
    "prenoms": "Jean Pierre",
    "nom": "Frédet",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1851, n° 10 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
+    },
+    {
+     "nom": "Acte de décès de Marceline Gabrielle Frédet, Boynes, 1897, n° 14",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "naissance": "vers 1802",
+   "metier": "Vigneron"
   },
   {
    "sosa": 115,
-   "prenoms": "Marcelline Gabrielle",
+   "prenoms": "Marceline Gabrielle",
    "nom": "Pasquiet",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1851, n° 10 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
+    },
+    {
+     "nom": "Acte de décès de Marceline Gabrielle Frédet, Boynes, 1897, n° 14",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -1869,13 +2189,18 @@
    "nom": "Sagot",
    "naissance": "1795",
    "deces": "1876",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 117,
@@ -1883,13 +2208,18 @@
    "nom": "Beaufort",
    "naissance": "1797",
    "deces": "1868",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "metier": "Cultivatrice"
   },
   {
    "sosa": 118,
@@ -1897,27 +2227,38 @@
    "nom": "Barre",
    "naissance": "1800",
    "deces": "1859",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "metier": "Cultivateur au Grand Reigneville"
   },
   {
    "sosa": 119,
-   "prenoms": "Jeanne Louise",
+   "prenoms": "Marie Anne Amélie",
    "nom": "Couture",
    "naissance": "1808",
-   "deces": "1845",
-   "preuve": "arbre",
+   "deces": "10 octobre 1845",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Yèvre-la-Ville, Loiret",
+   "note": "L'arbre l'appelle Jeanne Louise. L'acte de mariage de sa fille écrit Marie Anne Amélie."
   },
   {
    "sosa": 120,
@@ -2007,6 +2348,22 @@
    "note": "Son acte de mariage la dit née à Césarville, son acte de décès à Labrosse. Le premier donne la date exacte, il est plus sûr."
   },
   {
+   "sosa": 160,
+   "prenoms": "Pierre Éloi",
+   "nom": "Lefèvre",
+   "naissance": "vers 1777",
+   "deces": "après 1848",
+   "metier": "Rentier",
+   "preuve": "acte",
+   "note": "Témoin au mariage de son petit-fils Victor Onézime, en 1848. L'acte le dit grand-père du marié, il porte le même nom.",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+    }
+   ]
+  },
+  {
    "sosa": 162,
    "prenoms": "Antoine Gervais",
    "nom": "Coquelet",
@@ -2048,13 +2405,18 @@
    "nom": "Poittevin",
    "naissance": "1790",
    "deces": "1869",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de François Victor Poittevin, Saint-Paul-aux-Bois, 1862, n° 24",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/56"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "metier": "Rentier à Blérancourt en 1862"
   },
   {
    "sosa": 169,
@@ -2062,8 +2424,12 @@
    "nom": "Nouvian",
    "naissance": "vers 1792",
    "deces": "1856",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de François Victor Poittevin, Saint-Paul-aux-Bois, 1862, n° 24",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/56"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -2075,8 +2441,12 @@
    "prenoms": "Antoine",
    "nom": "Leroy",
    "deces": "1831",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Marguerite Rosalie Leroy, Saint-Paul-aux-Bois, 1899, n° 19",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -2089,8 +2459,12 @@
    "nom": "Dumenil",
    "naissance": "1782",
    "deces": "1862",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Marguerite Rosalie Leroy, Saint-Paul-aux-Bois, 1899, n° 19",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -2321,6 +2695,35 @@
    ]
   },
   {
+   "sosa": 200,
+   "prenoms": "Pierre Guillaume Nicolas",
+   "nom": "Turgeon",
+   "deces": "avant 1839",
+   "lieu_deces": "Mortagne-au-Perche, Orne",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Félix Turgeon père, Favières, 1839, n° 16",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 201,
+   "prenoms": "Marguerite",
+   "nom": "Gadouin",
+   "deces": "avant 1839",
+   "lieu_deces": "Mortagne-au-Perche, Orne",
+   "preuve": "acte",
+   "note": "Le nom se lit mal, peut-être Gaudouin.",
+   "sources": [
+    {
+     "nom": "Acte de mariage de Félix Turgeon père, Favières, 1839, n° 16",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    }
+   ]
+  },
+  {
    "sosa": 208,
    "prenoms": "Georges François",
    "nom": "Pinart",
@@ -2513,18 +2916,59 @@
    ]
   },
   {
+   "sosa": 224,
+   "prenoms": "Pierre",
+   "nom": "Longuet",
+   "deces": "entre 1829 et 1855",
+   "preuve": "acte",
+   "note": "Présent au mariage de son fils en 1829.",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+    },
+    {
+     "nom": "Acte de décès de Louis Étienne Longuet, Boynes, 1855, n° 11",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 225,
+   "prenoms": "Suzanne",
+   "nom": "Delacour",
+   "deces": "24 août 1822",
+   "lieu_deces": "Boynes, Loiret",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+    },
+    {
+     "nom": "Acte de décès de Louis Étienne Longuet, Boynes, 1855, n° 11",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
    "sosa": 226,
    "prenoms": "Charles Denis",
    "nom": "Molveau",
    "naissance": "1761",
    "deces": "1838",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "metier": "Vigneron"
   },
   {
    "sosa": 227,
@@ -2532,8 +2976,12 @@
    "nom": "Marchand",
    "naissance": "1778",
    "deces": "1851",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1829, n° 1 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -5306,6 +5754,22 @@
   "Saint-Aubin": [
    49.5085,
    3.1891
+  ],
+  "Blérancourt": [
+   49.51,
+   3.149
+  ],
+  "Mortagne-au-Perche": [
+   48.5189,
+   0.5642
+  ],
+  "Hautefeuille": [
+   48.7663,
+   2.9638
+  ],
+  "Amillis": [
+   48.7327,
+   3.14
   ]
  },
  "actes": [
@@ -5643,6 +6107,230 @@
    "dit": "Né à neuf heures du soir, déclaré le lendemain. Son père, Louis Alexis Élie Tardieu, trente-quatre ans, est chanvrier : il travaille le chanvre. Sa mère, Marie Rose Victoire Leclerc, a près de trente-quatre ans. Les deux témoins, des voisins, sont aussi chanvriers. Le père signe « tardieu ». Cote 5Mi0191, vue 71, acte n° 14.",
    "fichier": "actes/1863-03-29-naissance-tardieu-isidore-eugene-saint-paul-aux-bois.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
+  },
+  {
+   "date": "13 décembre 1848",
+   "titre": "Mariage de Victor Onézime Lefèvre et Rose Éliza Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte lui donne vingt et un ans. Il est tisseur en coton, né à Saint-Aubin le 19 décembre 1827, fils de Joseph Éloi Lefèvre, tisseur, et de Marie Louise Claudine Coquelet, tisseuse. Elle a dix-neuf ans, elle est tisseuse en coton, née à Saint-Aubin le 10 août 1829, fille d'Antoine Timothée Fressart, sabotier, et de Marguerite Euphrasine Rousselle. Les quatre parents sont présents. Le premier témoin est Pierre Éloi Lefèvre, soixante et onze ans, rentier, grand-père du marié. Les deux mères et le grand-père ne savent pas signer. Cote 5Mi0189, vue 53, acte n° 24.",
+   "fichier": "actes/1848-12-13-mariage-lefevre-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
+  },
+  {
+   "date": "30 septembre 1863",
+   "titre": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a vingt-sept ans, il est manouvrier, né le 20 juillet 1836. Il est exempté du service militaire, classe 1856. Son père est mort le 21 août 1862, sa mère, Marie Marguerite Rosalie Leroy, est présente. Elle a vingt et un ans, née le 31 août 1842, fille de Louis Frédéric Blondeaux, cultivateur, qui consent par acte notarié, et de Marie Louise Octavie Hénon, morte le 29 décembre 1843. Cote 5Mi0191, vues 85 et 86, acte n° 48.",
+   "fichier": "actes/1863-09-30-mariage-poittevin-blondeaux-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
+  },
+  {
+   "date": "20 juillet 1836",
+   "titre": "Naissance d'Antoine Victor Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Né à six heures du soir, déclaré le lendemain. Son père, François Victor Poittevin, vingt-cinq ans, est cultivateur. Sa mère, Marie Marguerite Leroy, vingt-deux ans, est cultivatrice. Un des témoins, Louis Auguste Berton, est instituteur et clerc laïque. Registre de 1834 à 1842, vue 81, acte n° 27.",
+   "fichier": "actes/1836-07-20-naissance-poittevin-antoine-victor-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/81"
+  },
+  {
+   "date": "31 août 1842",
+   "titre": "Naissance de Marie Rose Adolphe Blondeaux",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Née à six heures du matin. Son père, Louis Frédéric Blondeaux, trente et un ans, est cultivateur. Sa mère, Marie Louise Octavie Hénon, a vingt-six ans. Témoins : François Honoré Maréchal, instituteur, et Pierre Charles Blondeaux, cultivateur. Registre de 1834 à 1842, vue 248, acte n° 33.",
+   "fichier": "actes/1842-08-31-naissance-blondeaux-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/248"
+  },
+  {
+   "date": "21 août 1862",
+   "titre": "Décès de François Victor Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Cultivateur, né dans la commune, il meurt chez lui à cinquante ans, à sept heures du soir. Il est marié à Marie Marguerite Rosalie Leroy. Son père, Jean Pierre Eustache Poittevin, soixante-douze ans, rentier à Blérancourt, lui survit. Sa mère, Marie Marguerite Élisabeth Nouvian, est déjà morte. Son fils Antoine Victor et son frère Louis Isidore déclarent le décès. Cote 5Mi0191, vues 56 et 57, acte n° 24.",
+   "fichier": "actes/1862-08-21-deces-poittevin-francois-victor-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/56"
+  },
+  {
+   "date": "21 janvier 1895",
+   "titre": "Décès de Marie Rose Victoire Leclerc",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Ménagère, née dans la commune, elle meurt à soixante-six ans, à deux heures du soir. Son mari, Élie Alexis Tardieu, est pépiniériste. L'acte la dit fille naturelle de Marie Rose Sophie Leclère : aucun père n'est nommé. Cote 5Mi1718, vue 159, acte n° 3.",
+   "fichier": "actes/1895-01-21-deces-leclerc-marie-rose-victoire-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159"
+  },
+  {
+   "date": "14 juillet 1895",
+   "titre": "Décès de Louis Alexis Élie Tardieu",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Cultivateur, né dans la commune, il meurt à soixante-six ans, à une heure du soir. Il est veuf de Marie Rose Victoire Leclerc et fils d'Alexis Ferdinand Tardieu et de Julie Hyacinthe Boidard, tous deux morts. Son fils Isidore Eugène, manouvrier, et son gendre Caudron, couvreur, déclarent le décès. Cote 5Mi1718, vue 168, acte n° 23.",
+   "fichier": "actes/1895-07-14-deces-tardieu-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
+  },
+  {
+   "date": "10 juillet 1899",
+   "titre": "Décès de Marie Marguerite Rosalie Leroy",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Née à Bichancourt, elle meurt à quatre-vingt-quatre ans, à midi. Elle est veuve de François Victor Poittevin et fille d'Antoine Leroy et de Marie Marguerite Rosalie Duménil. Ses fils Antoine Victor et Victor Théophile, cultivateurs, déclarent le décès. Cote 5Mi1718, vues 255 et 256, acte n° 19.",
+   "fichier": "actes/1899-07-10-deces-leroy-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
+  },
+  {
+   "date": "29 juillet 1904",
+   "titre": "Décès d'Antoine Victor Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Cultivateur, il meurt à soixante-huit ans, à une heure du soir. Il est marié à Marie Rose Adolphine Blondeaux, soixante-deux ans. Son gendre Jean Baptiste Rébéquet, maréchal-ferrant, et son neveu Charles Isidore Demonceaux déclarent le décès. Cote 5Mi1718, vue 372, acte n° 18.",
+   "fichier": "actes/1904-07-29-deces-poittevin-antoine-victor-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/372"
+  },
+  {
+   "date": "12 janvier 1829",
+   "titre": "Mariage de Louis Étienne Longuet et Marie Reine Molveau",
+   "commune": "Boynes",
+   "dit": "L'acte lui donne vingt-huit ans. Il est vigneron, né à Boynes le 24 nivôse an 9, soit le 14 janvier 1801. Son père, Pierre Longuet, est présent. Sa mère, Suzanne Delacour, est morte à Boynes le 24 août 1822. Elle est vigneronne, née le 8 thermidor an 12, soit le 27 juillet 1804, fille de Charles Denis Molveau, vigneron, et de Marie Reine Marchand. L'acte écrit Molvot. Cote 4 NUM 50/11, vues 95 et 96, acte n° 1.",
+   "fichier": "actes/1829-01-12-mariage-longuet-molveau-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/94|0|94"
+  },
+  {
+   "date": "15 janvier 1830",
+   "titre": "Naissance de Louis Étienne Longuet",
+   "commune": "Boynes",
+   "dit": "Né à dix heures du soir, déclaré le lendemain. Son père, Louis Étienne Longuet, est vigneron et habite à la Mivoie, commune de Boynes. Sa mère est Marie Reine Molveau. Le père ne sait pas signer. Cote 4 NUM 50/10, vue 116, acte n° 4.",
+   "fichier": "actes/1830-01-15-naissance-longuet-louis-etienne-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "31 janvier 1831",
+   "titre": "Naissance de Marceline Gabrielle Frédet",
+   "commune": "Boynes",
+   "dit": "Née à deux heures du matin. Son père, Jean Pierre Frédet, vingt-neuf ans, est vigneron. Sa mère est Marceline Gabrielle Pasquiet. Le père ne sait pas signer. Cote 4 NUM 50/10, vue 129, acte n° 3.",
+   "fichier": "actes/1831-01-31-naissance-fredet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "17 décembre 1851",
+   "titre": "Mariage de Louis Étienne Longuet et Marceline Gabrielle Frédet",
+   "commune": "Boynes",
+   "dit": "Il a vingt et un ans, il est vigneron. Elle a vingt ans. Leurs parents, tous présents, sont vignerons à Boynes. Un contrat est passé chez maître Mouton. Les quatre témoins sont des oncles des mariés. La mère du marié et le père de la mariée ne savent pas signer, la mariée signe. Cote EC 3619, vue 136, acte n° 10.",
+   "fichier": "actes/1851-12-17-mariage-longuet-fredet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
+  },
+  {
+   "date": "23 mai 1855",
+   "titre": "Décès de Louis Étienne Longuet, le père",
+   "commune": "Boynes",
+   "dit": "Cultivateur, né à Boynes, il meurt chez lui à cinquante-quatre ans, à deux heures du soir. Il est fils de Pierre Longuet et de Suzanne Delacourt, tous deux morts, et mari de Marie Anne Molveau. Son fils Louis Étienne et son gendre Désiré Gauchet déclarent le décès et signent. Cote EC 3620, vue 27, acte n° 11.",
+   "fichier": "actes/1855-05-23-deces-longuet-louis-etienne-pere-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "27 juin 1864",
+   "titre": "Naissance de Maxime Léopold Longuet",
+   "commune": "Boynes",
+   "dit": "Né à neuf heures du matin. Son père, Louis Étienne Longuet, trente-quatre ans, est cultivateur. Sa mère, Marceline Gabrielle Frédet, a trente-trois ans. Un témoin, Armand Lepage, est instituteur. Le père signe. Cote EC 52652, vue 16, acte n° 16.",
+   "fichier": "actes/1864-06-27-naissance-longuet-maxime-leopold-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 juin 1893",
+   "titre": "Décès de Louis Étienne Longuet, le fils",
+   "commune": "Boynes",
+   "dit": "Cultivateur, il meurt à soixante-trois ans, à cinq heures du matin. Il est marié à Marceline Gabrielle Frédet. Ses fils Louis Gabriel et Gaspard Victor déclarent le décès. Cote 7 E 50/2, vue 6, acte n° 20.",
+   "fichier": "actes/1893-06-19-deces-longuet-louis-etienne-fils-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "31 mai 1897",
+   "titre": "Décès de Marceline Gabrielle Frédet",
+   "commune": "Boynes",
+   "dit": "Veuve, elle meurt à soixante-six ans, vers une heure du matin. Elle est fille de Jean Pierre Frédet et de Marceline Gabrielle Pasquiet, tous deux morts. Ses fils Louis Gabriel et Maxime Léopold, cultivateur à Yèvre-la-Ville, déclarent le décès. Cote 7 E 50/2, vue 39, acte n° 14.",
+   "fichier": "actes/1897-05-31-deces-fredet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "14 décembre 1858",
+   "titre": "Mariage d'Henri Napoléon Sagot et Marie Scholastique Amélie Barre",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Il a vingt-six ans, il est charretier, né à Léouville le 7 juillet 1832, fils d'Étienne Nicolas Éloi Sagot et de Marie Françoise Beaufort, cultivateurs, présents. Elle a vingt-quatre ans, elle est domestique, née à Yèvre-la-Ville le 8 septembre 1834, fille de Charles Toussaint Barre, cultivateur au Grand Reigneville, et de Marie Anne Amélie Couture, morte le 10 octobre 1845. Cote EC 4746, vue 69, acte n° 6. La fin de l'acte, vue 70, n'a pas été lue.",
+   "fichier": "actes/1858-12-14-mariage-sagot-barre-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "27 octobre 1884",
+   "titre": "Décès d'Henri Napoléon Sagot",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Il meurt chez lui, à Reigneville, à cinquante-deux ans, à neuf heures du matin. Ses fils Albert, cultivateur, et Charles Henri, boulanger à Pithiviers, déclarent le décès. Cote EC 109665, vue 13, acte n° 14. La fin de l'acte est à la vue 14.",
+   "fichier": "actes/1884-10-27-deces-sagot-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 novembre 1887",
+   "titre": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Il a vingt-trois ans, il est cultivateur, né à Boynes le 27 juin 1864. Il est dispensé du service, classe 1884, parce qu'il a un frère sous les drapeaux. Elle a vingt-trois ans, née à Reigneville le 1er décembre 1863. Son père est mort, sa mère est présente et ne sait pas signer. Les mariés reconnaissent leur fils Georges Fernand, né en 1884. Cote EC 109665, vues 45 et 46, acte n° 6.",
+   "fichier": "actes/1887-11-15-mariage-longuet-sagot-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1910",
+   "titre": "Léon Paul Longuet exempté du service militaire",
+   "commune": "Yèvre-la-Ville",
+   "dit": "La table du recrutement d'Orléans, classe 1910, porte « Exempté », puis deux fois « Maintenu », le 22 octobre 1914 et en 1917. La raison n'est pas écrite, et le mois de 1917 se lit mal. Cote 1 R 75350, vue 14.",
+   "fichier": "actes/1910-longuet-leon-paul-exempte-recrutement-orleans.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires"
+  },
+  {
+   "date": "24 mars 1813",
+   "titre": "Mariage de Noël Clovis Pinart et Magdeleine Véronique Camus",
+   "commune": "Mortcerf",
+   "dit": "Il a vingt-deux ans et cinq mois, il est manouvrier, né à Mortcerf le 20 octobre 1790, fils de Louis Pinart, propriétaire, présent, et de Marie Henriette Vion, morte. Elle a vingt-deux ans, née à Hautefeuille le 3 mai 1790. L'acte lui en donne vingt-trois. Ses parents, Denis Nicolas Camus et Jeanne Louise Véronique Lavigne, sont morts à Amillis : son tuteur, Jean Pierre Noé, l'assiste. Le marié et son père signent, la mariée ne sait pas signer. Cote 5MI3244, pages 27 et 28.",
+   "fichier": "actes/1813-03-24-mariage-pinart-camus-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+  },
+  {
+   "date": "26 septembre 1831",
+   "titre": "Décès de Madeleine Véronique Camus",
+   "commune": "Mortcerf",
+   "dit": "Née à Hautefeuille, elle meurt à quarante et un ans, à huit heures du soir, dans sa maison de la grande rue. Son mari, Noël Clovis Pinart, manouvrier, et son beau-frère Louis Frédéric Pinart déclarent le décès le lendemain. Cote 5MI3245, page 197, acte n° 44.",
+   "fichier": "actes/1831-09-26-deces-camus-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139906/870:991974:18339:139906/1080/1920"
+  },
+  {
+   "date": "4 octobre 1877",
+   "titre": "Décès de Noël Clovis Pinart",
+   "commune": "Mortcerf",
+   "dit": "Manouvrier, il meurt chez lui à dix heures du matin. L'acte lui donne quatre-vingt-sept ans, mais il est né le 20 octobre 1790 : il en a quatre-vingt-six. Il est veuf de Marie Jeanne Testard, sa seconde femme. Son gendre Cyprien Benoist et son neveu Lucien Adrien Pinart déclarent le décès. Cote 5MI3250, page 119, acte n° 36.",
+   "fichier": "actes/1877-10-04-deces-pinart-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139911/870:991974:18339:139911/1080/1920"
+  },
+  {
+   "date": "8 mai 1839",
+   "titre": "Mariage de Félix Turgeon, le père, et Marguerite Bierry",
+   "commune": "Favières",
+   "dit": "Il a soixante ans, il est tisserand à Favières, né à Mortagne, dans l'Orne. Ses parents, Pierre Guillaume Nicolas Turgeon et Marguerite Gadouin, y sont morts. Le nom de sa mère se lit mal. Elle a quarante-quatre ans, née à Favières, et habite Paris. Deux fils du marié sont témoins : Félix Rémi Louis, vingt-cinq ans, manouvrier à Neufmoutiers, et Pierre Antoine Adolphe Arsène, vingt-quatre ans, manouvrier à Favières. L'acte ne nomme pas leur mère. Cote 5MI5142, pages 126 à 128, acte n° 16.",
+   "fichier": "actes/1839-05-08-mariage-turgeon-bierry-favieres.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+  },
+  {
+   "date": "10 septembre 1835",
+   "titre": "Mariage de Germain Romain Richard et Eulalie Éléonore Cavilliers",
+   "commune": "Lumigny",
+   "dit": "Il a vingt-quatre ans, il est manouvrier à Ormeaux, né le 27 janvier 1811, fils de Nicolas Richard, propriétaire, et de Marie Quintienne Dorbais. Elle a dix-neuf ans, bientôt vingt, née à Lumigny en septembre 1815, fille de Louis Joseph Cavilliers et de Marguerite Sophie Canape. Les quatre témoins sont des oncles des mariés. Les mariés signent. Cote 5MI5546, page 25, acte n° 20.",
+   "fichier": "actes/1835-09-10-mariage-richard-cavilliers-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+  },
+  {
+   "date": "11 janvier 1837",
+   "titre": "Naissance d'Eulalie Zétulbée Richard",
+   "commune": "Ormeaux",
+   "dit": "Née à trois heures du soir, déclarée le lendemain. Son père, Germain Romain Richard, vingt-cinq ans, est manouvrier à Ormeaux. Sa mère, Eulalie Éléonore Cavilliers, a vingt et un ans. Témoins : Norbert Jaquet, maréchal-ferrant, et Joseph Adolphe Benard, instituteur. Le père signe. Cote 5MI5537, page 217, acte n° 2.",
+   "fichier": "actes/1837-01-11-naissance-richard-eulalie-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+  },
+  {
+   "date": "3 août 1838",
+   "titre": "Décès de Nicolas Richard",
+   "commune": "Ormeaux",
+   "dit": "Manouvrier, il meurt chez lui à cinquante-deux ans, à huit heures du matin. Il est marié à Marie Quintienne Dorbais. Un maréchal-ferrant et un cultivateur du village déclarent le décès. Cote 5MI5537, pages 227 et 228, acte n° 6.",
+   "fichier": "actes/1838-08-03-deces-richard-nicolas-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
   }
  ],
  "faits": [
@@ -5723,6 +6411,31 @@
      "sosa": 11,
      "titre": "Béatrice et Isidore se marient un samedi, le contrat signé la veille",
      "texte": "Le contrat est passé chez un notaire de Blérancourt, le 29 décembre 1911. Le mariage a lieu le 30, à dix heures du matin (acte n° 23)."
+    },
+    {
+     "sosa": 40,
+     "titre": "Deux jeunes tisseurs de coton se marient à Saint-Aubin",
+     "texte": "Le 13 décembre 1848, Victor Onézime Lefèvre a vingt ans, presque vingt et un. Rose Éliza Fressart en a dix-neuf. Ils tissent le coton, comme les parents du marié. Son grand-père Pierre Éloi, soixante et onze ans, est témoin (acte n° 24)."
+    },
+    {
+     "sosa": 45,
+     "titre": "Victoire Leclerc est une fille naturelle",
+     "texte": "Son acte de décès, en 1895, ne nomme que sa mère, Marie Rose Sophie Leclère (acte n° 3)."
+    },
+    {
+     "sosa": 44,
+     "titre": "Élie Tardieu meurt six mois après sa femme",
+     "texte": "Victoire Leclerc meurt le 21 janvier 1895 et Élie Tardieu le 14 juillet. Il est pépiniériste en janvier, cultivateur en juillet (actes n° 3 et 23)."
+    },
+    {
+     "sosa": 42,
+     "titre": "Victor Poittevin ne fait pas son service",
+     "texte": "Il est de la classe 1856 et exempté. La raison n'est pas écrite (acte de mariage de 1863, n° 48)."
+    },
+    {
+     "sosa": 43,
+     "titre": "Adolphine Blondeaux perd sa mère à un an",
+     "texte": "Elle naît le 31 août 1842. Sa mère, Marie Louise Octavie Hénon, meurt le 29 décembre 1843 (acte de mariage de 1863, n° 48)."
     }
    ]
   },
@@ -5843,6 +6556,51 @@
      "sosa": 61,
      "titre": "Ses deux fils déclarent sa mort",
      "texte": "Marie Ursule Marchand meurt à Labrosse le 16 novembre 1895. Charles et Gustave vont à la mairie le soir même (acte n° 5)."
+    },
+    {
+     "sosa": 14,
+     "titre": "Léon Paul Longuet est exempté pendant la guerre",
+     "texte": "Il est de la classe 1910. L'exemption est maintenue le 22 octobre 1914, six semaines après la mort de son frère Georges Fernand au front, puis en 1917 (table du recrutement d'Orléans, 1 R 75350)."
+    },
+    {
+     "sosa": 28,
+     "titre": "Maxime Longuet reconnaît son fils le jour de son mariage",
+     "texte": "Georges Fernand est né en 1884. Ses parents se marient le 15 novembre 1887 et le reconnaissent dans l'acte. C'est lui qui est tué en septembre 1914 (acte n° 6)."
+    },
+    {
+     "sosa": 28,
+     "titre": "Un frère soldat lui évite le service",
+     "texte": "Maxime Léopold Longuet, de la classe 1884, est dispensé parce qu'il a un frère sous les drapeaux (acte de mariage de 1887, n° 6)."
+    },
+    {
+     "sosa": 112,
+     "titre": "Les Longuet apprennent à signer",
+     "texte": "En 1830, Louis Étienne Longuet, vigneron à la Mivoie, ne sait pas signer l'acte de naissance de son fils. En 1855, ce fils signe l'acte de décès de son père (actes n° 4 et 11, Boynes)."
+    },
+    {
+     "sosa": 58,
+     "titre": "Un charretier épouse une domestique",
+     "texte": "Le 14 décembre 1858, Henri Napoléon Sagot travaille à Pithiviers et Amélie Barre est domestique. Elle a perdu sa mère à onze ans (acte n° 6, Yèvre-la-Ville)."
+    },
+    {
+     "sosa": 53,
+     "titre": "Madeleine Camus est orpheline à son mariage",
+     "texte": "En 1813, ses deux parents sont morts à Amillis. Elle a vingt-deux ans et un tuteur l'assiste (acte de mariage, Mortcerf)."
+    },
+    {
+     "sosa": 52,
+     "titre": "Noël Clovis Pinart survit quarante-six ans à sa femme",
+     "texte": "Madeleine Camus meurt le 26 septembre 1831 et leur fils Charles a moins de six mois. Noël Clovis se remarie avec Marie Jeanne Testard, puis meurt à quatre-vingt-six ans, le 4 octobre 1877."
+    },
+    {
+     "sosa": 100,
+     "titre": "Félix Turgeon vient de Mortagne, dans l'Orne",
+     "texte": "Il est tisserand à Favières. Le 8 mai 1839, à soixante ans, il épouse Marguerite Bierry. Ses deux fils sont ses témoins (acte n° 16)."
+    },
+    {
+     "sosa": 54,
+     "titre": "Eulalie Cavilliers se marie à dix-neuf ans, à Lumigny",
+     "texte": "Le 10 septembre 1835, elle épouse Germain Romain Richard, manouvrier à Ormeaux. Lumigny est la commune où Gabriel Foulon naît en 1911 (acte n° 20)."
     }
    ]
   },
