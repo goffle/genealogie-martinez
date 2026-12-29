@@ -11296,18 +11296,6 @@
      "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée."
     }
    ]
-  },
-  {
-   "section": "Les décès",
-   "faits": [
-    {
-     "sosa": 2,
-     "titre": "Louis Martinez meurt à Créteil à quatre-vingt-huit ans, en 2026",
-     "texte": "Il meurt le 19 mars 2026 (fichier des décès de l'INSEE).",
-     "lien": "https://deces.matchid.io/",
-     "document": "Fichier des décès de l'INSEE"
-    }
-   ]
   }
  ],
  "journaux": [
