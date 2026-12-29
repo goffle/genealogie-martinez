@@ -319,13 +319,17 @@
    "nom": "Foulon",
    "naissance": "17 février 1862",
    "lieu_naissance": "Pontault-Combault, Seine-et-Marne",
-   "deces": "entre 1921 et 1931",
+   "deces": "1er août 1926",
    "mariage": "8 juin 1889 à Pontault-Combault",
    "metier": "Manouvrier",
    "preuve": "acte",
    "bref": "Manouvrier à Lumigny",
-   "note": "Il vit encore au recensement de 1921. En mars 1931, sa femme est inscrite comme veuve et vit seule. Il habite Pontault en 1891, Ormeaux de 1897 à 1903 et Lumigny en 1906.",
+   "note": "Il habite Pontault en 1891, Ormeaux de 1897 à 1903 et Lumigny à partir de 1906. Il meurt à soixante-quatre ans. En 1931, sa femme est inscrite comme veuve et vit seule.",
    "sources": [
+    {
+     "nom": "Mort de Paul Victor Foulon, table des successions, Rozay-en-Brie, 1926, 334Q17, page 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/746767/1345:768526:19664:746767/1080/1920"
+    },
     {
      "nom": "Paul Victor Foulon et ses derniers enfants, recensement de Lumigny, 1921",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/941125/1003719:1039859:1003936:1003937:1038385:17979:400696:941125/1080/1920"
@@ -375,7 +379,8 @@
      "url": "https://gw.geneanet.org/histoirelno?lang=fr&n=pinard&p=aline+eugenie"
     }
    ],
-   "fratrie": "Joséphine Victorine, Léontine Pauline, Eugène Alphonse, Léon Georges, Louise Pauline"
+   "fratrie": "Joséphine Victorine, Léontine Pauline, Eugène Alphonse, Léon Georges, Louise Pauline",
+   "lieu_deces": "Lumigny, Seine-et-Marne"
   },
   {
    "sosa": 13,
@@ -7921,6 +7926,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Jeanne Gauberville, Césarville, 1er décembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -7933,7 +7942,8 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Il est déjà mort en 1758. Les années de naissance et de décès viennent de l'arbre."
+   "note": "En 1724, il est manouvrier à Bléville, un hameau de Césarville. Il est déjà mort en 1758. Les années de naissance et de décès viennent de l'arbre.",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 989,
@@ -7943,6 +7953,10 @@
    "deces": "avril 1761",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Jeanne Gauberville, Césarville, 1er décembre 1724",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Sépulture de Jeanne Beauvilliers, veuve Goberville, Césarville, 4 avril 1761",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -9247,58 +9261,84 @@
    "prenoms": "Denis",
    "nom": "Moreau",
    "naissance": "vers 1666",
-   "deces": "1726",
-   "preuve": "arbre",
+   "deces": "juin 1726",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Sépulture de Denis Moreau, Coudray, 10 juin 1726",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Les années viennent de l'arbre. Son lien avec Jean Moreau vient aussi de l'arbre : le mariage de Jean et d'Hélène Gauchet n'est pas retrouvé."
+   "note": "Veuf, il est enterré à Coudray le 10 juin 1726, à environ soixante ans. L'acte ne nomme pas sa femme. Son lien avec Jean Moreau vient de l'arbre : le mariage de Jean et d'Hélène Gauchet n'est pas retrouvé.",
+   "lieu_deces": "Coudray, Loiret"
   },
   {
    "sosa": 1965,
    "prenoms": "Thérèse",
    "nom": "Nochot",
    "naissance": "vers 1649",
-   "deces": "1709",
-   "preuve": "arbre",
+   "deces": "septembre 1709",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Sépulture de Thérèse Nochot, Coudray, 7 septembre 1709",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Les années viennent de l'arbre. Son lien avec Jean Moreau vient aussi de l'arbre : le mariage de Jean et d'Hélène Gauchet n'est pas retrouvé."
+   "note": "Elle est enterrée à Coudray le 7 septembre 1709, à environ soixante ans. L'acte ne nomme pas son mari. Son lien avec Jean Moreau vient de l'arbre : le mariage de Jean et d'Hélène Gauchet n'est pas retrouvé.",
+   "lieu_deces": "Coudray, Loiret"
   },
   {
    "sosa": 1976,
    "prenoms": "François",
    "nom": "Gauberville",
    "naissance": "vers 1639",
-   "deces": "1714",
-   "preuve": "arbre",
+   "deces": "juillet 1714",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Sépulture de Marie Denise, femme de François Gauberville, Césarville, 27 novembre 1713",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de François Gauberville, Césarville, 13 juillet 1714",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Césarville-Dossainville, Loiret",
+   "note": "Il est enterré à Césarville le 13 juillet 1714. L'année de naissance vient de l'arbre. Son lien avec Charles Gauberville vient de l'arbre : aucun acte lu ne le dit."
   },
   {
    "sosa": 1977,
    "prenoms": "Marie",
    "nom": "Denize",
    "naissance": "vers 1643",
-   "deces": "1713",
-   "preuve": "arbre",
+   "deces": "novembre 1713",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Sépulture de Marie Denise, femme de François Gauberville, Césarville, 27 novembre 1713",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Césarville-Dossainville, Loiret",
+   "note": "Elle est enterrée à Césarville le 27 novembre 1713, à soixante-dix ans. L'acte l'écrit Denise et la dit femme de François Gauberville. Son lien avec Charles Gauberville vient de l'arbre : aucun acte lu ne le dit."
   },
   {
    "sosa": 1978,
@@ -9581,19 +9621,14 @@
    "lien": "https://archives.orne.fr/"
   },
   {
-   "sosa": 12,
-   "titre": "La mort de Paul Victor Foulon",
-   "texte": "Il vit à Lumigny en 1921, et sa femme est veuve en mars 1931. Il n'est pas dans la table des décès de Lumigny de 1913 à 1922. Le registre suivant, coté 6E281/14, est annoncé en ligne mais ne s'affiche pas. L'acte peut se demander à la mairie de Lumigny."
-  },
-  {
    "sosa": 484,
    "titre": "Les derniers ancêtres connus seulement par un arbre",
-   "texte": "La plupart des actes du Loiret d'avant 1800 sont maintenant lus. Restent François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, ainsi que Gabriel Pochon, Denis Moreau et François Gauberville. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images."
+   "texte": "Quatre ancêtres ne sont encore donnés que par un arbre : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; l'année 1719 n'y a pas été vue."
   },
   {
    "sosa": 872,
    "titre": "Le mariage de Germain Dorbais et Marie Radegonde Maudier",
-   "texte": "Cet acte nommerait les parents de Germain, et dirait s'il est le fils de Jacques Dorbais. Leur fils est baptisé à Beauchery le 1er novembre 1759, donc le mariage est sans doute de peu avant. Il n'est pas à Beauchery de janvier 1757 à novembre 1759. Il n'a pas été vu à Villegruis de janvier 1757 à juillet 1759, mais le bas de plusieurs pages est taché et ne se lit pas. Restent les villages voisins, d'où pouvait venir Marie Radegonde.",
+   "texte": "Cet acte nommerait les parents de Germain, et dirait s'il est le fils de Jacques Dorbais. Leur fils est baptisé à Beauchery le 1er novembre 1759, donc le mariage est sans doute de peu avant. Les années 1757 à 1759 sont lues à Beauchery, Villegruis, Courchamp, Bonsac, Louan, Montceaux-lès-Provins, Saint-Martin-Chennetron, Fontaine-sous-Montaiguillon et Léchelle : il n'y est pas vu. À Villegruis, le registre lu s'arrête en juillet 1759 et le bas de plusieurs pages est taché. À Léchelle, plusieurs pages ne se lisent presque pas. Restent Voulton, Rupéreux, Augers, Villiers-Saint-Georges, Sourdun, Chalautre-la-Grande, Saint-Brice, Melz et Cerneux.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
   }
  ],
@@ -12679,6 +12714,54 @@
    "dit": "Victor Foulon, né en 1837 à Châteaubleau, est manouvrier. Sa femme, Louise Turgeon, est née en 1843 à Favières. Plus bas sur la même page, Louise Foulon, veuve, née en 1876, est manouvrière. L'image réunit deux extraits de la page. Archives de Seine-et-Marne, recensement de 1911, page 8, n° 403, 404 et 413 à 417.",
    "fichier": "actes/1911-recensement-foulon-pontault.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940958/1003719:1039859:1003936:1003937:1038385:17981:400687:940958/1080/1920"
+  },
+  {
+   "date": "1er août 1926",
+   "titre": "Mort de Paul Victor Foulon, table des successions",
+   "commune": "Lumigny",
+   "dit": "Paul Victor Foulon, manouvrier, 64 ans, meurt à Lumigny. Il est l'époux d'Aline Eugénie Pinard. Table des successions du bureau de Rozay-en-Brie. Archives de Seine-et-Marne, cote 334Q17, page 76, n° 16.",
+   "fichier": "actes/1926-08-01-succession-foulon-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/746767/1345:768526:19664:746767/1080/1920"
+  },
+  {
+   "date": "7 septembre 1709",
+   "titre": "Sépulture de Thérèse Nochot",
+   "commune": "Coudray",
+   "dit": "L'acte l'écrit Nochant. Elle a environ soixante ans. Il ne nomme pas son mari. Archives du Loiret, cote 140 O-SUPPL GG/1, image 63, à gauche.",
+   "fichier": "actes/1709-09-07-sepulture-nochot-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 juin 1726",
+   "titre": "Sépulture de Denis Moreau",
+   "commune": "Coudray",
+   "dit": "L'acte l'écrit Moiro. Il est veuf et a environ soixante ans. Il ne nomme pas sa femme. Archives du Loiret, cote 140 O-SUPPL GG/2, image 56, à droite.",
+   "fichier": "actes/1726-06-10-sepulture-moreau-denis-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "27 novembre 1713",
+   "titre": "Sépulture de Marie Denise, femme de François Gauberville",
+   "commune": "Césarville",
+   "dit": "Elle a soixante-dix ans. Archives du Loiret, cote 343 O-SUPPL GG/2, image 43, à droite.",
+   "fichier": "actes/1713-11-27-sepulture-denise-cesarville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "13 juillet 1714",
+   "titre": "Sépulture de François Gauberville",
+   "commune": "Césarville",
+   "dit": "Il a plus de soixante-dix ans ; le chiffre exact se lit mal. Archives du Loiret, cote 343 O-SUPPL GG/2, image 45, à gauche.",
+   "fichier": "actes/1714-07-13-sepulture-gauberville-cesarville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1er décembre 1724",
+   "titre": "Baptême de Marie Jeanne Gauberville",
+   "commune": "Césarville",
+   "dit": "L'acte écrit Goberville. Elle est la fille de Charles, manouvrier à Bléville, et de Jeanne Beauvilliers. Archives du Loiret, cote 343 O-SUPPL GG/2, image 74, à droite.",
+   "fichier": "actes/1724-12-01-bapteme-gauberville-cesarville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -13413,7 +13496,7 @@
      "titre": "Un grand-père de soixante-dix ans est témoin",
      "texte": "François Campagne, manouvrier à Saint-Paul-aux-Bois, est témoin au mariage de son petit-fils Élisée Fressart en 1864.",
      "confiance": 96,
-     "pourquoi": "L'acte de mariage donne son nom, son âge, son métier, sa commune et le mot « grand père ».",
+     "pourquoi": "L'acte de mariage donne son nom, son âge, son métier, sa commune et le mot « grand père ». Ce passage est sur la page de droite de la vue 261. L'image s'arrête avant.",
      "sources": [
       {
        "document": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal",
@@ -14335,9 +14418,9 @@
     {
      "sosa": 6,
      "titre": "Georges, le frère de Gabriel, est cheminot",
-     "texte": "Né en 1892, il est employé de chemin de fer en 1919, quand il épouse Hélène Racinet à Pézarches. Il l'est encore en 1931 et en 1936, à la Compagnie de l'Est. Il meurt à Pontault-Combault le 18 janvier 1948.",
+     "texte": "Né en 1892, il est employé de chemin de fer en 1919, quand il épouse Hélène Racinet à Pézarches. Il l'est encore en 1931 et en 1936, à la Compagnie de l'Est, puis en 1946 à la SNCF. Il meurt à Pontault-Combault le 18 janvier 1948.",
      "confiance": 96,
-     "pourquoi": "Le mariage, les deux recensements et la mention du décès sont lus. L'emploi à la SNCF en 1948, donné par un arbre, est retiré.",
+     "pourquoi": "Le mariage, les trois recensements et la mention du décès sont lus. Le dernier chiffre de 1948 se lit mal dans la marge, mais Georges est vivant au recensement de 1946.",
      "sources": [
       {
        "document": "Mariage de Georges Paul Foulon et d'Hélène Antoinette Racinet",
@@ -14364,6 +14447,12 @@
        "date": "1936",
        "archives": "Archives départementales de Seine-et-Marne, recensement de 1936, vue 49",
        "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943048/1003719:1039859:1003936:1003937:1038385:17981:400808:943048/1080/1920"
+      },
+      {
+       "document": "Georges et Hélène Foulon au recensement",
+       "date": "1946",
+       "archives": "Archives départementales de Seine-et-Marne, recensement de 1946, vue 15",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943517/1003719:1039859:1003936:1003937:1038385:17981:428387:943517/1080/1920"
       }
      ],
      "cle": "georges-le-frere-de-gabriel-est-cheminot",
@@ -15778,6 +15867,27 @@
      "legende": "Onze Foulon dans une maison, recensement, 1906",
      "credit": "Archives départementales de Seine-et-Marne, page de gauche, vue 7",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920"
+    },
+    {
+     "sosa": 12,
+     "titre": "Paul Victor Foulon meurt à Lumigny",
+     "texte": "Il meurt le 1er août 1926, à soixante-quatre ans. Il est encore manouvrier. Aline lui survit vingt ans.",
+     "confiance": 95,
+     "pourquoi": "La table donne son nom, son métier, son âge, sa commune et sa femme. Son âge confirme l'année, dont le dernier chiffre se lit mal. L'acte de décès lui-même n'est pas en ligne. La mort d'Aline, en 1946, vient d'un arbre.",
+     "sources": [
+      {
+       "document": "Mort de Paul Victor Foulon, table des successions",
+       "date": "1926-08-01",
+       "archives": "Archives départementales de Seine-et-Marne, cote 334Q17, bureau de Rozay-en-Brie, page 76, n° 16",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/746767/1345:768526:19664:746767/1080/1920",
+       "passage": "Foulon Paul Victor manouvrier 64 Lumigny 1er Août 1926 ép[oux] Pinard Aline Eugénie"
+      }
+     ],
+     "cle": "paul-victor-foulon-meurt-a-lumigny",
+     "image": "actes/1926-08-01-succession-foulon-lumigny.png",
+     "legende": "Table des successions, Rozay-en-Brie, 1926",
+     "credit": "Archives départementales de Seine-et-Marne, cote 334Q17, page 76, n° 16",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/746767/1345:768526:19664:746767/1080/1920"
     },
     {
      "sosa": 24,
