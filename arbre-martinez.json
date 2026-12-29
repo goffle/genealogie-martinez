@@ -1311,16 +1311,20 @@
    ],
    "metier": "Manouvrier, puis propriétaire",
    "mariage": "10 septembre 1835 à Lumigny",
-   "note": "Son acte de mariage semble le dire né à Bernay. Le nom de la commune se lit mal."
+   "note": "Son acte de mariage semble le dire né à Bernay. Le nom de la commune se lit mal, mais sa mère y est née."
   },
   {
    "sosa": 55,
    "prenoms": "Eulalie Éléonore",
    "nom": "Cavilliers",
-   "naissance": "septembre 1815",
+   "naissance": "28 septembre 1815",
    "deces": "1895",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Lumigny, 1815",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Lumigny, 1835, n° 20",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
@@ -1339,8 +1343,7 @@
     }
    ],
    "lieu_naissance": "Lumigny, Seine-et-Marne",
-   "mariage": "10 septembre 1835 à Lumigny",
-   "note": "Le jour de sa naissance se lit mal : le 23 ou le 28."
+   "mariage": "10 septembre 1835 à Lumigny"
   },
   {
    "sosa": 56,
@@ -1460,6 +1463,10 @@
    "deces": "1904",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance de Pierre Augustin Villain, Manchecourt, 1830 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Labrosse, 1859, n° 2 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
@@ -1941,9 +1948,13 @@
    "prenoms": "Louis",
    "nom": "Pinart",
    "naissance": "1759",
-   "deces": "1838",
+   "deces": "18 novembre 1838",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Louis Pinart, Mortcerf, 1838, n° 42",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Mortcerf, 1813",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
@@ -1953,16 +1964,23 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "metier": "Propriétaire"
+   "metier": "Propriétaire",
+   "lieu_naissance": "Mortcerf, Seine-et-Marne",
+   "lieu_deces": "Mortcerf, Seine-et-Marne",
+   "note": "Il se marie trois fois. Sa dernière femme, Louise Véronique Vion, lui survit."
   },
   {
    "sosa": 105,
    "prenoms": "Marie Henriette",
    "nom": "Vion",
    "naissance": "1763",
-   "deces": "1804",
+   "deces": "23 octobre 1804",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Henriette Vion, Mortcerf, 1804",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Mortcerf, 1813",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
@@ -1971,7 +1989,9 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Mortcerf, Seine-et-Marne",
+   "note": "Son acte de décès la dit née à La Celle, en Seine-et-Marne."
   },
   {
    "sosa": 106,
@@ -2033,16 +2053,21 @@
     }
    ],
    "lieu_deces": "Ormeaux, Seine-et-Marne",
-   "metier": "Manouvrier, propriétaire"
+   "metier": "Manouvrier, propriétaire",
+   "note": "Il meurt à cinquante-deux ans."
   },
   {
    "sosa": 109,
    "prenoms": "Marie Quintienne",
    "nom": "Dorbais",
-   "naissance": "1786",
-   "deces": "1860",
+   "naissance": "29 janvier 1786",
+   "deces": "7 mai 1860",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Quintienne Dorbais, Ormeaux, 1860, n° 5",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Lumigny, 1835, n° 20",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
@@ -2055,34 +2080,26 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Bernay-Vilbert, Seine-et-Marne",
+   "lieu_deces": "Ormeaux, Seine-et-Marne"
   },
   {
    "sosa": 110,
    "prenoms": "Louis Joseph",
    "nom": "Cavilliers",
-   "naissance": "1790",
-   "deces": "1872",
+   "naissance": "14 février 1790",
+   "deces": "2 mai 1872",
    "preuve": "acte",
    "sources": [
     {
-     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
-     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+     "nom": "Acte de décès de Louis Joseph Cavillier, Lumigny, 1872, n° 8",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142208/870:991974:18370:142208/1080/1920"
     },
     {
-     "nom": "Arbre d’Eric Flagey (Geneanet)",
-     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
-    }
-   ]
-  },
-  {
-   "sosa": 111,
-   "prenoms": "Marguerite Sophie",
-   "nom": "Canappe",
-   "naissance": "1787",
-   "deces": "1874",
-   "preuve": "acte",
-   "sources": [
+     "nom": "Acte de mariage, Lumigny, 1812",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Lumigny, 1835, n° 20",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
@@ -2092,7 +2109,41 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "note": "L'acte de mariage de sa fille écrit Canape."
+   "lieu_naissance": "Voinsles, Seine-et-Marne",
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "mariage": "31 décembre 1812 à Lumigny",
+   "metier": "Manouvrier, charretier, puis journalier"
+  },
+  {
+   "sosa": 111,
+   "prenoms": "Marguerite Sophie",
+   "nom": "Canappe",
+   "naissance": "16 novembre 1787",
+   "deces": "7 juillet 1874",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès de Marguerite Sophie Canape, Lumigny, 1874, n° 17",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142208/870:991974:18370:142208/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1812",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1835, n° 20",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
+    },
+    {
+     "nom": "Arbre d’Eric Flagey (Geneanet)",
+     "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
+    }
+   ],
+   "note": "Les actes écrivent Canappe ou Canape.",
+   "lieu_naissance": "Lumigny, Seine-et-Marne",
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "mariage": "31 décembre 1812 à Lumigny",
+   "metier": "Rentière"
   },
   {
    "sosa": 112,
@@ -2148,6 +2199,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+    },
+    {
      "nom": "Acte de mariage, Boynes, 1851, n° 10 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
     },
@@ -2160,8 +2215,10 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "naissance": "vers 1802",
-   "metier": "Vigneron"
+   "naissance": "27 septembre 1801",
+   "metier": "Cultivateur, vigneron",
+   "lieu_naissance": "Boynes, Loiret",
+   "mariage": "11 septembre 1827 à Boynes, Loiret"
   },
   {
    "sosa": 115,
@@ -2169,6 +2226,10 @@
    "nom": "Pasquiet",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+    },
     {
      "nom": "Acte de mariage, Boynes, 1851, n° 10 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=482593&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61e6920c23c0b/arko_default_61e6b4c898689/image/94496/135|0|135"
@@ -2181,7 +2242,10 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "naissance": "5 avril 1802",
+   "lieu_naissance": "Boynes, Loiret",
+   "mariage": "11 septembre 1827 à Boynes, Loiret"
   },
   {
    "sosa": 116,
@@ -2200,7 +2264,8 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "note": "L'arbre en ligne le fait mourir en 1876. Il n'est pas dans la table des décès de Yèvre-la-Ville cette année-là."
   },
   {
    "sosa": 117,
@@ -2219,16 +2284,21 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "metier": "Cultivatrice"
+   "metier": "Cultivatrice",
+   "note": "L'arbre en ligne la fait mourir en 1868. Elle n'est pas dans la table des décès de Yèvre-la-Ville cette année-là."
   },
   {
    "sosa": 118,
    "prenoms": "Charles Toussaint",
    "nom": "Barre",
    "naissance": "1800",
-   "deces": "1859",
+   "deces": "12 octobre 1859",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Charles Toussaint Barre, Yèvre-la-Ville, 1859, n° 20 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2238,7 +2308,9 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "metier": "Cultivateur au Grand Reigneville"
+   "metier": "Cultivateur au Grand Reigneville",
+   "lieu_naissance": "Yèvre-la-Ville, Loiret",
+   "lieu_deces": "Yèvre-la-Ville, Loiret"
   },
   {
    "sosa": 119,
@@ -2249,6 +2321,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès de Marie Anne Émélie Couture, Yèvre-la-Ville, 1845, n° 13 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Yèvre-la-Ville, 1858, n° 6 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -2258,7 +2334,7 @@
     }
    ],
    "lieu_deces": "Yèvre-la-Ville, Loiret",
-   "note": "L'arbre l'appelle Jeanne Louise. L'acte de mariage de sa fille écrit Marie Anne Amélie."
+   "note": "L'arbre l'appelle Jeanne Louise. Son acte de décès écrit Marie Anne Émélie."
   },
   {
    "sosa": 120,
@@ -2266,8 +2342,16 @@
    "nom": "Villain",
    "naissance": "1805",
    "deces": "11 septembre 1844",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Auguste Villain, Manchecourt, 1844, n° 11 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance de Pierre Augustin Villain, Manchecourt, 1830 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de son fils, Labrosse, 1859, n° 2 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
@@ -2278,7 +2362,7 @@
     }
    ],
    "lieu_deces": "Manchecourt, Loiret",
-   "metier": "Cultivateur"
+   "metier": "Vigneron, puis manouvrier"
   },
   {
    "sosa": 121,
@@ -2286,8 +2370,16 @@
    "nom": "Pouzot",
    "naissance": "1804",
    "deces": "1871",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Auguste Villain, Manchecourt, 1844, n° 11 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance de Pierre Augustin Villain, Manchecourt, 1830 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de son fils, Labrosse, 1859, n° 2 (Geneanet)",
      "url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
@@ -2296,7 +2388,8 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "L'acte de naissance de son fils, en 1830, l'appelle Geneviève Sophie. L'acte de décès de son mari, en 1844, écrit Marie Geneviève Désirée. Son décès de 1871 n'est pas vérifié."
   },
   {
    "sosa": 122,
@@ -2729,8 +2822,12 @@
    "nom": "Pinart",
    "naissance": "1728",
    "deces": "1806",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Louis Pinart, Mortcerf, 1838, n° 42",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -2743,8 +2840,12 @@
    "nom": "Le Duc",
    "naissance": "1733",
    "deces": "1767",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Louis Pinart, Mortcerf, 1838, n° 42",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -2757,8 +2858,12 @@
    "nom": "Vion",
    "naissance": "vers 1717",
    "deces": "1787",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Henriette Vion, Mortcerf, 1804",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -2771,8 +2876,12 @@
    "nom": "Vion",
    "naissance": "vers 1723",
    "deces": "1798",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Henriette Vion, Mortcerf, 1804",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -2810,28 +2919,41 @@
    "prenoms": "Romain Médard",
    "nom": "Richard",
    "naissance": "1748",
-   "deces": "1813",
-   "preuve": "arbre",
+   "deces": "4 janvier 1813",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Médard Romain Richard, Ormeaux, 1813",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "metier": "Marchand de bestiaux",
+   "note": "Son acte de décès écrit Médard Romain."
   },
   {
    "sosa": 217,
    "prenoms": "Marie Geneviève",
    "nom": "Pivert",
-   "naissance": "1755",
-   "deces": "1815",
-   "preuve": "arbre",
+   "naissance": "12 mars 1755",
+   "deces": "11 décembre 1815",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Geneviève Pivert, Ormeaux, 1815",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "lieu_deces": "Ormeaux, Seine-et-Marne"
   },
   {
    "sosa": 218,
@@ -2839,20 +2961,30 @@
    "nom": "Dorbais",
    "naissance": "1759",
    "deces": "1820",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Quintienne Dorbais, Ormeaux, 1860, n° 5",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Charretier",
+   "note": "L'arbre en ligne le fait mourir en 1820. Il n'est pas dans la table des décès d'Ormeaux cette année-là."
   },
   {
    "sosa": 219,
    "prenoms": "Marie Anne",
    "nom": "Raymond",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Quintienne Dorbais, Ormeaux, 1860, n° 5",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -2863,57 +2995,98 @@
    "sosa": 220,
    "prenoms": "Pierre François",
    "nom": "Cavilliers",
-   "naissance": "1744",
-   "deces": "1808",
-   "preuve": "arbre",
+   "naissance": "vers 1743",
+   "deces": "29 avril 1808",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Pierre François Nicolas Cavilliers, Lumigny, 1808",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1812",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "metier": "Cultivateur",
+   "note": "L'arbre en ligne le fait naître en 1744. Il a soixante-cinq ans à sa mort."
   },
   {
    "sosa": 221,
    "prenoms": "Marie Madelaine",
    "nom": "Millot",
    "naissance": "1754",
-   "deces": "1823",
-   "preuve": "arbre",
+   "deces": "7 juillet 1823",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Madeleine Millot, Lumigny, 1823, n° 17",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1812",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Lumigny, Seine-et-Marne"
   },
   {
    "sosa": 222,
    "prenoms": "Jean",
    "nom": "Canappe",
    "naissance": "vers 1749",
-   "deces": "1815",
-   "preuve": "arbre",
+   "deces": "12 mai 1815",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Jean Canape, Lumigny, 1815",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1812",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Fublaines, Seine-et-Marne",
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "metier": "Maréchal-ferrant"
   },
   {
    "sosa": 223,
    "prenoms": "Marie Marguerite Honorée",
    "nom": "Ducrocq",
    "naissance": "1749",
-   "deces": "1816",
-   "preuve": "arbre",
+   "deces": "26 mai 1816",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Marguerite Ducrocq, Lumigny, 1816",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Lumigny, 1812",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Jean-les-Deux-Jumeaux, Seine-et-Marne",
+   "lieu_deces": "Lumigny, Seine-et-Marne"
   },
   {
    "sosa": 224,
@@ -2989,6 +3162,60 @@
    ]
   },
   {
+   "sosa": 228,
+   "prenoms": "Christophe",
+   "nom": "Frédet",
+   "metier": "Cultivateur",
+   "note": "Présent au mariage de son fils en 1827.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+    }
+   ]
+  },
+  {
+   "sosa": 229,
+   "prenoms": "Marie Anne",
+   "nom": "Laroche",
+   "note": "Présente au mariage de son fils en 1827.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+    }
+   ]
+  },
+  {
+   "sosa": 230,
+   "prenoms": "Louis Sébastien",
+   "nom": "Pasquiet",
+   "metier": "Cultivateur",
+   "note": "Présent au mariage de sa fille en 1827.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+    }
+   ]
+  },
+  {
+   "sosa": 231,
+   "prenoms": "Marie Louise Toussine",
+   "nom": "Guérin",
+   "note": "Présente au mariage de sa fille en 1827.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Boynes, 1827, n° 17 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+    }
+   ]
+  },
+  {
    "sosa": 232,
    "prenoms": "Éloi",
    "nom": "Sagot",
@@ -3044,8 +3271,12 @@
    "nom": "Barre",
    "naissance": "1767",
    "deces": "1829",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Charles Toussaint Barre, Yèvre-la-Ville, 1859, n° 20 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -3058,8 +3289,12 @@
    "nom": "Colliard",
    "naissance": "1771",
    "deces": "1838",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Charles Toussaint Barre, Yèvre-la-Ville, 1859, n° 20 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -3072,8 +3307,12 @@
    "nom": "Couture",
    "naissance": "1755",
    "deces": "1818",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Anne Émélie Couture, Yèvre-la-Ville, 1845, n° 13 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -3082,10 +3321,14 @@
   },
   {
    "sosa": 239,
-   "prenoms": "Catherine",
+   "prenoms": "Marie Catherine",
    "nom": "Billard",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Anne Émélie Couture, Yèvre-la-Ville, 1845, n° 13 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -3097,28 +3340,48 @@
    "prenoms": "Pierre",
    "nom": "Villain",
    "naissance": "vers 1761",
-   "deces": "1817",
-   "preuve": "arbre",
+   "deces": "31 décembre 1817",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Pierre Villain, Manchecourt, 1817 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès de Auguste Villain, Manchecourt, 1844, n° 11 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Manchecourt, Loiret",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 241,
    "prenoms": "Marie Françoise",
    "nom": "Levert",
    "naissance": "vers 1761",
-   "deces": "1833",
-   "preuve": "arbre",
+   "deces": "4 janvier 1833",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Françoise Levert, Manchecourt, 1833 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès de Auguste Villain, Manchecourt, 1844, n° 11 (archives du Loiret)",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Manchecourt, Loiret",
+   "note": "L'acte l'appelle Marie Françoise. La marge et la table du registre écrivent Marie Madeleine."
   },
   {
    "sosa": 242,
@@ -3433,8 +3696,12 @@
    "prenoms": "Pierre",
    "nom": "Cavilliers",
    "deces": "avant 1775",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Pierre François Nicolas Cavilliers, Lumigny, 1808",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -3447,8 +3714,12 @@
    "nom": "Fouillot",
    "naissance": "vers 1706",
    "deces": "1772",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Pierre François Nicolas Cavilliers, Lumigny, 1808",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -3461,8 +3732,12 @@
    "nom": "Millot",
    "naissance": "vers 1724",
    "deces": "1796",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Madeleine Millot, Lumigny, 1823, n° 17",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -3475,13 +3750,18 @@
    "nom": "Aubry",
    "naissance": "vers 1729",
    "deces": "1773",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès de Marie Madeleine Millot, Lumigny, 1823, n° 17",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "L'acte de décès de sa fille écrit Aubri."
   },
   {
    "sosa": 444,
@@ -5770,6 +6050,22 @@
   "Amillis": [
    48.7327,
    3.14
+  ],
+  "Voinsles": [
+   48.6809,
+   3.0176
+  ],
+  "Bernay-Vilbert": [
+   48.6772,
+   2.9353
+  ],
+  "Fublaines": [
+   48.9385,
+   2.9433
+  ],
+  "Saint-Jean-les-Deux-Jumeaux": [
+   48.9381,
+   3.0291
   ]
  },
  "actes": [
@@ -6331,6 +6627,174 @@
    "dit": "Manouvrier, il meurt chez lui à cinquante-deux ans, à huit heures du matin. Il est marié à Marie Quintienne Dorbais. Un maréchal-ferrant et un cultivateur du village déclarent le décès. Cote 5MI5537, pages 227 et 228, acte n° 6.",
    "fichier": "actes/1838-08-03-deces-richard-nicolas-ormeaux.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+  },
+  {
+   "date": "11 septembre 1827",
+   "titre": "Mariage de Jean Pierre Frédet et Gabrielle Marceline Pasquiet",
+   "commune": "Boynes",
+   "dit": "Il est cultivateur, né à Boynes le 5 vendémiaire an X, soit le 27 septembre 1801, fils de Christophe Frédet, cultivateur, et de Marie Anne Laroche. Elle est née à Boynes le 15 germinal an X, soit le 5 avril 1802, fille de Louis Sébastien Pasquiet, cultivateur, et de Marie Louise Toussine Guérin. Les quatre parents sont présents. Témoins : Étienne Christophe Frédet, frère du marié, Pierre Frédet, son oncle, soixante-dix-sept ans, Louis Pasquiet, frère de la mariée, et Louis Lamirault, épicier, son beau-frère. Le marié ne sait pas signer, la mariée signe. Cote 4 NUM 50/11, images 73 et 74, acte n° 17.",
+   "fichier": "actes/1827-09-11-mariage-fredet-pasquiet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
+  },
+  {
+   "date": "12 octobre 1859",
+   "titre": "Décès de Charles Toussaint Barre",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Cultivateur, né dans la commune, il meurt chez lui au Grand Reigneville, à cinquante-neuf ans, à six heures du soir. Il est veuf d'Amélie Couture. Ses parents, Charles Barre et Marie Anne Colliard, sont morts. Son fils Jean Désiré, vingt-sept ans, déclare le décès et signe Désiré Barre. Cote EC 4746, images 74 et 75, acte n° 20.",
+   "fichier": "actes/1859-10-12-deces-barre-charles-toussaint-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 octobre 1845",
+   "titre": "Décès de Marie Anne Émélie Couture",
+   "commune": "Yèvre-la-Ville",
+   "dit": "Elle meurt chez elle à trente-sept ans, à sept heures du soir. Elle est la fille d'Étienne Couture et de Marie Catherine Billard. Son mari, Charles Toussaint Barre, quarante-cinq ans, déclare le décès. Cote EC 4745, image 22, acte n° 13.",
+   "fichier": "actes/1845-10-10-deces-couture-yevre-la-ville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "11 septembre 1844",
+   "titre": "Décès d'Auguste Villain",
+   "commune": "Manchecourt",
+   "dit": "Manouvrier, il meurt à trente-neuf ans, à dix heures du matin, au hameau de Douzonville. Sa femme, Marie Geneviève Désirée Pouzot, a quarante ans. Il est le fils de Pierre Villain et de Françoise Levert, déjà morts. Ses frères Pierre, cultivateur, et François, manouvrier, déclarent le décès. Ils ne savent pas signer. Registre des décès de 1843 à 1852, image 8, acte n° 11.",
+   "fichier": "actes/1844-09-11-deces-villain-auguste-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 janvier 1833",
+   "titre": "Décès de Marie Françoise Levert",
+   "commune": "Manchecourt",
+   "dit": "Elle meurt à soixante-douze ans, à huit heures du matin, chez elle au hameau de Douzonville. Elle est la veuve de Pierre Villain. Son fils Pierre déclare le décès. L'acte l'appelle Marie Françoise ; la marge et la table du registre écrivent Marie Madeleine. Cote EC 4124, image 1.",
+   "fichier": "actes/1833-01-04-deces-levert-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "11 février 1830",
+   "titre": "Naissance de Pierre Augustin Villain",
+   "commune": "Manchecourt",
+   "dit": "Né à six heures du matin, déclaré le lendemain. Son père, Auguste Villain, vingt-cinq ans, est vigneron et signe. Sa mère est appelée Geneviève Sophie Pouzot. Registre des naissances de 1823 à 1832, image 39.",
+   "fichier": "actes/1830-02-11-naissance-villain-pierre-augustin-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "31 décembre 1817",
+   "titre": "Décès de Pierre Villain",
+   "commune": "Manchecourt",
+   "dit": "Manouvrier, il meurt à cinquante-six ans, à deux heures du soir. Sa femme est Françoise Levert. Son fils Pierre, vingt-huit ans, manouvrier, déclare le décès, avec Michel Villain, frère du mort, cinquante-deux ans, cultivateur. Registre des décès de 1813 à 1822, images 28 et 29.",
+   "fichier": "actes/1817-12-31-deces-villain-pierre-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "7 juillet 1874",
+   "titre": "Décès de Marguerite Sophie Canape",
+   "commune": "Lumigny",
+   "dit": "Rentière, née à Lumigny le 16 novembre 1787, elle meurt à quatre-vingt-six ans, à quatre heures du matin, chez son gendre au hameau de Champlet. Elle est la fille de Jean Canape et de Marguerite Honorée Ducrocq. Son gendre, Noël François Vallet, est horloger. Un neveu, Frédéric François Adrien Cavillier, est marchand de vins. Le maire qui signe est Adrien de Mun. Cote 5MI5547, vue 286, acte n° 17.",
+   "fichier": "actes/1874-07-07-deces-canape-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142208/870:991974:18370:142208/1080/1920"
+  },
+  {
+   "date": "2 mai 1872",
+   "titre": "Décès de Louis Joseph Cavillier",
+   "commune": "Lumigny",
+   "dit": "Journalier, né à Voinsles le 14 février 1790, il meurt chez lui au hameau de Champlet, à quatre-vingt-deux ans, à quatre heures et demie du soir. Il est le fils de Pierre François Cavillier et de Marie Madeleine Millot. Sa femme, Marguerite Sophie Canape, lui survit. Son gendre horloger et son neveu Hippolyte Boussois, maçon, déclarent le décès. Cote 5MI5547, vue 249, acte n° 8.",
+   "fichier": "actes/1872-05-02-deces-cavillier-louis-joseph-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142208/870:991974:18370:142208/1080/1920"
+  },
+  {
+   "date": "7 juillet 1823",
+   "titre": "Décès de Marie Madeleine Millot",
+   "commune": "Lumigny",
+   "dit": "Elle meurt à soixante-huit ans, au hameau de Champlet. Elle est la veuve de Pierre François Cavillier, et la fille de Jean Pierre Millot et de Marie Anne Aubri. François Cavillier, tailleur, trente et un ans, déclare le décès et signe. Cote 5MI5545, vue 111, acte n° 17.",
+   "fichier": "actes/1823-07-07-deces-millot-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+  },
+  {
+   "date": "26 mai 1816",
+   "titre": "Décès de Marie Marguerite Ducrocq",
+   "commune": "Lumigny",
+   "dit": "Née à Saint-Jean-les-Deux-Jumeaux, elle meurt à soixante-sept ans, à sept heures du soir, chez elle rue du Cas Rouge. Elle est la veuve de Jean Canape, maréchal-ferrant. L'acte est du lendemain. Un bourrelier et un charron déclarent le décès. Cote 5MI5545, vue 25.",
+   "fichier": "actes/1816-05-26-deces-ducrocq-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+  },
+  {
+   "date": "28 septembre 1815",
+   "titre": "Naissance d'Eulalie Éléonore Cavilliers",
+   "commune": "Lumigny",
+   "dit": "Née à une heure du matin, déclarée le 1er octobre. Son père, Louis Joseph Cavilliers, est charretier au hameau de Champlet. Il ne sait pas signer. Sa mère est Marguerite Sophie Canappe. Témoins : Pierre François Milot, vingt et un ans, et Fiacre Canappe, maréchal-ferrant, trente-cinq ans. Cote 5MI5545, vues 10 et 11.",
+   "fichier": "actes/1815-09-28-naissance-cavilliers-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+  },
+  {
+   "date": "12 mai 1815",
+   "titre": "Décès de Jean Canape",
+   "commune": "Lumigny",
+   "dit": "Maréchal-ferrant, né à Fublaines, il meurt chez lui à huit heures du matin. L'acte est du lendemain. Un bourrelier et un charron déclarent le décès. Le comte de Mun signe comme maire. Cote 5MI5545, vue 7.",
+   "fichier": "actes/1815-05-12-deces-canape-jean-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
+  },
+  {
+   "date": "31 décembre 1812",
+   "titre": "Mariage de Louis Joseph Cavilliers et Marguerite Sophie Canappe",
+   "commune": "Lumigny",
+   "dit": "Il a vingt-deux ans, il est manouvrier et mineur. Son père, Pierre François Cavilliers, est mort. Sa mère, Marie Magdeleine Millot, est présente. Elle a vingt-cinq ans, elle est la fille de Jean Canappe, maréchal-ferrant, et de Marguerite Ducrocq, tous deux présents. Son frère Jean Antoine Fiacre Canappe est témoin. Le marié et sa mère ne savent pas signer. Cote 5MI5544, vue 191.",
+   "fichier": "actes/1812-12-31-mariage-cavilliers-canappe-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+  },
+  {
+   "date": "29 avril 1808",
+   "titre": "Décès de Pierre François Nicolas Cavilliers",
+   "commune": "Lumigny",
+   "dit": "Cultivateur, il meurt à soixante-cinq ans, à quatre heures du soir, au hameau de Champlet. L'acte est du lendemain. Il est le fils de Pierre Cavilliers et de Marie Fouillot. Son cousin germain Adrien Madin, adjoint au maire, et son gendre Pierre Hippolyte Lamirault déclarent le décès. Cote 5MI5544, vue 138.",
+   "fichier": "actes/1808-04-29-deces-cavilliers-pierre-francois-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
+  },
+  {
+   "date": "15 et 23 mai 1860",
+   "titre": "Naissance et décès de Charles Théophile Pinart, bébé",
+   "commune": "Ormeaux",
+   "dit": "Il est le fils de Désiré Charles Théophile Pinart, tuilier, vingt-neuf ans, et d'Eulalie Zétulbé Richard, vingt-trois ans. Il naît le 15 mai et meurt le 23. Cote 5MI5538, vue 122.",
+   "fichier": "actes/1860-05-23-naissance-deces-pinart-bebe-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+  },
+  {
+   "date": "7 mai 1860",
+   "titre": "Décès de Marie Quintienne Dorbais",
+   "commune": "Ormeaux",
+   "dit": "Née à Bernay le 29 janvier 1786, elle meurt à soixante-quatorze ans, à une heure du soir. Elle est la veuve de Nicolas Richard, mort à Ormeaux le 3 août 1838. Elle est la fille de Germain Dorbais, charretier, et de Marie Anne Raymond. Son fils Germain Romain Richard, quarante-neuf ans, cultivateur, et Charles Théophile Pinart, tuilier, mari de sa petite-fille, déclarent le décès. Cote 5MI5538, vues 121 et 122, acte n° 5.",
+   "fichier": "actes/1860-05-07-deces-dorbais-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
+  },
+  {
+   "date": "11 décembre 1815",
+   "titre": "Décès de Marie Geneviève Pivert",
+   "commune": "Ormeaux",
+   "dit": "Née à Ormeaux le 12 mars 1755, elle meurt à soixante ans, à trois heures du soir, chez son gendre François Adrot. Elle est la veuve de Romain Richard. L'acte est du lendemain. L'adjoint qui signe s'appelle Nicolas Antoine Pivert. Cote 5MI5537, vue 56.",
+   "fichier": "actes/1815-12-11-deces-pivert-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+  },
+  {
+   "date": "4 janvier 1813",
+   "titre": "Décès de Médard Romain Richard",
+   "commune": "Ormeaux",
+   "dit": "Marchand de bestiaux, il meurt à soixante-cinq ans, à huit heures du soir, dans sa maison, au n° 6. L'acte est du lendemain. Sa femme est Marie Geneviève Pivert. Son fils Henry Romain Richard, charretier, vingt-huit ans, et son gendre François Adrot, manouvrier, déclarent le décès. Cote 5MI5537, vues 34 et 35.",
+   "fichier": "actes/1813-01-04-deces-richard-medard-romain-ormeaux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
+  },
+  {
+   "date": "18 novembre 1838",
+   "titre": "Décès de Louis Pinart",
+   "commune": "Mortcerf",
+   "dit": "Propriétaire, né à Mortcerf, il meurt à soixante-dix-neuf ans, à huit heures du matin. Il est le fils de Georges François Pinart et de Marie Madeleine Leduc. Il est marié en troisièmes noces à Louise Véronique Vion, cinquante-cinq ans. Ses fils Louis Frédéric, trente-trois ans, et Noël Clovis, quarante-huit ans, déclarent le décès et signent. Cote 5MI3246, vue 130, acte n° 42.",
+   "fichier": "actes/1838-11-18-deces-pinart-louis-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+  },
+  {
+   "date": "23 octobre 1804",
+   "titre": "Décès de Marie Henriette Vion",
+   "commune": "Mortcerf",
+   "dit": "Elle meurt le 1er brumaire an XIII, à deux heures du soir, à quarante et un ans. Elle est née à La Celle, fille de Pierre Vion et de Marie Vion. Son mari, Louis Pinart, et son frère Pierre Louis Vion, vigneron à La Celle, déclarent le décès et signent. Cote 5MI3243, vue 104.",
+   "fichier": "actes/1804-10-23-deces-vion-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
   }
  ],
  "faits": [
@@ -6601,6 +7065,56 @@
      "sosa": 54,
      "titre": "Eulalie Cavilliers se marie à dix-neuf ans, à Lumigny",
      "texte": "Le 10 septembre 1835, elle épouse Germain Romain Richard, manouvrier à Ormeaux. Lumigny est la commune où Gabriel Foulon naît en 1911 (acte n° 20)."
+    },
+    {
+     "sosa": 109,
+     "titre": "Une naissance huit jours après la mort de l'aïeule",
+     "texte": "Marie Quintienne Dorbais meurt à Ormeaux le 7 mai 1860. Son arrière-petit-fils Charles Théophile Pinart naît le 15 mai et meurt le 23 (acte n° 5 et suivants)."
+    },
+    {
+     "sosa": 216,
+     "titre": "Un marchand de bestiaux à Ormeaux",
+     "texte": "Médard Romain Richard fait ce métier à sa mort, le 4 janvier 1813. Ses fils sont charretiers ou manouvriers (acte de décès)."
+    },
+    {
+     "sosa": 222,
+     "titre": "Un maréchal-ferrant à Lumigny",
+     "texte": "Jean Canape vient de Fublaines, près de Meaux. Son fils Fiacre est maréchal-ferrant comme lui en 1815 (actes de Lumigny)."
+    },
+    {
+     "sosa": 110,
+     "titre": "Louis Joseph Cavilliers se marie un 31 décembre",
+     "texte": "Le 31 décembre 1812, à midi, il épouse Marguerite Sophie Canappe à Lumigny. Ils restent mariés cinquante-neuf ans, jusqu'à sa mort en 1872 (actes de mariage et de décès)."
+    },
+    {
+     "sosa": 111,
+     "titre": "Un horloger dans la famille",
+     "texte": "Noël François Vallet, gendre de Marguerite Sophie Canape, est horloger au hameau de Champlet. Elle meurt chez lui en 1874 (acte n° 17)."
+    },
+    {
+     "sosa": 222,
+     "titre": "Un de Mun signe comme maire en 1815 et en 1911",
+     "texte": "Le comte de Mun, maire de Lumigny, signe l'acte de décès de Jean Canape en 1815. Un marquis Adrien de Mun, maire aussi, signe la naissance de Gabriel Foulon en 1911 (registres de Lumigny)."
+    },
+    {
+     "sosa": 104,
+     "titre": "Louis Pinart se marie trois fois",
+     "texte": "Marie Henriette Vion meurt en 1804, à quarante et un ans. À sa mort, en 1838, il est marié en troisièmes noces à Louise Véronique Vion (acte n° 42, Mortcerf)."
+    },
+    {
+     "sosa": 115,
+     "titre": "Une mariée qui signe, un marié qui ne sait pas",
+     "texte": "Le 11 septembre 1827, à Boynes, Gabrielle Marceline Pasquiet signe son acte de mariage. Jean Pierre Frédet déclare ne pas savoir (acte n° 17)."
+    },
+    {
+     "sosa": 118,
+     "titre": "Charles Barre reste seul avec ses enfants",
+     "texte": "Amélie Couture meurt le 10 octobre 1845, à trente-sept ans. Il ne se remarie pas : quatorze ans plus tard, son acte de décès le dit veuf d'elle (actes n° 13 et 20, Yèvre-la-Ville)."
+    },
+    {
+     "sosa": 120,
+     "titre": "Auguste Villain signe, ses frères non",
+     "texte": "Il est vigneron et signe la naissance de son fils en 1830. Il meurt manouvrier en 1844, à trente-neuf ans. Ses deux frères ne savent pas signer (actes de Manchecourt)."
     }
    ]
   },
