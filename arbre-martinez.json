@@ -12010,41 +12010,71 @@
      "titre": "La famille raconte que Louis a fui Franco",
      "texte": "C'est ce que dit la famille. Mais Luis Martinez, son père et ses sœurs vivent déjà à La Courneuve le 23 février 1935, dix-sept mois avant le coup d'État militaire de juillet 1936. Si c'est bien lui, il est venu en France avant Franco. La date de leur arrivée n'est pas connue.",
      "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4",
-     "document": "Mariage de Maria Martinez et Charles Visintainer, 23 février 1935"
+     "document": "Mariage de Maria Martinez et Charles Visintainer, 23 février 1935",
+     "cle": "la-famille-raconte-que-louis-a-fui-franco",
+     "image": "actes/1935-02-23-mariage-visintainer-martinez-la-courneuve.png",
+     "legende": "Mariage de Maria Martinez et Charles Visintainer, 23 février 1935",
+     "credit": "Archives départementales de la Seine-Saint-Denis, cote 1E027/87, vue 4, acte 18",
+     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4"
     },
     {
      "sosa": 4,
      "titre": "Luis Martinez naît à Cúllar de Baza, en Andalousie, en 1908",
      "texte": "Son acte de mariage le dit né à « Cullar Baza (Espagne) » le 18 juillet 1908. La commune s'appelle aujourd'hui Cúllar, dans la province de Grenade. Qu'il soit le grand-père de Cécile n'est pas prouvé.",
      "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16",
-     "document": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936"
+     "document": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936",
+     "cle": "luis-martinez-nait-a-cullar-de-baza-en-andalousie-en-1908",
+     "image": "actes/1936-08-29-mariage-martinez-lefevre-la-courneuve.png",
+     "legende": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936",
+     "credit": "Archives départementales de la Seine-Saint-Denis, cote 1E027/88, vue 16, acte 91",
+     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
     },
     {
      "sosa": 4,
      "titre": "Aubervilliers avait déjà un quartier espagnol",
      "texte": "La Petite Espagne existait depuis le début du siècle, le long de la rue du Landy, à cheval sur Saint-Denis et Aubervilliers. Un peu plus de 4 000 Espagnols vivaient dans le quartier en 1931. Rien ne dit encore que Louis y habitait.",
      "lien": "https://www.ccme.org.ma/industrialisation-immigration-a-la-plaine/",
-     "document": "Combien d'Espagnols à la Petite Espagne, 1931"
+     "document": "Combien d'Espagnols à la Petite Espagne, 1931",
+     "cle": "aubervilliers-avait-deja-un-quartier-espagnol",
+     "image": "recit/aubervilliers.jpg",
+     "legende": "Le carrefour du Landy, à Aubervilliers, sur une carte postale ancienne",
+     "credit": "Auteur inconnu, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Aubervilliers.Carrefour_du_Landy.jpg"
     },
     {
      "sosa": 4,
      "titre": "La famille est à Aubervilliers avant l'exode de 1939",
      "texte": "Louis Lucien naît à Aubervilliers le 7 novembre 1937. La Retirada, le grand exode des républicains espagnols vers la France, a lieu au début de 1939. Sa mère était donc déjà en France, et sans doute son père. La date d'arrivée du père n'est pas connue.",
-     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée."
+     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée.",
+     "cle": "la-famille-est-a-aubervilliers-avant-l-exode-de-1939",
+     "image": "recit/landy.jpg",
+     "legende": "La rue du Landy, à Aubervilliers, en 2024",
+     "credit": "Rchateauneu, CC0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Rue_du_Landy,_Auberviliers.20240331_123128_(2).jpg"
     },
     {
      "sosa": 5,
      "titre": "Luis Martinez épouse une fille de commerçants de l'Aisne",
      "texte": "Le 29 août 1936, à La Courneuve, il épouse Marie Lucienne Juliette Lefèvre, vingt-deux ans. Ses parents tiennent un commerce à Bichancourt, dans l'Aisne.",
      "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16",
-     "document": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936"
+     "document": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936",
+     "cle": "luis-martinez-epouse-une-fille-de-commercants-de-l-aisne",
+     "image": "actes/1936-08-29-mariage-martinez-lefevre-la-courneuve.png",
+     "legende": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936",
+     "credit": "Archives départementales de la Seine-Saint-Denis, cote 1E027/88, vue 16, acte 91",
+     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
     },
     {
      "sosa": 8,
      "titre": "En 1936, trois Martinez vivent au 26 rue Raspail",
      "texte": "Le recensement de La Courneuve compte le père, Louis, veuf, né en 1884, son fils Louis, né en 1908, et sa fille Incarnacion, née en 1918. Les deux hommes sont manœuvres chez Babcock, à La Courneuve. Incarnacion est soudeuse à Aubervilliers.",
      "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243",
-     "document": "Les Martinez au 26 rue Raspail, recensement, 1936"
+     "document": "Les Martinez au 26 rue Raspail, recensement, 1936",
+     "cle": "en-1936-trois-martinez-vivent-au-26-rue-raspail",
+     "image": "actes/1936-recensement-martinez-rue-raspail-la-courneuve.png",
+     "legende": "Les Martinez au 26 rue Raspail, recensement, 1936",
+     "credit": "Archives départementales de la Seine-Saint-Denis, cote D2M8/133, vue 243",
+     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
     }
    ]
   },
@@ -12056,217 +12086,384 @@
      "titre": "Isidore Lefèvre reçoit la croix de guerre",
      "texte": "Dans la nuit du 15 au 16 août 1917, il dégage un caisson avec ses camarades, « sous un violent bombardement et sous une nappe de gaz toxique ». Il est cité de nouveau pour les ravitaillements du 29 mai au 5 juin 1918 (registre matricule, Laon, n° 369).",
      "lien": "https://www.geneanet.org/registres/view/887067/404",
-     "document": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885"
+     "document": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885",
+     "cle": "isidore-lefevre-recoit-la-croix-de-guerre",
+     "image": "actes/1885-fiche-militaire-lefevre-isidore.png",
+     "legende": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885",
+     "credit": "Geneanet, registre 20R110, Laon, matricule 369, vue 404",
+     "credit_url": "https://www.geneanet.org/registres/view/887067/404"
     },
     {
      "sosa": 10,
      "titre": "Il part quand sa fille va naître",
      "texte": "Isidore rejoint les armées le 8 août 1914. Marie Lucienne naît le 27 août. Il n'est libéré de la campagne que le 18 septembre 1919.",
      "lien": "https://www.geneanet.org/registres/view/887067/404",
-     "document": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885"
+     "document": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885",
+     "cle": "il-part-quand-sa-fille-va-naitre",
+     "image": "actes/1885-fiche-militaire-lefevre-isidore.png",
+     "legende": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885",
+     "credit": "Geneanet, registre 20R110, Laon, matricule 369, vue 404",
+     "credit_url": "https://www.geneanet.org/registres/view/887067/404"
+    },
+    {
+     "sosa": 10,
+     "titre": "Le village des Lefèvre est détruit",
+     "texte": "En 1922, l'annuaire du commerce écrit « Village détruit » sous le nom de Saint-Paul-aux-Bois. Il l'écrit aussi pour Saint-Aubin, le village des Lefèvre avant Hippolyte. Les deux communes ont reçu la croix de guerre en octobre 1920.",
+     "lien": "https://www.google.fr/books/edition/Annuaire_du_commerce_Didot_Bottin/3YmHTNq9JdEC?gbpv=1&pg=RA18-PA62",
+     "document": "Saint-Aubin et Saint-Paul-aux-Bois, villages détruits, 1922",
+     "cle": "le-village-des-lefevre-est-detruit",
+     "image": "actes/1922-annuaire-saint-aubin-saint-paul.png",
+     "legende": "Saint-Aubin et Saint-Paul-aux-Bois, villages détruits, 1922",
+     "credit": "Annuaire Didot-Bottin, numérisé par Google",
+     "credit_url": "https://www.google.fr/books/edition/Annuaire_du_commerce_Didot_Bottin/3YmHTNq9JdEC?gbpv=1&pg=RA18-PA62"
     },
     {
      "sosa": 10,
      "titre": "Cantonnier, cultivateur, puis marchand de vins",
      "texte": "Il est cantonnier à la Compagnie des chemins de fer du Nord en juin 1919, cultivateur en 1924, marchand de vins en décembre 1930. Il s'installe à Bichancourt en octobre 1930. Qu'il soit l'arrière-grand-père de Cécile dépend encore du mariage de 1936, qui n'est pas confirmé.",
      "lien": "https://www.geneanet.org/registres/view/887067/404",
-     "document": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885"
+     "document": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885",
+     "cle": "cantonnier-cultivateur-puis-marchand-de-vins",
+     "image": "actes/1885-fiche-militaire-lefevre-isidore.png",
+     "legende": "Isidore Jules Lefèvre, fiche militaire, 4 avril 1885",
+     "credit": "Geneanet, registre 20R110, Laon, matricule 369, vue 404",
+     "credit_url": "https://www.geneanet.org/registres/view/887067/404"
     },
     {
      "sosa": 21,
      "titre": "Julienne Poittevin est maréchal après la mort de son mari",
      "texte": "Hippolyte, maréchal-ferrant, meurt le 7 juillet 1885. Elle a vingt ans et deux garçons, dont Isidore, trois mois. À son remariage, en décembre 1886, l'acte la dit « exerçant la profession de maréchal ». Elle épouse un ouvrier maréchal (acte n° 30).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/194",
-     "document": "Remariage de Julienne Poittevin avec Pierre Rébéquet, 29 décembre 1886"
+     "document": "Remariage de Julienne Poittevin avec Pierre Rébéquet, 29 décembre 1886",
+     "cle": "julienne-poittevin-est-marechal-apres-la-mort-de-son-mari",
+     "image": "actes/1886-12-29-mariage-rebequet-poittevin-saint-paul-aux-bois.png",
+     "legende": "Remariage de Julienne Poittevin avec Pierre Rébéquet, 29 décembre 1886",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vues 193 et 194, acte n° 30",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/194"
     },
     {
      "sosa": 10,
      "titre": "Isidore perd son père à trois mois et son frère à deux ans",
      "texte": "Son père Hippolyte meurt le 7 juillet 1885. Son frère Julien meurt le 22 mai 1887, à trois ans et demi (registres de Saint-Paul-aux-Bois, actes n° 13 et 17).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/170",
-     "document": "Décès d'Hippolyte Lefèvre, 7 juillet 1885"
+     "document": "Décès d'Hippolyte Lefèvre, 7 juillet 1885",
+     "cle": "isidore-perd-son-pere-a-trois-mois-et-son-frere-a-deux-ans",
+     "image": "actes/1885-07-07-deces-lefevre-hippolyte-saint-paul-aux-bois.png",
+     "legende": "Décès d'Hippolyte Lefèvre, 7 juillet 1885",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vues 170 et 171, acte n° 13",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/170"
     },
     {
      "sosa": 21,
      "titre": "Trois pères se servent de témoins le même jour",
      "texte": "Le 27 janvier 1865, trois enfants naissent à Saint-Paul-aux-Bois : Julienne Poittevin, Désiré Gambart et Eugène Mouy. Les trois pères vont à la mairie à cinq heures du soir et chacun est témoin pour les deux autres (actes n° 3, 4 et 5).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112",
-     "document": "Naissance de Julienne Poittevin, 27 janvier 1865"
+     "document": "Naissance de Julienne Poittevin, 27 janvier 1865",
+     "cle": "trois-peres-se-servent-de-temoins-le-meme-jour",
+     "image": "actes/1865-01-27-naissance-poittevin-julienne-saint-paul-aux-bois.png",
+     "legende": "Naissance de Julienne Poittevin, 27 janvier 1865",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vue 112, acte n° 3",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/112"
     },
     {
      "sosa": 44,
      "titre": "Les Tardieu travaillent le chanvre",
      "texte": "En 1863, Louis Alexis Élie Tardieu est chanvrier, comme les deux voisins qui sont ses témoins. En 1889, il est cultivateur. Son fils Isidore Eugène est marchand de légumes en 1911.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71",
-     "document": "Naissance d'Isidore Eugène Tardieu, 29 mars 1863"
+     "document": "Naissance d'Isidore Eugène Tardieu, 29 mars 1863",
+     "cle": "les-tardieu-travaillent-le-chanvre",
+     "image": "actes/1863-03-29-naissance-tardieu-isidore-eugene-saint-paul-aux-bois.png",
+     "legende": "Naissance d'Isidore Eugène Tardieu, 29 mars 1863",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vue 71, acte n° 14",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/71"
     },
     {
      "sosa": 11,
      "titre": "Béatrice et Isidore se marient un samedi, le contrat signé la veille",
      "texte": "Le contrat est passé chez un notaire de Blérancourt, le 29 décembre 1911. Le mariage a lieu le 30, à dix heures du matin (acte n° 23).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta7af9ed23a9e92a99/daogrp/0/13",
-     "document": "Mariage d'Isidore Lefèvre et Béatrice Tardieu, 30 décembre 1911"
+     "document": "Mariage d'Isidore Lefèvre et Béatrice Tardieu, 30 décembre 1911",
+     "cle": "beatrice-et-isidore-se-marient-un-samedi-le-contrat-signe-la-veille",
+     "image": "actes/1911-12-30-mariage-lefevre-tardieu-saint-paul-aux-bois.png",
+     "legende": "Mariage d'Isidore Lefèvre et Béatrice Tardieu, 30 décembre 1911",
+     "credit": "Archives départementales de l'Aisne, cote 1E0871_015, vues 13 et 14, acte n° 23",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta7af9ed23a9e92a99/daogrp/0/13"
     },
     {
      "sosa": 40,
      "titre": "Deux jeunes tisseurs de coton se marient à Saint-Aubin",
      "texte": "Le 13 décembre 1848, Victor Onézime Lefèvre a vingt ans, presque vingt et un. Rose Éliza Fressart en a dix-neuf. Ils tissent le coton, comme les parents du marié. Son grand-père Pierre Éloi, soixante et onze ans, est témoin (acte n° 24).",
      "lien": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53",
-     "document": "Mariage de Victor Onézime Lefèvre et Rose Éliza Fressart, 13 décembre 1848"
+     "document": "Mariage de Victor Onézime Lefèvre et Rose Éliza Fressart, 13 décembre 1848",
+     "cle": "deux-jeunes-tisseurs-de-coton-se-marient-a-saint-aubin",
+     "image": "actes/1848-12-13-mariage-lefevre-fressart-saint-aubin.png",
+     "legende": "Mariage de Victor Onézime Lefèvre et Rose Éliza Fressart, 13 décembre 1848",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0189, vue 53, acte n° 24",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
     },
     {
      "sosa": 45,
      "titre": "Victoire Leclerc est une fille naturelle",
      "texte": "Son acte de décès, en 1895, ne nomme que sa mère, Marie Rose Sophie Leclère (acte n° 3).",
      "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159",
-     "document": "Décès de Marie Rose Victoire Leclerc, 21 janvier 1895"
+     "document": "Décès de Marie Rose Victoire Leclerc, 21 janvier 1895",
+     "cle": "victoire-leclerc-est-une-fille-naturelle",
+     "image": "actes/1895-01-21-deces-leclerc-marie-rose-victoire-saint-paul-aux-bois.png",
+     "legende": "Décès de Marie Rose Victoire Leclerc, 21 janvier 1895",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi1718, vue 159, acte n° 3",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/159"
     },
     {
      "sosa": 44,
      "titre": "Élie Tardieu meurt six mois après sa femme",
      "texte": "Victoire Leclerc meurt le 21 janvier 1895 et Élie Tardieu le 14 juillet. Il est pépiniériste en janvier, cultivateur en juillet (actes n° 3 et 23).",
      "lien": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168",
-     "document": "Décès de Louis Alexis Élie Tardieu, 14 juillet 1895"
+     "document": "Décès de Louis Alexis Élie Tardieu, 14 juillet 1895",
+     "cle": "elie-tardieu-meurt-six-mois-apres-sa-femme",
+     "image": "actes/1895-07-14-deces-tardieu-saint-paul-aux-bois.png",
+     "legende": "Décès de Louis Alexis Élie Tardieu, 14 juillet 1895",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi1718, vue 168, acte n° 23",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
     },
     {
      "sosa": 42,
      "titre": "Victor Poittevin ne fait pas son service",
      "texte": "Il est de la classe 1856 et exempté. La raison n'est pas écrite (acte de mariage de 1863, n° 48).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85",
-     "document": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux, 30 septembre 1863"
+     "document": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux, 30 septembre 1863",
+     "cle": "victor-poittevin-ne-fait-pas-son-service",
+     "image": "actes/1863-09-30-mariage-poittevin-blondeaux-saint-paul-aux-bois.png",
+     "legende": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux, 30 septembre 1863",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vues 85 et 86, acte n° 48",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
     },
     {
      "sosa": 43,
      "titre": "Adolphine Blondeaux perd sa mère à un an",
      "texte": "Elle naît le 31 août 1842. Sa mère, Marie Louise Octavie Hénon, meurt le 29 décembre 1843 (acte de mariage de 1863, n° 48).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85",
-     "document": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux, 30 septembre 1863"
+     "document": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux, 30 septembre 1863",
+     "cle": "adolphine-blondeaux-perd-sa-mere-a-un-an",
+     "image": "actes/1863-09-30-mariage-poittevin-blondeaux-saint-paul-aux-bois.png",
+     "legende": "Mariage d'Antoine Victor Poittevin et Marie Rose Adolphe Blondeaux, 30 septembre 1863",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vues 85 et 86, acte n° 48",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
     },
     {
      "sosa": 40,
      "titre": "Victor Onézime Lefèvre meurt à Saint-Aubin en 1889",
      "texte": "Il est cultivateur et meurt chez lui le 30 septembre, à six heures du soir. Son beau-frère Denis Albin Fressart déclare le décès (acte n° 13).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/159",
-     "document": "Décès de Victor Onézime Lefèvre, 30 septembre 1889"
+     "document": "Décès de Victor Onézime Lefèvre, 30 septembre 1889",
+     "cle": "victor-onezime-lefevre-meurt-a-saint-aubin-en-1889",
+     "image": "actes/1889-09-30-deces-lefevre-saint-aubin.png",
+     "legende": "Décès de Victor Onézime Lefèvre, 30 septembre 1889",
+     "credit": "Archives départementales de l'Aisne, vue 159, acte n° 13",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/159"
     },
     {
      "sosa": 41,
      "titre": "Rose Élisa Fressart meurt huit mois après son mari",
      "texte": "Elle meurt à Saint-Aubin le 31 mai 1890. Son frère Albin Denis, qui a déjà déclaré la mort de son mari, déclare aussi la sienne. Il a perdu sa propre femme, Émélie Cosson, le 7 mars (actes n° 4 et 5).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/168",
-     "document": "Décès de Rose Élisa Fressart, 31 mai 1890"
+     "document": "Décès de Rose Élisa Fressart, 31 mai 1890",
+     "cle": "rose-elisa-fressart-meurt-huit-mois-apres-son-mari",
+     "image": "actes/1890-05-31-deces-fressart-saint-aubin.png",
+     "legende": "Décès de Rose Élisa Fressart, 31 mai 1890",
+     "credit": "Archives départementales de l'Aisne, vue 168, acte n° 5",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta1458b2486f9d0370/daogrp/0/168"
     },
     {
      "sosa": 46,
      "titre": "Deux frères Fressart épousent deux sœurs Maréchal",
      "texte": "Élisée épouse Léontine à Selens en 1864. Pierre Eugène Théophile épouse Marie Valentine à Saint-Paul-aux-Bois en 1866. Les deux actes nomment les mêmes parents.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148",
-     "document": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, 13 novembre 1866"
+     "document": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, 13 novembre 1866",
+     "cle": "deux-freres-fressart-epousent-deux-soeurs-marechal",
+     "image": "actes/1866-11-13-mariage-fressart-marechal-freres.png",
+     "legende": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, 13 novembre 1866",
+     "credit": "Archives départementales de l'Aisne, vue 148, acte n° 31",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148"
     },
     {
      "sosa": 47,
      "titre": "Léontine Maréchal se marie à dix-sept ans",
      "texte": "Elle est manouvrière, à Selens, le 13 septembre 1864. Élisée Fressart n'a pas vingt et un ans non plus (acte n° 10).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261",
-     "document": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, 13 septembre 1864"
+     "document": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, 13 septembre 1864",
+     "cle": "leontine-marechal-se-marie-a-dix-sept-ans",
+     "image": "actes/1864-09-13-mariage-fressart-marechal.png",
+     "legende": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, 13 septembre 1864",
+     "credit": "Archives départementales de l'Aisne, vue 261, acte n° 10",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
     },
     {
      "sosa": 186,
      "titre": "Un grand-père de soixante-dix ans est témoin",
      "texte": "François Campagne, manouvrier à Saint-Paul-aux-Bois, est témoin au mariage de son petit-fils Élisée Fressart en 1864.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261",
-     "document": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, 13 septembre 1864"
+     "document": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, 13 septembre 1864",
+     "cle": "un-grand-pere-de-soixante-dix-ans-est-temoin",
+     "image": "actes/1864-09-13-mariage-fressart-marechal.png",
+     "legende": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, 13 septembre 1864",
+     "credit": "Archives départementales de l'Aisne, vue 261, acte n° 10",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
     },
     {
      "sosa": 92,
      "titre": "Un lancier demande à l'armée le droit de se marier",
      "texte": "En juin 1842, Alexis Florentin Fressart est soldat au troisième régiment de lanciers. Renvoyé chez lui par avance, il se marie avec l'autorisation du général qui commande l'Aisne (acte n° 23).",
      "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242",
-     "document": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, 2 juin 1842"
+     "document": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, 2 juin 1842",
+     "cle": "un-lancier-demande-a-l-armee-le-droit-de-se-marier",
+     "image": "actes/1842-06-02-mariage-fressart-campagne.png",
+     "legende": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, 2 juin 1842",
+     "credit": "Archives départementales de l'Aisne, vues 242 et 243, acte n° 23",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
     },
     {
      "sosa": 92,
      "titre": "Alexis Fressart perd sa mère à neuf ans",
      "texte": "Marie Élisabeth Boivin meurt à Saint-Paul-aux-Bois le 6 février 1825, à quarante-deux ans. Son mari déclare le décès et ne sait pas signer (acte n° 11). Le fils, lui, signe son acte de mariage en 1842.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/239",
-     "document": "Décès de Marie Élisabeth Boivin, 7 février 1825"
+     "document": "Décès de Marie Élisabeth Boivin, 7 février 1825",
+     "cle": "alexis-fressart-perd-sa-mere-a-neuf-ans",
+     "image": "actes/1825-02-07-deces-boivin.png",
+     "legende": "Décès de Marie Élisabeth Boivin, 7 février 1825",
+     "credit": "Archives départementales de l'Aisne, vue 239, acte n° 11",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/239"
     },
     {
      "sosa": 186,
      "titre": "Un enfant de l'hôpital de Soissons",
      "texte": "Nicolas François est né en juillet 1792. Quand il se marie, en 1814, l'acte ne lui donne pas de parents et le dit « surnommé Campagne ». Ce surnom devient le nom de famille.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206",
-     "document": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, 19 octobre 1814"
+     "document": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, 19 octobre 1814",
+     "cle": "un-enfant-de-l-hopital-de-soissons",
+     "image": "actes/1814-10-19-mariage-campagne-malud.png",
+     "legende": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, 19 octobre 1814",
+     "credit": "Archives départementales de l'Aisne, vues 206 et 207, acte n° 53",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
     },
     {
      "sosa": 172,
      "titre": "Louis Blondeaux se marie à dix-huit ans",
      "texte": "Ses deux parents sont morts et Laurent Laloue est son tuteur. Le tisserand ne sait pas signer. Sa femme, Marie Catherine Bayart, vers vingt-cinq ans, signe l'acte du 13 février 1798.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29",
-     "document": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, 13 février 1798"
+     "document": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, 13 février 1798",
+     "cle": "louis-blondeaux-se-marie-a-dix-huit-ans",
+     "image": "actes/1798-02-13-mariage-blondeaux-bayart.png",
+     "legende": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, 13 février 1798",
+     "credit": "Archives départementales de l'Aisne, vue 29, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
     },
     {
      "sosa": 174,
      "titre": "Un garde forestier, fils de berger",
      "texte": "Antoine Noël Hénon vient de Faucoucourt. Il se marie à quarante ans, en 1813. À sa mort, en 1835, il est garde forestier et habite rue de Noyon, à Saint-Paul-aux-Bois.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40",
-     "document": "Décès d'Antoine Noël Hénon, 27 janvier 1835"
+     "document": "Décès d'Antoine Noël Hénon, 27 janvier 1835",
+     "cle": "un-garde-forestier-fils-de-berger",
+     "image": "actes/1835-01-27-deces-henon.png",
+     "legende": "Décès d'Antoine Noël Hénon, 27 janvier 1835",
+     "credit": "Archives départementales de l'Aisne, vues 40 et 41, acte n° 7",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
     },
     {
      "sosa": 188,
      "titre": "Trois générations de bergers Maréchal",
      "texte": "Pierre André est berger au baptême de son fils, en 1773. Emmanuel l'est à son mariage, en 1792. Pierre Alexandre l'est au sien, en 1830, à Selens.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209",
-     "document": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, 20 avril 1830"
+     "document": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, 20 avril 1830",
+     "cle": "trois-generations-de-bergers-marechal",
+     "image": "actes/1830-04-20-mariage-marechal-laire.png",
+     "legende": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, 20 avril 1830",
+     "credit": "Archives départementales de l'Aisne, vues 209 et 210, acte n° 8",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
     },
     {
      "sosa": 188,
      "titre": "Le berger signe en 1792, son fils non en 1830",
      "texte": "Emmanuel Maréchal signe l'acte de son mariage, à Selens. Trente-huit ans plus tard, son fils Pierre Alexandre déclare ne pas savoir signer.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155",
-     "document": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, 26 juin 1792"
+     "document": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, 26 juin 1792",
+     "cle": "le-berger-signe-en-1792-son-fils-non-en-1830",
+     "image": "actes/1792-06-26-mariage-marechal-duchemin.png",
+     "legende": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, 26 juin 1792",
+     "credit": "Archives départementales de l'Aisne, vue 155",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
     },
     {
      "sosa": 189,
      "titre": "Une naissance dans l'urgence",
      "texte": "Le 11 avril 1770, à Selens, Marie Élisabeth Duchemin est baptisée à la maison dès sa naissance, par Anne Charlotte Lefebvre. Le curé l'écrit ensuite au registre.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22",
-     "document": "Baptême de Marie Élisabeth Duchemin, 11 avril 1770"
+     "document": "Baptême de Marie Élisabeth Duchemin, 11 avril 1770",
+     "cle": "une-naissance-dans-l-urgence",
+     "image": "actes/1770-04-11-bapteme-duchemin.png",
+     "legende": "Baptême de Marie Élisabeth Duchemin, 11 avril 1770",
+     "credit": "Archives départementales de l'Aisne, vue 22, à gauche",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
     },
     {
      "sosa": 173,
      "titre": "Une marraine au prieuré",
      "texte": "En 1773, Marie Catherine Bayart a pour marraine la femme d'André Bayart, fermier du prieuré de Saint-Paul-aux-Bois.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124",
-     "document": "Baptême de Marie Catherine Bayart, 2 avril 1773"
+     "document": "Baptême de Marie Catherine Bayart, 2 avril 1773",
+     "cle": "une-marraine-au-prieure",
+     "image": "actes/1773-04-02-bapteme-bayart.png",
+     "legende": "Baptême de Marie Catherine Bayart, 2 avril 1773",
+     "credit": "Archives départementales de l'Aisne, vue 124, à gauche",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
     },
     {
      "sosa": 184,
      "titre": "Des sabotiers à Saint-Aubin",
      "texte": "Au mariage d'Alexis Fressart, en 1811, son père et son frère s'appellent tous les deux Antoine et sont tous les deux sabotiers à Saint-Aubin.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77",
-     "document": "Mariage d'Alexis Fressart et Élisabeth Boivin, 15 mai 1811"
+     "document": "Mariage d'Alexis Fressart et Élisabeth Boivin, 15 mai 1811",
+     "cle": "des-sabotiers-a-saint-aubin",
+     "image": "actes/1811-05-15-mariage-fressart-boivin.png",
+     "legende": "Mariage d'Alexis Fressart et Élisabeth Boivin, 15 mai 1811",
+     "credit": "Archives départementales de l'Aisne, vues 77 et 78, acte n° 28",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
     },
     {
      "sosa": 175,
      "titre": "Le mari de la petite-fille déclare la mort",
      "texte": "Marie Thérèse Goudmant meurt en mars 1868. Antoine Victor Poittevin, le mari de sa petite-fille, vient déclarer sa mort avec son fils.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185",
-     "document": "Décès de Marie Thérèse Goudmant, 3 mars 1868"
+     "document": "Décès de Marie Thérèse Goudmant, 3 mars 1868",
+     "cle": "le-mari-de-la-petite-fille-declare-la-mort",
+     "image": "actes/1868-03-03-deces-goudmant.png",
+     "legende": "Décès de Marie Thérèse Goudmant, 3 mars 1868",
+     "credit": "Archives départementales de l'Aisne, vue 185, à gauche, acte n° 8",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
     },
     {
      "sosa": 174,
      "titre": "Il a quarante ans, elle en a vingt-cinq",
      "texte": "Antoine Noël Hénon et Marie Thérèse Goudmant se marient le 6 juin 1813. Il a perdu sa mère à treize ans. Elle a perdu son père à dix-huit ans. La mariée signe.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152",
-     "document": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, 6 juin 1813"
+     "document": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, 6 juin 1813",
+     "cle": "il-a-quarante-ans-elle-en-a-vingt-cinq",
+     "image": "actes/1813-06-06-mariage-henon-goudmant.png",
+     "legende": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, 6 juin 1813",
+     "credit": "Archives départementales de l'Aisne, vues 152 et 153, acte n° 34",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
     },
     {
      "sosa": 168,
      "titre": "Deux mariés mineurs en 1811",
      "texte": "Pierre Poittevin a vingt ans et Marie Élisabeth Nouvian en a dix-neuf. Leurs pères sont cultivateurs. Elle signe, lui non.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70",
-     "document": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, 30 avril 1811"
+     "document": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, 30 avril 1811",
+     "cle": "deux-maries-mineurs-en-1811",
+     "image": "actes/1811-04-30-mariage-poittevin-nouvian.png",
+     "legende": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, 30 avril 1811",
+     "credit": "Archives départementales de l'Aisne, vues 70 et 71, acte n° 22",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
    ]
   },
@@ -12278,931 +12475,1594 @@
      "titre": "Gabriel Foulon travaille chez le père de Suzette",
      "texte": "En 1936, Gabriel, vingt-cinq ans, est bourrelier. Le recensement de Lumigny écrit le nom de son patron : « Longuet à Melun ». La même année, à Melun, Léon Paul Longuet est patron bourrelier, et sa fille Suzette a quinze ans. Un bourrelier fabrique et répare les harnais des chevaux.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440",
-     "document": "Gabriel Foulon et sa mère, recensement, 1936"
+     "document": "Gabriel Foulon et sa mère, recensement, 1936",
+     "cle": "gabriel-foulon-travaille-chez-le-pere-de-suzette",
+     "image": "actes/1936-recensement-foulon-lumigny.png",
+     "legende": "Gabriel Foulon et sa mère, recensement, 1936",
+     "credit": "Archives départementales de Seine-et-Marne, vue 2",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/943024/1003719:1039859:1003936:1003937:1038385:17979:400807:943024/900/1440"
     },
     {
      "sosa": 6,
      "titre": "Gabriel a trois ans quand son frère Gaston meurt",
      "texte": "Début juin 1914, un mur s'écroule sur ses frères Gaston et Abel, ouvriers maçons, dans une ferme d'Hautefeuille. Gaston, né le 31 mars 1896, meurt à dix-huit ans. Dix journaux au moins en parlent les 6 et 7 juin.",
      "lien": "https://www.retronews.fr/journal/le-petit-journal/06-juin-1914/2/6cd7a990-2049-42c7-9472-931b7de520bd",
-     "document": "Le Petit Journal, 6 juin 1914, page 2"
+     "document": "Le Petit Journal, 6 juin 1914, page 2",
+     "cle": "gabriel-a-trois-ans-quand-son-frere-gaston-meurt",
+     "image": "recit/ferme.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 12,
      "titre": "Abel Foulon survit à l'accident",
      "texte": "Le Journal dit son état « presque désespéré ». Il se marie pourtant le 9 février 1924 à Mouroux, avec Marguerite Albertine Olivier (arbre de l'association de Lumigny).",
      "lien": "https://www.retronews.fr/journal/le-journal/06-juin-1914/2/b7d0c420-54e7-4e99-b458-1defd90ed801",
-     "document": "Le Journal, 6 juin 1914, page 2"
+     "document": "Le Journal, 6 juin 1914, page 2",
+     "cle": "abel-foulon-survit-a-l-accident",
+     "image": "actes/1919-fiche-militaire-foulon-abel-marcel.png",
+     "legende": "Fiche militaire d'Abel Marcel Foulon, 1919",
+     "credit": "Archives départementales de Seine-et-Marne, cote 1R1493, n° 40",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1493&fichier=frad077_1r1493_0040"
     },
     {
      "sosa": 14,
      "titre": "La famille Longuet vit place Saint-Jean, à Melun",
      "texte": "Le recensement de 1936 y compte Léon Paul, sa femme Germaine, leurs filles Suzette et Jacqueline, et la mère de Léon Paul, Jeanne Amélie. En 1921, la famille est déjà à Melun.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440",
-     "document": "Les Longuet, place Saint-Jean, recensement, 1936"
+     "document": "Les Longuet, place Saint-Jean, recensement, 1936",
+     "cle": "la-famille-longuet-vit-place-saint-jean-a-melun",
+     "image": "actes/1936-recensement-longuet-melun.png",
+     "legende": "Les Longuet, place Saint-Jean, recensement, 1936",
+     "credit": "Archives départementales de Seine-et-Marne, cote 10M570, vue 71",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/942959/1003719:1039859:1003936:1003937:1038385:23739:400803:942959/900/1440"
     },
     {
      "sosa": 14,
      "titre": "Les Longuet viennent bien du Loiret",
      "texte": "Léon Paul naît à Yèvre-la-Ville, près de Pithiviers, et Germaine Villain à Labrosse. C'est ce que disait la famille.",
      "lien": "https://www.geneanet.org/archives/actes/view?idacte=4960927",
-     "document": "Naissance de Léon Paul Longuet, 29 novembre 1890"
+     "document": "Naissance de Léon Paul Longuet, 29 novembre 1890",
+     "cle": "les-longuet-viennent-bien-du-loiret",
+     "image": "actes/1890-11-29-naissance-longuet-yevre-la-ville.png",
+     "legende": "Naissance de Léon Paul Longuet, 29 novembre 1890",
+     "credit": "Geneanet, acte n° 14",
+     "credit_url": "https://www.geneanet.org/archives/actes/view?idacte=4960927"
     },
     {
      "sosa": 13,
      "titre": "Aline Pinard et Paul Victor Foulon ont dix enfants",
      "texte": "Neuf vivent avec eux en 1906, de Marthe, née en 1890, à Reine, née en 1905. Gabriel naît en 1911 (recensements de Lumigny).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920",
-     "document": "Onze Foulon dans une maison, recensement, 1906"
+     "document": "Onze Foulon dans une maison, recensement, 1906",
+     "cle": "aline-pinard-et-paul-victor-foulon-ont-dix-enfants",
+     "image": "actes/1906-recensement-foulon-lumigny.png",
+     "legende": "Onze Foulon dans une maison, recensement, 1906",
+     "credit": "Archives départementales de Seine-et-Marne, page de gauche, vue 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920"
     },
     {
      "sosa": 14,
      "titre": "Son frère aîné est tué au début de la bataille de la Marne",
      "texte": "Georges Fernand Longuet, trente ans, est soldat au 246e régiment d'infanterie. Il est tué à Saint-Soupplets, en Seine-et-Marne, le 6 septembre 1914 (fiche du ministère des Armées). Son nom est sur le monument aux morts de Yèvre-la-Ville. Il avait épousé Marie Georgette Madre à Pithiviers en 1909 (arbre de Jean Pierre Barre).",
      "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54",
-     "document": "Georges Fernand Longuet, mort pour la France, 6 septembre 1914"
+     "document": "Georges Fernand Longuet, mort pour la France, 6 septembre 1914",
+     "cle": "son-frere-aine-est-tue-au-debut-de-la-bataille-de-la-marne",
+     "image": "actes/1914-09-06-longuet-georges-fernand-mort-pour-la-france.png",
+     "legende": "Georges Fernand Longuet, mort pour la France, 6 septembre 1914",
+     "credit": "Ministère des Armées, Mémoire des hommes",
+     "credit_url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f4956ad54"
     },
     {
      "sosa": 28,
      "titre": "Trois générations sous le même toit",
      "texte": "En 1906, à Yèvre-la-Ville, Maxime Léopold et Jeanne Amélie vivent avec leurs enfants Fernande et Placide, et avec la mère de Jeanne Amélie, Scholastique Barre (recensement, images 8 et 9).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population",
-     "document": "Les Longuet et la grand-mère Barre, recensement, 1906"
+     "document": "Les Longuet et la grand-mère Barre, recensement, 1906",
+     "cle": "trois-generations-sous-le-meme-toit",
+     "image": "actes/1906-recensement-longuet-yevre-la-ville.png",
+     "legende": "Les Longuet et la grand-mère Barre, recensement, 1906",
+     "credit": "Archives départementales du Loiret, images 8 et 9",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
     },
     {
      "sosa": 56,
      "titre": "Avant, les Longuet sont de Boynes",
      "texte": "Louis Étienne Longuet, né à Boynes en 1830, y est vigneron. Son père, qui porte le même nom, y naît en 1801. Boynes est à quelques kilomètres de Yèvre-la-Ville (arbre de Jean Pierre Barre).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Naissance de Louis Étienne Longuet, le père, 14 janvier 1801"
+     "document": "Naissance de Louis Étienne Longuet, le père, 14 janvier 1801",
+     "cle": "avant-les-longuet-sont-de-boynes",
+     "image": "actes/1801-01-14-naissance-longuet-boynes.png",
+     "legende": "Naissance de Louis Étienne Longuet, le père, 14 janvier 1801",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/1, image 209, acte n° 20",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 768,
      "titre": "Les Foulon vivent à Châteaubleau dès 1713",
      "texte": "Jean Foulon, né vers 1668, est laboureur. Il est enterré à Châteaubleau, près de Nangis, le 23 novembre 1725 (registre de Châteaubleau). Victor Napoléon, le grand-père paternel de Gabriel, y naît encore en 1837.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920",
-     "document": "Inhumation de Jean Foulon, laboureur, 23 novembre 1725"
+     "document": "Inhumation de Jean Foulon, laboureur, 23 novembre 1725",
+     "cle": "les-foulon-vivent-a-chateaubleau-des-1713",
+     "image": "actes/1725-11-23-inhumation-foulon-jean-chateaubleau.png",
+     "legende": "Inhumation de Jean Foulon, laboureur, 23 novembre 1725",
+     "credit": "Archives départementales de Seine-et-Marne, vue 85",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920"
     },
     {
      "sosa": 384,
      "titre": "Un baptême dans le village voisin",
      "texte": "Charles Foulon est baptisé le 20 mai 1713 à Vieux-Champagne et non à Châteaubleau, sa paroisse : le curé de Châteaubleau vient de mourir et n'est pas remplacé. Le parrain s'appelle Pierre Foulon (registre de Vieux-Champagne).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141532/870:991974:18532:141532/1080/1920",
-     "document": "Baptême de Charles Foulon, 20 mai 1713"
+     "document": "Baptême de Charles Foulon, 20 mai 1713",
+     "cle": "un-bapteme-dans-le-village-voisin",
+     "image": "actes/1713-05-20-bapteme-foulon-charles-vieux-champagne.png",
+     "legende": "Baptême de Charles Foulon, 20 mai 1713",
+     "credit": "Archives départementales de Seine-et-Marne, vue 58",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141532/870:991974:18532:141532/1080/1920"
     },
     {
      "sosa": 24,
      "titre": "Victor Napoléon quitte Châteaubleau pour Pontault",
      "texte": "Il s'y marie en 1860 et y est charretier en 1866. En 1881, six enfants vivent avec lui. En 1911, à soixante-treize ans, il est encore inscrit comme manœuvre (transcriptions automatiques des recensements).",
      "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f9e3890f3a2918a5074578eaa9d0b1f0785e355",
-     "document": "Recensement de Pontault, 1881, transcription automatique"
+     "document": "Recensement de Pontault, 1881, transcription automatique",
+     "cle": "victor-napoleon-quitte-chateaubleau-pour-pontault",
+     "image": "actes/1860-09-29-mariage-foulon-turgeon-pontault-combault.png",
+     "legende": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon, 29 septembre 1860",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI6685, vues 119 et 120, acte n° 29",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
     },
     {
      "sosa": 24,
      "titre": "Un oncle est à Lumigny avant Paul Victor",
      "texte": "Gustave Napoléon Foulon, le frère de Victor Napoléon, se marie à Lumigny le 6 juillet 1880. Il y est charretier au recensement de 1886. Paul Victor, son neveu, y habite en 1906.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/522641/873:888295:14194:522641/1080/1920",
-     "document": "Mariage de Gustave Napoléon Foulon et Eugénie Fassier, 6 juillet 1880"
+     "document": "Mariage de Gustave Napoléon Foulon et Eugénie Fassier, 6 juillet 1880",
+     "cle": "un-oncle-est-a-lumigny-avant-paul-victor",
+     "image": "actes/1880-07-06-mariage-foulon-fassier-lumigny.png",
+     "legende": "Mariage de Gustave Napoléon Foulon et Eugénie Fassier, 6 juillet 1880",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E281/8, vues 88 et 89, acte n° 13",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/522641/873:888295:14194:522641/1080/1920"
     },
     {
      "sosa": 6,
      "titre": "Georges, le frère de Gabriel, est cheminot",
      "texte": "Né en 1892, employé de chemin de fer dès 1919, il épouse Hélène Racinet à Pézarches cette année-là. Il meurt à Pontault-Combault en janvier 1948, encore employé de la SNCF (arbre de François Racinet).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739888/873:888295:14292:739888/1080/1920",
-     "document": "Mariage de Georges Paul Foulon et d'Hélène Antoinette Racinet, 23 octobre 1919"
+     "document": "Mariage de Georges Paul Foulon et d'Hélène Antoinette Racinet, 23 octobre 1919",
+     "cle": "georges-le-frere-de-gabriel-est-cheminot",
+     "image": "actes/1919-10-23-mariage-foulon-racinet-pezarches.png",
+     "legende": "Mariage de Georges Paul Foulon et d'Hélène Antoinette Racinet, 23 octobre 1919",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E378/9, vues 117 et 118, acte n° 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739888/873:888295:14292:739888/1080/1920"
     },
     {
      "sosa": 6,
      "titre": "Gabriel et Suzette se marient à Melun pendant la guerre",
      "texte": "Le 29 janvier 1940, cinq mois après la déclaration de guerre. Il a vingt-huit ans, elle en a dix-neuf. La date est écrite en marge de leurs deux actes de naissance.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920",
-     "document": "Naissance de Suzette Longuet, 11 octobre 1920"
+     "document": "Naissance de Suzette Longuet, 11 octobre 1920",
+     "cle": "gabriel-et-suzette-se-marient-a-melun-pendant-la-guerre",
+     "image": "actes/1920-10-11-naissance-longuet-suzette-melun.png",
+     "legende": "Naissance de Suzette Longuet, 11 octobre 1920",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E306/126, vue 133, acte n° 604",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
     },
     {
      "sosa": 6,
      "titre": "Un marquis déclare la naissance de Gabriel",
      "texte": "Le maire de Lumigny qui signe son acte de naissance, en 1911, est le marquis Adrien de Mun. Son père est manouvrier : il se loue à la journée.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739775/873:888295:14194:739775/1080/1920",
-     "document": "Naissance de Gabriel Foulon, 11 mars 1911"
+     "document": "Naissance de Gabriel Foulon, 11 mars 1911",
+     "cle": "un-marquis-declare-la-naissance-de-gabriel",
+     "image": "actes/1911-03-11-naissance-foulon-gabriel-lumigny.png",
+     "legende": "Naissance de Gabriel Foulon, 11 mars 1911",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E281/13, vue 2, acte n° 3",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739775/873:888295:14194:739775/1080/1920"
     },
     {
      "sosa": 12,
      "titre": "Les deux grands-pères sont témoins en 1892",
      "texte": "À la naissance de Georges, à Pontault-Combault, Victor Napoléon Foulon et Désiré Charles Pinard signent tous les deux comme témoins. Ils ont cinquante-quatre et soixante ans (acte n° 8).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521386/873:888295:14306:521386/1080/1920",
-     "document": "Naissance de Georges Foulon, frère de Gabriel, 1er mars 1892"
+     "document": "Naissance de Georges Foulon, frère de Gabriel, 1er mars 1892",
+     "cle": "les-deux-grands-peres-sont-temoins-en-1892",
+     "image": "actes/1892-03-01-naissance-foulon-georges-pontault-combault.png",
+     "legende": "Naissance de Georges Foulon, frère de Gabriel, 1er mars 1892",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E392/11, vues 7 et 8, acte n° 8",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521386/873:888295:14306:521386/1080/1920"
     },
     {
      "sosa": 26,
      "titre": "Charles Pinard fabrique des tuiles",
      "texte": "Il est tuilier au Plessis-Feu-Aussoux à son mariage, en 1855, et encore à la naissance d'Aline, en 1869. En 1889, il est manouvrier à Pontault-Combault.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920",
-     "document": "Mariage de Charles Pinard et Eulalie Richard, 26 mars 1855"
+     "document": "Mariage de Charles Pinard et Eulalie Richard, 26 mars 1855",
+     "cle": "charles-pinard-fabrique-des-tuiles",
+     "image": "actes/1855-03-26-mariage-pinard-richard-ormeaux.png",
+     "legende": "Mariage de Charles Pinard et Eulalie Richard, 26 mars 1855",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5538, vues 71 et 72, acte n° 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
     },
     {
      "sosa": 24,
      "titre": "Victor Napoléon travaille dans une ferme avant de se marier",
      "texte": "En 1860, il est charretier à la ferme des Bordes, à Chennevières-sur-Marne (acte de mariage).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920",
-     "document": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon, 29 septembre 1860"
+     "document": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon, 29 septembre 1860",
+     "cle": "victor-napoleon-travaille-dans-une-ferme-avant-de-se-marier",
+     "image": "actes/1860-09-29-mariage-foulon-turgeon-pontault-combault.png",
+     "legende": "Mariage de Victor Napoléon Foulon et Denise Louise Turgeon, 29 septembre 1860",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI6685, vues 119 et 120, acte n° 29",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143346/870:991974:18398:143346/1080/1920"
     },
     {
      "sosa": 49,
      "titre": "Louise Roche meurt à trente-six ans",
      "texte": "Le 14 octobre 1847, elle accouche d'un enfant sans vie. Elle meurt le 8 novembre, à onze heures du soir. Son fils Victor Napoléon a dix ans (registre de Châteaubleau, 1847, actes n° 14 et 16).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920",
-     "document": "Décès de Louise Marie Madeleine Roche, 9 novembre 1847"
+     "document": "Décès de Louise Marie Madeleine Roche, 9 novembre 1847",
+     "cle": "louise-roche-meurt-a-trente-six-ans",
+     "image": "actes/1847-11-09-deces-roche-louise-chateaubleau.png",
+     "legende": "Décès de Louise Marie Madeleine Roche, 9 novembre 1847",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI2816, vue 240, acte n° 16",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
     },
     {
      "sosa": 48,
      "titre": "François Rose Napoléon bat le blé",
      "texte": "À son mariage, en 1831, il est batteur en grange. Ses parents, Jean Foulon et Catherine Fromont, sont propriétaires, et il vit encore chez eux (acte n° 4).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920",
-     "document": "Mariage de François Rose Napoléon Foulon et Louise Roche, 3 février 1831"
+     "document": "Mariage de François Rose Napoléon Foulon et Louise Roche, 3 février 1831",
+     "cle": "francois-rose-napoleon-bat-le-ble",
+     "image": "actes/1831-02-03-mariage-foulon-roche-chateaubleau.png",
+     "legende": "Mariage de François Rose Napoléon Foulon et Louise Roche, 3 février 1831",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI2816, vues 81 et 82, acte n° 4",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139477/870:991974:18102:139477/1080/1920"
     },
     {
      "sosa": 60,
      "titre": "Pierre Augustin Villain se marie deux fois à Labrosse",
      "texte": "En 1852, il épouse Aimée Désirée Adèle Pouzot, qui porte le même nom que sa mère. Veuf, il épouse Marie Ursule Marchand en 1859 (actes de mariage).",
      "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967061",
-     "document": "Mariage de Pierre Augustin Villain et Marie Ursule Marchand, 25 août 1859"
+     "document": "Mariage de Pierre Augustin Villain et Marie Ursule Marchand, 25 août 1859",
+     "cle": "pierre-augustin-villain-se-marie-deux-fois-a-labrosse",
+     "image": "actes/1859-08-25-mariage-villain-marchand-labrosse.png",
+     "legende": "Mariage de Pierre Augustin Villain et Marie Ursule Marchand, 25 août 1859",
+     "credit": "Geneanet, acte n° 2",
+     "credit_url": "https://www.geneanet.org/archives/actes/view?idacte=4967061"
     },
     {
      "sosa": 61,
      "titre": "Ses deux fils déclarent sa mort",
      "texte": "Marie Ursule Marchand meurt à Labrosse le 16 novembre 1895. Charles et Gustave vont à la mairie le soir même (acte n° 5).",
      "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967045",
-     "document": "Décès de Marie Ursule Marchand, 16 novembre 1895"
+     "document": "Décès de Marie Ursule Marchand, 16 novembre 1895",
+     "cle": "ses-deux-fils-declarent-sa-mort",
+     "image": "actes/1895-11-16-deces-marchand-marie-ursule-labrosse.png",
+     "legende": "Décès de Marie Ursule Marchand, 16 novembre 1895",
+     "credit": "Geneanet, acte n° 5",
+     "credit_url": "https://www.geneanet.org/archives/actes/view?idacte=4967045"
     },
     {
      "sosa": 14,
      "titre": "Léon Paul Longuet est exempté pendant la guerre",
      "texte": "Il est de la classe 1910. L'exemption est maintenue le 22 octobre 1914, six semaines après la mort de son frère Georges Fernand au front, puis en 1917 (table du recrutement d'Orléans, 1 R 75350).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
-     "document": "Léon Paul Longuet exempté du service militaire, 1910"
+     "document": "Léon Paul Longuet exempté du service militaire, 1910",
+     "cle": "leon-paul-longuet-est-exempte-pendant-la-guerre",
+     "image": "actes/1910-longuet-leon-paul-exempte-recrutement-orleans.png",
+     "legende": "Léon Paul Longuet exempté du service militaire, 1910",
+     "credit": "Archives départementales du Loiret, cote 1 R 75350, vue 14",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires"
     },
     {
      "sosa": 28,
      "titre": "Maxime Longuet reconnaît son fils le jour de son mariage",
      "texte": "Georges Fernand est né en 1884. Ses parents se marient le 15 novembre 1887 et le reconnaissent dans l'acte. C'est lui qui est tué en septembre 1914 (acte n° 6).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot, 15 novembre 1887"
+     "document": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot, 15 novembre 1887",
+     "cle": "maxime-longuet-reconnait-son-fils-le-jour-de-son-mariage",
+     "image": "actes/1887-11-15-mariage-longuet-sagot-yevre-la-ville.png",
+     "legende": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot, 15 novembre 1887",
+     "credit": "Archives départementales du Loiret, cote EC 109665, vues 45 et 46, acte n° 6",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 28,
      "titre": "Un frère soldat lui évite le service",
      "texte": "Maxime Léopold Longuet, de la classe 1884, est dispensé parce qu'il a un frère sous les drapeaux (acte de mariage de 1887, n° 6).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot, 15 novembre 1887"
+     "document": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot, 15 novembre 1887",
+     "cle": "un-frere-soldat-lui-evite-le-service",
+     "image": "actes/1887-11-15-mariage-longuet-sagot-yevre-la-ville.png",
+     "legende": "Mariage de Maxime Léopold Longuet et Jeanne Amélie Sagot, 15 novembre 1887",
+     "credit": "Archives départementales du Loiret, cote EC 109665, vues 45 et 46, acte n° 6",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 112,
      "titre": "Les Longuet apprennent à signer",
      "texte": "En 1830, Louis Étienne Longuet, vigneron à la Mivoie, ne sait pas signer l'acte de naissance de son fils. En 1855, ce fils signe l'acte de décès de son père (actes n° 4 et 11, Boynes).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Louis Étienne Longuet, le père, 23 mai 1855"
+     "document": "Décès de Louis Étienne Longuet, le père, 23 mai 1855",
+     "cle": "les-longuet-apprennent-a-signer",
+     "image": "actes/1855-05-23-deces-longuet-louis-etienne-pere-boynes.png",
+     "legende": "Décès de Louis Étienne Longuet, le père, 23 mai 1855",
+     "credit": "Archives départementales du Loiret, cote EC 3620, vue 27, acte n° 11",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 58,
      "titre": "Un charretier épouse une domestique",
      "texte": "Le 14 décembre 1858, Henri Napoléon Sagot travaille à Pithiviers et Amélie Barre est domestique. Elle a perdu sa mère à onze ans (acte n° 6, Yèvre-la-Ville).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage d'Henri Napoléon Sagot et Marie Scholastique Amélie Barre, 14 décembre 1858"
+     "document": "Mariage d'Henri Napoléon Sagot et Marie Scholastique Amélie Barre, 14 décembre 1858",
+     "cle": "un-charretier-epouse-une-domestique",
+     "image": "actes/1858-12-14-mariage-sagot-barre-yevre-la-ville.png",
+     "legende": "Mariage d'Henri Napoléon Sagot et Marie Scholastique Amélie Barre, 14 décembre 1858",
+     "credit": "Archives départementales du Loiret, cote EC 4746, vue 69, acte n° 6",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 53,
      "titre": "Madeleine Camus est orpheline à son mariage",
      "texte": "En 1813, ses deux parents sont morts à Amillis. Elle a vingt-deux ans et un tuteur l'assiste (acte de mariage, Mortcerf).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920",
-     "document": "Mariage de Noël Clovis Pinart et Magdeleine Véronique Camus, 24 mars 1813"
+     "document": "Mariage de Noël Clovis Pinart et Magdeleine Véronique Camus, 24 mars 1813",
+     "cle": "madeleine-camus-est-orpheline-a-son-mariage",
+     "image": "actes/1813-03-24-mariage-pinart-camus-mortcerf.png",
+     "legende": "Mariage de Noël Clovis Pinart et Magdeleine Véronique Camus, 24 mars 1813",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3244, pages 27 et 28",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
     },
     {
      "sosa": 52,
      "titre": "Noël Clovis Pinart survit quarante-six ans à sa femme",
      "texte": "Madeleine Camus meurt le 26 septembre 1831 et leur fils Charles a moins de six mois. Noël Clovis se remarie avec Marie Jeanne Testard, puis meurt à quatre-vingt-six ans, le 4 octobre 1877.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139911/870:991974:18339:139911/1080/1920",
-     "document": "Décès de Noël Clovis Pinart, 4 octobre 1877"
+     "document": "Décès de Noël Clovis Pinart, 4 octobre 1877",
+     "cle": "noel-clovis-pinart-survit-quarante-six-ans-a-sa-femme",
+     "image": "actes/1877-10-04-deces-pinart-mortcerf.png",
+     "legende": "Décès de Noël Clovis Pinart, 4 octobre 1877",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3250, page 119, acte n° 36",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139911/870:991974:18339:139911/1080/1920"
     },
     {
      "sosa": 100,
      "titre": "Félix Turgeon vient de Mortagne, dans l'Orne",
      "texte": "Il est tisserand à Favières. Le 8 mai 1839, à soixante ans, il épouse Marguerite Bierry. Ses deux fils sont ses témoins (acte n° 16).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920",
-     "document": "Mariage de Félix Turgeon, le père, et Marguerite Bierry, 8 mai 1839"
+     "document": "Mariage de Félix Turgeon, le père, et Marguerite Bierry, 8 mai 1839",
+     "cle": "felix-turgeon-vient-de-mortagne-dans-l-orne",
+     "image": "actes/1839-05-08-mariage-turgeon-bierry-favieres.png",
+     "legende": "Mariage de Félix Turgeon, le père, et Marguerite Bierry, 8 mai 1839",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5142, pages 126 à 128, acte n° 16",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
     },
     {
      "sosa": 54,
      "titre": "Eulalie Cavilliers se marie à dix-neuf ans, à Lumigny",
      "texte": "Le 10 septembre 1835, elle épouse Germain Romain Richard, manouvrier à Ormeaux. Lumigny est la commune où Gabriel Foulon naît en 1911 (acte n° 20).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920",
-     "document": "Mariage de Germain Romain Richard et Eulalie Éléonore Cavilliers, 10 septembre 1835"
+     "document": "Mariage de Germain Romain Richard et Eulalie Éléonore Cavilliers, 10 septembre 1835",
+     "cle": "eulalie-cavilliers-se-marie-a-dix-neuf-ans-a-lumigny",
+     "image": "actes/1835-09-10-mariage-richard-cavilliers-lumigny.png",
+     "legende": "Mariage de Germain Romain Richard et Eulalie Éléonore Cavilliers, 10 septembre 1835",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5546, page 25, acte n° 20",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142207/870:991974:18370:142207/1080/1920"
     },
     {
      "sosa": 109,
      "titre": "Une naissance huit jours après la mort de l'aïeule",
      "texte": "Marie Quintienne Dorbais meurt à Ormeaux le 7 mai 1860. Son arrière-petit-fils Charles Théophile Pinart naît le 15 mai et meurt le 23 (acte n° 5 et suivants).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920",
-     "document": "Naissance et décès de Charles Théophile Pinart, bébé, 15 et 23 mai 1860"
+     "document": "Naissance et décès de Charles Théophile Pinart, bébé, 15 et 23 mai 1860",
+     "cle": "une-naissance-huit-jours-apres-la-mort-de-l-aieule",
+     "image": "actes/1860-05-23-naissance-deces-pinart-bebe-ormeaux.png",
+     "legende": "Naissance et décès de Charles Théophile Pinart, bébé, 15 et 23 mai 1860",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5538, vue 122",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
     },
     {
      "sosa": 216,
      "titre": "Un marchand de bestiaux à Ormeaux",
      "texte": "Médard Romain Richard fait ce métier à sa mort, le 4 janvier 1813. Ses fils sont charretiers ou manouvriers (acte de décès).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920",
-     "document": "Décès de Médard Romain Richard, 4 janvier 1813"
+     "document": "Décès de Médard Romain Richard, 4 janvier 1813",
+     "cle": "un-marchand-de-bestiaux-a-ormeaux",
+     "image": "actes/1813-01-04-deces-richard-medard-romain-ormeaux.png",
+     "legende": "Décès de Médard Romain Richard, 4 janvier 1813",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5537, vues 34 et 35",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
     },
     {
      "sosa": 222,
      "titre": "Un maréchal-ferrant à Lumigny",
      "texte": "Jean Canape vient de Fublaines, près de Meaux. Son fils Fiacre est maréchal-ferrant comme lui en 1815 (actes de Lumigny).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920",
-     "document": "Décès de Jean Canape, 12 mai 1815"
+     "document": "Décès de Jean Canape, 12 mai 1815",
+     "cle": "un-marechal-ferrant-a-lumigny",
+     "image": "actes/1815-05-12-deces-canape-jean-lumigny.png",
+     "legende": "Décès de Jean Canape, 12 mai 1815",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5545, vue 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
     },
     {
      "sosa": 110,
      "titre": "Louis Joseph Cavilliers se marie un 31 décembre",
      "texte": "Le 31 décembre 1812, à midi, il épouse Marguerite Sophie Canappe à Lumigny. Ils restent mariés cinquante-neuf ans, jusqu'à sa mort en 1872 (actes de mariage et de décès).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920",
-     "document": "Mariage de Louis Joseph Cavilliers et Marguerite Sophie Canappe, 31 décembre 1812"
+     "document": "Mariage de Louis Joseph Cavilliers et Marguerite Sophie Canappe, 31 décembre 1812",
+     "cle": "louis-joseph-cavilliers-se-marie-un-31-decembre",
+     "image": "actes/1812-12-31-mariage-cavilliers-canappe-lumigny.png",
+     "legende": "Mariage de Louis Joseph Cavilliers et Marguerite Sophie Canappe, 31 décembre 1812",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5544, vue 191",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
     },
     {
      "sosa": 111,
      "titre": "Un horloger dans la famille",
      "texte": "Noël François Vallet, gendre de Marguerite Sophie Canape, est horloger au hameau de Champlet. Elle meurt chez lui en 1874 (acte n° 17).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142208/870:991974:18370:142208/1080/1920",
-     "document": "Décès de Marguerite Sophie Canape, 7 juillet 1874"
+     "document": "Décès de Marguerite Sophie Canape, 7 juillet 1874",
+     "cle": "un-horloger-dans-la-famille",
+     "image": "actes/1874-07-07-deces-canape-lumigny.png",
+     "legende": "Décès de Marguerite Sophie Canape, 7 juillet 1874",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5547, vue 286, acte n° 17",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142208/870:991974:18370:142208/1080/1920"
     },
     {
      "sosa": 222,
      "titre": "Un de Mun signe comme maire en 1815 et en 1911",
      "texte": "Le comte de Mun, maire de Lumigny, signe l'acte de décès de Jean Canape en 1815. Un marquis Adrien de Mun, maire aussi, signe la naissance de Gabriel Foulon en 1911 (registres de Lumigny).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920",
-     "document": "Décès de Jean Canape, 12 mai 1815"
+     "document": "Décès de Jean Canape, 12 mai 1815",
+     "cle": "un-de-mun-signe-comme-maire-en-1815-et-en-1911",
+     "image": "actes/1815-05-12-deces-canape-jean-lumigny.png",
+     "legende": "Décès de Jean Canape, 12 mai 1815",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5545, vue 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142206/870:991974:18370:142206/1080/1920"
     },
     {
      "sosa": 104,
      "titre": "Louis Pinart se marie trois fois",
      "texte": "Marie Henriette Vion meurt en 1804, à quarante et un ans. À sa mort, en 1838, il est marié en troisièmes noces à Louise Véronique Vion (acte n° 42, Mortcerf).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920",
-     "document": "Décès de Louis Pinart, 18 novembre 1838"
+     "document": "Décès de Louis Pinart, 18 novembre 1838",
+     "cle": "louis-pinart-se-marie-trois-fois",
+     "image": "actes/1838-11-18-deces-pinart-louis-mortcerf.png",
+     "legende": "Décès de Louis Pinart, 18 novembre 1838",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3246, vue 130, acte n° 42",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
     },
     {
      "sosa": 115,
      "titre": "Une mariée qui signe, un marié qui ne sait pas",
      "texte": "Le 11 septembre 1827, à Boynes, Gabrielle Marceline Pasquiet signe son acte de mariage. Jean Pierre Frédet déclare ne pas savoir (acte n° 17).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73",
-     "document": "Mariage de Jean Pierre Frédet et Gabrielle Marceline Pasquiet, 11 septembre 1827"
+     "document": "Mariage de Jean Pierre Frédet et Gabrielle Marceline Pasquiet, 11 septembre 1827",
+     "cle": "une-mariee-qui-signe-un-marie-qui-ne-sait-pas",
+     "image": "actes/1827-09-11-mariage-fredet-pasquiet-boynes.png",
+     "legende": "Mariage de Jean Pierre Frédet et Gabrielle Marceline Pasquiet, 11 septembre 1827",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/11, images 73 et 74, acte n° 17",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil?detail=514077&arko_default_61e6b3f775f99--modeRestit=arko_default_61e6b60a6943c#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_61e6b3f775f99/arko_fiche_61f109e2c8929/arko_default_61e6b4c898689/image/111736/73|0|73"
     },
     {
      "sosa": 118,
      "titre": "Charles Barre reste seul avec ses enfants",
      "texte": "Amélie Couture meurt le 10 octobre 1845, à trente-sept ans. Il ne se remarie pas : quatorze ans plus tard, son acte de décès le dit veuf d'elle (actes n° 13 et 20, Yèvre-la-Ville).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Charles Toussaint Barre, 12 octobre 1859"
+     "document": "Décès de Charles Toussaint Barre, 12 octobre 1859",
+     "cle": "charles-barre-reste-seul-avec-ses-enfants",
+     "image": "actes/1859-10-12-deces-barre-charles-toussaint-yevre-la-ville.png",
+     "legende": "Décès de Charles Toussaint Barre, 12 octobre 1859",
+     "credit": "Archives départementales du Loiret, cote EC 4746, images 74 et 75, acte n° 20",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 120,
      "titre": "Auguste Villain signe, ses frères non",
      "texte": "Il est vigneron et signe la naissance de son fils en 1830. Il meurt manouvrier en 1844, à trente-neuf ans. Ses deux frères ne savent pas signer (actes de Manchecourt).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Naissance de Pierre Augustin Villain, 11 février 1830"
+     "document": "Naissance de Pierre Augustin Villain, 11 février 1830",
+     "cle": "auguste-villain-signe-ses-freres-non",
+     "image": "actes/1830-02-11-naissance-villain-pierre-augustin-manchecourt.png",
+     "legende": "Naissance de Pierre Augustin Villain, 11 février 1830",
+     "credit": "Archives départementales du Loiret, registre des naissances de 1823 à 1832, image 39",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 63,
      "titre": "Quatre morts chez les Boutet, puis un mariage",
      "texte": "À Aulnay-la-Rivière, le père meurt le 24 novembre 1856. Trois de ses enfants, treize, dix-sept et vingt-deux ans, meurent entre le 24 janvier et le 12 mars 1857. Julienne, leur sœur, se marie le 25 juin (actes de décès et de mariage).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Trois enfants Boutet meurent en sept semaines, Janvier à mars 1857"
+     "document": "Trois enfants Boutet meurent en sept semaines, Janvier à mars 1857",
+     "cle": "quatre-morts-chez-les-boutet-puis-un-mariage",
+     "image": "actes/1857-deces-enfants-boutet-aulnay.png",
+     "legende": "Trois enfants Boutet meurent en sept semaines, Janvier à mars 1857",
+     "credit": "Archives départementales du Loiret, cote EC 3492, images 24 et 25, actes n° 4, 5 et 7",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 62,
      "titre": "Pierre Vincent Boucheny est remplacé à l'armée",
      "texte": "Il a tiré au sort avec la classe de 1849. Un autre homme fait le service à sa place à partir de janvier 1855 (acte de mariage, 1857).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Pierre Vincent Boucheny et Julienne Éléonore Boutet, 25 juin 1857"
+     "document": "Mariage de Pierre Vincent Boucheny et Julienne Éléonore Boutet, 25 juin 1857",
+     "cle": "pierre-vincent-boucheny-est-remplace-a-l-armee",
+     "image": "actes/1857-06-25-mariage-boucheny-boutet-aulnay.png",
+     "legende": "Mariage de Pierre Vincent Boucheny et Julienne Éléonore Boutet, 25 juin 1857",
+     "credit": "Archives départementales du Loiret, cote EC 3492, images 31 et 32, acte n° 3",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 117,
      "titre": "Marie Françoise Beaufort naît après la mort de son père",
      "texte": "André Félix Beaufort, cordonnier à Guignonville, meurt en octobre 1796. Elle naît sept mois plus tard. Sa mère meurt quand elle a dix-sept mois (acte de mariage, 1824).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Nicolas Éloi Sagot et Marie Françoise Beaufort, 31 mai 1824"
+     "document": "Mariage de Nicolas Éloi Sagot et Marie Françoise Beaufort, 31 mai 1824",
+     "cle": "marie-francoise-beaufort-nait-apres-la-mort-de-son-pere",
+     "image": "actes/1824-05-31-mariage-sagot-beaufort-leouville.png",
+     "legende": "Mariage de Nicolas Éloi Sagot et Marie Françoise Beaufort, 31 mai 1824",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 181/11, images 5 et 6, acte n° 1",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 226,
      "titre": "Charles Denis Molveau se marie trois fois",
      "texte": "Vigneron à Boynes, il meurt en 1838. Son gendre Étienne Longuet déclare le décès avec ses fils (acte n° 19).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Charles Denis Molveau, 22 mars 1838"
+     "document": "Décès de Charles Denis Molveau, 22 mars 1838",
+     "cle": "charles-denis-molveau-se-marie-trois-fois",
+     "image": "actes/1838-03-22-deces-molveau-boynes.png",
+     "legende": "Décès de Charles Denis Molveau, 22 mars 1838",
+     "credit": "Archives départementales du Loiret, cote EC 3618, image 70, acte n° 19",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 112,
      "titre": "Une sage-femme déclare la naissance de Louis Étienne Longuet",
      "texte": "Le 14 janvier 1801, à Boynes, c'est Anne Delaborde, veuve d'un vigneron, qui vient à la mairie. Les Longuet sont déjà vignerons (acte n° 20).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Naissance de Louis Étienne Longuet, le père, 14 janvier 1801"
+     "document": "Naissance de Louis Étienne Longuet, le père, 14 janvier 1801",
+     "cle": "une-sage-femme-declare-la-naissance-de-louis-etienne-longuet",
+     "image": "actes/1801-01-14-naissance-longuet-boynes.png",
+     "legende": "Naissance de Louis Étienne Longuet, le père, 14 janvier 1801",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/1, image 209, acte n° 20",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 242,
      "titre": "Un maçon à Labrosse",
      "texte": "Étienne Pouzot est maçon et meurt à trente-cinq ans, le 28 janvier 1814. Sa fille Désirée a neuf ans (acte n° 2).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès d'Étienne Pouzot, 28 janvier 1814"
+     "document": "Décès d'Étienne Pouzot, 28 janvier 1814",
+     "cle": "un-macon-a-labrosse",
+     "image": "actes/1814-01-28-deces-pouzot-labrosse.png",
+     "legende": "Décès d'Étienne Pouzot, 28 janvier 1814",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 57/3, image 6, acte n° 2",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 385,
      "titre": "Catherine Picard perd son mari et son fils en dix-sept jours",
      "texte": "Charles Foulon meurt à Châteaubleau le 23 avril 1763. Leur fils Louis meurt le 10 mai, à vingt et un ans. Elle se remarie avec Louis Joseph Debled (registre de Châteaubleau).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920",
-     "document": "Décès de Charles Foulon, le père, 23 avril 1763"
+     "document": "Décès de Charles Foulon, le père, 23 avril 1763",
+     "cle": "catherine-picard-perd-son-mari-et-son-fils-en-dix-sept-jours",
+     "image": "actes/1763-04-23-deces-foulon-charles-chateaubleau.png",
+     "legende": "Décès de Charles Foulon, le père, 23 avril 1763",
+     "credit": "Archives départementales de Seine-et-Marne, vue 51",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
     },
     {
      "sosa": 385,
      "titre": "Catherine Picard baptise un bébé en danger",
      "texte": "Début avril 1763, à Châteaubleau, elle ondoie un nouveau-né avant l'arrivée du prêtre. Son fils Charles est le parrain (registre de Châteaubleau).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920",
-     "document": "Décès de Charles Foulon, le père, 23 avril 1763"
+     "document": "Décès de Charles Foulon, le père, 23 avril 1763",
+     "cle": "catherine-picard-baptise-un-bebe-en-danger",
+     "image": "actes/1763-04-23-deces-foulon-charles-chateaubleau.png",
+     "legende": "Décès de Charles Foulon, le père, 23 avril 1763",
+     "credit": "Archives départementales de Seine-et-Marne, vue 51",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
     },
     {
      "sosa": 769,
      "titre": "Marguerite Macquin est enterrée dans l'église",
      "texte": "Veuve du laboureur Jean Foulon, elle est enterrée dans l'église de Châteaubleau le 14 décembre 1727. Le curé écrit son nom « Élisabeth Machin ».",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920",
-     "document": "Inhumation de Marguerite Macquin, 14 décembre 1727"
+     "document": "Inhumation de Marguerite Macquin, 14 décembre 1727",
+     "cle": "marguerite-macquin-est-enterree-dans-l-eglise",
+     "image": "actes/1727-12-14-inhumation-macquin-chateaubleau.png",
+     "legende": "Inhumation de Marguerite Macquin, 14 décembre 1727",
+     "credit": "Archives départementales de Seine-et-Marne, vue 91",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139474/870:991974:18102:139474/1080/1920"
     },
     {
      "sosa": 386,
      "titre": "Le cordonnier meurt six mois après la noce",
      "texte": "Henry Gouvion, maître cordonnier à Cucharmoy, marie sa fille Anne le 7 juillet 1767. Il est enterré le 10 janvier 1768. Son gendre Charles Foulon signe les deux actes.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920",
-     "document": "Inhumation d'Henry Gouvion, 10 janvier 1768"
+     "document": "Inhumation d'Henry Gouvion, 10 janvier 1768",
+     "cle": "le-cordonnier-meurt-six-mois-apres-la-noce",
+     "image": "actes/1768-01-10-inhumation-gouvion-cucharmoy.png",
+     "legende": "Inhumation d'Henry Gouvion, 10 janvier 1768",
+     "credit": "Archives départementales de Seine-et-Marne, vue 212",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
     },
     {
      "sosa": 98,
      "titre": "Un parrain décoré de la Légion d'honneur",
      "texte": "Hubert Garnier est le parrain d'Hubert Nicolas Roche en 1783. En 1809, il est témoin à son mariage, et l'acte le dit membre de la Légion d'honneur.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920",
-     "document": "Mariage de Hubert Nicolas Roche et Marie Magdelaine Louise Champy, 27 novembre 1809"
+     "document": "Mariage de Hubert Nicolas Roche et Marie Magdelaine Louise Champy, 27 novembre 1809",
+     "cle": "un-parrain-decore-de-la-legion-d-honneur",
+     "image": "actes/1809-11-27-mariage-roche-champy-chateaubleau.png",
+     "legende": "Mariage de Hubert Nicolas Roche et Marie Magdelaine Louise Champy, 27 novembre 1809",
+     "credit": "Archives départementales de Seine-et-Marne, vues 146 et 147, acte n° 14",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
     },
     {
      "sosa": 96,
      "titre": "Jean Foulon apprend le métier de charron",
      "texte": "À son mariage, en 1798, il habite à Nangis chez le charron Simon Colas. Son père était manouvrier. Il finit propriétaire, puis rentier (mariage, recensements de 1846 et 1856).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920",
-     "document": "Mariage de Jean Foulon et Catherine Françoise Fromont, 7 février 1798"
+     "document": "Mariage de Jean Foulon et Catherine Françoise Fromont, 7 février 1798",
+     "cle": "jean-foulon-apprend-le-metier-de-charron",
+     "image": "actes/1798-02-07-mariage-foulon-fromont-nangis.png",
+     "legende": "Mariage de Jean Foulon et Catherine Françoise Fromont, 7 février 1798",
+     "credit": "Archives départementales de Seine-et-Marne, vue 443",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
     },
     {
      "sosa": 48,
      "titre": "Le gendre et le beau-père sont voisins",
      "texte": "Au recensement de 1846, à Châteaubleau, un Roche veuf de soixante-deux ans habite la maison à côté de Napoléon Foulon et de Magdeleine Roche. C'est l'âge du père de Magdeleine.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934021/1003719:1039859:1003936:1003937:1038385:17985:206234:934021/1080/1920",
-     "document": "Les Foulon et les Roche, recensement, 1846"
+     "document": "Les Foulon et les Roche, recensement, 1846",
+     "cle": "le-gendre-et-le-beau-pere-sont-voisins",
+     "image": "actes/1846-recensement-foulon-chateaubleau.png",
+     "legende": "Les Foulon et les Roche, recensement, 1846",
+     "credit": "Archives départementales de Seine-et-Marne, vue 4 sur 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934021/1003719:1039859:1003936:1003937:1038385:17985:206234:934021/1080/1920"
     },
     {
      "sosa": 106,
      "titre": "La maison n° 64 à Amillis",
      "texte": "Véronique Lavigne y meurt en novembre 1808. Sa belle-mère Louise Sablon meurt deux mois plus tard. Son mari, Nicolas Denis Camus, se remarie et meurt dans la même maison en 1811 (actes d'Amillis).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920",
-     "document": "Décès de Nicolas Denis Camus, 28 avril 1811"
+     "document": "Décès de Nicolas Denis Camus, 28 avril 1811",
+     "cle": "la-maison-n-64-a-amillis",
+     "image": "actes/1811-04-28-deces-camus-amillis.png",
+     "legende": "Décès de Nicolas Denis Camus, 28 avril 1811",
+     "credit": "Archives départementales de Seine-et-Marne, vue 161",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
     },
     {
      "sosa": 212,
      "titre": "Un garde-vente dans la famille",
      "texte": "Denis Camus surveille les coupes de bois à Amillis. C'est l'acte de décès de sa veuve qui donne son métier, en 1809.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920",
-     "document": "Décès de Louise Sablon, 16 janvier 1809"
+     "document": "Décès de Louise Sablon, 16 janvier 1809",
+     "cle": "un-garde-vente-dans-la-famille",
+     "image": "actes/1809-01-16-deces-sablon-amillis.png",
+     "legende": "Décès de Louise Sablon, 16 janvier 1809",
+     "credit": "Archives départementales de Seine-et-Marne, vue 104",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
     },
     {
      "sosa": 26,
      "titre": "Deux frères Foulon épousent deux sœurs Pinard",
      "texte": "Le 4 août 1897, à Ormeaux, Paul Victor et Léon Foulon déclarent ensemble la mort de Charles Pinard. L'acte les dit tous les deux « gendres du défunt » (acte n° 15).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920",
-     "document": "Décès de Charles Théophile Désiré Pinard, 4 août 1897"
+     "document": "Décès de Charles Théophile Désiré Pinard, 4 août 1897",
+     "cle": "deux-freres-foulon-epousent-deux-soeurs-pinard",
+     "image": "actes/1897-08-04-deces-pinard-ormeaux.png",
+     "legende": "Décès de Charles Théophile Désiré Pinard, 4 août 1897",
+     "credit": "Archives départementales de Seine-et-Marne, acte n° 15",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
     },
     {
      "sosa": 26,
      "titre": "Un petit-fils naît trois semaines avant sa mort",
      "texte": "Aimé Victor Foulon naît à Ormeaux le 14 juillet 1897. Son grand-père Charles Pinard meurt le 4 août. Les deux actes sont sur la même page du registre.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920",
-     "document": "Décès de Charles Théophile Désiré Pinard, 4 août 1897"
+     "document": "Décès de Charles Théophile Désiré Pinard, 4 août 1897",
+     "cle": "un-petit-fils-nait-trois-semaines-avant-sa-mort",
+     "image": "actes/1897-08-04-deces-pinard-ormeaux.png",
+     "legende": "Décès de Charles Théophile Désiré Pinard, 4 août 1897",
+     "credit": "Archives départementales de Seine-et-Marne, acte n° 15",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
     },
     {
      "sosa": 54,
      "titre": "Paul Victor Foulon déclare trois morts de la famille de sa femme",
      "texte": "À Ormeaux, il déclare son beau-père en août 1897, le grand-père de sa femme en décembre, puis sa belle-mère en décembre 1903 (actes n° 15, 19 et 17).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920",
-     "document": "Décès d'Eulalie Zétulbée Richard, 1er décembre 1903"
+     "document": "Décès d'Eulalie Zétulbée Richard, 1er décembre 1903",
+     "cle": "paul-victor-foulon-declare-trois-morts-de-la-famille-de-sa-femme",
+     "image": "actes/1903-12-01-deces-richard-ormeaux.png",
+     "legende": "Décès d'Eulalie Zétulbée Richard, 1er décembre 1903",
+     "credit": "Archives départementales de Seine-et-Marne, vues 102 et 103, acte n° 17",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/739778/873:888295:14278:739778/1080/1920"
     },
     {
      "sosa": 54,
      "titre": "Germain Richard finit ses jours chez sa fille",
      "texte": "En 1891, à quatre-vingts ans, il vit avec sa femme. Elle meurt en mai 1895. En 1896, il habite chez sa fille Zétulbée et son gendre. Il meurt en décembre 1897, quatre mois après ce gendre (recensements et acte de décès).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939008/1003719:1039859:1003936:1003937:1038385:17979:400574:939008/1080/1920",
-     "document": "Germain Richard chez sa fille, recensement, 1896"
+     "document": "Germain Richard chez sa fille, recensement, 1896",
+     "cle": "germain-richard-finit-ses-jours-chez-sa-fille",
+     "image": "actes/1896-recensement-pinart-ormeaux.png",
+     "legende": "Germain Richard chez sa fille, recensement, 1896",
+     "credit": "Archives départementales de Seine-et-Marne, page de droite, vue 2",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/939008/1003719:1039859:1003936:1003937:1038385:17979:400574:939008/1080/1920"
     },
     {
      "sosa": 27,
      "titre": "Zétulbée Richard est couturière à quatorze ans",
      "texte": "En 1851, à Ormeaux, elle vit chez sa grand-mère Marie Quintienne Dorbais. Ses parents habitent le même village (recensement).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934209/1003719:1039859:1003936:1003937:1038385:17979:206245:934209/1080/1920",
-     "document": "Zétulbée Richard chez sa grand-mère, recensement, 1851"
+     "document": "Zétulbée Richard chez sa grand-mère, recensement, 1851",
+     "cle": "zetulbee-richard-est-couturiere-a-quatorze-ans",
+     "image": "actes/1851-recensement-richard-ormeaux.png",
+     "legende": "Zétulbée Richard chez sa grand-mère, recensement, 1851",
+     "credit": "Archives départementales de Seine-et-Marne, vues 2 et 5",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934209/1003719:1039859:1003936:1003937:1038385:17979:206245:934209/1080/1920"
     },
     {
      "sosa": 12,
      "titre": "Neuf, puis onze Foulon sous le même toit",
      "texte": "À Ormeaux en 1901, Paul Victor et Aline vivent avec sept enfants. À Lumigny en 1906, ils en ont neuf avec eux. En 1931, Aline est veuve et vit seule (recensements).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920",
-     "document": "Onze Foulon dans une maison, recensement, 1906"
+     "document": "Onze Foulon dans une maison, recensement, 1906",
+     "cle": "neuf-puis-onze-foulon-sous-le-meme-toit",
+     "image": "actes/1906-recensement-foulon-lumigny.png",
+     "legende": "Onze Foulon dans une maison, recensement, 1906",
+     "credit": "Archives départementales de Seine-et-Marne, page de gauche, vue 7",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/940063/1003719:1039859:1003936:1003937:1038385:17979:400636:940063/1080/1920"
     },
     {
      "sosa": 24,
      "titre": "Victor Napoléon Foulon meurt à Pontault en 1912",
      "texte": "Il a soixante-quatorze ans et il est encore dit journalier. Sa femme meurt vingt-huit mois après lui, le 12 septembre 1914 (actes n° 11 et 25).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/731784/873:888295:14306:731784/1080/1920",
-     "document": "Décès de Victor Napoléon Foulon, 19 mai 1912"
+     "document": "Décès de Victor Napoléon Foulon, 19 mai 1912",
+     "cle": "victor-napoleon-foulon-meurt-a-pontault-en-1912",
+     "image": "actes/1912-05-19-deces-foulon-pontault.png",
+     "legende": "Décès de Victor Napoléon Foulon, 19 mai 1912",
+     "credit": "Archives départementales de Seine-et-Marne, vues 81 et 82, acte n° 11",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/731784/873:888295:14306:731784/1080/1920"
     },
     {
      "sosa": 28,
      "titre": "Les Longuet se passent la ferme de Yèvre-la-Ville",
      "texte": "En 1911, Maxime Léopold est cultivateur patron et son fils Placide travaille avec lui. En 1921, le père n'est plus là et Placide est patron à son tour. La mère habite la maison voisine (recensements).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population",
-     "document": "Amélie Sagot est chef de ménage, recensement, 1921"
+     "document": "Amélie Sagot est chef de ménage, recensement, 1921",
+     "cle": "les-longuet-se-passent-la-ferme-de-yevre-la-ville",
+     "image": "actes/1921-recensement-longuet-yevre-la-ville.png",
+     "legende": "Amélie Sagot est chef de ménage, recensement, 1921",
+     "credit": "Archives départementales du Loiret, page 14",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
     },
     {
      "sosa": 59,
      "titre": "Scholastique Barre reste auprès de sa fille",
      "texte": "En 1906, elle vit chez sa fille Amélie. En 1911, elle vit seule dans la maison d'à côté (recensements de Yèvre-la-Ville).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population",
-     "document": "Maxime Léopold Longuet, dernier recensement, 1911"
+     "document": "Maxime Léopold Longuet, dernier recensement, 1911",
+     "cle": "scholastique-barre-reste-aupres-de-sa-fille",
+     "image": "actes/1911-recensement-longuet-yevre-la-ville.png",
+     "legende": "Maxime Léopold Longuet, dernier recensement, 1911",
+     "credit": "Archives départementales du Loiret, pages 14 et 15",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
     },
     {
      "sosa": 31,
      "titre": "Marie Louise Boucheny a quatre frères et sœurs",
      "texte": "Armand, Alcide, Augustin et Augustine. En 1881, elle a onze ans et ses parents cultivent à Aulnay-la-Rivière (recensement).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population",
-     "document": "Marie Louise Boucheny à onze ans, recensement, 1881"
+     "document": "Marie Louise Boucheny à onze ans, recensement, 1881",
+     "cle": "marie-louise-boucheny-a-quatre-freres-et-soeurs",
+     "image": "actes/1881-recensement-boucheny-aulnay.png",
+     "legende": "Marie Louise Boucheny à onze ans, recensement, 1881",
+     "credit": "Archives départementales du Loiret, images 3 et 4",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
     },
     {
      "sosa": 63,
      "titre": "Éléonore Boutet garde ses petites-filles",
      "texte": "En 1896, deux petites-filles vivent chez elle, à Aulnay-la-Rivière : Alice Villain et Aline Boucheny. En 1906, veuve, elle partage la maison de sa fille Augustine (recensements).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population",
-     "document": "Les Boucheny et deux petites-filles, recensement, 1896"
+     "document": "Les Boucheny et deux petites-filles, recensement, 1896",
+     "cle": "eleonore-boutet-garde-ses-petites-filles",
+     "image": "actes/1896-recensement-boucheny-aulnay.png",
+     "legende": "Les Boucheny et deux petites-filles, recensement, 1896",
+     "credit": "Archives départementales du Loiret, image 2, page de droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
     },
     {
      "sosa": 30,
      "titre": "Gustave Villain et Marie Louise Boucheny vivent encore en 1936",
      "texte": "Ils habitent au bourg de Labrosse. Il a soixante-treize ans, elle en a soixante-six. Il est rentier (recensement).",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population",
-     "document": "Gustave Villain et Marie Louise Boucheny, recensement, 1936"
+     "document": "Gustave Villain et Marie Louise Boucheny, recensement, 1936",
+     "cle": "gustave-villain-et-marie-louise-boucheny-vivent-encore-en-1936",
+     "image": "actes/1936-recensement-villain-labrosse.png",
+     "legende": "Gustave Villain et Marie Louise Boucheny, recensement, 1936",
+     "credit": "Archives départementales du Loiret, page 4",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
     },
     {
      "sosa": 52,
      "titre": "Neuf personnes chez Noël Clovis Pinart en 1836",
      "texte": "Veuf, il s'est remarié. Six enfants Pinart et une fille de sa seconde femme vivent avec eux à Mortcerf (recensement).",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/933019/1003719:1039859:1003936:1003937:1038385:17979:206181:933019/1080/1920",
-     "document": "Les Pinart à Mortcerf, recensement, 1836"
+     "document": "Les Pinart à Mortcerf, recensement, 1836",
+     "cle": "neuf-personnes-chez-noel-clovis-pinart-en-1836",
+     "image": "actes/1836-recensement-pinart-mortcerf.png",
+     "legende": "Les Pinart à Mortcerf, recensement, 1836",
+     "credit": "Archives départementales de Seine-et-Marne, vue 8 sur 17",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/933019/1003719:1039859:1003936:1003937:1038385:17979:206181:933019/1080/1920"
     },
     {
      "sosa": 834,
      "titre": "Un notaire royal à Couilly",
      "texte": "Noël Berthault est notaire royal quand il se marie, en 1686. Il meurt en décembre 1733 et il est enterré dans l'église. En 1744, un autre Berthault, Claude, est notaire royal au même endroit.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920",
-     "document": "Mariage de Noël Berthault et Magdeleine Pimot, 26 août 1686"
+     "document": "Mariage de Noël Berthault et Magdeleine Pimot, 26 août 1686",
+     "cle": "un-notaire-royal-a-couilly",
+     "image": "actes/1686-08-26-mariage-berthault-pimot.png",
+     "legende": "Mariage de Noël Berthault et Magdeleine Pimot, 26 août 1686",
+     "credit": "Archives départementales de Seine-et-Marne, page 34, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
     },
     {
      "sosa": 832,
      "titre": "Deux Pinart curés au mariage de Germain",
      "texte": "Le 12 juillet 1695, à Couilly, Nicolas Pinart, bachelier de Sorbonne et curé de Chailly, célèbre le mariage. Christophe Pinart, oncle du marié, est curé aussi.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920",
-     "document": "Mariage de Germain Pinart et Claude Marie Jouvenon, 12 juillet 1695"
+     "document": "Mariage de Germain Pinart et Claude Marie Jouvenon, 12 juillet 1695",
+     "cle": "deux-pinart-cures-au-mariage-de-germain",
+     "image": "actes/1695-07-12-mariage-pinart-jouvenon.png",
+     "legende": "Mariage de Germain Pinart et Claude Marie Jouvenon, 12 juillet 1695",
+     "credit": "Archives départementales de Seine-et-Marne, page 130",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
     },
     {
      "sosa": 416,
      "titre": "Des tonneliers et un vitrier chez les Pinart",
      "texte": "À l'enterrement de Germain Pinart, en 1744, François et George Pinart sont tonneliers à Couilly. Joseph Germain Pinart est maître vitrier à Meaux.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139576/870:991974:18135:139576/1080/1920",
-     "document": "Sépulture de Germain Pinart, 24 mai 1744"
+     "document": "Sépulture de Germain Pinart, 24 mai 1744",
+     "cle": "des-tonneliers-et-un-vitrier-chez-les-pinart",
+     "image": "actes/1744-05-24-sepulture-pinart-germain.png",
+     "legende": "Sépulture de Germain Pinart, 24 mai 1744",
+     "credit": "Archives départementales de Seine-et-Marne, page 81, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139576/870:991974:18135:139576/1080/1920"
     },
     {
      "sosa": 208,
      "titre": "Georges François Pinart tient une auberge à Mortcerf",
      "texte": "L'acte de sépulture de sa femme, en 1767, le dit aubergiste. Il meurt en 1806 dans sa maison, au 118 de la Grande Rue.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920",
-     "document": "Sépulture de Marie Madeleine Le Duc, 1er mars 1767"
+     "document": "Sépulture de Marie Madeleine Le Duc, 1er mars 1767",
+     "cle": "georges-francois-pinart-tient-une-auberge-a-mortcerf",
+     "image": "actes/1767-03-01-sepulture-le-duc.png",
+     "legende": "Sépulture de Marie Madeleine Le Duc, 1er mars 1767",
+     "credit": "Archives départementales de Seine-et-Marne, page 241, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
     },
     {
      "sosa": 209,
      "titre": "Marie Madeleine Le Duc se marie avec son maître pour témoin",
      "texte": "Son père est mort. En 1758, à Meaux, sa mère est là et ne sait pas signer. Le marchand Nicolas Petit, « son maître », signe.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141074/870:991974:18304:141074/1080/1920",
-     "document": "Mariage de Georges François Pinart et Marie Madeleine Le Duc, 11 juillet 1758"
+     "document": "Mariage de Georges François Pinart et Marie Madeleine Le Duc, 11 juillet 1758",
+     "cle": "marie-madeleine-le-duc-se-marie-avec-son-maitre-pour-temoin",
+     "image": "actes/1758-07-11-mariage-pinart-le-duc.png",
+     "legende": "Mariage de Georges François Pinart et Marie Madeleine Le Duc, 11 juillet 1758",
+     "credit": "Archives départementales de Seine-et-Marne, pages 226 et 227",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141074/870:991974:18304:141074/1080/1920"
     },
     {
      "sosa": 214,
      "titre": "Louis Gabriel Lavigne épouse deux Marie Louise Benoist",
      "texte": "Le berger de La Celle-sur-Morin est veuf d'une Marie Louise Benoist. Le 25 novembre 1773, il épouse une autre femme du même nom, parente de la première. L'Église leur donne une dispense.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920",
-     "document": "Second mariage de Louis Gabriel Lavigne, 25 novembre 1773"
+     "document": "Second mariage de Louis Gabriel Lavigne, 25 novembre 1773",
+     "cle": "louis-gabriel-lavigne-epouse-deux-marie-louise-benoist",
+     "image": "actes/1773-11-25-mariage-lavigne-benoist.png",
+     "legende": "Second mariage de Louis Gabriel Lavigne, 25 novembre 1773",
+     "credit": "Archives départementales de Seine-et-Marne, page 374",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
     },
     {
      "sosa": 107,
      "titre": "Une orpheline épouse un veuf de vingt-deux ans",
      "texte": "En janvier 1788, à Hautefeuille, les deux parents de la mariée sont morts et son oncle est son tuteur. Denis Nicolas Camus est déjà veuf.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920",
-     "document": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, 8 janvier 1788"
+     "document": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, 8 janvier 1788",
+     "cle": "une-orpheline-epouse-un-veuf-de-vingt-deux-ans",
+     "image": "actes/1788-01-08-mariage-camus-lavigne.png",
+     "legende": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, 8 janvier 1788",
+     "credit": "Archives départementales de Seine-et-Marne, page 162",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
     },
     {
      "sosa": 434,
      "titre": "Pierre Pivert meurt à trente ans",
      "texte": "Sa fille Marie Geneviève a treize mois quand il est enterré à Ormeaux, le 11 avril 1756. En 1775, sa veuve est la marraine de leur premier petit-enfant.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920",
-     "document": "Sépulture de Pierre Pivert, 11 avril 1756"
+     "document": "Sépulture de Pierre Pivert, 11 avril 1756",
+     "cle": "pierre-pivert-meurt-a-trente-ans",
+     "image": "actes/1756-04-11-sepulture-pivert.png",
+     "legende": "Sépulture de Pierre Pivert, 11 avril 1756",
+     "credit": "Archives départementales de Seine-et-Marne, page 232",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
     },
     {
      "sosa": 870,
      "titre": "Un meunier à Ormeaux",
      "texte": "Jean Jacques Michel est meunier au baptême de sa fille Nicole, le 1er janvier 1730.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920",
-     "document": "Baptême de Nicole Michel, 1er janvier 1730"
+     "document": "Baptême de Nicole Michel, 1er janvier 1730",
+     "cle": "un-meunier-a-ormeaux",
+     "image": "actes/1730-01-01-bapteme-michel.png",
+     "legende": "Baptême de Nicole Michel, 1er janvier 1730",
+     "credit": "Archives départementales de Seine-et-Marne, page 32, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
     },
     {
      "sosa": 108,
      "titre": "Un charretier épouse la fille d'un charretier",
      "texte": "Nicolas Richard et Germain Dorbais, son beau-père, font le même métier au mariage de 1810, à Bernay.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140354/870:991974:18031:140354/1080/1920",
-     "document": "Mariage de Nicolas Richard et Marie Quintienne Dorbais, 20 février 1810"
+     "document": "Mariage de Nicolas Richard et Marie Quintienne Dorbais, 20 février 1810",
+     "cle": "un-charretier-epouse-la-fille-d-un-charretier",
+     "image": "actes/1810-02-20-mariage-richard-dorbais.png",
+     "legende": "Mariage de Nicolas Richard et Marie Quintienne Dorbais, 20 février 1810",
+     "credit": "Archives départementales de Seine-et-Marne, pages 87 et 88",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140354/870:991974:18031:140354/1080/1920"
     },
     {
      "sosa": 437,
      "titre": "Trois enfants déclarent la mort de leur mère",
      "texte": "Au printemps 1797, à Bernay, Germain, Angélique et Marguerite Dorbais déclarent ensemble la mort de Marie Radegonde Maudier.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140352/870:991974:18031:140352/1080/1920",
-     "document": "Décès de Marie Radegonde Maudier, germinal an V (avril 1797)"
+     "document": "Décès de Marie Radegonde Maudier, germinal an V (avril 1797)",
+     "cle": "trois-enfants-declarent-la-mort-de-leur-mere",
+     "image": "actes/1797-04-deces-maudier.png",
+     "legende": "Décès de Marie Radegonde Maudier, germinal an V (avril 1797)",
+     "credit": "Archives départementales de Seine-et-Marne, page 185, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140352/870:991974:18031:140352/1080/1920"
     },
     {
      "sosa": 1744,
      "titre": "Le prénom Germain revient chez les Dorbais",
      "texte": "Un Germain Dorbais est baptisé à Villegruis en 1676. Un autre meurt à Bernay en 1787. Le fils de ce dernier, baptisé à Beauchery en 1759, s'appelle Germain aussi.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920",
-     "document": "Baptême de Germain Dorbais, le plus ancien, 4 février 1676"
+     "document": "Baptême de Germain Dorbais, le plus ancien, 4 février 1676",
+     "cle": "le-prenom-germain-revient-chez-les-dorbais",
+     "image": "actes/1676-02-04-bapteme-dorbais-ancien.png",
+     "legende": "Baptême de Germain Dorbais, le plus ancien, 4 février 1676",
+     "credit": "Archives départementales de Seine-et-Marne, page 20, en bas à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
     },
     {
      "sosa": 872,
      "titre": "Des charrons à Villegruis",
      "texte": "Germain Dorbais et son fils Jacques sont charrons. Médard, le frère de Jacques, est recteur des écoles de Beauchery en 1756 : il fait la classe.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920",
-     "document": "Sépulture de Jacques Dorbais, charron, 22 mai 1756"
+     "document": "Sépulture de Jacques Dorbais, charron, 22 mai 1756",
+     "cle": "des-charrons-a-villegruis",
+     "image": "actes/1756-05-22-sepulture-dorbais-jacques.png",
+     "legende": "Sépulture de Jacques Dorbais, charron, 22 mai 1756",
+     "credit": "Archives départementales de Seine-et-Marne, page 20, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
     },
     {
      "sosa": 1745,
      "titre": "Trois enterrements chez les Dorbais en 1756",
      "texte": "À Villegruis, Jacques est enterré en mai, sa sœur Geneviève en novembre et leur mère, Marie Montigny, la veille de Noël. Une fille de Jacques se marie en juin, un mois après la mort de son père.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920",
-     "document": "Sépulture de Marie Montigny, veuve Dorbais, 24 décembre 1756"
+     "document": "Sépulture de Marie Montigny, veuve Dorbais, 24 décembre 1756",
+     "cle": "trois-enterrements-chez-les-dorbais-en-1756",
+     "image": "actes/1756-12-24-sepulture-montigny.png",
+     "legende": "Sépulture de Marie Montigny, veuve Dorbais, 24 décembre 1756",
+     "credit": "Archives départementales de Seine-et-Marne, page 23, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
     },
     {
      "sosa": 885,
      "titre": "Une orpheline émancipée pour se marier",
      "texte": "En juillet 1723, à Lumigny, Madeleine Rable est mineure et ses parents sont morts. La justice l'émancipe. Le consentement écrit de Léonard Boucher, son curateur, est encore collé dans le registre.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920",
-     "document": "Mariage de Jean Millot et Madeleine Rable, 5 juillet 1723"
+     "document": "Mariage de Jean Millot et Madeleine Rable, 5 juillet 1723",
+     "cle": "une-orpheline-emancipee-pour-se-marier",
+     "image": "actes/1723-07-05-mariage-millot-rable.png",
+     "legende": "Mariage de Jean Millot et Madeleine Rable, 5 juillet 1723",
+     "credit": "Archives départementales de Seine-et-Marne, page 150, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
     },
     {
      "sosa": 884,
      "titre": "Maréchal de père en fils",
      "texte": "Claude Millot est maréchal en 1723. En 1771, à l'enterrement de Madeleine Rable, son mari et son fils, qui s'appellent tous les deux Jean, le sont aussi.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920",
-     "document": "Sépulture de Madeleine Rable, 12 mars 1771"
+     "document": "Sépulture de Madeleine Rable, 12 mars 1771",
+     "cle": "marechal-de-pere-en-fils",
+     "image": "actes/1771-03-12-sepulture-rable.png",
+     "legende": "Sépulture de Madeleine Rable, 12 mars 1771",
+     "credit": "Archives départementales de Seine-et-Marne, page 149, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
     },
     {
      "sosa": 6,
      "titre": "Trois frères de Gabriel entrent aux chemins de fer de l'Est",
      "texte": "Georges, Aimé et Abel sont maçons ou cultivateurs avant la guerre. Après, leurs trois fiches militaires les disent employés aux chemins de fer de l'Est.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1454&fichier=frad077_1r1454_0593",
-     "document": "Fiche militaire d'Aimé Victor Foulon, 1917"
+     "document": "Fiche militaire d'Aimé Victor Foulon, 1917",
+     "cle": "trois-freres-de-gabriel-entrent-aux-chemins-de-fer-de-l-est",
+     "image": "actes/1917-fiche-militaire-foulon-aime-victor.png",
+     "legende": "Fiche militaire d'Aimé Victor Foulon, 1917",
+     "credit": "Archives départementales de Seine-et-Marne, cote 1R1454, n° 593",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1454&fichier=frad077_1r1454_0593"
     },
     {
      "sosa": 6,
      "titre": "Georges Foulon est blessé et finit son tir",
      "texte": "Il est artilleur. En avril 1916, un éclat d'obus le touche à son poste. Il ne se fait soigner qu'une fois le tir terminé, dit sa citation.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1394&fichier=frad077_1r1394_520",
-     "document": "Fiche militaire de Georges Paul Foulon, 1912"
+     "document": "Fiche militaire de Georges Paul Foulon, 1912",
+     "cle": "georges-foulon-est-blesse-et-finit-son-tir",
+     "image": "actes/1912-fiche-militaire-foulon-georges-paul.png",
+     "legende": "Fiche militaire de Georges Paul Foulon, 1912",
+     "credit": "Archives départementales de Seine-et-Marne, cote 1R1394, n° 520",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/afficheUdDocNum/?cote=1r1394&fichier=frad077_1r1394_520"
     },
     {
      "sosa": 14,
      "titre": "Placide Longuet a dix enfants",
      "texte": "Placide est le frère de Léon Paul Longuet. Sa femme, Yvonne Sagot, reçoit la médaille de bronze de la famille française en 1932, pour sept enfants, puis la médaille d'or en août 1939, pour dix.",
      "lien": "https://aurelia.orleans.fr/s/aurelia/ark:/77916/x5sL5pnkMqRwawOxNtzmAMiA/x5NQA6BBEmQIm8FkertI4aAA",
-     "document": "Journal du Loiret, 25 août 1939, page 2"
+     "document": "Journal du Loiret, 25 août 1939, page 2",
+     "cle": "placide-longuet-a-dix-enfants",
+     "image": "journaux/1939-08-25-journal-du-loiret-medaille-or-longuet.png",
+     "legende": "Journal du Loiret, 25 août 1939, page 2",
+     "credit": "Aurelia, bibliothèque numérique d'Orléans, domaine public",
+     "credit_url": "https://aurelia.orleans.fr/s/aurelia/ark:/77916/x5sL5pnkMqRwawOxNtzmAMiA/x5NQA6BBEmQIm8FkertI4aAA"
     },
     {
      "sosa": 108,
      "titre": "La tombe de Nicolas Richard existe encore",
      "texte": "Nicolas Richard et Marie Quintienne Dorbais ont une croix de fer de deux mètres au cimetière d'Ormeaux. L'association locale la dit la plus ancienne du cimetière.",
      "lien": "https://histoireetpatrimoine-lno.asso-web.com/uploaded/Panneaux_historiques_2017/cimetia-re-ormeaux-doc-final.pdf",
-     "document": "Tombe de Nicolas Richard et de Marie Quintienne Dorbais, 3 août 1838"
+     "document": "Tombe de Nicolas Richard et de Marie Quintienne Dorbais, 3 août 1838",
+     "cle": "la-tombe-de-nicolas-richard-existe-encore",
+     "image": "recit/ormeaux.jpg",
+     "legende": "Le cimetière d'Ormeaux aujourd'hui",
+     "credit": "Lomita, CC BY 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:L4334_-_Ormeaux_-_Cimeti%C3%A8re.jpg"
     },
     {
      "sosa": 894,
      "titre": "Un fils de l'aubergiste se noie dans la Marne",
      "texte": "Pierre Brindelle est aubergiste à Saint-Jean-les-Deux-Jumeaux et meurt en février 1748. Quinze mois plus tard, on trouve son fils Claude noyé dans la Marne. Il a environ vingt-trois ans.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920",
-     "document": "Sépulture de Claude Brindelle, noyé dans la Marne, 18 mai 1749"
+     "document": "Sépulture de Claude Brindelle, noyé dans la Marne, 18 mai 1749",
+     "cle": "un-fils-de-l-aubergiste-se-noie-dans-la-marne",
+     "image": "actes/1749-05-18-sepulture-brindelle-claude.png",
+     "legende": "Sépulture de Claude Brindelle, noyé dans la Marne, 18 mai 1749",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI1541, page 67, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
     },
     {
      "sosa": 222,
      "titre": "Un maréchal-ferrant épouse la fille d'un maréchal-ferrant",
      "texte": "Jean Canappe est maréchal à Lumigny. En 1772, il épouse Marie Marguerite Ducrocq. Son père à elle est maréchal, et son parrain aussi.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920",
-     "document": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, 21 janvier 1772"
+     "document": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, 21 janvier 1772",
+     "cle": "un-marechal-ferrant-epouse-la-fille-d-un-marechal-ferrant",
+     "image": "actes/1772-01-21-mariage-canappe-ducrocq.png",
+     "legende": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, 21 janvier 1772",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI1543, page 123, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
     },
     {
      "sosa": 968,
      "titre": "Trois générations de maçons",
      "texte": "Jean Pouzot, son fils Étienne et son petit-fils Étienne sont tous les trois maçons à Labrosse. Jean meurt en 1802, à soixante-dix-huit ans. Son fils Étienne meurt moins d'un an après.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès d'Étienne Pouzot, maçon, 25 septembre 1803"
+     "document": "Décès d'Étienne Pouzot, maçon, 25 septembre 1803",
+     "cle": "trois-generations-de-macons",
+     "image": "actes/1803-09-25-deces-pouzot-etienne-labrosse.png",
+     "legende": "Décès d'Étienne Pouzot, maçon, 25 septembre 1803",
+     "credit": "Archives départementales du Loiret, cote 597 O-SUPPL 1 E/3, image 42, à droite, acte n° 1",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 968,
      "titre": "Une dispense de l'archevêque pour se remarier",
      "texte": "En 1759, Jean Pouzot, veuf, veut épouser Magdelaine Deshayes. Ils sont parents au quatrième degré. Le cardinal de Luynes, archevêque de Sens, leur donne une dispense.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, 23 octobre 1759"
+     "document": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, 23 octobre 1759",
+     "cle": "une-dispense-de-l-archeveque-pour-se-remarier",
+     "image": "actes/1759-10-23-mariage-pouzot-deshayes-labrosse.png",
+     "legende": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, 23 octobre 1759",
+     "credit": "Archives départementales du Loiret, cote 597 O-SUPPL GG/1, image 53",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 972,
      "titre": "Un marchand de volailles dont les quatre fils signent",
      "texte": "Jacques Pochon est marchand de volailles à Labrosse. Il meurt le 30 mars 1753. Ses quatre fils, Louis, Pierre, Mathurin et Jean, signent l'acte.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Sépulture de Jacques Pochon, marchand de volailles, 31 mars 1753"
+     "document": "Sépulture de Jacques Pochon, marchand de volailles, 31 mars 1753",
+     "cle": "un-marchand-de-volailles-dont-les-quatre-fils-signent",
+     "image": "actes/1753-03-31-sepulture-pochon-jacques-labrosse.png",
+     "legende": "Sépulture de Jacques Pochon, marchand de volailles, 31 mars 1753",
+     "credit": "Archives départementales du Loiret, cote 597 O-SUPPL GG/1, image 23, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 487,
      "titre": "Elle meurt quatre mois après la naissance de sa fille",
      "texte": "Marie Jeanne Pochon naît le 15 août 1773. Sa mère, Angélique Hamet, est enterrée le 15 décembre, à environ trente-trois ans. Son père meurt trois ans plus tard.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Sépulture d'Angélique Hamet, 15 décembre 1773"
+     "document": "Sépulture d'Angélique Hamet, 15 décembre 1773",
+     "cle": "elle-meurt-quatre-mois-apres-la-naissance-de-sa-fille",
+     "image": "actes/1773-12-15-sepulture-hamet-labrosse.png",
+     "legende": "Sépulture d'Angélique Hamet, 15 décembre 1773",
+     "credit": "Archives départementales du Loiret, cote 597 O-SUPPL GG/2, image 56, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 491,
      "titre": "Une mère et sa fille meurent à deux jours près",
      "texte": "Le 18 décembre 1771, Marie Anne Moreau accouche d'une fille à Coudray. L'enfant est ondoyée à la maison et enterrée le lendemain. La mère meurt le 20 décembre, à environ quarante-deux ans.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Sépulture de Marie Anne Moreau et de sa fille, 21 décembre 1771"
+     "document": "Sépulture de Marie Anne Moreau et de sa fille, 21 décembre 1771",
+     "cle": "une-mere-et-sa-fille-meurent-a-deux-jours-pres",
+     "image": "actes/1771-12-21-sepulture-moreau-coudray.png",
+     "legende": "Sépulture de Marie Anne Moreau et de sa fille, 21 décembre 1771",
+     "credit": "Archives départementales du Loiret, cote 140 O-SUPPL GG/4, image 71, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 491,
      "titre": "La mariée signe en 1763",
      "texte": "Marie Anne Moreau signe son acte de mariage, le 20 juin 1763. Son mari, mineur et orphelin, a pour tuteur son oncle Pierre Carillon.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, 20 juin 1763"
+     "document": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, 20 juin 1763",
+     "cle": "la-mariee-signe-en-1763",
+     "image": "actes/1763-06-20-mariage-moreau-moreau-coudray.png",
+     "legende": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, 20 juin 1763",
+     "credit": "Archives départementales du Loiret, cote 140 O-SUPPL GG/4, image 6, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 454,
      "titre": "Un frère et une sœur se marient le même jour",
      "texte": "Le 11 janvier 1763, à Barville, Pierre Marchand épouse Lucie Dabin. Le même jour, sa sœur Marie Anne épouse Jean Robin.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Pierre Marchand et Lucie Dabin, 11 janvier 1763"
+     "document": "Mariage de Pierre Marchand et Lucie Dabin, 11 janvier 1763",
+     "cle": "un-frere-et-une-soeur-se-marient-le-meme-jour",
+     "image": "actes/1763-01-11-mariage-marchand-dabin-barville.png",
+     "legende": "Mariage de Pierre Marchand et Lucie Dabin, 11 janvier 1763",
+     "credit": "Archives départementales du Loiret, cote 607 O-SUPPL GG/5, images 41 et 42",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 494,
      "titre": "Un berger au hameau de Bléville",
      "texte": "Jean Baptiste Goberville est berger. En 1764, il habite avec sa femme le hameau de Bléville, à Césarville. Leur fille Marie Anne y est baptisée le 4 octobre.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Baptême de Marie Anne Goberville, 4 octobre 1764"
+     "document": "Baptême de Marie Anne Goberville, 4 octobre 1764",
+     "cle": "un-berger-au-hameau-de-bleville",
+     "image": "actes/1764-10-04-bapteme-goberville-cesarville.png",
+     "legende": "Baptême de Marie Anne Goberville, 4 octobre 1764",
+     "credit": "Archives départementales du Loiret, cote 343 O-SUPPL GG/3, image 98, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 974,
      "titre": "Un boulanger à Nibelle",
      "texte": "Joseph Sulpice Hamet est boulanger à Nibelle. Sa fille Angélique y épouse Pierre Pochon en 1767. Il est déjà mort.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Pierre Pochon et Angélique Hamet, 23 février 1767"
+     "document": "Mariage de Pierre Pochon et Angélique Hamet, 23 février 1767",
+     "cle": "un-boulanger-a-nibelle",
+     "image": "actes/1767-02-23-mariage-pochon-hamet-nibelle.png",
+     "legende": "Mariage de Pierre Pochon et Angélique Hamet, 23 février 1767",
+     "credit": "Archives départementales du Loiret, cote 358 O-SUPPL GG/10, images 57 et 58",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 488,
      "titre": "Le fils signe, le père ne savait pas",
      "texte": "En 1753, Jacques Marchand signe son acte de mariage. Son père Jean déclare ne pas savoir signer. En 1802, les deux enfants de Jacques signent son acte de décès.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Jacques Marchand et Marguerite Lepage, 20 novembre 1753"
+     "document": "Mariage de Jacques Marchand et Marguerite Lepage, 20 novembre 1753",
+     "cle": "le-fils-signe-le-pere-ne-savait-pas",
+     "image": "actes/1753-11-20-mariage-marchand-lepage-marsainvilliers.png",
+     "legende": "Mariage de Jacques Marchand et Marguerite Lepage, 20 novembre 1753",
+     "credit": "Archives départementales du Loiret, cote 282 O-SUPPL GG/4, image 6, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 14,
      "titre": "Placide Longuet est blessé, puis plus de trois ans prisonnier",
      "texte": "Placide est le frère de Léon Paul Longuet. Un éclat d'obus le blesse à Vauquois en avril 1915. Il repart au front en juillet. Il disparaît le 25 septembre et reste prisonnier en Allemagne jusqu'en décembre 1918.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
-     "document": "Fiche militaire de Placide Gaspard Longuet, 1914"
+     "document": "Fiche militaire de Placide Gaspard Longuet, 1914",
+     "cle": "placide-longuet-est-blesse-puis-plus-de-trois-ans-prisonnier",
+     "image": "actes/1914-fiche-militaire-longuet-placide.png",
+     "legende": "Fiche militaire de Placide Gaspard Longuet, 1914",
+     "credit": "Archives départementales du Loiret, cote 1 R 82067, image 428, à gauche, matricule 408",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires"
     },
     {
      "sosa": 472,
      "titre": "Il épouse la mère de son filleul",
      "texte": "Michel Barre est le parrain d'un enfant de Suzanne Vigneau. Elle devient veuve. Pour l'Église, ce lien interdit le mariage. L'archevêque leur donne une dispense, et ils se marient le 17 janvier 1761 à Boynes.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Michel Barre et Suzanne Vigneau, 17 janvier 1761"
+     "document": "Mariage de Michel Barre et Suzanne Vigneau, 17 janvier 1761",
+     "cle": "il-epouse-la-mere-de-son-filleul",
+     "image": "actes/1761-01-17-mariage-barre-vigneau-boynes.png",
+     "legende": "Mariage de Michel Barre et Suzanne Vigneau, 17 janvier 1761",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/12, image 186, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 1941,
      "titre": "Elle meurt deux jours après le mariage de son fils",
      "texte": "Le 17 février 1744, Louis Barre se marie à Boynes. Sa mère, Élisabeth Couture, meurt le 19 février, à soixante-sept ans. Les deux actes se suivent sur la même page.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744"
+     "document": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744",
+     "cle": "elle-meurt-deux-jours-apres-le-mariage-de-son-fils",
+     "image": "actes/1744-02-17-mariage-barre-collinet-boynes.png",
+     "legende": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/11, image 31, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 91,
      "titre": "Trois générations de femmes à une naissance",
      "texte": "Marie Rose Victoire naît le 11 avril 1829 chez sa grand-mère, à Saint-Paul-aux-Bois. Sa mère, dite Didine, n'est pas mariée. L'acte dit que Didine est, elle aussi, la fille naturelle de Marie Louise Leclerc.",
      "lien": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102",
-     "document": "Naissance de Marie Rose Victoire Leclerc, 11 avril 1829"
+     "document": "Naissance de Marie Rose Victoire Leclerc, 11 avril 1829",
+     "cle": "trois-generations-de-femmes-a-une-naissance",
+     "image": "actes/1829-04-11-naissance-leclerc-saint-paul-aux-bois.png",
+     "legende": "Naissance de Marie Rose Victoire Leclerc, 11 avril 1829",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 102",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/102"
     },
     {
      "sosa": 945,
      "titre": "Ses grands-parents sont à son mariage",
      "texte": "Louise Boudin épouse Michel Barre le 27 novembre 1724 à Boynes. Son grand-père Pierre Le Gouas et sa grand-mère Barbe Arrault sont présents.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Michel Barre et Louise Boudin, 27 novembre 1724"
+     "document": "Mariage de Michel Barre et Louise Boudin, 27 novembre 1724",
+     "cle": "ses-grands-parents-sont-a-son-mariage",
+     "image": "actes/1724-11-27-mariage-barre-boudin-boynes.png",
+     "legende": "Mariage de Michel Barre et Louise Boudin, 27 novembre 1724",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/9, image 120, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 1980,
      "titre": "Deux filles mariées en dix semaines",
      "texte": "En 1733, à Ramoulu, Jacques Cisse marie sa fille Geneviève le 27 avril, puis sa fille Catherine le 6 juillet. Il signe les deux actes avec son fils Denis.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Nicolas Delouche et Catherine Cisse, 6 juillet 1733"
+     "document": "Mariage de Nicolas Delouche et Catherine Cisse, 6 juillet 1733",
+     "cle": "deux-filles-mariees-en-dix-semaines",
+     "image": "actes/1733-07-06-mariage-delouche-cisse-ramoulu.png",
+     "legende": "Mariage de Nicolas Delouche et Catherine Cisse, 6 juillet 1733",
+     "credit": "Archives départementales du Loiret, cote 380 O-SUPPL GG/3, image 31, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 30,
      "titre": "Un frère cultivateur et un frère boulanger",
      "texte": "Au mariage de Gustave Villain, en 1890, ses deux frères sont témoins. Charles est cultivateur et Léopold est boulanger. Le contrat est passé à Puiseaux onze jours plus tôt.",
      "lien": "https://www.geneanet.org/archives/actes/view?idacte=4952669",
-     "document": "Mariage de Gustave Villain et Marie Louise Boucheny, 23 octobre 1890"
+     "document": "Mariage de Gustave Villain et Marie Louise Boucheny, 23 octobre 1890",
+     "cle": "un-frere-cultivateur-et-un-frere-boulanger",
+     "image": "actes/1890-10-23-mariage-villain-boucheny-aulnay-la-riviere.png",
+     "legende": "Mariage de Gustave Villain et Marie Louise Boucheny, 23 octobre 1890",
+     "credit": "Geneanet, acte n° 3",
+     "credit_url": "https://www.geneanet.org/archives/actes/view?idacte=4952669"
     },
     {
      "sosa": 12,
      "titre": "Un grand-oncle de soixante-quatorze ans est témoin",
      "texte": "Pierre Antoine Adolphe Turgeon, manouvrier à Favières, est témoin au mariage de Paul Victor Foulon en 1889. Il est son grand-oncle. La mère du marié ne sait pas signer.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521385/873:888295:14306:521385/1080/1920",
-     "document": "Mariage de Paul Victor Foulon et Aline Eugénie Pinard, 8 juin 1889"
+     "document": "Mariage de Paul Victor Foulon et Aline Eugénie Pinard, 8 juin 1889",
+     "cle": "un-grand-oncle-de-soixante-quatorze-ans-est-temoin",
+     "image": "actes/1889-06-08-mariage-foulon-pinard-pontault-combault.png",
+     "legende": "Mariage de Paul Victor Foulon et Aline Eugénie Pinard, 8 juin 1889",
+     "credit": "Archives départementales de Seine-et-Marne, cote 6E392/10, vues 79 et 80, acte n° 11",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521385/873:888295:14306:521385/1080/1920"
     },
     {
      "sosa": 122,
      "titre": "Garçon charretier à Malesherbes",
      "texte": "Jean Marchand se marie à vingt-neuf ans, en 1829. Il est garçon charretier. Son père est cultivateur à Gaulinville, un hameau d'Orveau.",
      "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967081",
-     "document": "Mariage de Jean Marchand et Marie Anne Aubin, 19 mai 1829"
+     "document": "Mariage de Jean Marchand et Marie Anne Aubin, 19 mai 1829",
+     "cle": "garcon-charretier-a-malesherbes",
+     "image": "actes/1829-05-19-mariage-marchand-aubin-labrosse.png",
+     "legende": "Mariage de Jean Marchand et Marie Anne Aubin, 19 mai 1829",
+     "credit": "Geneanet",
+     "credit_url": "https://www.geneanet.org/archives/actes/view?idacte=4967081"
     },
     {
      "sosa": 246,
      "titre": "Il signe la mort de sa femme à soixante-dix-sept ans",
      "texte": "Antoine Aubin est manouvrier. Il déclare la mort de Marie Anne Gauberville le 26 août 1830, avec son gendre Jean Marchand. Les deux hommes signent.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Marie Anne Gauberville, 26 août 1830"
+     "document": "Décès de Marie Anne Gauberville, 26 août 1830",
+     "cle": "il-signe-la-mort-de-sa-femme-a-soixante-dix-sept-ans",
+     "image": "actes/1830-08-26-deces-gauberville-labrosse.png",
+     "legende": "Décès de Marie Anne Gauberville, 26 août 1830",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 57/3, image 39",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 119,
      "titre": "Domestique avant son mariage",
      "texte": "Amélie Couture est domestique à Boynes quand elle épouse Charles Barre, en 1831. Elle a vingt-deux ans et son père est mort. Les deux mères sont présentes.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, 14 février 1831"
+     "document": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, 14 février 1831",
+     "cle": "domestique-avant-son-mariage",
+     "image": "actes/1831-02-14-mariage-barre-couture-yevre.png",
+     "legende": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, 14 février 1831",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 348/1, images 67 et 68",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 236,
      "titre": "Charles Barre vient de Mousseaux",
      "texte": "Charles Barre meurt à Reigneville en 1829, à soixante-quatre ans. Il est né à Mousseaux, un hameau de Boynes. Il est vigneron, comme son père Michel.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Charles Barre, vigneron, 15 novembre 1829"
+     "document": "Décès de Charles Barre, vigneron, 15 novembre 1829",
+     "cle": "charles-barre-vient-de-mousseaux",
+     "image": "actes/1829-11-15-deces-barre-charles-yevre.png",
+     "legende": "Décès de Charles Barre, vigneron, 15 novembre 1829",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 348/1, image 69",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 472,
      "titre": "Quatre fils à la mort de leur père",
      "texte": "Michel Barre meurt à Boynes le 11 février 1803, à soixante et onze ans. Il est vigneron. Ses fils Jacques, Louis Eutrope, Jean et Charles sont présents.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Michel Barre, vigneron, 12 février 1803"
+     "document": "Décès de Michel Barre, vigneron, 12 février 1803",
+     "cle": "quatre-fils-a-la-mort-de-leur-pere",
+     "image": "actes/1803-02-12-deces-barre-michel-boynes.png",
+     "legende": "Décès de Michel Barre, vigneron, 12 février 1803",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/6, image 14, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 473,
      "titre": "Veuve deux fois, elle meurt à quatre-vingt-quatre ans",
      "texte": "Suzanne Vigneau est veuve de François Arrault, puis de Michel Barre. Elle meurt chez elle, à Mousseaux, le 22 février 1815. Deux de ses fils déclarent sa mort.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès de Suzanne Vigneau, 22 février 1815"
+     "document": "Décès de Suzanne Vigneau, 22 février 1815",
+     "cle": "veuve-deux-fois-elle-meurt-a-quatre-vingt-quatre-ans",
+     "image": "actes/1815-02-22-deces-vigneau-boynes.png",
+     "legende": "Décès de Suzanne Vigneau, 22 février 1815",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/9, image 35, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 238,
      "titre": "Son fils signe sa mort",
      "texte": "Étienne Couture est cultivateur à Nancray. Il meurt chez lui en 1818, à soixante-trois ans. Son fils Jean Pierre déclare le décès et signe.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Décès d'Étienne Couture, cultivateur, 26 mars 1818"
+     "document": "Décès d'Étienne Couture, cultivateur, 26 mars 1818",
+     "cle": "son-fils-signe-sa-mort",
+     "image": "actes/1818-03-26-deces-couture-nancray.png",
+     "legende": "Décès d'Étienne Couture, cultivateur, 26 mars 1818",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 220/9, image 48",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 477,
      "titre": "Deux sœurs au mariage de leur frère",
      "texte": "En 1751, François Catinot se marie à Nancray. Ses parents sont morts. Ses sœurs Jeanne et Jeanne Radegonde l'assistent, avec leurs maris.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de François Catinot et Catherine Favereau, 12 janvier 1751"
+     "document": "Mariage de François Catinot et Catherine Favereau, 12 janvier 1751",
+     "cle": "deux-soeurs-au-mariage-de-leur-frere",
+     "image": "actes/1751-01-12-mariage-catinot-favereau-nancray.png",
+     "legende": "Mariage de François Catinot et Catherine Favereau, 12 janvier 1751",
+     "credit": "Archives départementales du Loiret, cote 364 O-SUPPL GG/7, image 65, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 946,
      "titre": "Le marié signe en 1730",
      "texte": "Pierre François Vigneau épouse Jeanne Boussard à Boynes. Ses deux parents sont présents, et le père de la mariée aussi. Le marié signe.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Pierre François Vigneau et Jeanne Boussard, 14 février 1730"
+     "document": "Mariage de Pierre François Vigneau et Jeanne Boussard, 14 février 1730",
+     "cle": "le-marie-signe-en-1730",
+     "image": "actes/1730-02-14-mariage-vigneau-boussard-boynes.png",
+     "legende": "Mariage de Pierre François Vigneau et Jeanne Boussard, 14 février 1730",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/9, image 266",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 971,
      "titre": "Une veuve de La Neuville se remarie",
      "texte": "Marianne Collinet est veuve de Jacques Villeau. Elle épouse Louis Barre à Boynes en 1744. Le beau-père du marié signe.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744"
+     "document": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744",
+     "cle": "une-veuve-de-la-neuville-se-remarie",
+     "image": "actes/1744-02-17-mariage-barre-collinet-boynes.png",
+     "legende": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/11, image 31, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 909,
      "titre": "Deux oncles à l'enterrement, puis au mariage",
      "texte": "Pierre Lenoble est enterré le 5 mai 1732. Ses beaux-frères Jean Picar et Charles Villain sont là. Ils reviennent l'année suivante au mariage de sa fille Geneviève.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Pierre Marchand et Geneviève Lenoble, 20 juillet 1733"
+     "document": "Mariage de Pierre Marchand et Geneviève Lenoble, 20 juillet 1733",
+     "cle": "deux-oncles-a-l-enterrement-puis-au-mariage",
+     "image": "actes/1733-07-20-mariage-marchand-lenoble-barville.png",
+     "legende": "Mariage de Pierre Marchand et Geneviève Lenoble, 20 juillet 1733",
+     "credit": "Archives départementales du Loiret, cote 607 O-SUPPL GG/3, image 119, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 968,
      "titre": "Un curé malade, un mariage quand même",
      "texte": "Marie Anne Pouzot, la sœur de Jean, se marie à Labrosse en 1753. Le curé du village est malade. Celui de Coudray vient célébrer le mariage.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Mariage de Guillaume Lesage et Marie Anne Pouzot, 13 février 1753"
+     "document": "Mariage de Guillaume Lesage et Marie Anne Pouzot, 13 février 1753",
+     "cle": "un-cure-malade-un-mariage-quand-meme",
+     "image": "actes/1753-02-13-mariage-lesage-pouzot-labrosse.png",
+     "legende": "Mariage de Guillaume Lesage et Marie Anne Pouzot, 13 février 1753",
+     "credit": "Archives départementales du Loiret, cote 597 O-SUPPL GG/1, image 21",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 442,
      "titre": "Le fils du maréchal signe",
      "texte": "Jean Millot a vingt-neuf ans quand il se marie, en 1753. Son père est maréchal à Lumigny. Il signe. Sa femme, Marie Anne Aubry, ne sait pas signer.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920",
-     "document": "Mariage de Jean Millot et Marie Anne Aubry, 27 novembre 1753"
+     "document": "Mariage de Jean Millot et Marie Anne Aubry, 27 novembre 1753",
+     "cle": "le-fils-du-marechal-signe",
+     "image": "actes/1753-11-27-mariage-millot-aubry-lumigny.png",
+     "legende": "Mariage de Jean Millot et Marie Anne Aubry, 27 novembre 1753",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5541, page 7, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
     },
     {
      "sosa": 216,
      "titre": "Un grand-père parrain, une grand-mère marraine",
      "texte": "Claude Romain Richard est baptisé à Ormeaux en 1775. C'est le premier enfant de Romain Richard et de Marie Geneviève Pivert. Son grand-père Claude est le parrain. Sa grand-mère Nicole Michel est la marraine.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920",
-     "document": "Baptême de Claude Romain Richard, 24 octobre 1775"
+     "document": "Baptême de Claude Romain Richard, 24 octobre 1775",
+     "cle": "un-grand-pere-parrain-une-grand-mere-marraine",
+     "image": "actes/1775-10-24-bapteme-richard-claude.png",
+     "legende": "Baptême de Claude Romain Richard, 24 octobre 1775",
+     "credit": "Archives départementales de Seine-et-Marne, page 302",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
     },
     {
      "sosa": 217,
      "titre": "Elle meurt chez son gendre",
      "texte": "Marie Geneviève Pivert naît et meurt à Ormeaux. Elle a soixante ans et elle est veuve. Elle meurt chez son gendre François Adrot, le 11 décembre 1815.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920",
-     "document": "Décès de Marie Geneviève Pivert, 11 décembre 1815"
+     "document": "Décès de Marie Geneviève Pivert, 11 décembre 1815",
+     "cle": "elle-meurt-chez-son-gendre",
+     "image": "actes/1815-12-11-deces-pivert-ormeaux.png",
+     "legende": "Décès de Marie Geneviève Pivert, 11 décembre 1815",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5537, vue 56",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
     },
     {
      "sosa": 220,
      "titre": "Un cousin adjoint au maire",
      "texte": "Pierre François Cavilliers meurt au hameau de Champlet, à Lumigny, en 1808. Son cousin germain Adrien Madin est adjoint au maire. Il déclare le décès avec un gendre du mort.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920",
-     "document": "Décès de Pierre François Nicolas Cavilliers, 29 avril 1808"
+     "document": "Décès de Pierre François Nicolas Cavilliers, 29 avril 1808",
+     "cle": "un-cousin-adjoint-au-maire",
+     "image": "actes/1808-04-29-deces-cavilliers-pierre-francois-lumigny.png",
+     "legende": "Décès de Pierre François Nicolas Cavilliers, 29 avril 1808",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5544, vue 138",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920"
     },
     {
      "sosa": 192,
      "titre": "Les deux mariés signent en 1767",
      "texte": "Charles Foulon est manouvrier. Anne Gouvion est la fille d'un maître cordonnier de Cucharmoy. Ils signent tous les deux leur acte de mariage.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920",
-     "document": "Mariage de Charles Foulon et Anne Gouvion, 7 juillet 1767"
+     "document": "Mariage de Charles Foulon et Anne Gouvion, 7 juillet 1767",
+     "cle": "les-deux-maries-signent-en-1767",
+     "image": "actes/1767-07-07-mariage-foulon-gouvion-cucharmoy.png",
+     "legende": "Mariage de Charles Foulon et Anne Gouvion, 7 juillet 1767",
+     "credit": "Archives départementales de Seine-et-Marne, vue 207",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920"
     },
     {
      "sosa": 192,
      "titre": "Il signe la mort de son beau-père",
      "texte": "Le second mari de sa mère, Louis Joseph Debled, est manouvrier. Il meurt à Châteaubleau en 1776, vers cinquante-cinq ans. Charles Foulon signe l'acte.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920",
-     "document": "Décès de Louis Joseph Debled, second mari de Catherine Picard, 23 novembre 1776"
+     "document": "Décès de Louis Joseph Debled, second mari de Catherine Picard, 23 novembre 1776",
+     "cle": "il-signe-la-mort-de-son-beau-pere",
+     "image": "actes/1776-11-23-deces-debled-chateaubleau.png",
+     "legende": "Décès de Louis Joseph Debled, second mari de Catherine Picard, 23 novembre 1776",
+     "credit": "Archives départementales de Seine-et-Marne, vue 102",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
     },
     {
      "sosa": 193,
      "titre": "L'officier se trompe de prénom",
      "texte": "Anne Gouvion meurt en 1800. L'officier écrit d'abord « Catherine », puis il corrige en « Anne ». Son mari Charles et son fils Jean signent.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920",
-     "document": "Décès d'Anne Gouvion, 3 septembre 1800"
+     "document": "Décès d'Anne Gouvion, 3 septembre 1800",
+     "cle": "l-officier-se-trompe-de-prenom",
+     "image": "actes/1800-09-03-deces-gouvion-chateaubleau.png",
+     "legende": "Décès d'Anne Gouvion, 3 septembre 1800",
+     "credit": "Archives départementales de Seine-et-Marne, vue 29, acte n° 6",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
     },
     {
      "sosa": 96,
      "titre": "Quatre-vingts et quatre-vingt-un ans",
      "texte": "Au recensement de 1856, Jean Foulon a quatre-vingts ans et sa femme Catherine Fromont quatre-vingt-un. Il est rentier. Leur voisine est Suzanne Foulon.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/935141/1003719:1039859:1003936:1003937:1038385:17985:206299:935141/1080/1920",
-     "document": "Jean Foulon et Catherine Fromont, recensement, 1856"
+     "document": "Jean Foulon et Catherine Fromont, recensement, 1856",
+     "cle": "quatre-vingts-et-quatre-vingt-un-ans",
+     "image": "actes/1856-recensement-foulon-chateaubleau.png",
+     "legende": "Jean Foulon et Catherine Fromont, recensement, 1856",
+     "credit": "Archives départementales de Seine-et-Marne, vue 5 sur 8",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/935141/1003719:1039859:1003936:1003937:1038385:17985:206299:935141/1080/1920"
     },
     {
      "sosa": 770,
      "titre": "Alexandre signe pour toute la famille",
      "texte": "En février 1711, Alexandre Picard signe le mariage de son frère. En mars, il signe l'enterrement de son père. En 1713, il est le seul à signer celui de son beau-frère Pierre Michel, mort à vingt-huit ans.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920",
-     "document": "Sépulture de Pierre Michel, 31 janvier 1713"
+     "document": "Sépulture de Pierre Michel, 31 janvier 1713",
+     "cle": "alexandre-signe-pour-toute-la-famille",
+     "image": "actes/1713-01-31-sepulture-michel-fontains.png",
+     "legende": "Sépulture de Pierre Michel, 31 janvier 1713",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5398, page 38, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920"
     },
     {
      "sosa": 1960,
      "titre": "Jacques Moreau et Louise Lebègue ont au moins cinq enfants",
      "texte": "Ils sont baptisés à Coudray de 1707 à 1716 : Denis, Marie Louise, Sébastien, Marguerite et Pierre. Marguerite est baptisée le 2 mars 1714. Le curé écrit « moiro » pour Moreau.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Baptême de Sébastien Moreau, 20 janvier 1712"
+     "document": "Baptême de Sébastien Moreau, 20 janvier 1712",
+     "cle": "jacques-moreau-et-louise-lebegue-ont-au-moins-cinq-enfants",
+     "image": "actes/1712-01-20-bapteme-moreau-sebastien-coudray.png",
+     "legende": "Baptême de Sébastien Moreau, 20 janvier 1712",
+     "credit": "Archives départementales du Loiret, cote 140 O-SUPPL GG/1, image 77, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
     {
      "sosa": 982,
      "titre": "Trois enfants baptisés à Coudray",
      "texte": "Jean Moreau et Hélène Gauchet font baptiser Pierre en 1711, Cantien en 1714 et Marguerite en 1716. Le parrain et la marraine de Pierre sont des Gauchet.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
-     "document": "Baptême de Pierre Moreau, fils de Jean, 6 septembre 1711"
+     "document": "Baptême de Pierre Moreau, fils de Jean, 6 septembre 1711",
+     "cle": "trois-enfants-baptises-a-coudray",
+     "image": "actes/1711-09-06-bapteme-moreau-pierre-coudray.png",
+     "legende": "Baptême de Pierre Moreau, fils de Jean, 6 septembre 1711",
+     "credit": "Archives départementales du Loiret, cote 140 O-SUPPL GG/1, image 74, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
   },
@@ -13213,7 +14073,10 @@
      "sosa": 2,
      "titre": "Louis Martinez naît à Aubervilliers en 1937",
      "texte": "Louis Lucien est inscrit le 7 novembre 1937 dans la table des naissances de la ville.",
-     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée."
+     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée.",
+     "cle": "louis-martinez-nait-a-aubervilliers-en-1937",
+     "image": "recit/berceau.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     }
    ]
   },
@@ -13224,7 +14087,10 @@
      "sosa": 2,
      "titre": "Treize enfants Martinez naissent à Aubervilliers entre 1933 et 1942",
      "texte": "Louis est l'un d'eux. Rien ne dit que les autres sont de la même famille.",
-     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée."
+     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée.",
+     "cle": "treize-enfants-martinez-naissent-a-aubervilliers-entre-1933-et-1942",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     }
    ]
   }
