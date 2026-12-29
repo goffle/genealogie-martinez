@@ -5715,6 +5715,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle, Meaux (Notre-Dame de Chaage), 8 juillet 1743",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+    },
+    {
+     "nom": "Baptême de Paul Michel Ducrocq, Meaux (Saint-Christophe), 20 juin 1719",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+    },
+    {
      "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
     },
@@ -5727,7 +5735,10 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "metier": "Maréchal-ferrant"
+   "metier": "Maréchal-ferrant",
+   "naissance": "vers 1719",
+   "mariage": "8 juillet 1743 à Meaux",
+   "note": "Il est sans doute le Paul Michel baptisé à Saint-Christophe de Meaux le 20 juin 1719 : mêmes parents, et l'âge du mariage va. Mais le second prénom n'est pas le même."
   },
   {
    "sosa": 447,
@@ -5738,6 +5749,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle, Meaux (Notre-Dame de Chaage), 8 juillet 1743",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+    },
+    {
      "nom": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, Saint-Jean-les-Deux-Jumeaux, 21 janvier 1772",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920"
     },
@@ -5750,7 +5765,8 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "note": "Les années de naissance et de décès viennent de l'arbre."
+   "note": "À son mariage, en juillet 1743, elle a vingt et un ans. Les années de naissance et de décès viennent de l'arbre.",
+   "mariage": "8 juillet 1743 à Meaux"
   },
   {
    "sosa": 448,
@@ -7168,25 +7184,52 @@
    "sosa": 892,
    "prenoms": "Michel Honoré",
    "nom": "Ducrocq",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle, Meaux (Notre-Dame de Chaage), 8 juillet 1743",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+    },
+    {
+     "nom": "Baptême de Michel Honoré Ducrocq, le fils, Meaux (Saint-Christophe), 23 novembre 1716",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Jeanne Marguerite Ducrocq, Meaux (Saint-Christophe), 15 août 1715",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Maréchal",
+   "note": "Il vit à Meaux, paroisse Saint-Christophe. Il est présent au mariage de son fils en 1743, et il signe."
   },
   {
    "sosa": 893,
    "prenoms": "Jeanne",
    "nom": "Roussel",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle, Meaux (Notre-Dame de Chaage), 8 juillet 1743",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+    },
+    {
+     "nom": "Baptême de Michel Honoré Ducrocq, le fils, Meaux (Saint-Christophe), 23 novembre 1716",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Jeanne Marguerite Ducrocq, Meaux (Saint-Christophe), 15 août 1715",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Elle est présente au mariage de son fils en 1743. Elle ne sait pas signer."
   },
   {
    "sosa": 894,
@@ -7225,6 +7268,10 @@
    "deces": "1780",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle, Meaux (Notre-Dame de Chaage), 8 juillet 1743",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+    },
     {
      "nom": "Sépulture de Claude Brindelle, noyé dans la Marne, Saint-Jean-les-Deux-Jumeaux, 18 mai 1749",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138340/870:991974:18443:138340/1080/1920"
@@ -9629,13 +9676,19 @@
   {
    "sosa": 484,
    "titre": "Les derniers ancêtres connus seulement par un arbre",
-   "texte": "Quatre ancêtres ne sont encore donnés que par un arbre : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; l'année 1719 n'y a pas été vue."
+   "texte": "Dix-neuf ancêtres ne sont encore donnés que par un arbre. Parmi eux : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; mais le registre passe d'octobre 1718 à 1720 : toute l'année 1719 y manque."
   },
   {
    "sosa": 872,
    "titre": "Le mariage de Germain Dorbais et Marie Radegonde Maudier",
-   "texte": "Cet acte nommerait les parents de Germain, et dirait s'il est le fils de Jacques Dorbais. Leur fils est baptisé à Beauchery le 1er novembre 1759, donc le mariage est sans doute de peu avant. Les années 1757 à 1759 sont lues dans dix-huit paroisses, et il n'y est pas vu : Beauchery, Villegruis, Courchamp, Bonsac, Louan, Montceaux-lès-Provins, Saint-Martin-Chennetron, Fontaine-sous-Montaiguillon, Léchelle, Villiers-Saint-Georges, Rupéreux, Augers, Voulton, Cerneux, Sourdun, Melz, Saint-Brice et Chalautre-la-Grande. À Villegruis, le registre lu s'arrête en juillet 1759 et le bas de plusieurs pages est taché. À Léchelle, plusieurs pages ne se lisent presque pas. À Rupéreux, il semble manquer un feuillet entre mars et août 1757. Un autre Dorbais vit à Chalautre-la-Grande : Vincent, tailleur d'habits, mari de Catherine Lange, y enterre sa fille Marie Catherine le 25 mai 1757 (6E74/2, page 181). Son lien avec Germain n'est pas connu.",
+   "texte": "Cet acte nommerait les parents de Germain, et dirait s'il est le fils de Jacques Dorbais. Leur fils est baptisé à Beauchery le 1er novembre 1759, donc le mariage est sans doute de peu avant. Les années 1757 à 1759 sont lues dans dix-huit paroisses, et il n'y est pas vu : Beauchery, Villegruis, Courchamp, Bonsac, Louan, Montceaux-lès-Provins, Saint-Martin-Chennetron, Fontaine-sous-Montaiguillon, Léchelle, Villiers-Saint-Georges, Rupéreux, Augers, Voulton, Cerneux, Sourdun, Melz, Saint-Brice et Chalautre-la-Grande. À Villegruis, le registre lu s'arrête en juillet 1759 et le bas de plusieurs pages est taché. À Léchelle, plusieurs pages ne se lisent presque pas. À Rupéreux, il semble manquer un feuillet entre mars et août 1757. Un autre Dorbais vit à Chalautre-la-Grande : Vincent, tailleur d'habits, mari de Catherine Lange, y enterre sa fille Marie Catherine le 25 mai 1757 (6E74/2, page 181). Son lien avec Germain n'est pas connu. L'acte de décès de Marie Radegonde, en 1797, ne dit pas où elle est née.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+  },
+  {
+   "sosa": 892,
+   "titre": "Le mariage de Michel Honoré Ducrocq et Jeanne Roussel",
+   "texte": "Cet acte nommerait leurs parents. Leur premier enfant connu est baptisé en août 1715, donc le mariage est sans doute de 1714 ou d'avant. Il n'est pas à Saint-Christophe de Meaux de janvier 1714 à août 1719, ni à Notre-Dame de Chaage de janvier à novembre 1714 (5MI4433, pages 161 à 169). Les autres paroisses de Meaux ne sont pas lues. Leurs décès, après juillet 1743, restent à chercher à Saint-Christophe (5MI4470, de 1732 à 1761).",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
   }
  ],
  "parcours": [],
@@ -12768,6 +12821,46 @@
    "dit": "L'acte écrit Goberville. Elle est la fille de Charles, manouvrier à Bléville, et de Jeanne Beauvilliers. Archives du Loiret, cote 343 O-SUPPL GG/2, image 74, à droite.",
    "fichier": "actes/1724-12-01-bapteme-gauberville-cesarville.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "8 juillet 1743",
+   "titre": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle",
+   "commune": "Meaux",
+   "dit": "À Notre-Dame de Chaage. Il est maréchal, fils de Michel Honoré Ducrocq, maréchal aussi, et de Jeanne Roussel, de la paroisse Saint-Christophe. Elle a vingt et un ans, fille de Pierre Brindelle, cabaretier, et de Marie Marguerite Gerard, de Saint-Jean-les-Deux-Jumeaux. Les quatre parents sont présents. Un notaire et un procureur sont témoins. L'âge du marié est pris en partie dans la reliure : on lit « quatre ans ». Cote 5MI4435, page 156, de gauche à droite.",
+   "fichier": "actes/1743-07-08-mariage-ducrocq-brindelle.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+  },
+  {
+   "date": "15 août 1715",
+   "titre": "Baptême de Marie Jeanne Marguerite Ducrocq",
+   "commune": "Meaux",
+   "dit": "À Saint-Christophe. Elle est fille de Michel Ducrocq et de Jeanne Roussel. Son parrain est Jean Roussel, sa marraine Marguerite Jolly. Elle est enterrée le 24 novembre 1715, à trois mois (page 178). Cote 5MI4469, page 175, à droite.",
+   "fichier": "actes/1715-08-15-bapteme-ducrocq-marie-jeanne.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+  },
+  {
+   "date": "23 novembre 1716",
+   "titre": "Baptême de Michel Honoré Ducrocq, le fils",
+   "commune": "Meaux",
+   "dit": "À Saint-Christophe. Il est fils de Michel Honoré Ducrocq, maître maréchal, et de Jeanne Roussel. Son parrain est Jean Roussel, sa marraine Marie Louise Bellot. Cote 5MI4469, page 188, à droite.",
+   "fichier": "actes/1716-11-23-bapteme-ducrocq-michel-honore.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+  },
+  {
+   "date": "17 février 1718",
+   "titre": "Baptême de Jacques Michel Ducrocq",
+   "commune": "Meaux",
+   "dit": "À Saint-Christophe. Il est fils de Michel Honoré Ducrocq et de Jeanne Roussel. Son parrain est Jacques Boucheret. Il est enterré le 19 mars 1718, à un mois environ (page 204). Cote 5MI4469, page 203, à gauche.",
+   "fichier": "actes/1718-02-17-bapteme-ducrocq-jacques-michel.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+  },
+  {
+   "date": "20 juin 1719",
+   "titre": "Baptême de Paul Michel Ducrocq",
+   "commune": "Meaux",
+   "dit": "À Saint-Christophe. Il est fils de Michel Ducrocq et de Jeanne Roussel. Son parrain est Paul Bellot, sa marraine Marguerite Ducrocq. C'est sans doute Paul Honoré Ducrocq, marié en 1743. Cote 5MI4469, page 219, à gauche.",
+   "fichier": "actes/1719-06-20-bapteme-ducrocq-paul-michel.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
   }
  ],
  "faits": [
@@ -17997,6 +18090,83 @@
      "legende": "Mariage de Christophe Frédet et Marie Anne Laroche, 26 novembre 1793",
      "credit": "Archives départementales du Loiret, cote 4 NUM 50/2, image 24, à droite",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 446,
+     "titre": "Au mariage de 1743, le marié signe et la mariée non",
+     "texte": "Paul Honoré Ducrocq épouse Marie Marguerite Brindelle à Meaux le 8 juillet 1743. Lui et son père, tous deux maréchaux, signent. La mariée et les deux mères déclarent ne pas savoir signer.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien et nomme les deux couples de parents ; quelques mots sont pris dans la reliure.",
+     "sources": [
+      {
+       "document": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle",
+       "date": "1743-07-08",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4435, page 156",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920",
+       "passage": "Paul honoré ducroc […] marechal, fils de michel honoré du crocq aussi marechal et de jeanne roussel sa femme de la paroisse de st christophe"
+      }
+     ],
+     "cle": "au-mariage-de-1743-le-marie-signe-et-la-mariee-non",
+     "image": "actes/1743-07-08-mariage-ducrocq-brindelle.png",
+     "legende": "Mariage de Paul Honoré Ducrocq et Marie Marguerite Brindelle, 8 juillet 1743",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI4435, page 156",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141096/870:991974:18304:25841:141096/1080/1920"
+    },
+    {
+     "sosa": 892,
+     "titre": "Quatre baptêmes en quatre ans chez le maréchal",
+     "texte": "Michel Honoré Ducrocq et Jeanne Roussel font baptiser quatre enfants à Saint-Christophe de Meaux, d'août 1715 à juin 1719. La première meurt à trois mois, le troisième à un mois.",
+     "confiance": 93,
+     "pourquoi": "Les quatre baptêmes et les deux enterrements se lisent, avec les mêmes parents.",
+     "sources": [
+      {
+       "document": "Baptême de Marie Jeanne Marguerite Ducrocq",
+       "date": "1715-08-15",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 175, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920",
+       "passage": "Marie Jeanne Marguerite fille de Michel du Croc et de Jeanne Roussel"
+      },
+      {
+       "document": "Sépulture de Marie Jeanne Marguerite Ducrocq",
+       "date": "1715-11-24",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 178, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920",
+       "passage": "Marie Jeanne marguerite agée de trois mois"
+      },
+      {
+       "document": "Baptême de Michel Honoré Ducrocq, le fils",
+       "date": "1716-11-23",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 188, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920",
+       "passage": "Michel Honoré fils de Michel Honoré du Croc, Me Marechal"
+      },
+      {
+       "document": "Baptême de Jacques Michel Ducrocq",
+       "date": "1718-02-17",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 203, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920",
+       "passage": "Jacques Michel fils de Michel Honoré du Croc et de Jeanne Roussel"
+      },
+      {
+       "document": "Sépulture de Jacques Michel Ducrocq",
+       "date": "1718-03-19",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 204, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920",
+       "passage": "Jacques Michel agé de un mois ou environ"
+      },
+      {
+       "document": "Baptême de Paul Michel Ducrocq",
+       "date": "1719-06-20",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 219, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920",
+       "passage": "Paul Michel Fils de Michel du Croc"
+      }
+     ],
+     "cle": "quatre-baptemes-en-quatre-ans-chez-le-marechal",
+     "image": "actes/1716-11-23-bapteme-ducrocq-michel-honore.png",
+     "legende": "Baptême de Michel Honoré Ducrocq, le fils, 23 novembre 1716",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 188, à droite",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
     }
    ]
   },
