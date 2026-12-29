@@ -4180,10 +4180,14 @@
    "sosa": 227,
    "prenoms": "Marie Reine",
    "nom": "Marchand",
-   "naissance": "1778",
+   "naissance": "vers 1777",
    "deces": "5 mai 1851",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Reine Marchand, Boynes, 5 mai 1851",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de naissance de Marie Reine Molveau, Boynes, 8 thermidor an XII, 4 NUM 50/4, image 33",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4201,7 +4205,9 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "lieu_deces": "Boynes, Loiret"
+   "lieu_deces": "Boynes, Loiret",
+   "lieu_naissance": "Barville-en-Gâtinais, Loiret",
+   "note": "L'arbre la fait naître en 1778. Son acte de décès lui donne soixante-quatorze ans en 1851."
   },
   {
    "sosa": 228,
@@ -4449,10 +4455,14 @@
    "sosa": 242,
    "prenoms": "Étienne",
    "nom": "Pouzot",
-   "naissance": "1779",
+   "naissance": "18 octobre 1779",
    "deces": "28 janvier 1814",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême d'Étienne Pouzot, Labrosse, 19 octobre 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Labrosse, 28 mai 1827, 4 NUM 57/2, images 38 et 39",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4467,16 +4477,21 @@
     }
    ],
    "lieu_deces": "Labrosse, Loiret",
-   "metier": "Maçon"
+   "metier": "Maçon",
+   "lieu_naissance": "Labrosse, Loiret"
   },
   {
    "sosa": 243,
    "prenoms": "Marie Jeanne",
    "nom": "Pochon",
-   "naissance": "1773",
+   "naissance": "15 août 1773",
    "deces": "1832",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Jeanne Pochon, Labrosse, 15 août 1773",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Labrosse, 28 mai 1827, 4 NUM 57/2, images 38 et 39",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4485,15 +4500,20 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Labrosse, Loiret"
   },
   {
    "sosa": 244,
    "prenoms": "Jean",
    "nom": "Marchand",
-   "naissance": "1762",
+   "naissance": "16 juin 1762",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Marchand, Orveau-Bellesauve, 17 juin 1762",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4507,16 +4527,21 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "metier": "Cultivateur à Gaulinville"
+   "metier": "Cultivateur à Gaulinville",
+   "lieu_naissance": "Orveau-Bellesauve, Loiret"
   },
   {
    "sosa": 245,
    "prenoms": "Anne",
    "nom": "Moreau",
-   "naissance": "1770",
+   "naissance": "4 mars 1770",
    "deces": "30 octobre 1826",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême d'Anne Moreau, Coudray, 4 mars 1770",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4529,7 +4554,8 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Coudray, Loiret"
   },
   {
    "sosa": 246,
@@ -4564,10 +4590,14 @@
    "sosa": 247,
    "prenoms": "Marie Anne",
    "nom": "Gauberville",
-   "naissance": "vers 1762",
+   "naissance": "octobre 1764",
    "deces": "26 août 1830",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Anne Goberville, Césarville, 4 octobre 1764",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage de leurs enfants, Labrosse, 19 mai 1829, 4 NUM 57/2, images 44 et 45",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4586,7 +4616,8 @@
     }
    ],
    "lieu_deces": "Labrosse, Loiret",
-   "note": "L'arbre la fait naître en 1764. Son acte de décès lui donne soixante-huit ans."
+   "note": "Son baptême est du 4 octobre 1764. Son acte de décès lui donne soixante-huit ans, il en avait soixante-cinq.",
+   "lieu_naissance": "Césarville-Dossainville, Loiret"
   },
   {
    "sosa": 252,
@@ -5598,15 +5629,24 @@
    "prenoms": "Pierre",
    "nom": "Marchand",
    "deces": "12 octobre 1817",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Marie Reine Marchand, Boynes, 5 mai 1851",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
    "lieu_deces": "Barville-en-Gâtinais, Loiret",
-   "mariage": "11 janvier 1763 à Barville-en-Gâtinais"
+   "mariage": "11 janvier 1763 à Barville-en-Gâtinais",
+   "note": "L'acte de décès de sa fille l'appelle Pierre André. Son décès vient de l'arbre."
   },
   {
    "sosa": 455,
@@ -5614,8 +5654,16 @@
    "nom": "Dabin",
    "naissance": "13 octobre 1739",
    "deces": "28 août 1816",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Marie Reine Marchand, Boynes, 5 mai 1851",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
@@ -5623,7 +5671,8 @@
    ],
    "lieu_naissance": "Saint-Loup-des-Vignes, Loiret",
    "lieu_deces": "Barville-en-Gâtinais, Loiret",
-   "mariage": "11 janvier 1763 à Barville-en-Gâtinais"
+   "mariage": "11 janvier 1763 à Barville-en-Gâtinais",
+   "note": "Sa naissance et son décès viennent de l'arbre."
   },
   {
    "sosa": 472,
@@ -5710,8 +5759,16 @@
    "nom": "Pouzot",
    "naissance": "2 octobre 1756",
    "deces": "25 septembre 1803",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Pouzot et Marianne Barre, Labrosse, 11 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès d'Étienne Pouzot, maçon, Labrosse, 25 septembre 1803",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5719,7 +5776,9 @@
    ],
    "lieu_naissance": "Mainvilliers, Loiret",
    "lieu_deces": "Labrosse, Loiret",
-   "mariage": "11 janvier 1779 à Labrosse"
+   "mariage": "11 janvier 1779 à Labrosse",
+   "metier": "Maçon",
+   "note": "Sa date de naissance vient de l'arbre. Son acte de décès le dit né à Mainvilliers."
   },
   {
    "sosa": 485,
@@ -5727,8 +5786,16 @@
    "nom": "Barre",
    "naissance": "10 août 1751",
    "deces": "25 janvier 1830",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Pouzot et Marianne Barre, Labrosse, 11 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême d'Étienne Pouzot, Labrosse, 19 octobre 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5736,16 +5803,25 @@
    ],
    "lieu_naissance": "La Neuville-sur-Essonne, Loiret",
    "lieu_deces": "Labrosse, Loiret",
-   "mariage": "11 janvier 1779 à Labrosse"
+   "mariage": "11 janvier 1779 à Labrosse",
+   "note": "Sa naissance et son décès viennent de l'arbre."
   },
   {
    "sosa": 486,
    "prenoms": "Pierre",
    "nom": "Pochon",
    "naissance": "vers 1727",
-   "deces": "30 janvier 1777",
-   "preuve": "arbre",
+   "deces": "29 janvier 1777",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Pochon et Angélique Hamet, Nibelle, 23 février 1767",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Pierre Pochon, Labrosse, 30 janvier 1777",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5760,9 +5836,21 @@
    "prenoms": "Angélique",
    "nom": "Hamet",
    "naissance": "21 mai 1741",
-   "deces": "15 décembre 1773",
-   "preuve": "arbre",
+   "deces": "décembre 1773",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême d'Angélique Hamet, Nibelle, 21 mai 1741",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Pochon et Angélique Hamet, Nibelle, 23 février 1767",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture d'Angélique Hamet, Labrosse, 15 décembre 1773",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5777,9 +5865,17 @@
    "prenoms": "Jacques",
    "nom": "Marchand",
    "naissance": "7 novembre 1722",
-   "deces": "21 janvier 1802",
-   "preuve": "arbre",
+   "deces": "20 janvier 1802",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jacques Marchand et Marguerite Lepage, Marsainvilliers, 20 novembre 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Jacques Marchand, Orveau-Bellesauve, 20 janvier 1802",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5788,7 +5884,8 @@
    "lieu_naissance": "Nangeville, Loiret",
    "lieu_deces": "Orveau-Bellesauve, Loiret",
    "mariage": "20 novembre 1753 à Marsainvilliers",
-   "metier": "Laboureur"
+   "metier": "Laboureur",
+   "note": "Sa date de naissance vient de l'arbre. Son acte de décès le dit né à Nangeville."
   },
   {
    "sosa": 489,
@@ -5796,8 +5893,16 @@
    "nom": "Lepage",
    "naissance": "24 septembre 1726",
    "deces": "19 juin 1783",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jacques Marchand et Marguerite Lepage, Marsainvilliers, 20 novembre 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Marguerite Lepage, Orveau-Bellesauve, 20 juin 1783",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5805,7 +5910,8 @@
    ],
    "lieu_naissance": "Marsainvilliers, Loiret",
    "lieu_deces": "Orveau-Bellesauve, Loiret",
-   "mariage": "20 novembre 1753 à Marsainvilliers"
+   "mariage": "20 novembre 1753 à Marsainvilliers",
+   "note": "Sa date de naissance vient de l'arbre."
   },
   {
    "sosa": 490,
@@ -5813,8 +5919,16 @@
    "nom": "Moreau",
    "naissance": "24 février 1743",
    "deces": "25 mai 1805",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême d'Anne Moreau, Coudray, 4 mars 1770",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5823,7 +5937,8 @@
    "lieu_naissance": "Coudray, Loiret",
    "lieu_deces": "Malesherbes, Loiret",
    "mariage": "20 juin 1763 à Coudray",
-   "metier": "Manouvrier"
+   "metier": "Vigneron",
+   "note": "Sa naissance et son décès viennent de l'arbre, qui le dit manouvrier. L'acte de 1770 le dit vigneron."
   },
   {
    "sosa": 491,
@@ -5831,8 +5946,16 @@
    "nom": "Moreau",
    "naissance": "10 décembre 1729",
    "deces": "20 décembre 1771",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Marie Anne Moreau et de sa fille, Coudray, 21 décembre 1771",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5840,7 +5963,8 @@
    ],
    "lieu_naissance": "Orveau-Bellesauve, Loiret",
    "lieu_deces": "Coudray, Loiret",
-   "mariage": "20 juin 1763 à Coudray"
+   "mariage": "20 juin 1763 à Coudray",
+   "note": "Sa date de naissance vient de l'arbre."
   },
   {
    "sosa": 492,
@@ -5881,8 +6005,16 @@
    "nom": "Gauberville",
    "naissance": "20 juin 1730",
    "deces": "14 octobre 1787",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Marie Anne Goberville, Césarville, 4 octobre 1764",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5890,7 +6022,9 @@
    ],
    "lieu_naissance": "Orveau-Bellesauve, Loiret",
    "lieu_deces": "Césarville-Dossainville, Loiret",
-   "mariage": "7 janvier 1758 à Césarville"
+   "mariage": "7 janvier 1758 à Césarville",
+   "metier": "Berger",
+   "note": "Les actes écrivent Goberville. Sa naissance et son décès viennent de l'arbre."
   },
   {
    "sosa": 495,
@@ -5898,8 +6032,16 @@
    "nom": "Cisse",
    "naissance": "16 février 1735",
    "deces": "27 octobre 1802",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Marie Anne Goberville, Césarville, 4 octobre 1764",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -5907,7 +6049,8 @@
    ],
    "lieu_naissance": "Ramoulu, Loiret",
    "lieu_deces": "Césarville-Dossainville, Loiret",
-   "mariage": "7 janvier 1758 à Césarville"
+   "mariage": "7 janvier 1758 à Césarville",
+   "note": "Sa naissance et son décès viennent de l'arbre."
   },
   {
    "sosa": 768,
@@ -6582,14 +6725,25 @@
    "prenoms": "Pierre",
    "nom": "Marchand",
    "naissance": "1707",
-   "deces": "1778",
-   "preuve": "arbre",
+   "deces": "10 mai 1778",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Pierre Marchand, vigneron, Barville-en-Gâtinais, 11 mai 1778",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Barville-en-Gâtinais, Loiret",
+   "metier": "Vigneron",
+   "note": "L'année de naissance vient de l'arbre."
   },
   {
    "sosa": 909,
@@ -6597,13 +6751,18 @@
    "nom": "Lenoble",
    "naissance": "1708",
    "deces": "1765",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Elle est vivante au mariage de son fils, le 11 janvier 1763. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 910,
@@ -6611,27 +6770,37 @@
    "nom": "Dabin",
    "naissance": "1697",
    "deces": "1763",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "Il est vivant au mariage de sa fille, le 11 janvier 1763. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 911,
    "prenoms": "Geneviève",
    "nom": "Faraigu",
    "naissance": "1705",
-   "deces": "1765",
-   "preuve": "arbre",
+   "deces": "avant le 11 janvier 1763",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Marchand et Lucie Dabin, Barville-en-Gâtinais, 11 janvier 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "note": "L'arbre la fait mourir en 1765. Le mariage de sa fille, le 11 janvier 1763, la dit déjà morte."
   },
   {
    "sosa": 944,
@@ -6718,28 +6887,52 @@
    "prenoms": "Jean",
    "nom": "Pouzot",
    "naissance": "vers 1724",
-   "deces": "1802",
-   "preuve": "arbre",
+   "deces": "4 octobre 1802",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Jean Pouzot, maçon, Labrosse, 4 octobre 1802",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, Labrosse, 23 octobre 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage d'Étienne Pouzot et Marianne Barre, Labrosse, 11 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Labrosse, Loiret",
+   "lieu_naissance": "Labrosse, Loiret",
+   "metier": "Maçon"
   },
   {
    "sosa": 969,
    "prenoms": "Marie Madeleine",
    "nom": "Dezerville",
    "naissance": "1733",
-   "deces": "1759",
-   "preuve": "arbre",
+   "deces": "avant le 23 octobre 1759",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Pouzot et Marianne Barre, Labrosse, 11 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, Labrosse, 23 octobre 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Son mari se remarie le 23 octobre 1759. L'année de naissance vient de l'arbre."
   },
   {
    "sosa": 970,
@@ -6758,41 +6951,65 @@
    "sosa": 971,
    "prenoms": "Marie Anne",
    "nom": "Collinet",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Pouzot et Marianne Barre, Labrosse, 11 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Elle est vivante au mariage de sa fille, en 1779."
   },
   {
    "sosa": 972,
    "prenoms": "Jacques",
    "nom": "Pochon",
    "naissance": "vers 1689",
-   "deces": "1753",
-   "preuve": "arbre",
+   "deces": "30 mars 1753",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Jacques Pochon, marchand de volailles, Labrosse, 31 mars 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Pochon et Angélique Hamet, Nibelle, 23 février 1767",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Labrosse, Loiret",
+   "metier": "Marchand de volailles"
   },
   {
    "sosa": 973,
    "prenoms": "Catherine",
    "nom": "Bouchet",
    "naissance": "vers 1696",
-   "deces": "1756",
-   "preuve": "arbre",
+   "deces": "avril 1756",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Catherine Bouchet, veuve Pochon, Labrosse, 19 avril 1756",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Pochon et Angélique Hamet, Nibelle, 23 février 1767",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Labrosse, Loiret"
   },
   {
    "sosa": 974,
@@ -6800,13 +7017,23 @@
    "nom": "Hamet",
    "naissance": "1700",
    "deces": "1750",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Pochon et Angélique Hamet, Nibelle, 23 février 1767",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême d'Angélique Hamet, Nibelle, 21 mai 1741",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "metier": "Boulanger",
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 975,
@@ -6814,11 +7041,83 @@
    "nom": "Spontin",
    "naissance": "1703",
    "deces": "1758",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Pochon et Angélique Hamet, Nibelle, 23 février 1767",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême d'Angélique Hamet, Nibelle, 21 mai 1741",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
+    }
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
+  },
+  {
+   "sosa": 976,
+   "prenoms": "Jean",
+   "nom": "Marchand",
+   "deces": "après le 20 novembre 1753",
+   "note": "Il est présent au mariage de son fils et ne sait pas signer. Le couple vient de la paroisse de Manchecourt.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Marchand et Marguerite Lepage, Marsainvilliers, 20 novembre 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Jacques Marchand, Orveau-Bellesauve, 20 janvier 1802",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 977,
+   "prenoms": "Jeanne",
+   "nom": "Moteux",
+   "note": "Le mariage de son fils l'écrit Moteuse, le décès de son fils Moteux.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Marchand et Marguerite Lepage, Marsainvilliers, 20 novembre 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Jacques Marchand, Orveau-Bellesauve, 20 janvier 1802",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 978,
+   "prenoms": "André",
+   "nom": "Lepage",
+   "deces": "après le 20 novembre 1753",
+   "metier": "Laboureur à Marsainvilliers",
+   "note": "Il signe au mariage de sa fille.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Marchand et Marguerite Lepage, Marsainvilliers, 20 novembre 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 979,
+   "prenoms": "Marie",
+   "nom": "Prévost",
+   "deces": "avant le 20 novembre 1753",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Marchand et Marguerite Lepage, Marsainvilliers, 20 novembre 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
   },
@@ -6827,14 +7126,19 @@
    "prenoms": "Sébastien",
    "nom": "Moreau",
    "naissance": "1712",
-   "deces": "1763",
-   "preuve": "arbre",
+   "deces": "avant le 20 juin 1763",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès de l'arbre sont 1712 et 1763. Il est déjà mort au mariage de son fils."
   },
   {
    "sosa": 981,
@@ -6842,13 +7146,18 @@
    "nom": "Carillon",
    "naissance": "1716",
    "deces": "1754",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 982,
@@ -6856,13 +7165,18 @@
    "nom": "Moreau",
    "naissance": "vers 1689",
    "deces": "1766",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 983,
@@ -6870,13 +7184,18 @@
    "nom": "Gauchet",
    "naissance": "vers 1689",
    "deces": "1769",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 988,
@@ -6884,27 +7203,46 @@
    "nom": "Gauberville",
    "naissance": "vers 1681",
    "deces": "1752",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Jeanne Beauvilliers, veuve Goberville, Césarville, 4 avril 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Il est déjà mort en 1758. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 989,
    "prenoms": "Jeanne",
    "nom": "Beauvilliers",
-   "naissance": "1696",
-   "deces": "1761",
-   "preuve": "arbre",
+   "naissance": "vers 1693",
+   "deces": "avril 1761",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Jeanne Beauvilliers, veuve Goberville, Césarville, 4 avril 1761",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Césarville-Dossainville, Loiret",
+   "note": "Son âge à sa sépulture donne vers 1693. L'arbre dit 1696."
   },
   {
    "sosa": 990,
@@ -6912,13 +7250,18 @@
    "nom": "Cisse",
    "naissance": "1711",
    "deces": "1789",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 991,
@@ -6926,13 +7269,18 @@
    "nom": "Bonleu",
    "naissance": "vers 1708",
    "deces": "1753",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse, Césarville, 7 janvier 1758",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Elle est déjà morte en 1758. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1540,
@@ -7738,26 +8086,45 @@
    "nom": "Pouzot",
    "naissance": "vers 1687",
    "deces": "1759",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Guillaume Lesage et Marie Anne Pouzot, Labrosse, 13 février 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, Labrosse, 23 octobre 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Le mariage de sa fille Marie Anne le nomme. Guillaume Lesage, le mari de Marie Anne, est dit beau-frère de Jean Pouzot en 1759. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1937,
    "prenoms": "Marie",
    "nom": "Nochot",
    "naissance": "vers 1690",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Guillaume Lesage et Marie Anne Pouzot, Labrosse, 13 février 1753",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, Labrosse, 23 octobre 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "deces": "avant le 13 février 1753",
+   "note": "Le mariage de sa fille Marie Anne la nomme et la dit morte. L'année de naissance vient de l'arbre."
   },
   {
    "sosa": 1944,
@@ -8440,6 +8807,22 @@
   "Faucoucourt": [
    49.5309,
    3.4695
+  ],
+  "Coudray": [
+   48.2695,
+   2.3665
+  ],
+  "Mainvilliers": [
+   48.2982,
+   2.2879
+  ],
+  "Malesherbes": [
+   48.2864,
+   2.3949
+  ],
+  "Nangeville": [
+   48.3174,
+   2.3276
   ]
  },
  "actes": [
@@ -10555,6 +10938,214 @@
    "dit": "L'acte est du 5 fructidor an III et elle est née la veille à neuf heures du matin. Elle est fille d'Antoine Gervais Coquelet, manouvrier, et de Prudencienne Mouy. L'acte écrit les deux prénoms du père ensemble. Archives départementales de l'Aisne, cote 5Mi0188, vue 129, à droite.",
    "fichier": "actes/1795-08-22-naissance-coquelet-claudine.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
+  },
+  {
+   "date": "11 janvier 1779",
+   "titre": "Mariage d'Étienne Pouzot et Marianne Barre",
+   "commune": "Labrosse",
+   "dit": "Étienne est maçon et encore mineur. Il est fils de Jean Pouzot, maçon, et de feue Marie Magdeleine Dezerville. Marianne est veuve d'André Doutet, d'Aulnay-la-Rivière. Sa mère, Marie Anne Collinet, est présente avec ses frères Louis et Pierre Barre. Le père, les frères et la belle-mère du marié sont là aussi. Archives du Loiret, cote 597 O-SUPPL GG/3, images 4 et 5.",
+   "fichier": "actes/1779-01-11-mariage-pouzot-barre-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 octobre 1779",
+   "titre": "Baptême d'Étienne Pouzot",
+   "commune": "Labrosse",
+   "dit": "Il est né la veille, fils d'Étienne Pouzot, maçon, et de Marie Anne Barre. Son parrain, Jean Pouzot, signe. Archives du Loiret, cote 597 O-SUPPL GG/3, image 7, à droite.",
+   "fichier": "actes/1779-10-19-bapteme-pouzot-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 août 1773",
+   "titre": "Baptême de Marie Jeanne Pochon",
+   "commune": "Labrosse",
+   "dit": "Elle est née le jour même, fille de Pierre Pochon, laboureur, et d'Angélique Hamet. Son parrain est Jacques Pochon et sa marraine Marie Bouchet. Ils signent. Archives du Loiret, cote 597 O-SUPPL GG/2, image 55, à gauche.",
+   "fichier": "actes/1773-08-15-bapteme-pochon-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 décembre 1773",
+   "titre": "Sépulture d'Angélique Hamet",
+   "commune": "Labrosse",
+   "dit": "Elle a environ trente-trois ans et elle est la femme de Pierre Pochon, laboureur. Ses frères Sulpice et Joseph Hamet sont présents, avec ses beaux-frères Louis Pochon et François Martin. Son mari signe. Archives du Loiret, cote 597 O-SUPPL GG/2, image 56, à gauche.",
+   "fichier": "actes/1773-12-15-sepulture-hamet-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "30 janvier 1777",
+   "titre": "Sépulture de Pierre Pochon",
+   "commune": "Labrosse",
+   "dit": "Il est mort la veille, à environ cinquante ans, veuf d'Angélique Hamet. Son fils Pierre, son frère Louis et ses beaux-frères Hamet sont présents. Archives du Loiret, cote 597 O-SUPPL GG/2, image 69, à droite.",
+   "fichier": "actes/1777-01-30-sepulture-pochon-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "31 mars 1753",
+   "titre": "Sépulture de Jacques Pochon, marchand de volailles",
+   "commune": "Labrosse",
+   "dit": "Il est mort la veille, à environ soixante-quatre ans. L'acte le dit « marchand poulailler ». Ses fils Louis, Pierre, Mathurin et Jean sont présents et signent tous. Archives du Loiret, cote 597 O-SUPPL GG/1, image 23, à gauche.",
+   "fichier": "actes/1753-03-31-sepulture-pochon-jacques-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 avril 1756",
+   "titre": "Sépulture de Catherine Bouchet, veuve Pochon",
+   "commune": "Labrosse",
+   "dit": "Elle a environ soixante ans et elle est veuve de Jacques Pochon. Ses fils Louis, Pierre et Mathurin signent. Archives du Loiret, cote 597 O-SUPPL GG/1, image 36, à gauche.",
+   "fichier": "actes/1756-04-19-sepulture-bouchet-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "23 octobre 1759",
+   "titre": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes",
+   "commune": "Labrosse",
+   "dit": "Jean est maçon, veuf de Marie Magdelaine Dezerville, de Mainvilliers. Magdelaine est mineure, fille d'Antoine Deshayes, laboureur, et de Magdelaine Leurs. Les mariés sont parents au quatrième degré : l'archevêque de Sens, le cardinal de Luynes, leur a donné une dispense. Guillaume Lesage, beau-frère du marié, est présent. Archives du Loiret, cote 597 O-SUPPL GG/1, image 53.",
+   "fichier": "actes/1759-10-23-mariage-pouzot-deshayes-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "13 février 1753",
+   "titre": "Mariage de Guillaume Lesage et Marie Anne Pouzot",
+   "commune": "Labrosse",
+   "dit": "Marie Anne est mineure, fille de Léonard Pouzot et de feue Marie Nochot. Le curé de Coudray célèbre le mariage, car celui de Labrosse est malade. En 1759, Guillaume Lesage est nommé beau-frère de Jean Pouzot : Marie Anne et Jean sont donc frère et sœur. Archives du Loiret, cote 597 O-SUPPL GG/1, image 21.",
+   "fichier": "actes/1753-02-13-mariage-lesage-pouzot-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "25 septembre 1803",
+   "titre": "Décès d'Étienne Pouzot, maçon",
+   "commune": "Labrosse",
+   "dit": "L'acte est du 2 vendémiaire an XII. Étienne meurt à huit heures du matin, à quarante-sept ans. Il est maçon, né à Mainvilliers, mari de Marie Anne Barre. Son fils Étienne, maçon, vingt-quatre ans, et son frère Jean, vigneron, déclarent le décès. Archives du Loiret, cote 597 O-SUPPL 1 E/3, image 42, à droite, acte n° 1.",
+   "fichier": "actes/1803-09-25-deces-pouzot-etienne-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 octobre 1802",
+   "titre": "Décès de Jean Pouzot, maçon",
+   "commune": "Labrosse",
+   "dit": "Il meurt le 12 vendémiaire an XI, à onze heures du soir, à soixante-dix-huit ans. Il est maçon, né à Labrosse, mari de Magdelaine Deshayes. Ses fils Étienne et Jean, maçons, signent. Archives du Loiret, cote 597 O-SUPPL 1 E/3, image 39, à droite, acte n° 13.",
+   "fichier": "actes/1802-10-04-deces-pouzot-jean-labrosse.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 juin 1763",
+   "titre": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau",
+   "commune": "Coudray",
+   "dit": "Michel Sébastien est mineur et orphelin, fils de feus Sébastien Moreau et Étiennette Carillon. Son oncle maternel, Pierre Carillon, est son tuteur. Marie Anne est fille de Jean Moreau, du hameau de Filay, et d'Hélène Gauchet. Elle signe, avec ses frères Jean et Charles. Archives du Loiret, cote 140 O-SUPPL GG/4, image 6, à droite.",
+   "fichier": "actes/1763-06-20-mariage-moreau-moreau-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 mars 1770",
+   "titre": "Baptême d'Anne Moreau",
+   "commune": "Coudray",
+   "dit": "Elle est née le jour même, fille de Michel Sébastien Moreau, vigneron, et de Marianne Moreau. Son parrain, Pierre Mignier, signe. Sa marraine est Anne Chorlet. Archives du Loiret, cote 140 O-SUPPL GG/4, image 54.",
+   "fichier": "actes/1770-03-04-bapteme-moreau-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "21 décembre 1771",
+   "titre": "Sépulture de Marie Anne Moreau et de sa fille",
+   "commune": "Coudray",
+   "dit": "Le 19 décembre, on enterre une fille née la veille, ondoyée à la maison par la veuve de Joseph Chorlet. Le 21, on enterre la mère, morte la veille, à environ quarante-deux ans. Elle est la femme de Sébastien Moreau. Son beau-frère Jean Moreau est présent. Archives du Loiret, cote 140 O-SUPPL GG/4, image 71, à gauche.",
+   "fichier": "actes/1771-12-21-sepulture-moreau-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "7 janvier 1758",
+   "titre": "Mariage de Jean Baptiste Goberville et Marie Catherine Cisse",
+   "commune": "Césarville",
+   "dit": "Jean Baptiste est majeur, fils de feu Charles Goberville et de Jeanne Beauvilliers. Marie Catherine est mineure, fille de Denis Cisse et de feue Catherine Bonleu, de Ramoulu. Denis Cisse, Claude Cisse et Pierre Bonleu signent. Archives du Loiret, cote 343 O-SUPPL GG/3, image 66, à gauche.",
+   "fichier": "actes/1758-01-07-mariage-goberville-cisse-cesarville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 avril 1761",
+   "titre": "Sépulture de Jeanne Beauvilliers, veuve Goberville",
+   "commune": "Césarville",
+   "dit": "L'acte l'écrit Bovillard. Elle a environ soixante-huit ans et elle est veuve de Charles Goberville. Ses enfants Jean Baptiste, Jeanne et Françoise sont présents, avec ses gendres Brice Huteau et Denis Cisse. Archives du Loiret, cote 343 O-SUPPL GG/3, image 84, à gauche.",
+   "fichier": "actes/1761-04-04-sepulture-beauvilliers-cesarville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 octobre 1764",
+   "titre": "Baptême de Marie Anne Goberville",
+   "commune": "Césarville",
+   "dit": "Elle est fille de Jean Goberville, berger, et de Marie Catherine Cisse, qui habitent le hameau de Bléville. Son parrain, Denis Boucher, signe. Archives du Loiret, cote 343 O-SUPPL GG/3, image 98, à droite.",
+   "fichier": "actes/1764-10-04-bapteme-goberville-cesarville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "11 janvier 1763",
+   "titre": "Mariage de Pierre Marchand et Lucie Dabin",
+   "commune": "Barville-en-Gâtinais",
+   "dit": "Pierre est fils de Pierre Marchand et de Geneviève Lenoble, tous deux présents. Lucie est fille de Pierre Dabin, présent, et de feue Geneviève Faraigu. Plusieurs Marchand et Dabin signent. L'acte suivant marie le même jour la sœur de Pierre, Marie Anne Marchand, à Jean Robin, d'Auxy. Archives du Loiret, cote 607 O-SUPPL GG/5, images 41 et 42.",
+   "fichier": "actes/1763-01-11-mariage-marchand-dabin-barville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "11 mai 1778",
+   "titre": "Sépulture de Pierre Marchand, vigneron",
+   "commune": "Barville-en-Gâtinais",
+   "dit": "Il est mort la veille, à soixante ans passés. Son frère Marin Marchand, son beau-frère Pierre Lenoble, ses fils Paul et Pierre et ses gendres sont présents. Une partie de la famille signe. Archives du Loiret, cote 607 O-SUPPL GG/6, image 60, à gauche.",
+   "fichier": "actes/1778-05-11-sepulture-marchand-barville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "5 mai 1851",
+   "titre": "Décès de Marie Reine Marchand",
+   "commune": "Boynes",
+   "dit": "Elle meurt à six heures du soir, à la Mivoie, à soixante-quatorze ans. L'acte est du lendemain. Elle est née à Barville, fille de Pierre André Marchand et de Luce Dabin, et veuve de Charles Denis Molveau. Son fils Jean Pierre Molveau et son gendre Louis Étienne Longuet, cultivateurs, déclarent le décès et signent. Archives du Loiret, cote EC 3619, image 133, à gauche, acte n° 19.",
+   "fichier": "actes/1851-05-05-deces-marchand-marie-reine-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 novembre 1753",
+   "titre": "Mariage de Jacques Marchand et Marguerite Lepage",
+   "commune": "Marsainvilliers",
+   "dit": "Jacques est fils de Jean Marchand, présent, et de Jeanne Moteuse, de Manchecourt. Marguerite est majeure, fille d'André Lepage, laboureur, et de feue Marie Prévost. Jacques Marchand et André Lepage signent. La mariée et le père du marié ne savent pas signer. Archives du Loiret, cote 282 O-SUPPL GG/4, image 6, à gauche.",
+   "fichier": "actes/1753-11-20-mariage-marchand-lepage-marsainvilliers.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "17 juin 1762",
+   "titre": "Baptême de Jean Marchand",
+   "commune": "Orveau-Bellesauve",
+   "dit": "Il est né la veille à Gollainville, fils de Jacques Marchand, laboureur, et de Marguerite Lepage. Son parrain est Nicolas Bonleu. Sa marraine, Marie Lepage, femme de Pierre Lesage, de Marsainvilliers, signe. Archives du Loiret, cote 625 O-SUPPL GG/3, image 95, à gauche.",
+   "fichier": "actes/1762-06-17-bapteme-marchand-orveau.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 juin 1783",
+   "titre": "Sépulture de Marguerite Lepage",
+   "commune": "Orveau-Bellesauve",
+   "dit": "Elle est morte la veille, à cinquante-sept ans, femme de Jacques Marchand, laboureur. Son mari, son fils Jean, sa fille Françoise et son frère Jean Lepage sont présents et signent. Archives du Loiret, cote 625 O-SUPPL GG/5, image 4, à gauche.",
+   "fichier": "actes/1783-06-20-sepulture-lepage-orveau.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 janvier 1802",
+   "titre": "Décès de Jacques Marchand",
+   "commune": "Orveau-Bellesauve",
+   "dit": "Il meurt à Gollainville le 30 nivôse an X, à huit heures du soir, à environ quatre-vingts ans. Il est cultivateur, né à Nangeville, veuf de Marguerite Lepage, fils de Jean Marchand et de Jeanne Moteux. Son fils Jean et sa fille Françoise, femme d'un meunier, déclarent le décès et signent. Archives du Loiret, cote 4 NUM 236B/3, image 32, à gauche, acte n° 2.",
+   "fichier": "actes/1802-01-20-deces-marchand-jacques-orveau.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "23 février 1767",
+   "titre": "Mariage de Pierre Pochon et Angélique Hamet",
+   "commune": "Nibelle",
+   "dit": "Pierre est majeur, fils de feus Jacques Pochon, marchand de volailles à Labrosse, et Catherine Bouchet. Angélique est majeure, fille de feus Joseph Sulpice Hamet, boulanger, et Marie Spontin. Leurs frères sont témoins. Pierre Pochon signe. Archives du Loiret, cote 358 O-SUPPL GG/10, images 57 et 58.",
+   "fichier": "actes/1767-02-23-mariage-pochon-hamet-nibelle.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "21 mai 1741",
+   "titre": "Baptême d'Angélique Hamet",
+   "commune": "Nibelle",
+   "dit": "Elle est née le jour même, fille de Joseph Sulpice Hamet et de Marie Spontin. Son parrain est Étienne Lancelot et sa marraine Marie Anne Métoyé, sa femme. Ils ne savent pas signer. Archives du Loiret, cote 358 O-SUPPL GG/7, image 105, à droite.",
+   "fichier": "actes/1741-05-21-bapteme-hamet-nibelle.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -11458,6 +12049,76 @@
      "texte": "Jean Canappe est maréchal à Lumigny. En 1772, il épouse Marie Marguerite Ducrocq. Son père à elle est maréchal, et son parrain aussi.",
      "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138342/870:991974:18443:138342/1080/1920",
      "document": "Mariage de Jean Canappe et Marie Marguerite Ducrocq, 21 janvier 1772"
+    },
+    {
+     "sosa": 968,
+     "titre": "Trois générations de maçons",
+     "texte": "Jean Pouzot, son fils Étienne et son petit-fils Étienne sont tous les trois maçons à Labrosse. Jean meurt en 1802, à soixante-dix-huit ans. Son fils Étienne meurt moins d'un an après.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès d'Étienne Pouzot, maçon, 25 septembre 1803"
+    },
+    {
+     "sosa": 968,
+     "titre": "Une dispense de l'archevêque pour se remarier",
+     "texte": "En 1759, Jean Pouzot, veuf, veut épouser Magdelaine Deshayes. Ils sont parents au quatrième degré. Le cardinal de Luynes, archevêque de Sens, leur donne une dispense.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Second mariage de Jean Pouzot, avec Magdelaine Deshayes, 23 octobre 1759"
+    },
+    {
+     "sosa": 972,
+     "titre": "Un marchand de volailles dont les quatre fils signent",
+     "texte": "Jacques Pochon est marchand de volailles à Labrosse. Il meurt le 30 mars 1753. Ses quatre fils, Louis, Pierre, Mathurin et Jean, signent l'acte.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Sépulture de Jacques Pochon, marchand de volailles, 31 mars 1753"
+    },
+    {
+     "sosa": 487,
+     "titre": "Elle meurt quatre mois après la naissance de sa fille",
+     "texte": "Marie Jeanne Pochon naît le 15 août 1773. Sa mère, Angélique Hamet, est enterrée le 15 décembre, à environ trente-trois ans. Son père meurt trois ans plus tard.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Sépulture d'Angélique Hamet, 15 décembre 1773"
+    },
+    {
+     "sosa": 491,
+     "titre": "Une mère et sa fille meurent à deux jours près",
+     "texte": "Le 18 décembre 1771, Marie Anne Moreau accouche d'une fille à Coudray. L'enfant est ondoyée à la maison et enterrée le lendemain. La mère meurt le 20 décembre, à environ quarante-deux ans.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Sépulture de Marie Anne Moreau et de sa fille, 21 décembre 1771"
+    },
+    {
+     "sosa": 491,
+     "titre": "La mariée signe en 1763",
+     "texte": "Marie Anne Moreau signe son acte de mariage, le 20 juin 1763. Son mari, mineur et orphelin, a pour tuteur son oncle Pierre Carillon.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, 20 juin 1763"
+    },
+    {
+     "sosa": 454,
+     "titre": "Un frère et une sœur se marient le même jour",
+     "texte": "Le 11 janvier 1763, à Barville, Pierre Marchand épouse Lucie Dabin. Le même jour, sa sœur Marie Anne épouse Jean Robin.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Pierre Marchand et Lucie Dabin, 11 janvier 1763"
+    },
+    {
+     "sosa": 494,
+     "titre": "Un berger au hameau de Bléville",
+     "texte": "Jean Baptiste Goberville est berger. En 1764, il habite avec sa femme le hameau de Bléville, à Césarville. Leur fille Marie Anne y est baptisée le 4 octobre.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Baptême de Marie Anne Goberville, 4 octobre 1764"
+    },
+    {
+     "sosa": 974,
+     "titre": "Un boulanger à Nibelle",
+     "texte": "Joseph Sulpice Hamet est boulanger à Nibelle. Sa fille Angélique y épouse Pierre Pochon en 1767. Il est déjà mort.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Pierre Pochon et Angélique Hamet, 23 février 1767"
+    },
+    {
+     "sosa": 488,
+     "titre": "Le fils signe, le père ne savait pas",
+     "texte": "En 1753, Jacques Marchand signe son acte de mariage. Son père Jean déclare ne pas savoir signer. En 1802, les deux enfants de Jacques signent son acte de décès.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Jacques Marchand et Marguerite Lepage, 20 novembre 1753"
     }
    ]
   },
