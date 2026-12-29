@@ -10,7 +10,12 @@ L'arbre des ancêtres de Cécile Martinez : Cúllar, en Andalousie, La Courneuve
 
 Le champ `preuve` d'une personne dit d'où vient le lien : `acte` (lu dans un acte), `officiel` (fichier de l'INSEE), `famille` (dit par la famille), `recoupe` (probable, pas prouvé), `arbre` (arbre d'un amateur, non vérifié).
 
-Un fait porte le lien de son document (`lien`, `document`), ou la raison pour laquelle il n'en a pas (`manque`).
+Chaque fait porte un degré de confiance, jugé en relisant ses documents :
+
+- `confiance` : un pourcentage de 0 à 100, jamais 100. C'est une estimation, celle de la partie la moins sûre du fait. De 95 à 99, c'est écrit en clair dans un acte lu. De 80 à 94, un mot est difficile ou un détail vient d'un second document. De 60 à 79, c'est déduit de plusieurs documents. De 30 à 59, c'est un relevé, un arbre ou un souvenir, ou l'acte n'est pas lu. En dessous, c'est une hypothèse.
+- `pourquoi` : ce qui fait monter ou baisser ce pourcentage.
+- `sources` : les documents, avec `document`, `date`, `archives` (où le trouver), `lien` et `passage` (les mots lus). Un champ absent n'est pas connu ou n'a pas été relu.
+- `manque` : la raison pour laquelle un document n'a pas de lien.
 
 Les images viennent des archives départementales (la cote est dans le texte du document), de la base Léonore des Archives nationales, de Mémoire des hommes, d'Aurelia, la bibliothèque numérique d'Orléans, de Geneanet, de Google Livres et de Wikimedia Commons (le nom de l'auteur et la licence sont dans le texte). Les articles lus sur Retronews ont seulement un lien : ses conditions interdisent de reproduire l'image.
 
