@@ -4127,12 +4127,28 @@
   },
   {
    "sosa": 224,
-   "prenoms": "Pierre",
+   "prenoms": "Louis Pierre",
    "nom": "Longuet",
-   "deces": "entre 1829 et 1855",
+   "deces": "10 avril 1830",
    "preuve": "acte",
-   "note": "Présent au mariage de son fils en 1829.",
+   "note": "Les actes l'appellent souvent Pierre. Veuf, il se remarie avec Catherine Laureau.",
    "sources": [
+    {
+     "nom": "Baptême de Louis Pierre Longuet, Boynes, 30 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Longuet et Suzanne Delacour, Boynes, 23 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Suzanne Delacour, Boynes, 24 août 1822",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Louis Pierre Longuet, Boynes, 10 avril 1830",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de naissance de Louis Étienne Longuet, Boynes, 24 nivôse an IX, 4 NUM 50/1, image 209",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4146,7 +4162,11 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "metier": "Vigneron à Boynes"
+   "metier": "Vigneron à Boynes",
+   "naissance": "26 janvier 1751",
+   "lieu_naissance": "Boynes, Loiret",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "23 janvier 1779 à Boynes"
   },
   {
    "sosa": 225,
@@ -4156,6 +4176,14 @@
    "lieu_deces": "Boynes, Loiret",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Longuet et Suzanne Delacour, Boynes, 23 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Suzanne Delacour, Boynes, 24 août 1822",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de naissance de Louis Étienne Longuet, Boynes, 24 nivôse an IX, 4 NUM 50/1, image 209",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4168,7 +4196,10 @@
      "nom": "Acte de décès de Louis Étienne Longuet, Boynes, 1855, n° 11",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
-   ]
+   ],
+   "naissance": "vers 1759",
+   "lieu_naissance": "Boynes, Loiret",
+   "mariage": "23 janvier 1779 à Boynes"
   },
   {
    "sosa": 226,
@@ -5658,6 +5689,100 @@
    "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
+   "sosa": 448,
+   "prenoms": "Pierre",
+   "nom": "Longuet",
+   "deces": "avant 1779",
+   "note": "Il est mort avant le mariage de son fils, le 23 janvier 1779. Son mariage n'est pas dans la table de Boynes de 1739 à 1751.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Louis Pierre Longuet, Boynes, 30 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Longuet et Suzanne Delacour, Boynes, 23 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 449,
+   "prenoms": "Marie Thérèse",
+   "nom": "Minet",
+   "deces": "après 1779",
+   "note": "Présente au mariage de son fils en 1779. Elle est alors remariée. Ses parents ne sont pas connus.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Louis Pierre Longuet, Boynes, 30 janvier 1751",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Longuet et Suzanne Delacour, Boynes, 23 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Décès de Louis Pierre Longuet, Boynes, 10 avril 1830",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 450,
+   "prenoms": "Jacques",
+   "nom": "Delacour",
+   "naissance": "1729 ou 1734",
+   "lieu_naissance": "Boynes, Loiret",
+   "deces": "entre 1779 et 1822",
+   "mariage": "26 février 1759 à Boynes",
+   "note": "Ses parents ont fait baptiser deux garçons : Jacques le 2 septembre 1729 et Jacques Sébastien le 2 octobre 1734. L'acte de mariage ne dit pas lequel des deux se marie.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Suzanne Gourdon, Boynes, 26 février 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Longuet et Suzanne Delacour, Boynes, 23 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Jacques Delacour, Boynes, 2 septembre 1729",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Jacques Sébastien Delacour, Boynes, 2 octobre 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 451,
+   "prenoms": "Suzanne",
+   "nom": "Gourdon",
+   "naissance": "14 février 1732",
+   "lieu_naissance": "Boynes, Loiret",
+   "deces": "entre 1779 et 1822",
+   "mariage": "26 février 1759 à Boynes",
+   "note": "La date de naissance est celle du baptême.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Suzanne Gourdon, Boynes, 14 février 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Jacques Delacour et Suzanne Gourdon, Boynes, 26 février 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Pierre Longuet et Suzanne Delacour, Boynes, 23 janvier 1779",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
    "sosa": 452,
    "prenoms": "Étienne",
    "nom": "Molveau",
@@ -5743,10 +5868,14 @@
    "sosa": 472,
    "prenoms": "Michel",
    "nom": "Barre",
-   "naissance": "vers 1732",
+   "naissance": "14 février 1732",
    "deces": "11 février 1803",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Michel Barre, Boynes, 14 février 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Mariage de Michel Barre et Suzanne Vigneau, Boynes, 17 janvier 1761",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5767,7 +5896,8 @@
    "mariage": "17 janvier 1761 à Boynes",
    "lieu_naissance": "Boynes, Loiret",
    "lieu_deces": "Boynes, Loiret",
-   "metier": "Vigneron"
+   "metier": "Vigneron",
+   "note": "La date de naissance est celle du baptême."
   },
   {
    "sosa": 473,
@@ -6915,6 +7045,94 @@
    "note": "La sépulture de son fils Claude, en 1749, la nomme Marguerite Gérard. Les années de naissance et de décès viennent de l'arbre."
   },
   {
+   "sosa": 900,
+   "prenoms": "Jacques",
+   "nom": "Delacour",
+   "naissance": "vers 1706",
+   "deces": "18 septembre 1738",
+   "lieu_deces": "Boynes, Loiret",
+   "mariage": "4 août 1728 à Boynes",
+   "note": "Les registres écrivent de la Cour.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Marie Anne Minet, Boynes, 4 août 1728",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Jacques Delacour, Boynes, 18 septembre 1738",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Jacques Delacour, Boynes, 2 septembre 1729",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Jacques Sébastien Delacour, Boynes, 2 octobre 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 901,
+   "prenoms": "Marie Anne",
+   "nom": "Minet",
+   "deces": "après 1759",
+   "mariage": "4 août 1728 à Boynes",
+   "note": "Veuve, elle se remarie avec Jacques Gauchet le 15 septembre 1739. Elle est présente au mariage de son fils en 1759.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Marie Anne Minet, Boynes, 4 août 1728",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Remariage de Marie Anne Minet avec Jacques Gauchet, Boynes, 15 septembre 1739",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Jacques Delacour et Suzanne Gourdon, Boynes, 26 février 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 902,
+   "prenoms": "Marc",
+   "nom": "Gourdon",
+   "deces": "après 1759",
+   "note": "Présent au mariage de sa fille en 1759. Son mariage n'est pas dans la table de Boynes de 1725 à 1734.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Suzanne Gourdon, Boynes, 14 février 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Jacques Delacour et Suzanne Gourdon, Boynes, 26 février 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 903,
+   "prenoms": "Marie Anne",
+   "nom": "Lemoine",
+   "deces": "après 1759",
+   "note": "Présente au mariage de sa fille en 1759.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Suzanne Gourdon, Boynes, 14 février 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Mariage de Jacques Delacour et Suzanne Gourdon, Boynes, 26 février 1759",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
    "sosa": 908,
    "prenoms": "Pierre",
    "nom": "Marchand",
@@ -7015,6 +7233,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Michel Barre, Boynes, 14 février 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -7038,6 +7260,10 @@
    "deces": "1774",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Michel Barre, Boynes, 14 février 1732",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Mariage de Michel Barre et Louise Boudin, Boynes, 27 novembre 1724",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8318,6 +8544,73 @@
    ],
    "lieu_deces": "Saint-Jean-les-Deux-Jumeaux, Seine-et-Marne",
    "note": "Sa sépulture l'écrit Aimée Lane."
+  },
+  {
+   "sosa": 1800,
+   "prenoms": "François",
+   "nom": "Delacour",
+   "deces": "entre 1728 et 1733",
+   "metier": "Vigneron",
+   "note": "Présent au mariage de son fils en 1728. Sa femme est veuve en septembre 1733.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Marie Anne Minet, Boynes, 4 août 1728",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Jeanne de la Jarrage, Boynes, 8 septembre 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 1801,
+   "prenoms": "Jeanne",
+   "nom": "de la Jarrage",
+   "naissance": "vers 1670",
+   "deces": "septembre 1733",
+   "lieu_deces": "Boynes, Loiret",
+   "note": "Elle est enterrée le 8 septembre 1733.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Marie Anne Minet, Boynes, 4 août 1728",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Sépulture de Jeanne de la Jarrage, Boynes, 8 septembre 1733",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 1802,
+   "prenoms": "Nicolas",
+   "nom": "Minet",
+   "deces": "avant août 1728",
+   "note": "Il est mort avant le mariage de sa fille.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Marie Anne Minet, Boynes, 4 août 1728",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
+  },
+  {
+   "sosa": 1803,
+   "prenoms": "Anne",
+   "nom": "Dupeu",
+   "deces": "avant août 1728",
+   "note": "Elle est morte avant le mariage de sa fille.",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jacques Delacour et Marie Anne Minet, Boynes, 4 août 1728",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ]
   },
   {
    "sosa": 1816,
@@ -11999,6 +12292,110 @@
    "dit": "Il est le fils de Jacques Moreau et de Louise Lebègue. Son parrain est Pierre Pointo et sa marraine Aimée Moreau. Ils ne savent pas signer. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/2, image 19, à droite.",
    "fichier": "actes/1716-11-30-bapteme-moreau-pierre-coudray.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 août 1728",
+   "titre": "Mariage de Jacques Delacour et Marie Anne Minet",
+   "commune": "Boynes",
+   "dit": "Il est le fils de François de la Cour et de Jeanne de la Jarrage, présents tous les deux. Elle est la fille de Nicolas Minet et d'Anne Dupeu, morts tous les deux. Son oncle et son frère, qui s'appellent Nicolas Minet, l'assistent. Les deux mariés signent. Archives du Loiret, cote 3 NUM 50/9, image 210, à droite.",
+   "fichier": "actes/1728-08-04-mariage-delacour-minet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "2 septembre 1729",
+   "titre": "Baptême de Jacques Delacour",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Jacques de la Cour et de Marie Anne Minet. Le parrain, Nicolas Minet, et la marraine, Jeanne Dupeu, signent. Archives du Loiret, cote 3 NUM 50/9, image 246, à gauche.",
+   "fichier": "actes/1729-09-02-bapteme-delacour-jacques-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "14 février 1732",
+   "titre": "Baptême de Michel Barre",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Michel Barre et de Louise Boudin. Le parrain, Antoine Boudin, et la marraine, Marie Anne Barre, signent. Archives du Loiret, cote 3 NUM 50/9, image 356, à gauche.",
+   "fichier": "actes/1732-02-14-bapteme-barre-michel-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "14 février 1732",
+   "titre": "Baptême de Suzanne Gourdon",
+   "commune": "Boynes",
+   "dit": "Elle est la fille de Marc Gourdon et de Marie Anne Lemoine. Son parrain, François Boudin, signe. Sa marraine est Suzanne Vignon. Archives du Loiret, cote 3 NUM 50/9, image 356, à gauche.",
+   "fichier": "actes/1732-02-14-bapteme-gourdon-suzanne-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "8 septembre 1733",
+   "titre": "Sépulture de Jeanne de la Jarrage",
+   "commune": "Boynes",
+   "dit": "Elle est la veuve de François de la Cour, vigneron. Elle a soixante-trois ans. Ses fils François et Jacques sont présents, avec ses gendres Étienne Seigneur et Jacques Vigneau. Archives du Loiret, cote 3 NUM 50/10, image 40, à gauche.",
+   "fichier": "actes/1733-09-08-sepulture-jarrage-jeanne-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "2 octobre 1734",
+   "titre": "Baptême de Jacques Sébastien Delacour",
+   "commune": "Boynes",
+   "dit": "Il est le fils de Jacques de la Cour et de Marie Anne Minet. Son parrain est Sébastien Boussard et sa marraine Catherine de la Cour. Ils ne savent pas signer. Archives du Loiret, cote 3 NUM 50/10, image 77, à gauche.",
+   "fichier": "actes/1734-10-02-bapteme-delacour-jacques-sebastien-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "18 septembre 1738",
+   "titre": "Sépulture de Jacques Delacour",
+   "commune": "Boynes",
+   "dit": "Il meurt le matin même, à trente-deux ans. Son frère François et son beau-frère Étienne Seigneur signent. Archives du Loiret, cote 3 NUM 50/10, image 205, à gauche.",
+   "fichier": "actes/1738-09-18-sepulture-delacour-jacques-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 septembre 1739",
+   "titre": "Remariage de Marie Anne Minet avec Jacques Gauchet",
+   "commune": "Boynes",
+   "dit": "Elle est la veuve de Jacques de la Cour. Il est le fils de Jean Gauchet, vigneron. Nicolas Minet, son frère, et Nicolas Minet, son oncle, sont présents. Archives du Loiret, cote 3 NUM 50/10, image 236, à droite.",
+   "fichier": "actes/1739-09-15-mariage-gauchet-minet-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "30 janvier 1751",
+   "titre": "Baptême de Louis Pierre Longuet",
+   "commune": "Boynes",
+   "dit": "Il est né le 26 janvier. Il est le fils de Pierre Longuet et de Marie Thérèse Minet. Son parrain, Louis Cauvin, est receveur des aides à Puiseaux. Sa marraine est la femme de Jacques Le Noir, notaire à Boynes. Archives du Loiret, cote 3 NUM 50/11, image 175, à gauche.",
+   "fichier": "actes/1751-01-30-bapteme-longuet-louis-pierre-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 février 1759",
+   "titre": "Mariage de Jacques Delacour et Suzanne Gourdon",
+   "commune": "Boynes",
+   "dit": "Il est mineur, fils de feu Jacques Delacour et de Marie Anne Minet. Elle est majeure, fille de Marc Gourdon et de Marie Anne Lemoine. Son beau-père Jacques Gaucher et sa mère l'assistent. Les parents de Suzanne et son frère Louis sont présents. Les mariés ne savent pas signer. Archives du Loiret, cote 3 NUM 50/12, image 147, à droite.",
+   "fichier": "actes/1759-02-26-mariage-delacour-gourdon-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "23 janvier 1779",
+   "titre": "Mariage de Pierre Longuet et Suzanne Delacour",
+   "commune": "Boynes",
+   "dit": "Il est majeur, fils de feu Pierre Longuet et de Thérèse Minet. Elle est mineure, fille de Jacques Delacour et de Suzanne Gourdon. Ils sont parents du trois au quatrième degré. L'archevêque accorde une dispense le 20 janvier. Les parents de Suzanne et la mère de Pierre sont présents. Archives du Loiret, cote 3 NUM 50/14, images 119 et 120.",
+   "fichier": "actes/1779-01-23-mariage-longuet-delacour-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "24 août 1822",
+   "titre": "Décès de Suzanne Delacour",
+   "commune": "Boynes",
+   "dit": "Elle a soixante-trois ans et elle est née à Boynes. Elle est la fille de feu Jacques Delacour et de feue Suzanne Gourdon. Son mari Pierre Longuet est cultivateur au hameau de Chalmon. Ses fils Nicolas Abraham et Benoît déclarent sa mort et ne savent pas signer. Acte n° 32. Archives du Loiret, cote 4 NUM 50/9, image 140, à droite.",
+   "fichier": "actes/1822-08-24-deces-delacour-suzanne-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 avril 1830",
+   "titre": "Décès de Louis Pierre Longuet",
+   "commune": "Boynes",
+   "dit": "Il meurt chez lui, Grande Rue, à cinq heures du matin. Il est vigneron. L'acte lui donne quatre-vingts ans. Il est le fils de feu Pierre Longuet et de Thérèse Minet. Il est veuf de Suzanne Delacour et il a épousé ensuite Catherine Laureau. Ses fils Benoît et Louis Étienne déclarent sa mort et ne savent pas signer. Acte n° 13. Archives du Loiret, cote 4 NUM 50/12, image 109, à droite.",
+   "fichier": "actes/1830-04-10-deces-longuet-louis-pierre-boynes.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -13839,7 +14236,7 @@
     {
      "sosa": 472,
      "titre": "Quatre fils à la mort de leur père",
-     "texte": "Michel Barre meurt à Boynes le 11 février 1803, à soixante et onze ans. Il est vigneron. Ses fils Jacques, Louis Eutrope, Jean et Charles sont présents.",
+     "texte": "Michel Barre meurt à Boynes le 11 février 1803. L'acte lui donne soixante et onze ans. Il est vigneron. Ses fils Jacques, Louis Eutrope, Jean et Charles sont présents.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
      "document": "Décès de Michel Barre, vigneron, 12 février 1803",
      "cle": "quatre-fils-a-la-mort-de-leur-pere",
@@ -14062,6 +14459,78 @@
      "image": "actes/1711-09-06-bapteme-moreau-pierre-coudray.png",
      "legende": "Baptême de Pierre Moreau, fils de Jean, 6 septembre 1711",
      "credit": "Archives départementales du Loiret, cote 140 O-SUPPL GG/1, image 74, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 451,
+     "titre": "Deux bébés baptisés le même jour, à la suite",
+     "texte": "Le 14 février 1732, le vicaire de Boynes baptise Michel Barre, puis Suzanne Gourdon. Les deux actes se suivent sur la même page. Cent cinquante-cinq ans plus tard, Maxime Longuet, qui descend d'elle, épouse Jeanne Amélie Sagot, qui descend de lui.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Baptême de Suzanne Gourdon, 14 février 1732",
+     "cle": "deux-bebes-baptises-le-meme-jour-a-la-suite",
+     "image": "actes/1732-02-14-bapteme-gourdon-suzanne-boynes.png",
+     "legende": "Baptême de Suzanne Gourdon, 14 février 1732",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/9, image 356, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 224,
+     "titre": "Il faut une dispense pour se marier entre parents",
+     "texte": "Pierre Longuet et Suzanne Delacour ont des ancêtres communs. Pour l'Église, ils sont trop proches. L'archevêque leur donne une dispense le 20 janvier 1779, et ils se marient trois jours plus tard.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Pierre Longuet et Suzanne Delacour, 23 janvier 1779",
+     "cle": "il-faut-une-dispense-pour-se-marier-entre-parents",
+     "image": "actes/1779-01-23-mariage-longuet-delacour-boynes.png",
+     "legende": "Mariage de Pierre Longuet et Suzanne Delacour, 23 janvier 1779",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/14, images 119 et 120",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 224,
+     "titre": "Un parrain receveur des impôts",
+     "texte": "Louis Pierre Longuet est baptisé à Boynes le 30 janvier 1751. Son parrain est receveur des aides à Puiseaux : il encaisse un impôt, surtout sur le vin. Sa marraine est la femme du notaire.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Baptême de Louis Pierre Longuet, 30 janvier 1751",
+     "cle": "un-parrain-receveur-des-impots",
+     "image": "actes/1751-01-30-bapteme-longuet-louis-pierre-boynes.png",
+     "legende": "Baptême de Louis Pierre Longuet, 30 janvier 1751",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/11, image 175, à gauche",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 224,
+     "titre": "Le vigneron de la Grande Rue",
+     "texte": "Louis Pierre Longuet meurt chez lui, Grande Rue à Boynes, le 10 avril 1830. Il a soixante-dix-neuf ans. L'acte dit quatre-vingts. Deux de ses fils, vignerons eux aussi, déclarent sa mort.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès de Louis Pierre Longuet, 10 avril 1830",
+     "cle": "le-vigneron-de-la-grande-rue",
+     "image": "actes/1830-04-10-deces-longuet-louis-pierre-boynes.png",
+     "legende": "Décès de Louis Pierre Longuet, 10 avril 1830",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 50/12, image 109, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 901,
+     "titre": "Veuve avec un fils, elle se remarie au bout d'un an",
+     "texte": "Jacques Delacour meurt le 18 septembre 1738, à trente-deux ans. Marie Anne Minet épouse Jacques Gauchet le 15 septembre 1739. Vingt ans plus tard, ce beau-père assiste son fils à son mariage.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Remariage de Marie Anne Minet avec Jacques Gauchet, 15 septembre 1739",
+     "cle": "veuve-avec-un-fils-elle-se-remarie-au-bout-d-un-an",
+     "image": "actes/1739-09-15-mariage-gauchet-minet-boynes.png",
+     "legende": "Remariage de Marie Anne Minet avec Jacques Gauchet, 15 septembre 1739",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/10, image 236, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 900,
+     "titre": "En 1728, le mari et la femme signent",
+     "texte": "Jacques Delacour et Marie Anne Minet signent leur acte de mariage. Leur fils Jacques, marié en 1759, ne sait pas signer.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Jacques Delacour et Marie Anne Minet, 4 août 1728",
+     "cle": "en-1728-le-mari-et-la-femme-signent",
+     "image": "actes/1728-08-04-mariage-delacour-minet-boynes.png",
+     "legende": "Mariage de Jacques Delacour et Marie Anne Minet, 4 août 1728",
+     "credit": "Archives départementales du Loiret, cote 3 NUM 50/9, image 210, à droite",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
