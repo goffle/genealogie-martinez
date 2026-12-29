@@ -10770,16 +10770,17 @@
   },
   {
    "date": "1914",
-   "titre": "Placide Gaspard Longuet dans les registres de l'armée",
+   "titre": "Fiche militaire de Placide Gaspard Longuet",
    "commune": "Yèvre-la-Ville",
-   "dit": "L'index le dit né en 1894 à Yèvre-la-Ville, cultivateur, sachant lire et écrire. Il est de la classe 1914, bureau d'Orléans, registre 1 R 82067, matricule 408. La fiche n'a pas été ouverte.",
-   "lien": "https://donnees.culture.gouv.fr/?nom=Longuet&prenoms=Placide+Gaspard&op=Rechercher"
+   "dit": "Il est né le 16 août 1894 à Yèvre-la-Ville, cultivateur, fils de Maxime Léopold et de Jeanne Amélie Sagot. Il mesure 1,69 mètre. Le 8 avril 1915, à Vauquois, un éclat d'obus le blesse au pied gauche. Le 25 septembre 1915, il disparaît à Aubérive-sur-Suippe. Il est prisonnier à Giessen, en Allemagne, et rentre le 15 décembre 1918. Archives du Loiret, cote 1 R 82067, image 428, à gauche, matricule 408.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
+   "fichier": "actes/1914-fiche-militaire-longuet-placide.png"
   },
   {
    "date": "1905",
    "titre": "Isidore Jules Lefèvre dans les registres de l'armée",
    "commune": "Saint-Paul-aux-Bois",
-   "dit": "L'index le dit né en 1885, cultivateur, sachant lire et écrire. Il est de la classe 1905, bureau de Laon, registre 1R2_0186, matricule 369. L'index ne donne pas son régiment et la fiche n'a pas été ouverte.",
+   "dit": "L'index le dit né en 1885, cultivateur, sachant lire et écrire. Il est de la classe 1905, bureau de Laon, registre 1R2_0186, matricule 369. Sa fiche est dans le document « Isidore Jules Lefèvre, fiche militaire ».",
    "lien": "https://donnees.culture.gouv.fr/?nom=Lefevre&prenoms=Isidore+Jules&code_dept_naissance=02&op=Rechercher"
   },
   {
@@ -10865,15 +10866,17 @@
    "date": "1936",
    "titre": "L'usine Babcock et Wilcox",
    "commune": "La Courneuve",
-   "dit": "L'usine emploie 540 personnes en 1914 et 800 en 1936. Ses bâtiments longent les rues Émile-Zola, Raspail et Krüger. Les Martinez habitent 26 rue Raspail en 1936.",
-   "lien": "https://uk.tourisme93.com/babcock-wilcox.html"
+   "dit": "L'usine emploie 540 personnes en 1914 et 800 en 1936. Ses bâtiments longent les rues Émile-Zola, Raspail et Krüger. Les Martinez habitent 26 rue Raspail en 1936. La photo montre la rue des Usines-Babcock en juillet 2022. Photo de Chabe01, Wikimedia Commons, licence CC BY-SA 4.0.",
+   "lien": "https://uk.tourisme93.com/babcock-wilcox.html",
+   "fichier": "actes/2022-rue-des-usines-babcock-la-courneuve.jpg"
   },
   {
    "date": "1922",
    "titre": "Saint-Aubin et Saint-Paul-aux-Bois, villages détruits",
    "commune": "Saint-Paul-aux-Bois et Saint-Aubin",
-   "dit": "Quatre ans après la guerre, l'annuaire du commerce Didot-Bottin écrit « Village détruit » sous le nom de Saint-Aubin et sous celui de Saint-Paul-aux-Bois. Il annonce 525 habitants à Saint-Paul et 305 à Saint-Aubin. Les deux communes ont reçu la croix de guerre en octobre 1920.",
-   "lien": "https://www.google.fr/books/edition/Annuaire_du_commerce_Didot_Bottin/3YmHTNq9JdEC?gbpv=1&pg=RA18-PA62"
+   "dit": "Quatre ans après la guerre, l'annuaire du commerce Didot-Bottin écrit « Village détruit » sous le nom de Saint-Aubin et sous celui de Saint-Paul-aux-Bois. Il annonce 525 habitants à Saint-Paul et 305 à Saint-Aubin. Les deux communes ont reçu la croix de guerre en octobre 1920. Annuaire du commerce Didot-Bottin, 1922, page 62, numérisé par Google.",
+   "lien": "https://www.google.fr/books/edition/Annuaire_du_commerce_Didot_Bottin/3YmHTNq9JdEC?gbpv=1&pg=RA18-PA62",
+   "fichier": "actes/1922-annuaire-saint-aubin-saint-paul.png"
   },
   {
    "date": "6 juillet 1880",
@@ -12119,6 +12122,13 @@
      "texte": "En 1753, Jacques Marchand signe son acte de mariage. Son père Jean déclare ne pas savoir signer. En 1802, les deux enfants de Jacques signent son acte de décès.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
      "document": "Mariage de Jacques Marchand et Marguerite Lepage, 20 novembre 1753"
+    },
+    {
+     "sosa": 14,
+     "titre": "Placide Longuet est blessé, puis plus de trois ans prisonnier",
+     "texte": "Placide est le frère de Léon Paul Longuet. Un éclat d'obus le blesse à Vauquois en avril 1915. Il repart au front en juillet. Il disparaît le 25 septembre et reste prisonnier en Allemagne jusqu'en décembre 1918.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/registres-matricules-militaires",
+     "document": "Fiche militaire de Placide Gaspard Longuet, 1914"
     }
    ]
   },
