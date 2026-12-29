@@ -1916,10 +1916,14 @@
    "sosa": 86,
    "prenoms": "Louis Frédéric",
    "nom": "Blondeaux",
-   "naissance": "1810",
+   "naissance": "5 novembre 1810",
    "deces": "1879",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Frédéric Blondeaux et Octavie Hénon, Saint-Paul-aux-Bois, 20 février 1838",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/123"
+    },
     {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
@@ -1929,16 +1933,22 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "20 février 1838 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 87,
    "prenoms": "Marie Louise Octavie",
    "nom": "Hénon",
-   "naissance": "1816",
+   "naissance": "5 mai 1816",
    "deces": "29 décembre 1843",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Frédéric Blondeaux et Octavie Hénon, Saint-Paul-aux-Bois, 20 février 1838",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/123"
+    },
     {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 1863, n° 48 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/85"
@@ -1947,7 +1957,10 @@
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Fileuse",
+   "mariage": "20 février 1838 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 88,
@@ -2081,6 +2094,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
+    },
+    {
      "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
     },
@@ -2093,10 +2110,12 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "naissance": "vers 1808",
+   "naissance": "10 octobre 1808",
    "deces": "après 1866",
    "metier": "Berger",
-   "note": "Les actes de 1864 et 1866 l'appellent Alexandre. Il habite Selens."
+   "note": "Les actes de 1864 et 1866 l'appellent Alexandre. La table des naissances de Selens écrit 11 novembre 1808 ; le registre lui-même est perdu.",
+   "lieu_naissance": "Selens, Aisne",
+   "mariage": "20 avril 1830 à Selens"
   },
   {
    "sosa": 95,
@@ -2105,6 +2124,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
+    },
+    {
      "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
     },
@@ -2117,9 +2140,12 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "naissance": "vers 1810",
+   "naissance": "2 août 1810",
    "deces": "après 1866",
-   "note": "L'acte de 1866 l'appelle Marie Rose Adèle."
+   "note": "L'acte de 1866 l'appelle Marie Rose Adèle.",
+   "lieu_naissance": "Selens, Aisne",
+   "metier": "Fileuse",
+   "mariage": "20 avril 1830 à Selens"
   },
   {
    "sosa": 96,
@@ -2968,10 +2994,18 @@
    "sosa": 162,
    "prenoms": "Antoine Gervais",
    "nom": "Coquelet",
-   "naissance": "1767",
+   "naissance": "2 février 1767 (baptême)",
    "deces": "1842",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+    },
+    {
+     "nom": "Baptême d'Antoine Coquelet, Saint-Aubin, 2 février 1767",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -2980,16 +3014,27 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "23 avril 1793 à Saint-Aubin",
+   "note": "L'acte de baptême l'appelle Antoine, l'acte de mariage Gervais. Les parents sont les mêmes."
   },
   {
    "sosa": 163,
    "prenoms": "Prudencienne",
    "nom": "Mouy",
-   "naissance": "1767",
+   "naissance": "14 janvier 1767",
    "deces": "1854",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+    },
+    {
+     "nom": "Naissance de Prudencienne Mouy, Saint-Aubin, 14 janvier 1767",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
@@ -2998,16 +3043,22 @@
      "nom": "Arbre de Jacques Moulin (Geneanet)",
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "23 avril 1793 à Saint-Aubin"
   },
   {
    "sosa": 168,
    "prenoms": "Jean Pierre Eustache, dit Pierre",
    "nom": "Poittevin",
-   "naissance": "1790",
+   "naissance": "25 août 1790",
    "deces": "1869",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    },
     {
      "nom": "Acte de décès de François Victor Poittevin, Saint-Paul-aux-Bois, 1862, n° 24",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/56"
@@ -3017,16 +3068,22 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Rentier à Blérancourt en 1862"
+   "metier": "Rentier à Blérancourt en 1862",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "30 avril 1811 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 169,
    "prenoms": "Marie Élisabeth Marguerite",
    "nom": "Nouvian",
-   "naissance": "vers 1792",
+   "naissance": "30 novembre 1791",
    "deces": "1856",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    },
     {
      "nom": "Acte de décès de François Victor Poittevin, Saint-Paul-aux-Bois, 1862, n° 24",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/56"
@@ -3035,7 +3092,8 @@
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "mariage": "30 avril 1811 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 170,
@@ -3074,71 +3132,132 @@
   },
   {
    "sosa": 172,
-   "prenoms": "Antoine Patrice Laurent, dit Louis",
+   "prenoms": "Louis Patrice Laurent",
    "nom": "Blondeaux",
-   "naissance": "1779",
-   "deces": "1834",
-   "preuve": "arbre",
+   "naissance": "10 décembre 1779",
+   "deces": "24 mai 1834",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Louis Patrice Laurent Blondeaux, Saint-Paul-aux-Bois, 24 mai 1834",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/13"
+    },
+    {
+     "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Tisserand",
+   "mariage": "13 février 1798 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 173,
    "prenoms": "Marie Catherine",
    "nom": "Bayart",
-   "naissance": "1773",
-   "deces": "1832",
-   "preuve": "arbre",
+   "naissance": "2 avril 1773",
+   "deces": "16 mars 1832",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Catherine Bayart, Saint-Paul-aux-Bois, 16 mars 1832",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/180"
+    },
+    {
+     "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+    },
+    {
+     "nom": "Baptême de Marie Catherine Bayart, Saint-Paul-aux-Bois, 2 avril 1773",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "13 février 1798 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 174,
-   "prenoms": "Antoine",
-   "nom": "Henon",
-   "naissance": "1773",
-   "deces": "1835",
-   "preuve": "arbre",
+   "prenoms": "Antoine Noël",
+   "nom": "Hénon",
+   "naissance": "25 mars 1773",
+   "deces": "janvier 1835",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès d'Antoine Noël Hénon, Saint-Paul-aux-Bois, 27 janvier 1835",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
+    },
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Faucoucourt, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Garde forestier",
+   "mariage": "6 juin 1813 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 175,
    "prenoms": "Marie Thérèse",
-   "nom": "Goudemand",
-   "naissance": "vers 1783",
-   "deces": "1868",
-   "preuve": "arbre",
+   "nom": "Goudmant",
+   "naissance": "24 janvier 1788",
+   "deces": "mars 1868",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+    },
+    {
+     "nom": "Décès de Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 3 mars 1868",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "6 juin 1813 à Saint-Paul-aux-Bois",
+   "note": "Les actes écrivent aussi Goudment et Goudemand."
   },
   {
    "sosa": 183,
    "prenoms": "Marie Louise Clothilde",
    "nom": "Leclerc",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Décès de Marie Louise Clotilde Leclerc, Saint-Paul-aux-Bois, 20 mai 1834",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/12"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "3 juin 1768",
+   "lieu_naissance": "Bourguignon, Aisne",
+   "deces": "mai 1834",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Fileuse",
+   "note": "Le prénom, le nom et la commune correspondent. Aucun acte lu ne dit encore qu'elle est la mère de Marie Louise Sophie."
   },
   {
    "sosa": 184,
@@ -3147,6 +3266,10 @@
    "deces": "après 1842",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Alexis Fressart et Élisabeth Boivin, Saint-Paul-aux-Bois, 15 mai 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+    },
     {
      "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
@@ -3162,7 +3285,8 @@
    ],
    "naissance": "vers 1788",
    "metier": "Manouvrier",
-   "note": "Il habite Soissons en 1842."
+   "note": "Il habite Soissons en 1842.",
+   "mariage": "15 mai 1811 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 185,
@@ -3170,6 +3294,10 @@
    "nom": "Boivin",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Alexis Fressart et Élisabeth Boivin, Saint-Paul-aux-Bois, 15 mai 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+    },
     {
      "nom": "Décès de Marie Élisabeth Boivin, Saint-Paul-aux-Bois, 7 février 1825",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/239"
@@ -3190,18 +3318,23 @@
    "deces": "6 février 1825",
    "naissance": "vers 1783",
    "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
-   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "15 mai 1811 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 186,
    "prenoms": "Nicolas François",
    "nom": "Campagne",
    "preuve": "acte",
-   "naissance": "vers 1793",
+   "naissance": "2 juillet 1792",
    "deces": "après 1864",
    "metier": "Manouvrier",
-   "note": "À soixante-dix ans environ, il est témoin au mariage de son petit-fils Élisée.",
+   "note": "C'est un enfant de l'hôpital de Soissons. Ses parents ne sont pas connus. À soixante-douze ans, il est témoin au mariage de son petit-fils Élisée.",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
+    },
     {
      "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
@@ -3214,16 +3347,21 @@
      "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
     }
-   ]
+   ],
+   "mariage": "19 octobre 1814 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 187,
    "prenoms": "Marie Thérèse Rosalie",
    "nom": "Malud",
    "preuve": "acte",
-   "naissance": "vers 1792",
+   "naissance": "19 septembre 1791",
    "deces": "après 1842",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
+    },
     {
      "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
@@ -3232,33 +3370,97 @@
      "nom": "Naissance d'Angélique Julie Campagne, Saint-Paul-aux-Bois, 17 mai 1817",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/13"
     }
-   ]
+   ],
+   "mariage": "19 octobre 1814 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 188,
    "prenoms": "Emmanuel",
    "nom": "Marechal",
-   "naissance": "1773",
-   "deces": "1849",
-   "preuve": "arbre",
+   "naissance": "4 septembre 1773",
+   "deces": "2 août 1849",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
+    },
+    {
+     "nom": "Baptême d'Emmanuel Maréchal, Saint-Paul-aux-Bois, 4 septembre 1773",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/127"
+    },
+    {
+     "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+    },
+    {
+     "nom": "Décès d'Emmanuel Maréchal, Selens, 3 août 1849",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/91"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Selens, Aisne",
+   "metier": "Berger",
+   "mariage": "26 juin 1792 à Selens"
   },
   {
    "sosa": 189,
    "prenoms": "Marie Élisabeth",
    "nom": "Duchemin",
-   "naissance": "1770",
+   "naissance": "11 avril 1770",
    "deces": "1837",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
+    },
+    {
+     "nom": "Baptême de Marie Élisabeth Duchemin, Selens, 11 avril 1770",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
+    },
+    {
+     "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ],
+   "lieu_naissance": "Selens, Aisne",
+   "metier": "Fileuse",
+   "mariage": "26 juin 1792 à Selens"
+  },
+  {
+   "sosa": 190,
+   "prenoms": "Maurice",
+   "nom": "Laire",
+   "preuve": "acte",
+   "metier": "Valet de labour à Selens",
+   "deces": "après avril 1830",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
+    }
+   ]
+  },
+  {
+   "sosa": 191,
+   "prenoms": "Marie Élisabeth",
+   "nom": "Sellier",
+   "preuve": "acte",
+   "metier": "Fileuse",
+   "deces": "après avril 1830",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
     }
    ]
   },
@@ -4382,6 +4584,450 @@
     }
    ],
    "deces": "avant 1856"
+  },
+  {
+   "sosa": 324,
+   "prenoms": "Laurent",
+   "nom": "Coquelet",
+   "preuve": "recoupe",
+   "metier": "Tisserand, puis manouvrier",
+   "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+    },
+    {
+     "nom": "Baptême d'Antoine Coquelet, Saint-Aubin, 2 février 1767",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+    }
+   ]
+  },
+  {
+   "sosa": 325,
+   "prenoms": "Barbe",
+   "nom": "Fressart",
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+    },
+    {
+     "nom": "Baptême d'Antoine Coquelet, Saint-Aubin, 2 février 1767",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+    }
+   ]
+  },
+  {
+   "sosa": 326,
+   "prenoms": "Lucien",
+   "nom": "Mouy",
+   "preuve": "recoupe",
+   "metier": "Laboureur",
+   "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+    },
+    {
+     "nom": "Naissance de Prudencienne Mouy, Saint-Aubin, 14 janvier 1767",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+    }
+   ]
+  },
+  {
+   "sosa": 327,
+   "prenoms": "Marguerite",
+   "nom": "Laloue",
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+    },
+    {
+     "nom": "Naissance de Prudencienne Mouy, Saint-Aubin, 14 janvier 1767",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+    }
+   ]
+  },
+  {
+   "sosa": 336,
+   "prenoms": "Joseph",
+   "nom": "Poittevin",
+   "preuve": "acte",
+   "metier": "Cultivateur",
+   "deces": "avant avril 1811",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    }
+   ]
+  },
+  {
+   "sosa": 337,
+   "prenoms": "Angélique",
+   "nom": "Dequirez",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    }
+   ]
+  },
+  {
+   "sosa": 338,
+   "prenoms": "Guillaume",
+   "nom": "Nouvian",
+   "preuve": "acte",
+   "metier": "Cultivateur",
+   "naissance": "vers 1757",
+   "deces": "après avril 1811",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    }
+   ]
+  },
+  {
+   "sosa": 339,
+   "prenoms": "Élisabeth",
+   "nom": "Nicq",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    }
+   ]
+  },
+  {
+   "sosa": 344,
+   "prenoms": "Antoine Patrice",
+   "nom": "Blondeaux",
+   "preuve": "acte",
+   "metier": "Cultivateur",
+   "deces": "avant 1798",
+   "sources": [
+    {
+     "nom": "Décès de Louis Patrice Laurent Blondeaux, Saint-Paul-aux-Bois, 24 mai 1834",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/13"
+    },
+    {
+     "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+    }
+   ]
+  },
+  {
+   "sosa": 345,
+   "prenoms": "Marie Anne Rose",
+   "nom": "Laloue",
+   "preuve": "acte",
+   "deces": "avant 1798",
+   "sources": [
+    {
+     "nom": "Décès de Louis Patrice Laurent Blondeaux, Saint-Paul-aux-Bois, 24 mai 1834",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/13"
+    },
+    {
+     "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+    }
+   ]
+  },
+  {
+   "sosa": 346,
+   "prenoms": "François",
+   "nom": "Bayart",
+   "preuve": "acte",
+   "metier": "Manouvrier, puis cultivateur",
+   "deces": "après 1798",
+   "sources": [
+    {
+     "nom": "Décès de Marie Catherine Bayart, Saint-Paul-aux-Bois, 16 mars 1832",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/180"
+    },
+    {
+     "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+    },
+    {
+     "nom": "Baptême de Marie Catherine Bayart, Saint-Paul-aux-Bois, 2 avril 1773",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
+    }
+   ]
+  },
+  {
+   "sosa": 347,
+   "prenoms": "Cécile",
+   "nom": "Raverdy",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Décès de Marie Catherine Bayart, Saint-Paul-aux-Bois, 16 mars 1832",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/180"
+    },
+    {
+     "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+    },
+    {
+     "nom": "Baptême de Marie Catherine Bayart, Saint-Paul-aux-Bois, 2 avril 1773",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
+    }
+   ]
+  },
+  {
+   "sosa": 348,
+   "prenoms": "Antoine Noël",
+   "nom": "Hénon",
+   "preuve": "acte",
+   "metier": "Berger",
+   "sources": [
+    {
+     "nom": "Décès d'Antoine Noël Hénon, Saint-Paul-aux-Bois, 27 janvier 1835",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
+    },
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+    }
+   ]
+  },
+  {
+   "sosa": 349,
+   "prenoms": "Marie Françoise",
+   "nom": "Cuvereaux",
+   "preuve": "acte",
+   "deces": "20 novembre 1786",
+   "lieu_deces": "Faucoucourt, Aisne",
+   "sources": [
+    {
+     "nom": "Décès d'Antoine Noël Hénon, Saint-Paul-aux-Bois, 27 janvier 1835",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
+    },
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+    }
+   ]
+  },
+  {
+   "sosa": 350,
+   "prenoms": "Nicolas",
+   "nom": "Goudmant",
+   "preuve": "acte",
+   "deces": "4 décembre 1806",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+    },
+    {
+     "nom": "Décès de Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 3 mars 1868",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
+    }
+   ]
+  },
+  {
+   "sosa": 351,
+   "prenoms": "Marie Joseph Élisabeth",
+   "nom": "Baudry",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+    },
+    {
+     "nom": "Décès de Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 3 mars 1868",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
+    }
+   ]
+  },
+  {
+   "sosa": 366,
+   "prenoms": "Jean",
+   "nom": "Leclerc",
+   "preuve": "recoupe",
+   "metier": "Manouvrier à Bourguignon",
+   "deces": "avant 1834",
+   "sources": [
+    {
+     "nom": "Décès de Marie Louise Clotilde Leclerc, Saint-Paul-aux-Bois, 20 mai 1834",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/12"
+    }
+   ]
+  },
+  {
+   "sosa": 367,
+   "prenoms": "Marie Louise Gabrielle",
+   "nom": "Graux",
+   "preuve": "recoupe",
+   "deces": "avant 1834",
+   "sources": [
+    {
+     "nom": "Décès de Marie Louise Clotilde Leclerc, Saint-Paul-aux-Bois, 20 mai 1834",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/12"
+    }
+   ]
+  },
+  {
+   "sosa": 368,
+   "prenoms": "Antoine",
+   "nom": "Fressart",
+   "preuve": "acte",
+   "metier": "Sabotier à Saint-Aubin",
+   "deces": "avant mai 1811",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fressart et Élisabeth Boivin, Saint-Paul-aux-Bois, 15 mai 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+    }
+   ]
+  },
+  {
+   "sosa": 369,
+   "prenoms": "Marie Françoise",
+   "nom": "Fontaine",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fressart et Élisabeth Boivin, Saint-Paul-aux-Bois, 15 mai 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+    }
+   ]
+  },
+  {
+   "sosa": 370,
+   "prenoms": "François",
+   "nom": "Boivin",
+   "preuve": "acte",
+   "deces": "avant mai 1811",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fressart et Élisabeth Boivin, Saint-Paul-aux-Bois, 15 mai 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+    }
+   ]
+  },
+  {
+   "sosa": 371,
+   "prenoms": "Élisabeth",
+   "nom": "Duchemin",
+   "preuve": "acte",
+   "deces": "avant mai 1811",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fressart et Élisabeth Boivin, Saint-Paul-aux-Bois, 15 mai 1811",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+    }
+   ]
+  },
+  {
+   "sosa": 374,
+   "prenoms": "Jean Baptiste",
+   "nom": "Malud",
+   "preuve": "acte",
+   "deces": "après octobre 1814",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
+    }
+   ]
+  },
+  {
+   "sosa": 375,
+   "prenoms": "Marie Thérèse",
+   "nom": "Lauda",
+   "preuve": "acte",
+   "deces": "après octobre 1814",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
+    }
+   ]
+  },
+  {
+   "sosa": 376,
+   "prenoms": "Pierre André",
+   "nom": "Maréchal",
+   "preuve": "acte",
+   "metier": "Berger",
+   "sources": [
+    {
+     "nom": "Baptême d'Emmanuel Maréchal, Saint-Paul-aux-Bois, 4 septembre 1773",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/127"
+    },
+    {
+     "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+    },
+    {
+     "nom": "Décès d'Emmanuel Maréchal, Selens, 3 août 1849",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/91"
+    }
+   ]
+  },
+  {
+   "sosa": 377,
+   "prenoms": "Élisabeth",
+   "nom": "Fressart",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême d'Emmanuel Maréchal, Saint-Paul-aux-Bois, 4 septembre 1773",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/127"
+    },
+    {
+     "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+    },
+    {
+     "nom": "Décès d'Emmanuel Maréchal, Selens, 3 août 1849",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/91"
+    }
+   ]
+  },
+  {
+   "sosa": 378,
+   "prenoms": "Côme Daniel",
+   "nom": "Duchemin",
+   "preuve": "acte",
+   "metier": "Charpentier à Selens",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Élisabeth Duchemin, Selens, 11 avril 1770",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
+    },
+    {
+     "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+    }
+   ]
+  },
+  {
+   "sosa": 379,
+   "prenoms": "Cécile",
+   "nom": "Courson",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Élisabeth Duchemin, Selens, 11 avril 1770",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
+    },
+    {
+     "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+    }
+   ]
   },
   {
    "sosa": 384,
@@ -5642,9 +6288,17 @@
    "prenoms": "Jacques",
    "nom": "Dorbais",
    "naissance": "23 février 1707 (baptême)",
-   "deces": "1756",
+   "deces": "mai 1756",
    "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Sépulture de Jacques Dorbais, charron, Villegruis, 22 mai 1756",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+    },
+    {
+     "nom": "Mariage de Claude Frisson et Marie Anne Dorbais, Villegruis, 21 juin 1756",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+    },
     {
      "nom": "Mariage de Jacques Dorbais et Anne Bourbonneux, Villegruis, 7 février 1730",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
@@ -5660,7 +6314,9 @@
    ],
    "lieu_naissance": "Villegruis, Seine-et-Marne",
    "mariage": "7 février 1730 à Villegruis",
-   "note": "Ses actes sont lus. Celui qui le donne pour père de Germain Dorbais, né vers 1736, ne l'est pas encore."
+   "note": "Aucun acte lu ne dit que le Germain Dorbais marié à Marie Radegonde Maudier est son fils. Mais en 1756, il a bien un fils qui s'appelle Germain.",
+   "lieu_deces": "Villegruis, Seine-et-Marne",
+   "metier": "Charron"
   },
   {
    "sosa": 873,
@@ -5670,6 +6326,10 @@
    "deces": "1748",
    "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Claude Frisson et Marie Anne Dorbais, Villegruis, 21 juin 1756",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+    },
     {
      "nom": "Mariage de Jacques Dorbais et Anne Bourbonneux, Villegruis, 7 février 1730",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
@@ -5685,7 +6345,7 @@
    ],
    "lieu_naissance": "Villegruis, Seine-et-Marne",
    "mariage": "7 février 1730 à Villegruis",
-   "note": "Ses actes sont lus. Celui qui la donne pour mère de Germain Dorbais, né vers 1736, ne l'est pas encore."
+   "note": "Aucun acte lu ne dit que le Germain Dorbais marié à Marie Radegonde Maudier est son fils."
   },
   {
    "sosa": 874,
@@ -5715,29 +6375,49 @@
    "sosa": 884,
    "prenoms": "Jean",
    "nom": "Millot",
-   "naissance": "1698",
-   "deces": "après 1736",
-   "preuve": "arbre",
+   "naissance": "vers 1698",
+   "deces": "après mars 1771",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Madeleine Rable, Lumigny, 12 mars 1771",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Maréchal",
+   "mariage": "5 juillet 1723 à Lumigny"
   },
   {
    "sosa": 885,
    "prenoms": "Marie Madeleine",
    "nom": "Rable",
    "naissance": "vers 1701",
-   "deces": "1771",
-   "preuve": "arbre",
+   "deces": "11 mars 1771",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Madeleine Rable, Lumigny, 12 mars 1771",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "mariage": "5 juillet 1723 à Lumigny"
   },
   {
    "sosa": 886,
@@ -6587,6 +7267,10 @@
    "preuve": "recoupe",
    "sources": [
     {
+     "nom": "Sépulture de Marie Montigny, veuve Dorbais, Villegruis, 24 décembre 1756",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+    },
+    {
      "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
     },
@@ -6600,15 +7284,20 @@
     }
    ],
    "lieu_naissance": "Villegruis, Seine-et-Marne",
-   "mariage": "27 novembre 1703 à Villegruis"
+   "mariage": "27 novembre 1703 à Villegruis",
+   "metier": "Charron"
   },
   {
    "sosa": 1745,
    "prenoms": "Marie",
    "nom": "Montigny",
-   "deces": "1756",
+   "deces": "23 décembre 1756",
    "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Sépulture de Marie Montigny, veuve Dorbais, Villegruis, 24 décembre 1756",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+    },
     {
      "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
@@ -6618,7 +7307,8 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "mariage": "27 novembre 1703 à Villegruis"
+   "mariage": "27 novembre 1703 à Villegruis",
+   "lieu_deces": "Villegruis, Seine-et-Marne"
   },
   {
    "sosa": 1746,
@@ -6659,13 +7349,18 @@
    "prenoms": "Claude",
    "nom": "Millot",
    "deces": "1733",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Maréchal"
   },
   {
    "sosa": 1769,
@@ -6685,21 +7380,30 @@
    "prenoms": "Louis",
    "nom": "Rable",
    "deces": "avant 1723",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Le prénom se lit mal sur l'acte de mariage de sa fille : peut-être Denis. L'arbre d'Eric Flagey l'appelle Louis."
   },
   {
    "sosa": 1771,
    "prenoms": "Madeleine",
    "nom": "Boucher",
    "deces": "avant 1723",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -7323,7 +8027,7 @@
   {
    "sosa": 8,
    "titre": "Les Martinez Portero de Cúllar",
-   "texte": "Luis a deux sœurs connues. La famille reconnaît le prénom d'Incarnacion. C'est un indice fort en faveur de ce Luis, car le prénom est rare en France, mais pas une preuve, et cela ne dit rien de Marie Lucienne Lefèvre. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. Il reste à trouver où et quand Isabel Portero est morte, et la date d'arrivée en France. Isabel Portero n'est dans aucune table des décès de La Courneuve de 1923 à 1942 (1E027/82, vue 132 ; 1E027/107, vue 57). Luis père n'y meurt pas non plus entre 1933 et 1942 : la table ne donne que deux Martinez, Martin et Robert (1E027/107, vue 49). Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents.",
+   "texte": "Luis a deux sœurs connues. La famille reconnaît le prénom d'Incarnacion. C'est un indice fort en faveur de ce Luis, car le prénom est rare en France, mais pas une preuve, et cela ne dit rien de Marie Lucienne Lefèvre. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. Il reste à trouver où et quand Isabel Portero est morte, et la date d'arrivée en France. Isabel Portero n'est dans aucune table des décès de La Courneuve de 1923 à 1942 (1E027/82, vue 132 ; 1E027/107, vue 57). Luis père n'y meurt pas non plus entre 1933 et 1942 : la table ne donne que deux Martinez, Martin et Robert (1E027/107, vue 49). Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents. À Aubervilliers, elle n'est pas non plus dans les tables des décès de 1923 à 1932 (1E001/264, vue 191) ni de 1933 à 1942 (1E001/297, vue 228). Luis père n'y meurt pas entre 1933 et 1942 : la table donne trois Martinez, un enfant mort-né, Carmen et Fernande (vue 190). Pour les Martinez de 1923 à 1932, les pages ne s'affichent pas.",
    "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
   },
   {
@@ -7628,6 +8332,10 @@
   "Barville-en-Gâtinais": [
    48.1116,
    2.401
+  ],
+  "Faucoucourt": [
+   49.5309,
+   3.4695
   ]
  },
  "actes": [
@@ -9317,6 +10025,206 @@
    "dit": "Il est fils de Germain Dorbais. Nicolas Dorbais est son parrain. La page est déchirée et le nom de la mère est abîmé. Page 20, en bas à droite.",
    "fichier": "actes/1676-02-04-bapteme-dorbais-ancien.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+  },
+  {
+   "date": "20 avril 1830",
+   "titre": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire",
+   "commune": "Selens",
+   "dit": "Il est berger, né à Selens le 10 octobre 1808 selon l'acte. Il est mineur, fils d'Emmanuel Maréchal, berger, et de Marie Élisabeth Duchemin, fileuse. Elle est fileuse, née à Selens le 2 août 1810, fille de Maurice Laire, valet de labour, et de Marie Élisabeth Sellier, fileuse. Les quatre parents sont présents. Les mariés ne savent pas signer. Vues 209 et 210, acte n° 8.",
+   "fichier": "actes/1830-04-20-mariage-marechal-laire.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
+  },
+  {
+   "date": "20 février 1838",
+   "titre": "Mariage de Louis Frédéric Blondeaux et Octavie Hénon",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a vingt-sept ans, il est cultivateur, né dans la commune le 5 novembre 1810. Elle a vingt et un ans, elle est fileuse, née le 5 mai 1816. Joseph Gabin Hénon, vingt-quatre ans, est témoin. Vues 123 et 124, acte n° 15.",
+   "fichier": "actes/1838-02-20-mariage-blondeaux-henon.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/123"
+  },
+  {
+   "date": "24 mai 1834",
+   "titre": "Décès de Louis Patrice Laurent Blondeaux",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est tisserand. Il meurt à six heures du matin. L'acte le dit né dans la commune le 10 décembre 1779, fils d'Antoine Patrice Blondeaux, cultivateur, et de Marie Anne Rose Laloue. Veuf, il s'était remarié avec Marie Anne Adélaïde Lebrun. Son frère François Joseph, charron, cinquante ans, déclare le décès. Vue 13, à gauche, acte n° 20.",
+   "fichier": "actes/1834-05-24-deces-blondeaux-louis.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/13"
+  },
+  {
+   "date": "16 mars 1832",
+   "titre": "Décès de Marie Catherine Bayart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle meurt à neuf heures et demie du matin, à cinquante-neuf ans. Elle est née dans la commune le 2 avril 1773, fille de François Bayart, cultivateur, et de Cécile Raverdy. Son mari, Louis Patrice Blondeaux, et son frère Pierre Bayart déclarent le décès. Vues 180 et 181, acte n° 12.",
+   "fichier": "actes/1832-03-16-deces-bayart.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/180"
+  },
+  {
+   "date": "13 février 1798",
+   "titre": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "L'acte est daté du 25 pluviôse an VI. Il a dix-huit ans, il est tisserand, et ses deux parents sont morts : Laurent Laloue est son tuteur. Elle a environ vingt-cinq ans, fille de François Bayart et de Cécile Raverdy. Il ne sait pas signer. Elle signe. Vue 29, à droite.",
+   "fichier": "actes/1798-02-13-mariage-blondeaux-bayart.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
+  },
+  {
+   "date": "2 avril 1773",
+   "titre": "Baptême de Marie Catherine Bayart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle est fille de François Bayart, manouvrier, et de Cécile Raverdy. Le laboureur Joseph Poitevin est son parrain. Marie Angélique Souaille, femme d'André Bayart, fermier du prieuré, est sa marraine. Vue 124, à gauche.",
+   "fichier": "actes/1773-04-02-bapteme-bayart.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
+  },
+  {
+   "date": "27 janvier 1835",
+   "titre": "Décès d'Antoine Noël Hénon",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est garde forestier et habite rue de Noyon. Il est né à Faucoucourt le 25 mars 1773, fils d'Antoine Noël Hénon, berger, et de Marie Françoise Cuvereaux. Vues 40 et 41, acte n° 7.",
+   "fichier": "actes/1835-01-27-deces-henon.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
+  },
+  {
+   "date": "6 juin 1813",
+   "titre": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a quarante ans, né à Faucoucourt. Son père est berger. Sa mère, Marie Françoise Cuvereaux, y est morte le 20 novembre 1786. Elle est née à Saint-Paul-aux-Bois le 24 janvier 1788, fille de Nicolas Goudmant, mort le 4 décembre 1806, et de Marie Joseph Élisabeth Baudry. La mariée signe. Vues 152 et 153, acte n° 34.",
+   "fichier": "actes/1813-06-06-mariage-henon-goudmant.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
+  },
+  {
+   "date": "3 mars 1868",
+   "titre": "Décès de Marie Thérèse Goudmant",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle est veuve et a quatre-vingts ans. L'acte nomme ses parents, Nicolas Goudmant et Marie Joseph Élisabeth Baudry. Son fils Joseph Gabin Hénon, cinquante-quatre ans, déclare le décès avec Antoine Victor Poittevin, trente et un ans, le mari de sa petite-fille. Vue 185, à gauche, acte n° 8.",
+   "fichier": "actes/1868-03-03-deces-goudmant.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
+  },
+  {
+   "date": "15 mai 1811",
+   "titre": "Mariage d'Alexis Fressart et Élisabeth Boivin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a vingt-quatre ans, fils d'Antoine Fressart, sabotier à Saint-Aubin, déjà mort, et de Marie Françoise Fontaine. Elle a vingt-huit ans, fille de François Boivin et d'Élisabeth Duchemin, morts tous les deux. Antoine Fressart, trente-neuf ans, frère du marié, est sabotier lui aussi. Les mariés ne savent pas écrire. Vues 77 et 78, acte n° 28.",
+   "fichier": "actes/1811-05-15-mariage-fressart-boivin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/77"
+  },
+  {
+   "date": "19 octobre 1814",
+   "titre": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "L'acte l'appelle Nicolas François, « surnommé Campagne », enfant de l'hôpital de Soissons, né le 2 juillet 1792. Il ne nomme pas de parents. Elle est née le 19 septembre 1791, fille de Jean Baptiste Malud et de Marie Thérèse Lauda, présents. Les mariés ne savent pas signer. Vues 206 et 207, acte n° 53.",
+   "fichier": "actes/1814-10-19-mariage-campagne-malud.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
+  },
+  {
+   "date": "30 avril 1811",
+   "titre": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est né dans la commune le 25 août 1790, fils de Joseph Poittevin, cultivateur, déjà mort, et d'Angélique Dequirez. Elle est née le 30 novembre 1791, fille de Guillaume Nouvian, cultivateur, et d'Élisabeth Nicq. Tous les deux sont mineurs. Elle signe, lui non. Vues 70 et 71, acte n° 22.",
+   "fichier": "actes/1811-04-30-mariage-poittevin-nouvian.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+  },
+  {
+   "date": "20 mai 1834",
+   "titre": "Décès de Marie Louise Clotilde Leclerc",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle est fileuse, elle a soixante-six ans et habite rue de Noyon. Elle est née à Bourguignon le 3 juin 1768, fille de Jean Leclerc, manouvrier, et de Marie Louise Gabrielle Graux. Elle est veuve de Jean Nicolas Ducellier, manouvrier. Son fils Jean Louis Ducellier déclare le décès. Vue 12, acte n° 18.",
+   "fichier": "actes/1834-05-20-deces-leclerc-clotilde.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/12"
+  },
+  {
+   "date": "4 septembre 1773",
+   "titre": "Baptême d'Emmanuel Maréchal",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est né le jour même, fils de Pierre André Maréchal, berger, et d'Élisabeth Fressart. Nicolas Boulet est son parrain, Cécile Clouet sa marraine. Vue 127, à droite.",
+   "fichier": "actes/1773-09-04-bapteme-marechal-emmanuel.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/127"
+  },
+  {
+   "date": "26 juin 1792",
+   "titre": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin",
+   "commune": "Selens",
+   "dit": "Il est berger, fils de Pierre André Maréchal, berger, et d'Élisabeth Fressart. Elle est fille de Côme Duchemin, charpentier, et de Cécile Courson. Les deux mariés signent. Vue 155.",
+   "fichier": "actes/1792-06-26-mariage-marechal-duchemin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+  },
+  {
+   "date": "11 avril 1770",
+   "titre": "Baptême de Marie Élisabeth Duchemin",
+   "commune": "Selens",
+   "dit": "Elle est née le jour même à une heure de l'après-midi, fille de Côme Daniel Duchemin, charpentier, et de Cécile Courson. Anne Charlotte Lefebvre l'a baptisée d'urgence à la maison. Sa grand-mère, Élisabeth Courson, remplace la marraine. Vue 22, à gauche.",
+   "fichier": "actes/1770-04-11-bapteme-duchemin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
+  },
+  {
+   "date": "3 août 1849",
+   "titre": "Décès d'Emmanuel Maréchal",
+   "commune": "Selens",
+   "dit": "Il est mort la veille, à soixante-seize ans. Il est berger, né à Saint-Paul-aux-Bois, veuf d'Élisabeth Duchemin, fils de Pierre André Maréchal et d'Élisabeth Fressart. Son fils François, scieur de bois, et son gendre Éloi Vivier, berger, déclarent le décès. Vue 91, à droite, acte n° 14.",
+   "fichier": "actes/1849-08-03-deces-marechal-emmanuel.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/91"
+  },
+  {
+   "date": "23 avril 1793",
+   "titre": "Mariage de Gervais Coquelet et Prudencienne Mouy",
+   "commune": "Saint-Aubin",
+   "dit": "Il a vingt-cinq ans, fils de Laurent Coquelet, manouvrier, et de Barbe Fressart. Elle a vingt-six ans, fille de Lucien Mouy, laboureur, et de Marguerite Laloue. Vue 105.",
+   "fichier": "actes/1793-04-23-mariage-coquelet-mouy.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
+  },
+  {
+   "date": "14 janvier 1767",
+   "titre": "Naissance de Prudencienne Mouy",
+   "commune": "Saint-Aubin",
+   "dit": "Elle est baptisée le lendemain, fille de Lucien Mouy, laboureur, et de Marguerite Laloue. Luc Picot est son parrain, Élisabeth Rady sa marraine. Vue 76, à gauche.",
+   "fichier": "actes/1767-01-14-naissance-mouy.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+  },
+  {
+   "date": "2 février 1767",
+   "titre": "Baptême d'Antoine Coquelet",
+   "commune": "Saint-Aubin",
+   "dit": "Il est fils de Laurent Coquelet, tisserand, et de Barbe Fressart. Son parrain, Antoine d'Autuile, signe. C'est sans doute le Gervais Coquelet qui se marie en 1793 : il a les mêmes parents et l'âge correspond. Vue 76, à droite.",
+   "fichier": "actes/1767-02-02-bapteme-coquelet-antoine.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
+  },
+  {
+   "date": "22 mai 1756",
+   "titre": "Sépulture de Jacques Dorbais, charron",
+   "commune": "Villegruis",
+   "dit": "Il meurt à quarante-neuf ans. Son frère Médard, recteur des écoles de Beauchery, et ses fils Germain et Pierre sont présents. Page 20, à droite.",
+   "fichier": "actes/1756-05-22-sepulture-dorbais-jacques.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+  },
+  {
+   "date": "21 juin 1756",
+   "titre": "Mariage de Claude Frisson et Marie Anne Dorbais",
+   "commune": "Villegruis",
+   "dit": "La mariée a vingt-cinq ans. Elle est fille de feu Jacques Dorbais, charron, et d'Anne Bourbonneux. Page 20.",
+   "fichier": "actes/1756-06-21-mariage-frisson-dorbais.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+  },
+  {
+   "date": "24 décembre 1756",
+   "titre": "Sépulture de Marie Montigny, veuve Dorbais",
+   "commune": "Villegruis",
+   "dit": "Elle est morte la veille, veuve de Germain Dorbais, charron. Son fils Médard et son petit-fils Germain sont présents. L'âge se lit mal. Page 23, à gauche.",
+   "fichier": "actes/1756-12-24-sepulture-montigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143462/870:991974:18539:143462/1080/1920"
+  },
+  {
+   "date": "5 juillet 1723",
+   "titre": "Mariage de Jean Millot et Madeleine Rable",
+   "commune": "Lumigny",
+   "dit": "Il a vingt-cinq ans, fils de Claude Millot, maréchal. Elle est mineure, émancipée par la justice, et ses deux parents sont morts. Sa mère s'appelait Madeleine Boucher. Léonard Boucher est son curateur. Page 150, à gauche.",
+   "fichier": "actes/1723-07-05-mariage-millot-rable.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+  },
+  {
+   "date": "12 mars 1771",
+   "titre": "Sépulture de Madeleine Rable",
+   "commune": "Lumigny",
+   "dit": "Elle est morte la veille, à environ soixante-douze ans. Son mari, Jean Millot, et son fils Jean, maréchaux tous les deux, sont présents avec deux gendres. Page 149, à gauche.",
+   "fichier": "actes/1771-03-12-sepulture-rable.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920"
   }
  ],
  "faits": [
@@ -9457,6 +10365,51 @@
      "sosa": 92,
      "titre": "Alexis Fressart perd sa mère à neuf ans",
      "texte": "Marie Élisabeth Boivin meurt à Saint-Paul-aux-Bois le 6 février 1825, à quarante-deux ans. Son mari déclare le décès et ne sait pas signer (acte n° 11). Le fils, lui, signe son acte de mariage en 1842."
+    },
+    {
+     "sosa": 186,
+     "titre": "Un enfant de l'hôpital de Soissons",
+     "texte": "Nicolas François est né en juillet 1792. Quand il se marie, en 1814, l'acte ne lui donne pas de parents et le dit « surnommé Campagne ». Ce surnom devient le nom de famille."
+    },
+    {
+     "sosa": 172,
+     "titre": "Louis Blondeaux se marie à dix-huit ans",
+     "texte": "Ses deux parents sont morts et Laurent Laloue est son tuteur. Le tisserand ne sait pas signer. Sa femme, Marie Catherine Bayart, vers vingt-cinq ans, signe l'acte du 13 février 1798."
+    },
+    {
+     "sosa": 174,
+     "titre": "Un garde forestier, fils de berger",
+     "texte": "Antoine Noël Hénon vient de Faucoucourt. Il se marie à quarante ans, en 1813. À sa mort, en 1835, il est garde forestier et habite rue de Noyon, à Saint-Paul-aux-Bois."
+    },
+    {
+     "sosa": 188,
+     "titre": "Trois générations de bergers Maréchal",
+     "texte": "Pierre André est berger au baptême de son fils, en 1773. Emmanuel l'est à son mariage, en 1792. Pierre Alexandre l'est au sien, en 1830, à Selens."
+    },
+    {
+     "sosa": 188,
+     "titre": "Le berger signe en 1792, son fils non en 1830",
+     "texte": "Emmanuel Maréchal signe l'acte de son mariage, à Selens. Trente-huit ans plus tard, son fils Pierre Alexandre déclare ne pas savoir signer."
+    },
+    {
+     "sosa": 189,
+     "titre": "Une naissance dans l'urgence",
+     "texte": "Le 11 avril 1770, à Selens, Marie Élisabeth Duchemin est baptisée à la maison dès sa naissance, par Anne Charlotte Lefebvre. Le curé l'écrit ensuite au registre."
+    },
+    {
+     "sosa": 173,
+     "titre": "Une marraine au prieuré",
+     "texte": "En 1773, Marie Catherine Bayart a pour marraine la femme d'André Bayart, fermier du prieuré de Saint-Paul-aux-Bois."
+    },
+    {
+     "sosa": 184,
+     "titre": "Des sabotiers à Saint-Aubin",
+     "texte": "Au mariage d'Alexis Fressart, en 1811, son père et son frère s'appellent tous les deux Antoine et sont tous les deux sabotiers à Saint-Aubin."
+    },
+    {
+     "sosa": 175,
+     "titre": "Le mari de la petite-fille déclare la mort",
+     "texte": "Marie Thérèse Goudmant meurt en mars 1868. Antoine Victor Poittevin, le mari de sa petite-fille, vient déclarer sa mort avec son fils."
     }
    ]
   },
@@ -9872,6 +10825,26 @@
      "sosa": 1744,
      "titre": "Le prénom Germain revient chez les Dorbais",
      "texte": "Un Germain Dorbais est baptisé à Villegruis en 1676. Un autre meurt à Bernay en 1787. Le fils de ce dernier, baptisé à Beauchery en 1759, s'appelle Germain aussi."
+    },
+    {
+     "sosa": 872,
+     "titre": "Des charrons à Villegruis",
+     "texte": "Germain Dorbais et son fils Jacques sont charrons. Médard, le frère de Jacques, est recteur des écoles de Beauchery en 1756 : il fait la classe."
+    },
+    {
+     "sosa": 1745,
+     "titre": "Trois enterrements chez les Dorbais en 1756",
+     "texte": "À Villegruis, Jacques est enterré en mai, sa sœur Geneviève en novembre et leur mère, Marie Montigny, la veille de Noël. Une fille de Jacques se marie en juin, un mois après la mort de son père."
+    },
+    {
+     "sosa": 885,
+     "titre": "Une orpheline émancipée pour se marier",
+     "texte": "En juillet 1723, à Lumigny, Madeleine Rable est mineure et ses parents sont morts. La justice l'émancipe. Le consentement écrit de Léonard Boucher, son curateur, est encore collé dans le registre."
+    },
+    {
+     "sosa": 884,
+     "titre": "Maréchal de père en fils",
+     "texte": "Claude Millot est maréchal en 1723. En 1771, à l'enterrement de Madeleine Rable, son mari et son fils, qui s'appellent tous les deux Jean, le sont aussi."
     }
    ]
   },
