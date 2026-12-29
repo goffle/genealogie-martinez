@@ -8029,6 +8029,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Denis Cisse et Catherine Bonleu, Gollainville (Orveau-Bellesauve), 11 janvier 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Baptême de Marie Catherine Cisse, Ramoulu, 16 février 1735",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -8050,7 +8054,8 @@
     }
    ],
    "note": "Les années de naissance et de décès viennent de l'arbre.",
-   "metier": "Manouvrier"
+   "metier": "Manouvrier",
+   "mariage": "11 janvier 1734 à Gollainville (Orveau-Bellesauve)"
   },
   {
    "sosa": 991,
@@ -8060,6 +8065,10 @@
    "deces": "1753",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Denis Cisse et Catherine Bonleu, Gollainville (Orveau-Bellesauve), 11 janvier 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Baptême de Marie Catherine Cisse, Ramoulu, 16 février 1735",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8073,7 +8082,8 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Elle est déjà morte en 1758. Les années de naissance et de décès viennent de l'arbre."
+   "note": "Elle est déjà morte en 1758. Les années de naissance et de décès viennent de l'arbre.",
+   "mariage": "11 janvier 1734 à Gollainville (Orveau-Bellesauve)"
   },
   {
    "sosa": 1540,
@@ -8663,6 +8673,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Sépulture de Jeanne Sabot, femme de Claude Millot, Lumigny, 11 avril 1706",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
+    {
      "nom": "Mariage de Jean Millot et Madeleine Rable, Lumigny, 5 juillet 1723",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
     },
@@ -8677,14 +8691,20 @@
    "sosa": 1769,
    "prenoms": "Jeanne",
    "nom": "Sabot",
-   "deces": "1706",
-   "preuve": "arbre",
+   "deces": "11 avril 1706",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Jeanne Sabot, femme de Claude Millot, Lumigny, 11 avril 1706",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Lumigny, Seine-et-Marne",
+   "note": "L'acte la dit femme de Claude Millot. Aucun acte lu ne la nomme comme mère de Jean : c'est déduit, car Jean, né vers 1698, avait environ huit ans à sa mort."
   },
   {
    "sosa": 1770,
@@ -9424,6 +9444,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Denis Cisse et Catherine Bonleu, Gollainville (Orveau-Bellesauve), 11 janvier 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Nicolas Delouche et Catherine Cisse, Ramoulu, 6 juillet 1733",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -9448,6 +9472,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Denis Cisse et Catherine Bonleu, Gollainville (Orveau-Bellesauve), 11 janvier 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Nicolas Delouche et Catherine Cisse, Ramoulu, 6 juillet 1733",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -9468,13 +9496,19 @@
    "nom": "Bonleu",
    "naissance": "vers 1673",
    "deces": "1736",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Denis Cisse et Catherine Bonleu, Gollainville (Orveau-Bellesauve), 11 janvier 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "metier": "Manouvrier",
+   "note": "Il vit à Gollainville et il est présent au mariage de sa fille en 1734. Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1983,
@@ -9482,13 +9516,18 @@
    "nom": "Chaline",
    "naissance": "vers 1674",
    "deces": "1744",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Denis Cisse et Catherine Bonleu, Gollainville (Orveau-Bellesauve), 11 janvier 1734",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 3472,
@@ -9676,7 +9715,7 @@
   {
    "sosa": 484,
    "titre": "Les derniers ancêtres connus seulement par un arbre",
-   "texte": "Dix-neuf ancêtres ne sont encore donnés que par un arbre. Parmi eux : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; mais le registre passe d'octobre 1718 à 1720 : toute l'année 1719 y manque."
+   "texte": "Seize ancêtres ne sont encore donnés que par un arbre. Parmi eux : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; mais le registre passe d'octobre 1718 à 1720 : toute l'année 1719 y manque. Il n'est pas non plus à Orveau-Bellesauve, lu d'avril 1714 à décembre 1722. Gollainville n'est pas lu pour ces années-là. Les parents de Catherine Bouchet, Jean Bouchet et Claude Rouan, sont dans le même cas que les Pochon : Labrosse n'est pas en ligne avant 1750."
   },
   {
    "sosa": 872,
@@ -9689,6 +9728,24 @@
    "titre": "Le mariage de Michel Honoré Ducrocq et Jeanne Roussel",
    "texte": "Cet acte nommerait leurs parents. Leur premier enfant connu est baptisé en août 1715, donc le mariage est sans doute de 1714 ou d'avant. Il n'est pas à Saint-Christophe de Meaux de janvier 1714 à août 1719, ni à Notre-Dame de Chaage de janvier à novembre 1714 (5MI4433, pages 161 à 169). Les autres paroisses de Meaux ne sont pas lues. Leurs décès, après juillet 1743, restent à chercher à Saint-Christophe (5MI4470, de 1732 à 1761).",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+  },
+  {
+   "sosa": 864,
+   "titre": "Les parents de Louis Richard",
+   "texte": "L'arbre les donne, mais aucun acte lu ne les nomme. Il faudrait son baptême, vers 1676, ou son mariage, vers 1700. À Vaudoy, le registre en ligne n'a presque rien entre 1670 et 1696, puis s'arrête en février 1697 (5MI3511). Le suivant commence en 1737.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+  },
+  {
+   "sosa": 871,
+   "titre": "Les parents de Marie Anne Huguenin",
+   "texte": "L'arbre donne Sébastien Huguenin et Germaine Malvaux. Son premier enfant connu est baptisé à Ormeaux le 12 mars 1724, donc elle se marie sans doute avant la mi-1723. Ce mariage n'est ni à Ormeaux à partir de septembre 1720, ni à Lumigny de septembre 1721 à août 1723. Son baptême n'est ni à Ormeaux de 1697 à avril 1702, ni à Lumigny de mars à décembre 1701. À Nesles, le registre en ligne n'a ni 1701, ni les années 1720 à 1723 (5MI5548).",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+  },
+  {
+   "sosa": 981,
+   "titre": "Les parents d’Étiennette Carillon",
+   "texte": "L'arbre donne Pierre Carillon et Marie Denize, et une naissance en 1716. Son baptême n'est ni à Coudray en 1715 et 1716, où le registre est déchiré, ni à Ramoulu de 1715 à janvier 1717. À Gollainville, l'année 1716 manque. Son mariage n'est ni à Coudray de novembre 1737 à 1742, ni à Ramoulu de 1739 à avril 1742, ni à Gollainville de février 1738 à la mi-1742, où 1741 manque. Un Pierre Carillon est à Ramoulu le 1er septembre 1738, à l'enterrement de son neveu Étienne Crosson.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "parcours": [],
@@ -12861,6 +12918,30 @@
    "dit": "À Saint-Christophe. Il est fils de Michel Ducrocq et de Jeanne Roussel. Son parrain est Paul Bellot, sa marraine Marguerite Ducrocq. C'est sans doute Paul Honoré Ducrocq, marié en 1743. Cote 5MI4469, page 219, à gauche.",
    "fichier": "actes/1719-06-20-bapteme-ducrocq-paul-michel.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+  },
+  {
+   "date": "11 avril 1706",
+   "titre": "Sépulture de Jeanne Sabot",
+   "commune": "Lumigny",
+   "dit": "Elle est la femme de Claude Millot, maréchal à Lumigny. Son mari est présent et déclare ne savoir écrire. Ses enfants sont là aussi, avec Louis Collas, maître d'école. Un Jean Millot signe : ce ne peut pas être son fils, qui a environ huit ans. Cote 5MI5540, page 31.",
+   "fichier": "actes/1706-04-11-sepulture-sabot-lumigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920"
+  },
+  {
+   "date": "11 janvier 1734",
+   "titre": "Mariage de Denis Cisse et Catherine Bonleu",
+   "commune": "Orveau-Bellesauve",
+   "dit": "À Gollainville, aujourd'hui dans la commune d'Orveau-Bellesauve. Il est fils de Jacques Cisse, manouvrier, et de feue Catherine Jardin, de Ramoulu. Elle est fille de Charles Bonleu, manouvrier, et de Marie Chaline, de Gollainville. Les deux pères sont présents, avec Pierre Bonleu, frère de la mariée. Le marié signe, la mariée ne sait pas signer. Archives du Loiret, cote 625 O-SUPPL GG/2, image 70, à droite.",
+   "fichier": "actes/1734-01-11-mariage-cisse-bonleu-gollainville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "6 janvier 1734",
+   "titre": "Certificat du curé de Ramoulu pour le mariage Cisse et Bonleu",
+   "commune": "Orveau-Bellesauve",
+   "dit": "Le curé de Ramoulu écrit à celui de Gollainville que les bans sont publiés. Il nomme lui aussi Charles Bonleu, manouvrier, et Marie Chaline, et souhaite « une bonne et heureuse année ». Archives du Loiret, cote 625 O-SUPPL GG/2, image 71.",
+   "fichier": "actes/1734-01-06-certificat-cisse-bonleu-ramoulu.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -18167,6 +18248,62 @@
      "legende": "Baptême de Michel Honoré Ducrocq, le fils, 23 novembre 1716",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI4469, page 188, à droite",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141130/870:991974:18304:25842:141130/1080/1920"
+    },
+    {
+     "sosa": 1769,
+     "titre": "Jeanne Sabot meurt à Lumigny en 1706",
+     "texte": "Jeanne Sabot, femme du maréchal Claude Millot, meurt à Lumigny le 11 avril 1706. Son mari et ses enfants sont à l'enterrement. Jean Millot, sans doute son fils, a alors environ huit ans.",
+     "confiance": 85,
+     "pourquoi": "L'acte la dit femme de Claude Millot. Qu'elle soit la mère de Jean est déduit des dates : aucun acte lu ne le dit.",
+     "sources": [
+      {
+       "document": "Sépulture de Jeanne Sabot",
+       "date": "1706-04-11",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI5540, page 31",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920",
+       "passage": "est decedée en la communion de l’Eglise jeanne Sabot femme de claude milot"
+      },
+      {
+       "document": "Mariage de Jean Millot et Madeleine Rable",
+       "date": "1723-07-05",
+       "archives": "Archives départementales de Seine-et-Marne, page 150, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920",
+       "passage": "Jean Milot agé de 25 ans fils de Claude Milot Marechal de ce lieu"
+      }
+     ],
+     "cle": "jeanne-sabot-meurt-a-lumigny-en-1706",
+     "image": "actes/1706-04-11-sepulture-sabot-lumigny.png",
+     "legende": "Sépulture de Jeanne Sabot, 11 avril 1706",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI5540, page 31",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142201/870:991974:18370:142201/1080/1920",
+     "manque": "Le baptême de Jean, vers 1698 : le registre de Lumigny en ligne saute de janvier 1694 à 1701."
+    },
+    {
+     "sosa": 991,
+     "titre": "Denis Cisse et Catherine Bonleu se marient à Gollainville",
+     "texte": "Denis Cisse, de Ramoulu, épouse Catherine Bonleu à Gollainville le 11 janvier 1734. Les deux pères sont là. Cinq jours plus tôt, le curé de Ramoulu écrit à celui de Gollainville que les bans sont publiés, et lui souhaite une bonne et heureuse année.",
+     "confiance": 97,
+     "pourquoi": "L'acte et le certificat se lisent bien, et nomment les mêmes parents de la mariée.",
+     "sources": [
+      {
+       "document": "Mariage de Denis Cisse et Catherine Bonleu",
+       "date": "1734-01-11",
+       "archives": "Archives départementales du Loiret, cote 625 O-SUPPL GG/2, image 70, à droite",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+       "passage": "Catherine bonleu fille de Charles bonleu manouvrier & de Marie Chaline ses pere & mere"
+      },
+      {
+       "document": "Certificat du curé de Ramoulu",
+       "date": "1734-01-06",
+       "archives": "Archives départementales du Loiret, cote 625 O-SUPPL GG/2, image 71",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "denis-cisse-et-catherine-bonleu-se-marient-a-gollainville",
+     "image": "actes/1734-01-11-mariage-cisse-bonleu-gollainville.png",
+     "legende": "Mariage de Denis Cisse et Catherine Bonleu, 11 janvier 1734",
+     "credit": "Archives départementales du Loiret, cote 625 O-SUPPL GG/2, image 70, à droite",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
   },
