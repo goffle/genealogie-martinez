@@ -27,6 +27,9 @@
     {
      "nom": "Registre des naissances d’Aubervilliers, 1937, pas en ligne (archives de Seine-Saint-Denis, 1E001/269)",
      "url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaab3f16806645b886"
+    },
+    {
+     "nom": "Fiche de son père au recensement des étrangers, Ozoir-la-Ferrière, 26 mars 1945 (archives de Seine-et-Marne)"
     }
    ]
   },
@@ -44,14 +47,17 @@
    "naissance": "18 juillet 1908",
    "lieu_naissance": "Cúllar, Grenade, Espagne",
    "mariage": "29 août 1936 à La Courneuve, Seine",
-   "metier": "Manœuvre",
-   "preuve": "recoupe",
-   "bref": "Né à Cúllar de Baza, marié à La Courneuve",
-   "note": "Vit au 26 rue Raspail à La Courneuve en 1936, comme son père. L'acte est sûr. Qu'il soit le père de Louis Lucien est une déduction, pas un fait établi. La famille reconnaît le prénom de sa sœur Incarnacion, ce qui la renforce. Le recensement de 1936 l'appelle Louis, comme la famille. Il travaille avec son père chez Babcock. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
+   "metier": "Manœuvre, puis sabotier",
+   "preuve": "acte",
+   "bref": "Né à Cúllar de Baza, sabotier à Ozoir-la-Ferrière",
+   "note": "Entré en France en 1920, selon sa fiche de 1945. Vit au 26 rue Raspail à La Courneuve en 1936, comme son père, et travaille avec lui chez Babcock. En 1945, il est sabotier à Ozoir-la-Ferrière. Cette fiche nomme sa femme et leur fils Louis, né le 7 novembre 1937 à Aubervilliers : le lien est prouvé. La famille l'appelle Louis, comme le recensement de 1936 et la fiche de 1945.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
      "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Fiche au recensement des étrangers, Ozoir-la-Ferrière, 26 mars 1945 (archives de Seine-et-Marne)"
     },
     {
      "nom": "Acte de mariage n° 18, La Courneuve, 23 février 1935, vue 4 (archives de Seine-Saint-Denis, 1E027/87)",
@@ -73,13 +79,16 @@
    "deces": "17 novembre 1997",
    "lieu_deces": "Nemours, Seine-et-Marne",
    "mariage": "29 août 1936 à La Courneuve, Seine",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Née dans l'Aisne, morte à Nemours",
-   "note": "L'acte de mariage est sûr. Qu'elle soit la mère de Louis Lucien est une déduction. Le fichier de l'INSEE donne sa mort à Nemours, acte n° 260. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
+   "note": "La fiche de son mari, en 1945, donne sa date et son lieu de naissance, et leur fils Louis. Elle l'appelle Marie Louise Lefèbre. Le fichier de l'INSEE donne sa mort à Nemours, acte n° 260.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
      "url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+    },
+    {
+     "nom": "Fiche au recensement des étrangers, Ozoir-la-Ferrière, 26 mars 1945 (archives de Seine-et-Marne)"
     },
     {
      "nom": "Arbre de Jacques Moulin (Geneanet)",
@@ -189,9 +198,9 @@
    "prenoms": "Luis",
    "nom": "Martinez",
    "metier": "Manœuvre",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Né en Espagne, manœuvre à La Courneuve",
-   "note": "Veuf en 1936. Il vit au 26 rue Raspail avec son fils Luis et sa fille Incarnacion, et travaille chez Babcock à La Courneuve. L'acte de 1935 le dit chef d'usine, le recensement et l'acte de 1936 le disent manœuvre. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
+   "note": "Veuf en 1936. Il vit au 26 rue Raspail avec son fils Luis et sa fille Incarnacion, et travaille chez Babcock à La Courneuve. L'acte de 1935 le dit chef d'usine, le recensement et l'acte de 1936 le disent manœuvre.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
@@ -214,9 +223,9 @@
    "prenoms": "Isabel",
    "nom": "Portero",
    "deces": "avant 1935",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Déjà morte au mariage de sa fille, en 1935",
-   "note": "Déjà décédée le 23 février 1935, au mariage de sa fille Maria. Il manque l'acte de naissance de Louis Lucien, à Aubervilliers en 1937. Il est trop récent pour être en ligne.",
+   "note": "Déjà décédée le 23 février 1935, au mariage de sa fille Maria.",
    "sources": [
     {
      "nom": "Acte de mariage n° 91, La Courneuve, 29 août 1936, vue 16 (archives de Seine-Saint-Denis, 1E027/88)",
@@ -9539,7 +9548,7 @@
   {
    "sosa": 8,
    "titre": "Les Martinez Portero de Cúllar",
-   "texte": "Luis a deux sœurs connues. La famille reconnaît le prénom d'Incarnacion. C'est un indice fort en faveur de ce Luis, car le prénom est rare en France, mais pas une preuve, et cela ne dit rien de Marie Lucienne Lefèvre. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. Il reste à trouver où et quand Isabel Portero est morte, et la date d'arrivée en France. Isabel Portero n'est dans aucune table des décès de La Courneuve de 1923 à 1942 (1E027/82, vue 132 ; 1E027/107, vue 57). Luis père n'y meurt pas non plus entre 1933 et 1942 : la table ne donne que deux Martinez, Martin et Robert (1E027/107, vue 49). Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents. À Aubervilliers, elle n'est pas non plus dans les tables des décès de 1923 à 1932 (1E001/264, vue 191) ni de 1933 à 1942 (1E001/297, vue 228). Luis père n'y meurt pas entre 1933 et 1942 : la table donne trois Martinez, un enfant mort-né, Carmen et Fernande (vue 190). Pour les Martinez de 1923 à 1932, les pages ne s'affichent pas.",
+   "texte": "Luis a deux sœurs connues, Maria et Incarnacion. Maria, soudeuse, est née à Cúllar Baza le 8 février 1914. Elle épouse Charles Visintainer, un manœuvre italien, à La Courneuve le 23 février 1935, et meurt au Raincy le 22 octobre 1998 (fichier de l'INSEE, acte n° 169). Incarnacion, née en 1918, est soudeuse à Aubervilliers en 1936 ; on ne sait pas ce qu'elle devient. En 1931, la famille n'est pas encore au 26 rue Raspail. La fiche de Luis, en 1945, le fait entrer en France en 1920. On ne sait pas si ses parents et ses sœurs arrivent la même année. Il reste à trouver où et quand Isabel Portero est morte. Isabel Portero n'est dans aucune table des décès de La Courneuve de 1923 à 1942 (1E027/82, vue 132 ; 1E027/107, vue 57). Luis père n'y meurt pas non plus entre 1933 et 1942 : la table ne donne que deux Martinez, Martin et Robert (1E027/107, vue 49). Les actes de naissance de Cúllar, 1908 et 1914, nommeraient les grands-parents. À Aubervilliers, elle n'est pas non plus dans les tables des décès de 1923 à 1932 (1E001/264, vue 191) ni de 1933 à 1942 (1E001/297, vue 228). Luis père n'y meurt pas entre 1933 et 1942 : la table donne trois Martinez, un enfant mort-né, Carmen et Fernande (vue 190). Pour les Martinez de 1923 à 1932, les pages ne s'affichent pas.",
    "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
   },
   {
@@ -9555,26 +9564,9 @@
    "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta8d5dc5a028c49ad3/daogrp/0/51"
   },
   {
-   "sosa": 4,
-   "titre": "L'acte de décès de Louis Lucien devrait nommer ses parents",
-   "texte": "C'est le document le plus accessible, et il devrait donner le père et la mère de Louis Lucien. Il dirait si ce sont bien Luis Martinez et Marie Lucienne Lefèvre, ce qu'aucun acte vu n'écrit. L'article 79 du code civil prévoit que l'acte porte les prénoms, noms, professions et domiciles des père et mère, « autant qu'on pourra le savoir » : si le déclarant ne les connaissait pas, ils peuvent manquer. Louis Lucien est mort le 19 mars 2026 à Créteil, donc l'acte est à la mairie de Créteil. Toute personne peut le demander, sans justifier de son identité ni de son lien, et c'est gratuit : service-public.gouv.fr, fiche F1444. Créteil renvoie elle-même à ce téléservice. Il faut donner le nom, les prénoms, la date du décès et la commune.",
-   "lien": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1444"
-  },
-  {
-   "sosa": 4,
-   "titre": "Le recensement de 1936 de la rue du Landy",
-   "texte": "Le recensement de 1936 d'Aubervilliers est en ligne, coté D2M8/124 à 127, classé par rue et non par nom. La rue du Landy est dans le volume 3, coté D2M8/126, vues 19 à 36, du numéro 1 au numéro 90. Elle est lue en entier, sauf la dernière ligne de quelques pages des vues 21 à 29. Un seul ménage Martinez y figure, au numéro 27 : Belisario, né vers 1900 en Espagne, monteur, France, née en 1906 dans la Seine, concierge, et deux enfants. C'est le couple Belisario Martinez Llaneza et France Hélène Salé, déjà écarté. Aucun Louis ni Luis Martinez. Les autres rues d'Aubervilliers ne sont pas lues.",
-   "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaf664def0c361afa9/daogrp/0/23"
-  },
-  {
    "sosa": 2,
    "titre": "L'acte de naissance de Louis, 1937",
    "texte": "C'est la pièce qui nomme ses deux parents. Le registre des naissances d'Aubervilliers de 1937 existe, coté 1E001/269, 89 vues. Les Archives de Seine-Saint-Denis ne le mettent pas en ligne : leur notice dit qu'il se consulte en salle de lecture. Ses enfants peuvent en demander une copie intégrale gratuite à la mairie d'Aubervilliers. La copie donne le nom, le prénom, l'âge, le métier et l'adresse du père et de la mère, et la mention de leur mariage en marge."
-  },
-  {
-   "sosa": 2,
-   "titre": "Les couples Martinez d'Aubervilliers déjà regardés",
-   "texte": "Tous écartés, car le père de Louis s'appelait Louis : Pablo Martinez et Alexandrine Jaxel, Belisario Martinez Llaneza et France Hélène Salé, Arturo Martinez et Francisca Ramona Muñoz, Pedro Martinez et Eulalia Diez, Manuel Martinez et Julita Gil, Rufino Martinez et Léonie Garrigues. Aucun Louis ni Luis Martinez ne se marie à Aubervilliers entre 1933 et 1942 (table 1E001/296, vue 168). Les relevés de mariages de Seine-Saint-Denis sur Geneanet ne contiennent aucun Louis ni Luis Martinez à Aubervilliers : sur 93 entrées Martinez pour la commune entre 1900 et 1960, aucune ne porte ce prénom avec une épouse."
   },
   {
    "sosa": 6,
@@ -9900,6 +9892,13 @@
    "dit": "Louis Martinez, né en 1884 en Espagne, veuf, manœuvre chez Babcock. Louis, son fils, né en 1908, célibataire, même métier, même usine. Incarnacion, sa fille, née en 1918, soudeuse à Aubervilliers. Cote D2M8/133, vue 243.",
    "fichier": "actes/1936-recensement-martinez-rue-raspail-la-courneuve.png",
    "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vtaa9e2f15de2883499/daogrp/0/243"
+  },
+  {
+   "date": "26 mars 1945",
+   "titre": "Fiche de Louis Martinez au recensement des étrangers",
+   "commune": "Ozoir-la-Ferrière",
+   "dit": "Louis Martinez, espagnol, né le 18 juillet 1908 à Cúllar Baza, écrit « Cullon Baza ». Entré en France en 1920. Sabotier, manœuvre à la fabrique de sabots Berthelot. Sa femme est née Lefèvre le 27 août 1914 à Saint-Paul-aux-Bois. Le couple a quatre enfants. Le premier est Louis, né le 7 novembre 1937 à Aubervilliers. La fiche nomme aussi des personnes vivantes : sa page n'est pas indiquée, et leurs noms sont coupés sur l'image.",
+   "fichier": "actes/1945-03-26-recensement-etrangers-martinez-ozoir-la-ferriere.png"
   },
   {
    "date": "1936",
@@ -12689,10 +12688,16 @@
     {
      "sosa": 4,
      "titre": "La famille raconte que Louis a fui Franco",
-     "texte": "C'est ce que dit la famille. Mais Luis Martinez, son père et sa sœur Maria vivent déjà à La Courneuve le 23 février 1935, dix-sept mois avant le coup d'État militaire de juillet 1936. Si c'est bien lui, il est venu en France avant Franco. La date de leur arrivée n'est pas connue.",
+     "texte": "C'est ce que dit la famille. Les papiers disent autre chose. Sa fiche de 1945 le fait entrer en France en 1920. En février 1935, son père, sa sœur Maria et lui vivent à La Courneuve. Le coup d'État militaire a lieu en juillet 1936.",
      "confiance": 45,
-     "pourquoi": "La fuite devant Franco est un souvenir de famille, sans acte. La présence à La Courneuve en février 1935 est écrite dans l'acte de mariage.",
+     "pourquoi": "La fuite devant Franco est un souvenir de famille, sans acte. L'arrivée en 1920 et la présence à La Courneuve en 1935 sont écrites dans deux documents.",
      "sources": [
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "DATE D'ENTRÉE EN FRANCE : 1920"
+      },
       {
        "document": "Mariage de Maria Martinez et Charles Visintainer",
        "date": "1935-02-23",
@@ -12715,14 +12720,15 @@
      "image": "actes/1935-02-23-mariage-visintainer-martinez-la-courneuve.png",
      "legende": "Mariage de Maria Martinez et Charles Visintainer, 23 février 1935",
      "credit": "Archives départementales de la Seine-Saint-Denis, cote 1E027/87, vue 4, acte 18",
-     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4"
+     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vtaacecc0baed40fc08/daogrp/0/4",
+     "manque": "la fiche nomme aussi des personnes vivantes : sa page n'est pas indiquée, et l'image ne montre ni leurs noms ni l'adresse de la famille."
     },
     {
      "sosa": 4,
      "titre": "Luis Martinez naît à Cúllar de Baza, en Andalousie, en 1908",
-     "texte": "Son acte de mariage le dit né à « Cullar Baza (Espagne) » le 18 juillet 1908. La commune s'appelle aujourd'hui Cúllar, dans la province de Grenade. Qu'il soit le grand-père de Cécile n'est pas prouvé.",
-     "confiance": 88,
-     "pourquoi": "Le lieu et la date sont tapés à la machine dans l'acte. Que Cullar Baza soit l'actuelle Cúllar, province de Grenade, n'est pas dans l'acte.",
+     "texte": "Son acte de mariage le dit né à « Cullar Baza (Espagne) » le 18 juillet 1908. Sa fiche de 1945 donne la même date. La commune s'appelle aujourd'hui Cúllar, dans la province de Grenade.",
+     "confiance": 90,
+     "pourquoi": "La date est dans deux documents, et le lieu est tapé à la machine dans l'acte. Que Cullar Baza soit l'actuelle Cúllar, province de Grenade, n'est pas dans l'acte.",
      "sources": [
       {
        "document": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre",
@@ -12730,13 +12736,91 @@
        "archives": "Archives départementales de la Seine-Saint-Denis, cote 1E027/88, vue 16, acte 91",
        "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16",
        "passage": "Luis, MARTINEZ, manoeuvre, né à Cullar Baza (Espagne) le dix huit Juillet mil neuf cent huit, vingt huit ans, domicilié à LA COURNEUVE, rue Raspail, 26"
+      },
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "NÉ le 18 Juillet 1908 A Cullon (?) Baza Pays : Espagne"
       }
      ],
      "cle": "luis-martinez-nait-a-cullar-de-baza-en-andalousie-en-1908",
      "image": "actes/1936-08-29-mariage-martinez-lefevre-la-courneuve.png",
      "legende": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre, 29 août 1936",
      "credit": "Archives départementales de la Seine-Saint-Denis, cote 1E027/88, vue 16, acte 91",
-     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16"
+     "credit_url": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16",
+     "manque": "la fiche nomme aussi des personnes vivantes : sa page n'est pas indiquée, et l'image ne montre ni leurs noms ni l'adresse de la famille."
+    },
+    {
+     "sosa": 4,
+     "titre": "Une fiche de 1945 prouve que Luis est le père de Louis",
+     "texte": "En mars 1945, à Ozoir-la-Ferrière, Luis Martinez remplit la fiche des étrangers. Il donne sa date de naissance, le 18 juillet 1908, et sa femme, née Lefèvre à Saint-Paul-aux-Bois. Il a quatre enfants. Le premier est Louis, né le 7 novembre 1937 à Aubervilliers. Les trois autres prénoms sont ceux que donne la famille.",
+     "confiance": 97,
+     "pourquoi": "Le père, la mère et l'enfant sont sur la même fiche, avec les mêmes dates que l'acte de mariage et la table des naissances. L'employé écrit « Marie Louise Lefèbre » pour Marie Lucienne Lefèvre.",
+     "sources": [
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "MARTINEZ Louis […] 18 Juillet 1908 […] Espagne […] CONJOINT Léfèbre Marie Louise 27.8.1914 St Paul aux bois Aisne […] ENFANTS Martinez Louis 7.11.37 aubervilliers Seine"
+      },
+      {
+       "document": "Mariage de Luis Martinez et Marie Lucienne Juliette Lefèvre",
+       "date": "1936-08-29",
+       "archives": "Archives départementales de la Seine-Saint-Denis, cote 1E027/88, vue 16, acte 91",
+       "lien": "https://archives.seinesaintdenis.fr/ark:/79690/vta827a54a270f08a7d/daogrp/0/16",
+       "passage": "Luis, MARTINEZ, manoeuvre, né à Cullar Baza (Espagne) le dix huit Juillet mil neuf cent huit, vingt huit ans, domicilié à LA COURNEUVE, rue Raspail, 26"
+      },
+      {
+       "document": "Table des naissances d'Aubervilliers, 1933-1942",
+       "passage": "Louis Lucien […] 7 Novembre 1937"
+      }
+     ],
+     "manque": "la fiche nomme aussi des personnes vivantes : sa page n'est pas indiquée, et l'image ne montre ni leurs noms ni l'adresse de la famille.",
+     "cle": "une-fiche-de-1945-prouve-que-luis-est-le-pere-de-louis",
+     "image": "actes/1945-03-26-recensement-etrangers-martinez-ozoir-la-ferriere.png",
+     "legende": "Fiche de Louis Martinez au recensement des étrangers, 26 mars 1945. L'adresse et les enfants vivants sont coupés.",
+     "credit": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945"
+    },
+    {
+     "sosa": 4,
+     "titre": "Luis entre en France en 1920",
+     "texte": "Sa fiche de 1945 donne l'année de son entrée en France : 1920. Il a onze ou douze ans.",
+     "confiance": 88,
+     "pourquoi": "L'année se lit bien. Mais elle est déclarée vingt-cinq ans après, et aucun document de 1920 n'a été lu.",
+     "sources": [
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "DATE D'ENTRÉE EN FRANCE : 1920"
+      }
+     ],
+     "manque": "la fiche nomme aussi des personnes vivantes : sa page n'est pas indiquée, et l'image ne montre ni leurs noms ni l'adresse de la famille.",
+     "cle": "luis-entre-en-france-en-1920",
+     "image": "actes/1945-03-26-recensement-etrangers-martinez-ozoir-la-ferriere.png",
+     "legende": "Fiche de Louis Martinez au recensement des étrangers, 26 mars 1945. L'adresse et les enfants vivants sont coupés.",
+     "credit": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945"
+    },
+    {
+     "sosa": 4,
+     "titre": "Luis fabrique des sabots à Ozoir-la-Ferrière",
+     "texte": "En 1945, il est sabotier, manœuvre dans la fabrique de sabots Berthelot, à Ozoir-la-Ferrière. L'employé avait d'abord écrit « cantonnier », puis l'a barré.",
+     "confiance": 95,
+     "pourquoi": "Le métier, l'employeur et la commune se lisent sur la fiche. Le nom Berthelot est écrit à la main, d'une écriture rapide.",
+     "sources": [
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "PROFESSION ACTUELLE : sabotier […] maneuvre […] NOM : Berthelot […] Ozoir la Ferrière […] fabrique de sabots"
+      }
+     ],
+     "manque": "la fiche nomme aussi des personnes vivantes : sa page n'est pas indiquée, et l'image ne montre ni leurs noms ni l'adresse de la famille.",
+     "cle": "luis-fabrique-des-sabots-a-ozoir-la-ferriere",
+     "image": "actes/1945-03-26-recensement-etrangers-martinez-ozoir-la-ferriere.png",
+     "legende": "Fiche de Louis Martinez au recensement des étrangers, 26 mars 1945. L'adresse et les enfants vivants sont coupés.",
+     "credit": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945"
     },
     {
      "sosa": 4,
@@ -12761,16 +12845,22 @@
     {
      "sosa": 4,
      "titre": "La famille est à Aubervilliers avant l'exode de 1939",
-     "texte": "Louis Lucien naît à Aubervilliers le 7 novembre 1937. La Retirada, le grand exode des républicains espagnols vers la France, a lieu au début de 1939. Sa mère était donc déjà en France, et sans doute son père. La date d'arrivée du père n'est pas connue.",
-     "confiance": 84,
-     "pourquoi": "La naissance de 1937 est écrite dans la table de la ville. Que les parents soient déjà en France se déduit de cette date.",
+     "texte": "Louis Lucien naît à Aubervilliers le 7 novembre 1937. La Retirada, le grand exode des républicains espagnols vers la France, a lieu au début de 1939. Son père, lui, est en France depuis 1920.",
+     "confiance": 88,
+     "pourquoi": "La naissance de 1937 est écrite dans la table de la ville. L'année 1920 vient de la fiche du père, remplie en 1945.",
      "sources": [
       {
        "document": "Table des naissances d'Aubervilliers, 1933-1942",
        "passage": "Louis Lucien […] 7 Novembre 1937"
+      },
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "DATE D'ENTRÉE EN FRANCE : 1920"
       }
      ],
-     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée.",
+     "manque": "la table des naissances d'Aubervilliers et la fiche de 1945 citent des personnes vivantes, leurs pages ne sont pas indiquées.",
      "cle": "la-famille-est-a-aubervilliers-avant-l-exode-de-1939",
      "image": "recit/landy.jpg",
      "legende": "La rue du Landy, à Aubervilliers, en 2024",
@@ -17800,16 +17890,22 @@
     {
      "sosa": 2,
      "titre": "Louis Martinez naît à Aubervilliers en 1937",
-     "texte": "Louis Lucien est inscrit le 7 novembre 1937 dans la table des naissances de la ville.",
-     "confiance": 95,
-     "pourquoi": "Le nom, les prénoms et la date sont tapés à la machine dans la table. L'acte de naissance lui-même n'a pas été lu.",
+     "texte": "Louis Lucien est inscrit le 7 novembre 1937 dans la table des naissances de la ville. La fiche de son père, en 1945, donne la même date et la même ville.",
+     "confiance": 97,
+     "pourquoi": "Deux documents donnent la même date. L'acte de naissance lui-même n'a pas été lu.",
      "sources": [
       {
        "document": "Table des naissances d'Aubervilliers, 1933-1942",
        "passage": "Louis Lucien […] 7 Novembre 1937"
+      },
+      {
+       "document": "Fiche de Louis Martinez au recensement des étrangers",
+       "date": "1945-03-26",
+       "archives": "Archives départementales de Seine-et-Marne, recensement des étrangers de 1945",
+       "passage": "ENFANTS Martinez Louis 7.11.37 aubervilliers Seine"
       }
      ],
-     "manque": "la table des naissances d'Aubervilliers peut citer des personnes vivantes, elle n'est pas publiée.",
+     "manque": "la table des naissances d'Aubervilliers et la fiche de 1945 citent des personnes vivantes, leurs pages ne sont pas indiquées.",
      "cle": "louis-martinez-nait-a-aubervilliers-en-1937",
      "image": "recit/berceau.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."

@@ -411,7 +411,7 @@ function montrer(vue) {
   if (vue === "faits") tourner(page, "instant");
 }
 
-const figure = (x, image) => `<figure>${image}<figcaption>${esc(x.legende)}${x.credit ? ` · <a href="${esc(x.credit_url)}" target="_blank" rel="noreferrer">${esc(x.credit)}</a>` : ""}</figcaption></figure>`;
+const figure = (x, image) => `<figure>${image}<figcaption>${esc(x.legende)}${x.credit ? ` · ${x.credit_url ? `<a href="${esc(x.credit_url)}" target="_blank" rel="noreferrer">${esc(x.credit)}</a>` : esc(x.credit)}` : ""}</figcaption></figure>`;
 function conter(histoire) {
   const passage = (t) => esc(t).replace(/ ([:;!?»])/g, "\u00a0$1").replace(/« /g, "«\u00a0").replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="#$2" data-fait="$2">$1</a>');
   $("v-histoire").innerHTML = `<h1>${esc(histoire.titre)}</h1><p class="preuve">${esc(histoire.prudence)}</p>${histoire.chapitres.map((c) => `<section>${figure(c, `<img src="${esc(c.image)}" alt="${esc(c.legende)}">`)}<h2>${esc(c.titre)}</h2>${c.texte.map((t) => `<p>${passage(t)}</p>`).join("")}</section>`).join("")}`;
@@ -555,7 +555,7 @@ Promise.all([lire(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre
   document.querySelector('[data-vue="actes"]').hidden = !actes.length;
   const avecImage = actes.filter((a) => a.fichier).length;
   $("compte-actes").textContent = `${actes.length} documents, ${avecImage || "aucun"} avec ${avecImage > 1 ? "leur" : "son"} image`;
-  $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives</a></p>${a.fichier ? `<a href="${esc(a.fichier)}" target="_blank" aria-label="Agrandir l’image"><img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()"></a>` : ""}</li>`).join("");
+  $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p>${a.lien ? `<p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives</a></p>` : ""}${a.fichier ? `<a href="${esc(a.fichier)}" target="_blank" aria-label="Agrandir l’image"><img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()"></a>` : ""}</li>`).join("");
   const sections = data.faits || [];
   document.querySelector('[data-vue="faits"]').hidden = !sections.length;
   const journaux = data.journaux || [];
