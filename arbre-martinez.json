@@ -1171,9 +1171,17 @@
    "sosa": 46,
    "prenoms": "Florentin Arsène Élisée",
    "nom": "Fressart",
-   "naissance": "vers 1843",
-   "preuve": "recoupe",
+   "naissance": "7 octobre 1843",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    },
+    {
+     "nom": "Naissance de Florentin Arsène Élisée Fressart, Saint-Paul-aux-Bois, 7 octobre 1843",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/16"
+    },
     {
      "nom": "Acte de naissance de sa fille Clémence, 1868, n° 3",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/183"
@@ -1191,15 +1199,26 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Scieur de long, puis manouvrier"
+   "metier": "Scieur de long, puis manouvrier",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "13 septembre 1864 à Selens",
+   "fratrie": "Pierre Eugène Théophile (1845)"
   },
   {
    "sosa": 47,
    "prenoms": "Marie Clémence Léontine",
    "nom": "Maréchal",
-   "naissance": "vers 1847",
-   "preuve": "recoupe",
+   "naissance": "septembre 1847",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    },
+    {
+     "nom": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, Saint-Paul-aux-Bois, 13 novembre 1866",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148"
+    },
     {
      "nom": "Acte de naissance de sa fille Clémence, 1868, n° 3",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/183"
@@ -1213,7 +1232,11 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "metier": "Manouvrière"
+   "metier": "Manouvrière",
+   "lieu_naissance": "Selens, Aisne",
+   "mariage": "13 septembre 1864 à Selens",
+   "fratrie": "Prudent (vers 1831) ; Marie Valentine (1843)",
+   "note": "Son acte de mariage l'appelle Marie Léontine Clémence. Le jour de sa naissance se lit mal."
   },
   {
    "sosa": 48,
@@ -1985,8 +2008,24 @@
    "nom": "Fressart",
    "naissance": "1er juin 1815",
    "deces": "11 décembre 1886",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+    },
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    },
+    {
+     "nom": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, Saint-Paul-aux-Bois, 13 novembre 1866",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148"
+    },
+    {
+     "nom": "Naissance de Florentin Arsène Élisée Fressart, Saint-Paul-aux-Bois, 7 octobre 1843",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/16"
+    },
     {
      "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
      "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
@@ -1998,15 +2037,28 @@
    ],
    "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
-   "metier": "Manouvrier",
-   "note": "L'acte de décès de 1886 dit que son fils Élisée Fressart a quarante-trois ans et qu'il est manouvrier. Le prénom, l'âge et le métier sont ceux du père de Clémence. Aucun acte vu ne le dit en toutes lettres."
+   "metier": "Soldat aux lanciers, puis scieur de long",
+   "note": "L'acte de mariage de son fils Élisée, en 1864, nomme les deux parents.",
+   "mariage": "2 juin 1842 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 93,
    "prenoms": "Angélique Julie",
    "nom": "Campagne",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+    },
+    {
+     "nom": "Naissance d'Angélique Julie Campagne, Saint-Paul-aux-Bois, 17 mai 1817",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/13"
+    },
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    },
     {
      "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
      "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
@@ -2017,31 +2069,57 @@
     }
    ],
    "deces": "après 1886",
-   "metier": "Manouvrière"
+   "metier": "Manouvrière",
+   "naissance": "16 mai 1817",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "2 juin 1842 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 94,
    "prenoms": "Pierre Alexandre",
    "nom": "Marechal",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    },
+    {
+     "nom": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, Saint-Paul-aux-Bois, 13 novembre 1866",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1808",
+   "deces": "après 1866",
+   "metier": "Berger",
+   "note": "Les actes de 1864 et 1866 l'appellent Alexandre. Il habite Selens."
   },
   {
    "sosa": 95,
    "prenoms": "Marie Adèle",
    "nom": "Laire",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    },
+    {
+     "nom": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal, Saint-Paul-aux-Bois, 13 novembre 1866",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148"
+    },
     {
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1810",
+   "deces": "après 1866",
+   "note": "L'acte de 1866 l'appelle Marie Rose Adèle."
   },
   {
    "sosa": 96,
@@ -2211,10 +2289,14 @@
    "sosa": 104,
    "prenoms": "Louis",
    "nom": "Pinart",
-   "naissance": "1759",
+   "naissance": "2 juillet 1759 (baptême)",
    "deces": "18 novembre 1838",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Louis Pinart, Mortcerf, 2 juillet 1759",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
     {
      "nom": "Acte de décès de Louis Pinart, Mortcerf, 1838, n° 42",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
@@ -2266,6 +2348,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
+    },
+    {
      "nom": "Acte de décès, Amillis, 28 avril 1811",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
     },
@@ -2284,7 +2370,8 @@
    ],
    "lieu_deces": "Amillis, Seine-et-Marne",
    "metier": "Journalier, puis manouvrier",
-   "note": "Les actes d'Amillis l'appellent Nicolas Denis. Il se remarie après 1808."
+   "note": "Les actes d'Amillis l'appellent Nicolas Denis. Il est veuf de Marie Jeanne Benoist quand il épouse l'ancêtre de Cécile, et se remarie après 1808.",
+   "mariage": "8 janvier 1788 à Hautefeuille"
   },
   {
    "sosa": 107,
@@ -2294,6 +2381,10 @@
    "deces": "8 novembre 1808",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
+    },
     {
      "nom": "Acte de décès, Amillis, 8 novembre 1808",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
@@ -2307,16 +2398,22 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "lieu_deces": "Amillis, Seine-et-Marne"
+   "lieu_deces": "Amillis, Seine-et-Marne",
+   "mariage": "8 janvier 1788 à Hautefeuille",
+   "note": "Son acte de mariage l'appelle Marie Anne Louise Véronique. Orpheline, elle a pour tuteur son oncle François Benoist."
   },
   {
    "sosa": 108,
    "prenoms": "Nicolas",
    "nom": "Richard",
-   "naissance": "1785",
+   "naissance": "15 décembre 1785",
    "deces": "3 août 1838",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Richard et Marie Quintienne Dorbais, Bernay-Vilbert, 20 février 1810",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140354/870:991974:18031:140354/1080/1920"
+    },
     {
      "nom": "Acte de décès de Nicolas Richard, Ormeaux, 1838, n° 6",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
@@ -2331,8 +2428,10 @@
     }
    ],
    "lieu_deces": "Ormeaux, Seine-et-Marne",
-   "metier": "Manouvrier, propriétaire",
-   "note": "Il meurt à cinquante-deux ans."
+   "metier": "Charretier, puis manouvrier, propriétaire",
+   "note": "Il meurt à cinquante-deux ans.",
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "mariage": "20 février 1810 à Bernay"
   },
   {
    "sosa": 109,
@@ -2342,6 +2441,14 @@
    "deces": "7 mai 1860",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Richard et Marie Quintienne Dorbais, Bernay-Vilbert, 20 février 1810",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140354/870:991974:18031:140354/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Quintienne Dorbais, Bernay-Vilbert, 1er février 1786",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
     {
      "nom": "Les Richard à Ormeaux, recensement de Ormeaux, 1846",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/934097/1003719:1039859:1003936:1003937:1038385:17979:206238:934097/1080/1920"
@@ -2368,7 +2475,8 @@
     }
    ],
    "lieu_naissance": "Bernay-Vilbert, Seine-et-Marne",
-   "lieu_deces": "Ormeaux, Seine-et-Marne"
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "mariage": "20 février 1810 à Bernay"
   },
   {
    "sosa": 110,
@@ -3036,21 +3144,40 @@
    "sosa": 184,
    "prenoms": "Pierre Alexis",
    "nom": "Fressart",
-   "deces": "avant 1886",
-   "preuve": "recoupe",
+   "deces": "après 1842",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+    },
+    {
+     "nom": "Décès de Marie Élisabeth Boivin, Saint-Paul-aux-Bois, 7 février 1825",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/239"
+    },
     {
      "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
      "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
     }
-   ]
+   ],
+   "naissance": "vers 1788",
+   "metier": "Manouvrier",
+   "note": "Il habite Soissons en 1842."
   },
   {
    "sosa": 185,
    "prenoms": "Marie Élisabeth",
    "nom": "Boivin",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Élisabeth Boivin, Saint-Paul-aux-Bois, 7 février 1825",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/239"
+    },
+    {
+     "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+    },
     {
      "nom": "Acte de décès d'Alexis Florentin Fressart, Saint-Paul-aux-Bois, 1886, n° 28",
      "url": "https://archives.aisne.fr/ark:/63271/vta8a8a4cf8a3d6f106/daogrp/0/193"
@@ -3060,7 +3187,52 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "deces": "avant 1886"
+   "deces": "6 février 1825",
+   "naissance": "vers 1783",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
+  },
+  {
+   "sosa": 186,
+   "prenoms": "Nicolas François",
+   "nom": "Campagne",
+   "preuve": "acte",
+   "naissance": "vers 1793",
+   "deces": "après 1864",
+   "metier": "Manouvrier",
+   "note": "À soixante-dix ans environ, il est témoin au mariage de son petit-fils Élisée.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+    },
+    {
+     "nom": "Naissance d'Angélique Julie Campagne, Saint-Paul-aux-Bois, 17 mai 1817",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/13"
+    },
+    {
+     "nom": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal, Selens, 13 septembre 1864",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+    }
+   ]
+  },
+  {
+   "sosa": 187,
+   "prenoms": "Marie Thérèse Rosalie",
+   "nom": "Malud",
+   "preuve": "acte",
+   "naissance": "vers 1792",
+   "deces": "après 1842",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne, Saint-Paul-aux-Bois, 2 juin 1842",
+     "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+    },
+    {
+     "nom": "Naissance d'Angélique Julie Campagne, Saint-Paul-aux-Bois, 17 mai 1817",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/13"
+    }
+   ]
   },
   {
    "sosa": 188,
@@ -3307,10 +3479,22 @@
    "sosa": 208,
    "prenoms": "Georges François",
    "nom": "Pinart",
-   "naissance": "1728",
-   "deces": "1806",
+   "naissance": "20 juin 1728",
+   "deces": "15 août 1806",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Georges François Pinart, Couilly-Pont-aux-Dames, 21 juin 1728",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139574/870:991974:18135:139574/1080/1920"
+    },
+    {
+     "nom": "Mariage de Georges François Pinart et Marie Madeleine Le Duc, Meaux, 11 juillet 1758",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141074/870:991974:18304:141074/1080/1920"
+    },
+    {
+     "nom": "Décès de Georges François Pinart, Mortcerf, 16 août 1806",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
+    },
     {
      "nom": "Acte de décès de Louis Pinart, Mortcerf, 1838, n° 42",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
@@ -3319,16 +3503,33 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Couilly-Pont-aux-Dames, Seine-et-Marne",
+   "mariage": "11 juillet 1758 à Meaux",
+   "lieu_deces": "Mortcerf, Seine-et-Marne",
+   "metier": "Marchand, puis aubergiste",
+   "note": "Il se marie trois fois : avec Marie Anne Taté, avec Marie Madeleine Le Duc, puis avec Marie Louise, qui lui survit."
   },
   {
    "sosa": 209,
    "prenoms": "Marie Madeleine",
    "nom": "Le Duc",
-   "naissance": "1733",
-   "deces": "1767",
+   "naissance": "26 février 1733",
+   "deces": "1er mars 1767 (sépulture)",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Magdeleine Le Duc, Villenoy, 27 février 1733",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370120/870:991974:18550:370120/1080/1920"
+    },
+    {
+     "nom": "Mariage de Georges François Pinart et Marie Madeleine Le Duc, Meaux, 11 juillet 1758",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141074/870:991974:18304:141074/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Marie Madeleine Le Duc, Mortcerf, 1er mars 1767",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
     {
      "nom": "Acte de décès de Louis Pinart, Mortcerf, 1838, n° 42",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
@@ -3337,7 +3538,10 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villenoy, Seine-et-Marne",
+   "mariage": "11 juillet 1758 à Meaux",
+   "lieu_deces": "Mortcerf, Seine-et-Marne"
   },
   {
    "sosa": 210,
@@ -3396,6 +3600,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
+    },
+    {
      "nom": "Acte de décès de Louise Sablon, Amillis, 16 janvier 1809",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137108/870:991974:17996:137108/1080/1920"
     }
@@ -3410,35 +3618,62 @@
    "prenoms": "Louis Gabriel",
    "nom": "Lavigne",
    "deces": "avant 1788",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
+    },
+    {
+     "nom": "Second mariage de Louis Gabriel Lavigne, La Celle-sur-Morin, 25 novembre 1773",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Berger",
+   "note": "Il épouse deux femmes du même nom. L'ancêtre de Cécile est la première : leur fille naît vers 1766, et il est veuf en 1773."
   },
   {
    "sosa": 215,
    "prenoms": "Marie Louise",
    "nom": "Benoist",
-   "deces": "avant 1788",
-   "preuve": "arbre",
+   "deces": "avant novembre 1773",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
+    },
+    {
+     "nom": "Second mariage de Louis Gabriel Lavigne, La Celle-sur-Morin, 25 novembre 1773",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "note": "Elle est la première femme de Louis Gabriel Lavigne. La seconde porte exactement le même nom."
   },
   {
    "sosa": 216,
    "prenoms": "Romain Médard",
    "nom": "Richard",
-   "naissance": "1748",
+   "naissance": "23 mai 1748",
    "deces": "4 janvier 1813",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Médard Romain Richard, Vaudoy-en-Brie, 23 mai 1748",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
+    {
+     "nom": "Mariage de Médard Romain Richard et Marie Geneviève Pivert, Ormeaux, février 1775",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+    },
     {
      "nom": "Acte de décès de Médard Romain Richard, Ormeaux, 1813",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
@@ -3450,7 +3685,9 @@
    ],
    "lieu_deces": "Ormeaux, Seine-et-Marne",
    "metier": "Marchand de bestiaux",
-   "note": "Son acte de décès écrit Médard Romain."
+   "note": "Son acte de décès écrit Médard Romain.",
+   "lieu_naissance": "Vaudoy-en-Brie, Seine-et-Marne",
+   "mariage": "février 1775 à Ormeaux"
   },
   {
    "sosa": 217,
@@ -3461,6 +3698,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Geneviève Pivert, Ormeaux, 12 mars 1755",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+    },
+    {
+     "nom": "Mariage de Médard Romain Richard et Marie Geneviève Pivert, Ormeaux, février 1775",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+    },
+    {
      "nom": "Acte de décès de Marie Geneviève Pivert, Ormeaux, 1815",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920"
     },
@@ -3470,16 +3715,25 @@
     }
    ],
    "lieu_naissance": "Ormeaux, Seine-et-Marne",
-   "lieu_deces": "Ormeaux, Seine-et-Marne"
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "mariage": "février 1775 à Ormeaux"
   },
   {
    "sosa": 218,
    "prenoms": "Germain",
    "nom": "Dorbais",
-   "naissance": "1759",
-   "deces": "1820",
+   "naissance": "1er novembre 1759 (baptême)",
+   "deces": "23 mars 1820",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Germain Dorbais, Beauchery-Saint-Martin, 1er novembre 1759",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144523/870:991974:18025:144523/1080/1920"
+    },
+    {
+     "nom": "Décès de Germain Dorbais, Bernay-Vilbert, 24 mars 1820",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140355/870:991974:18031:140355/1080/1920"
+    },
     {
      "nom": "Acte de décès de Marie Quintienne Dorbais, Ormeaux, 1860, n° 5",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
@@ -3490,7 +3744,8 @@
     }
    ],
    "metier": "Charretier",
-   "note": "L'arbre en ligne le fait mourir en 1820. Il n'est pas dans la table des décès d'Ormeaux cette année-là."
+   "lieu_naissance": "Beauchery-Saint-Martin, Seine-et-Marne",
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne"
   },
   {
    "sosa": 219,
@@ -3499,6 +3754,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Décès de Germain Dorbais, Bernay-Vilbert, 24 mars 1820",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140355/870:991974:18031:140355/1080/1920"
+    },
+    {
+     "nom": "Mariage de Nicolas Richard et Marie Quintienne Dorbais, Bernay-Vilbert, 20 février 1810",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140354/870:991974:18031:140354/1080/1920"
+    },
+    {
      "nom": "Acte de décès de Marie Quintienne Dorbais, Ormeaux, 1860, n° 5",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142199/870:991974:18370:142199/1080/1920"
     },
@@ -3506,7 +3769,9 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1759",
+   "deces": "après 1820"
   },
   {
    "sosa": 220,
@@ -4226,137 +4491,250 @@
    "sosa": 416,
    "prenoms": "François",
    "nom": "Pinart",
-   "naissance": "1701",
+   "naissance": "juillet 1701",
    "deces": "1770",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de François Pinart et Marie Magdeleine Berthault, Couilly-Pont-aux-Dames, 12 février 1725",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139574/870:991974:18135:139574/1080/1920"
+    },
+    {
+     "nom": "Baptême de François Pinart, Couilly-Pont-aux-Dames, 6 juillet 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139572/870:991974:18135:139572/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Couilly-Pont-aux-Dames, Seine-et-Marne",
+   "mariage": "12 février 1725 à Couilly",
+   "metier": "Tonnelier"
   },
   {
    "sosa": 417,
    "prenoms": "Marie Madeleine",
    "nom": "Berthault",
-   "naissance": "1693",
+   "naissance": "26 octobre 1693",
    "deces": "1755",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de François Pinart et Marie Magdeleine Berthault, Couilly-Pont-aux-Dames, 12 février 1725",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139574/870:991974:18135:139574/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Magdeleine Berthault, Couilly-Pont-aux-Dames, 29 octobre 1693",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Couilly-Pont-aux-Dames, Seine-et-Marne",
+   "mariage": "12 février 1725 à Couilly"
   },
   {
    "sosa": 418,
    "prenoms": "Jean",
    "nom": "Le Duc",
-   "naissance": "1701",
-   "deces": "1750",
-   "preuve": "arbre",
+   "naissance": "12 septembre 1701",
+   "deces": "18 janvier 1750",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Le Duc, Villenoy, 12 septembre 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Jean Le Duc, Villenoy, 19 janvier 1750",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370120/870:991974:18550:370120/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villenoy, Seine-et-Marne",
+   "lieu_deces": "Villenoy, Seine-et-Marne",
+   "metier": "Vigneron"
   },
   {
    "sosa": 419,
    "prenoms": "Marie Madeleine",
    "nom": "Serrand",
-   "naissance": "1713",
-   "preuve": "arbre",
+   "naissance": "23 février 1713",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Madeleine Serrand, Villenoy, 24 février 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+    },
+    {
+     "nom": "Mariage de Georges François Pinart et Marie Madeleine Le Duc, Meaux, 11 juillet 1758",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141074/870:991974:18304:141074/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villenoy, Seine-et-Marne",
+   "deces": "après 1758"
   },
   {
    "sosa": 432,
    "prenoms": "Claude",
    "nom": "Richard",
    "naissance": "vers 1715",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Richard et Marie Louise Noel, Vaudoy-en-Brie, 11 juillet 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
+    {
+     "nom": "Baptême de Claude Romain Richard, Ormeaux, 24 octobre 1775",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "11 juillet 1741 à Vaudoy",
+   "deces": "après 1775",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 433,
    "prenoms": "Marie Louise",
    "nom": "Noel",
    "naissance": "vers 1717",
-   "deces": "1758",
-   "preuve": "arbre",
+   "deces": "mai 1758",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Richard et Marie Louise Noel, Vaudoy-en-Brie, 11 juillet 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Marie Louise Noel, Vaudoy-en-Brie, 19 mai 1758",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "11 juillet 1741 à Vaudoy",
+   "lieu_deces": "Vaudoy-en-Brie, Seine-et-Marne"
   },
   {
    "sosa": 434,
    "prenoms": "Pierre",
    "nom": "Pivert",
-   "naissance": "1725",
-   "deces": "1756",
-   "preuve": "arbre",
+   "naissance": "8 août 1725",
+   "deces": "10 avril 1756",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Pivert et Nicole Michel, Nesles-la-Gilberde, 17 janvier 1752",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142209/870:991974:18357:142209/1080/1920"
+    },
+    {
+     "nom": "Baptême de Pierre Pivert, Ormeaux, 9 août 1725",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Pierre Pivert, Ormeaux, 11 avril 1756",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "mariage": "17 janvier 1752 à Nesles",
+   "lieu_deces": "Ormeaux, Seine-et-Marne",
+   "metier": "Laboureur"
   },
   {
    "sosa": 435,
    "prenoms": "Nicole",
    "nom": "Michel",
-   "naissance": "1729",
-   "preuve": "arbre",
+   "naissance": "29 décembre 1729",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Pivert et Nicole Michel, Nesles-la-Gilberde, 17 janvier 1752",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142209/870:991974:18357:142209/1080/1920"
+    },
+    {
+     "nom": "Baptême de Nicole Michel, Ormeaux, 1er janvier 1730",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
+    {
+     "nom": "Baptême de Claude Romain Richard, Ormeaux, 24 octobre 1775",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "mariage": "17 janvier 1752 à Nesles",
+   "deces": "après 1775"
   },
   {
    "sosa": 436,
    "prenoms": "Germain",
    "nom": "Dorbais",
    "naissance": "1736",
-   "deces": "1787",
-   "preuve": "arbre",
+   "deces": "17 janvier 1787",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Germain Dorbais, le père, Bernay-Vilbert, 18 janvier 1787",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "nom": "Baptême de Germain Dorbais, Beauchery-Saint-Martin, 1er novembre 1759",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144523/870:991974:18025:144523/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
+   "metier": "Manouvrier, puis charretier"
   },
   {
    "sosa": 437,
    "prenoms": "Marie Radegonde",
    "nom": "Maudie",
-   "deces": "1797",
-   "preuve": "arbre",
+   "deces": "avril 1797",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Décès de Marie Radegonde Maudier, Bernay-Vilbert, germinal an V (avril 1797)",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140352/870:991974:18031:140352/1080/1920"
+    },
+    {
+     "nom": "Baptême de Germain Dorbais, Beauchery-Saint-Martin, 1er novembre 1759",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144523/870:991974:18025:144523/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne"
   },
   {
    "sosa": 440,
@@ -4516,28 +4894,33 @@
    "sosa": 454,
    "prenoms": "Pierre",
    "nom": "Marchand",
-   "deces": "1817",
+   "deces": "12 octobre 1817",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_deces": "Barville-en-Gâtinais, Loiret",
+   "mariage": "11 janvier 1763 à Barville-en-Gâtinais"
   },
   {
    "sosa": 455,
    "prenoms": "Lucie",
    "nom": "Dabin",
-   "naissance": "1739",
-   "deces": "1816",
+   "naissance": "13 octobre 1739",
+   "deces": "28 août 1816",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Loup-des-Vignes, Loiret",
+   "lieu_deces": "Barville-en-Gâtinais, Loiret",
+   "mariage": "11 janvier 1763 à Barville-en-Gâtinais"
   },
   {
    "sosa": 472,
@@ -4622,169 +5005,206 @@
    "sosa": 484,
    "prenoms": "Étienne",
    "nom": "Pouzot",
-   "naissance": "1756",
-   "deces": "1803",
+   "naissance": "2 octobre 1756",
+   "deces": "25 septembre 1803",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Mainvilliers, Loiret",
+   "lieu_deces": "Labrosse, Loiret",
+   "mariage": "11 janvier 1779 à Labrosse"
   },
   {
    "sosa": 485,
    "prenoms": "Marie Anne",
    "nom": "Barre",
-   "naissance": "1751",
-   "deces": "1830",
+   "naissance": "10 août 1751",
+   "deces": "25 janvier 1830",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "La Neuville-sur-Essonne, Loiret",
+   "lieu_deces": "Labrosse, Loiret",
+   "mariage": "11 janvier 1779 à Labrosse"
   },
   {
    "sosa": 486,
    "prenoms": "Pierre",
    "nom": "Pochon",
    "naissance": "vers 1727",
-   "deces": "1777",
+   "deces": "30 janvier 1777",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Labrosse, Loiret",
+   "mariage": "23 février 1767 à Nibelle",
+   "metier": "Laboureur"
   },
   {
    "sosa": 487,
    "prenoms": "Angélique",
    "nom": "Hamet",
-   "naissance": "1741",
-   "deces": "1773",
+   "naissance": "21 mai 1741",
+   "deces": "15 décembre 1773",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Nibelle, Loiret",
+   "lieu_deces": "Labrosse, Loiret",
+   "mariage": "23 février 1767 à Nibelle"
   },
   {
    "sosa": 488,
    "prenoms": "Jacques",
    "nom": "Marchand",
-   "naissance": "1722",
-   "deces": "1802",
+   "naissance": "7 novembre 1722",
+   "deces": "21 janvier 1802",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Nangeville, Loiret",
+   "lieu_deces": "Orveau-Bellesauve, Loiret",
+   "mariage": "20 novembre 1753 à Marsainvilliers",
+   "metier": "Laboureur"
   },
   {
    "sosa": 489,
    "prenoms": "Marguerite",
    "nom": "Lepage",
-   "naissance": "1726",
-   "deces": "1783",
+   "naissance": "24 septembre 1726",
+   "deces": "19 juin 1783",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Marsainvilliers, Loiret",
+   "lieu_deces": "Orveau-Bellesauve, Loiret",
+   "mariage": "20 novembre 1753 à Marsainvilliers"
   },
   {
    "sosa": 490,
    "prenoms": "Michel Sébastien",
    "nom": "Moreau",
-   "naissance": "1743",
-   "deces": "1805",
+   "naissance": "24 février 1743",
+   "deces": "25 mai 1805",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Coudray, Loiret",
+   "lieu_deces": "Malesherbes, Loiret",
+   "mariage": "20 juin 1763 à Coudray",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 491,
    "prenoms": "Marie Anne",
    "nom": "Moreau",
-   "naissance": "1729",
-   "deces": "1771",
+   "naissance": "10 décembre 1729",
+   "deces": "20 décembre 1771",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Orveau-Bellesauve, Loiret",
+   "lieu_deces": "Coudray, Loiret",
+   "mariage": "20 juin 1763 à Coudray"
   },
   {
    "sosa": 492,
    "prenoms": "François",
    "nom": "Aubin",
-   "naissance": "1708",
-   "deces": "1780",
+   "naissance": "17 mai 1708",
+   "deces": "22 mars 1780",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Blandy, Essonne",
+   "lieu_deces": "Boigneville, Essonne",
+   "mariage": "22 février 1740 à Boigneville"
   },
   {
    "sosa": 493,
    "prenoms": "Marie Louise",
    "nom": "Gaurat",
    "naissance": "vers 1720",
-   "deces": "1790",
+   "deces": "29 novembre 1790",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_deces": "Boigneville, Essonne",
+   "mariage": "22 février 1740 à Boigneville"
   },
   {
    "sosa": 494,
    "prenoms": "Jean Baptiste",
    "nom": "Gauberville",
-   "naissance": "1730",
-   "deces": "1787",
+   "naissance": "20 juin 1730",
+   "deces": "14 octobre 1787",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Orveau-Bellesauve, Loiret",
+   "lieu_deces": "Césarville-Dossainville, Loiret",
+   "mariage": "7 janvier 1758 à Césarville"
   },
   {
    "sosa": 495,
    "prenoms": "Marie Catherine",
    "nom": "Cisse",
-   "naissance": "1735",
-   "deces": "1802",
+   "naissance": "16 février 1735",
+   "deces": "27 octobre 1802",
    "preuve": "arbre",
    "sources": [
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "lieu_naissance": "Ramoulu, Loiret",
+   "lieu_deces": "Césarville-Dossainville, Loiret",
+   "mariage": "7 janvier 1758 à Césarville"
   },
   {
    "sosa": 768,
@@ -4883,14 +5303,25 @@
    "prenoms": "Germain",
    "nom": "Pinart",
    "naissance": "1668",
-   "deces": "1744",
-   "preuve": "arbre",
+   "deces": "23 mai 1744",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Germain Pinart et Claude Marie Jouvenon, Couilly-Pont-aux-Dames, 12 juillet 1695",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Germain Pinart, Couilly-Pont-aux-Dames, 24 mai 1744",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139576/870:991974:18135:139576/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "12 juillet 1695 à Couilly",
+   "lieu_deces": "Couilly-Pont-aux-Dames, Seine-et-Marne",
+   "metier": "Marchand"
   },
   {
    "sosa": 833,
@@ -4898,48 +5329,78 @@
    "nom": "Jouvenon",
    "naissance": "1671",
    "deces": "1763",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Germain Pinart et Claude Marie Jouvenon, Couilly-Pont-aux-Dames, 12 juillet 1695",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "12 juillet 1695 à Couilly"
   },
   {
    "sosa": 834,
    "prenoms": "Noël",
    "nom": "Berthault",
    "naissance": "vers 1661",
-   "deces": "1733",
-   "preuve": "arbre",
+   "deces": "4 décembre 1733",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Noël Berthault, notaire royal, Couilly-Pont-aux-Dames, 5 décembre 1733",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139575/870:991974:18135:139575/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "26 août 1686 à Couilly",
+   "lieu_deces": "Couilly-Pont-aux-Dames, Seine-et-Marne",
+   "metier": "Notaire royal"
   },
   {
    "sosa": 835,
    "prenoms": "Magdeleine",
    "nom": "Pimot",
    "naissance": "1666",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "26 août 1686 à Couilly",
+   "deces": "après 1725"
   },
   {
    "sosa": 836,
    "prenoms": "Jean Ambroise",
    "nom": "Le Duc",
    "naissance": "1676",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Le Duc, Villenoy, 12 septembre 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Jean Le Duc, Villenoy, 19 janvier 1750",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370120/870:991974:18550:370120/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -4951,8 +5412,12 @@
    "prenoms": "Louise",
    "nom": "Doigt",
    "deces": "1722",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Jean Le Duc, Villenoy, 12 septembre 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -4965,8 +5430,12 @@
    "nom": "Serrand",
    "naissance": "1676",
    "deces": "1738",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Madeleine Serrand, Villenoy, 24 février 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -4979,8 +5448,12 @@
    "nom": "Platrier",
    "naissance": "1683",
    "deces": "1729",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Madeleine Serrand, Villenoy, 24 février 1713",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -4993,40 +5466,65 @@
    "nom": "Richard",
    "naissance": "vers 1676",
    "deces": "1740",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Richard et Marie Louise Noel, Vaudoy-en-Brie, 11 juillet 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Manouvrier"
   },
   {
    "sosa": 865,
    "prenoms": "Geneviève",
    "nom": "Noel",
-   "deces": "1752",
-   "preuve": "arbre",
+   "deces": "juillet 1752",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Richard et Marie Louise Noel, Vaudoy-en-Brie, 11 juillet 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Geneviève Noel, Vaudoy-en-Brie, juillet 1752",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "naissance": "vers 1682",
+   "lieu_deces": "Vaudoy-en-Brie, Seine-et-Marne"
   },
   {
    "sosa": 866,
    "prenoms": "Jean",
    "nom": "Noel",
    "naissance": "vers 1679",
-   "deces": "1749",
-   "preuve": "arbre",
+   "deces": "mars 1749",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Richard et Marie Louise Noel, Vaudoy-en-Brie, 11 juillet 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Jean Noel, Vaudoy-en-Brie, 31 mars 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "Vaudoy-en-Brie, Seine-et-Marne",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 867,
@@ -5034,8 +5532,16 @@
    "nom": "Guillemin",
    "naissance": "vers 1682",
    "deces": "1747",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Richard et Marie Louise Noel, Vaudoy-en-Brie, 11 juillet 1741",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
+    {
+     "nom": "Sépulture de Jean Noel, Vaudoy-en-Brie, 31 mars 1749",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5046,15 +5552,26 @@
    "sosa": 868,
    "prenoms": "Jacques",
    "nom": "Pivert",
-   "naissance": "1702",
+   "naissance": "7 octobre 1702",
    "deces": "1770",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jacques Pivert et Marie Françoise Guitton, Ormeaux, 13 juin 1724",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
+    {
+     "nom": "Baptême de Jacques Pivert, Ormeaux, 8 octobre 1702",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142195/870:991974:18370:142195/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "mariage": "13 juin 1724 à Ormeaux",
+   "metier": "Laboureur"
   },
   {
    "sosa": 869,
@@ -5062,13 +5579,18 @@
    "nom": "Guitton",
    "naissance": "1690",
    "deces": "1758",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jacques Pivert et Marie Françoise Guitton, Ormeaux, 13 juin 1724",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "13 juin 1724 à Ormeaux"
   },
   {
    "sosa": 870,
@@ -5076,13 +5598,22 @@
    "nom": "Michel",
    "naissance": "vers 1678",
    "deces": "1752",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Nicole Michel, Ormeaux, 1er janvier 1730",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
+    {
+     "nom": "Mariage de Pierre Pivert et Nicole Michel, Nesles-la-Gilberde, 17 janvier 1752",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142209/870:991974:18357:142209/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "metier": "Meunier"
   },
   {
    "sosa": 871,
@@ -5090,8 +5621,16 @@
    "nom": "Huguenin",
    "naissance": "1701",
    "deces": "1769",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Nicole Michel, Ormeaux, 1er janvier 1730",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
+    {
+     "nom": "Mariage de Pierre Pivert et Nicole Michel, Nesles-la-Gilberde, 17 janvier 1752",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142209/870:991974:18357:142209/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5102,29 +5641,51 @@
    "sosa": 872,
    "prenoms": "Jacques",
    "nom": "Dorbais",
-   "naissance": "1707",
+   "naissance": "23 février 1707 (baptême)",
    "deces": "1756",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Jacques Dorbais et Anne Bourbonneux, Villegruis, 7 février 1730",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
+    {
+     "nom": "Baptême de Jacques Dorbais, Villegruis, 23 février 1707",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villegruis, Seine-et-Marne",
+   "mariage": "7 février 1730 à Villegruis",
+   "note": "Ses actes sont lus. Celui qui le donne pour père de Germain Dorbais, né vers 1736, ne l'est pas encore."
   },
   {
    "sosa": 873,
    "prenoms": "Anne",
    "nom": "Bourbonneux",
-   "naissance": "1706",
+   "naissance": "24 décembre 1706 (baptême)",
    "deces": "1748",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Jacques Dorbais et Anne Bourbonneux, Villegruis, 7 février 1730",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
+    {
+     "nom": "Baptême d'Anne Bourbonneux, Villegruis, 24 décembre 1706",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villegruis, Seine-et-Marne",
+   "mariage": "7 février 1730 à Villegruis",
+   "note": "Ses actes sont lus. Celui qui la donne pour mère de Germain Dorbais, né vers 1736, ne l'est pas encore."
   },
   {
    "sosa": 874,
@@ -5668,8 +6229,12 @@
    "nom": "Pinart",
    "naissance": "1632",
    "deces": "1690",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Germain Pinart et Claude Marie Jouvenon, Couilly-Pont-aux-Dames, 12 juillet 1695",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5682,8 +6247,12 @@
    "nom": "Delalot",
    "naissance": "1640",
    "deces": "1709",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Germain Pinart et Claude Marie Jouvenon, Couilly-Pont-aux-Dames, 12 juillet 1695",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5696,8 +6265,12 @@
    "nom": "Jouvenon",
    "naissance": "vers 1633",
    "deces": "1701",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Germain Pinart et Claude Marie Jouvenon, Couilly-Pont-aux-Dames, 12 juillet 1695",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5710,8 +6283,12 @@
    "nom": "Fatras",
    "naissance": "vers 1634",
    "deces": "1716",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Germain Pinart et Claude Marie Jouvenon, Couilly-Pont-aux-Dames, 12 juillet 1695",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5737,8 +6314,12 @@
    "prenoms": "Élisabeth",
    "nom": "Denis",
    "deces": "1694",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5762,13 +6343,18 @@
    "sosa": 1671,
    "prenoms": "Marie",
    "nom": "Habit",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Noël Berthault et Magdeleine Pimot, Couilly-Pont-aux-Dames, 26 août 1686",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "deces": "après 1686"
   },
   {
    "sosa": 1672,
@@ -5883,51 +6469,90 @@
    "nom": "Pivert",
    "naissance": "1678",
    "deces": "1766",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Pivert et Marie Charpentier, Ormeaux, 18 avril 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    },
+    {
+     "nom": "Baptême de Jacques Pivert, Ormeaux, 8 octobre 1702",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142195/870:991974:18370:142195/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "18 avril 1701 à Ormeaux",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 1737,
    "prenoms": "Marie",
    "nom": "Charpentier",
    "deces": "1734",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Pivert et Marie Charpentier, Ormeaux, 18 avril 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    },
+    {
+     "nom": "Baptême de Jacques Pivert, Ormeaux, 8 octobre 1702",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142195/870:991974:18370:142195/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "18 avril 1701 à Ormeaux",
+   "note": "Son père, Charles Charpentier, est mort avant 1701."
   },
   {
    "sosa": 1738,
    "prenoms": "Claude",
    "nom": "Guitton",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Guitton et Marie Maillard, Ormeaux, 26 avril 1689",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    },
+    {
+     "nom": "Mariage de Jacques Pivert et Marie Françoise Guitton, Ormeaux, 13 juin 1724",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "26 avril 1689 à Ormeaux"
   },
   {
    "sosa": 1739,
    "prenoms": "Marie",
    "nom": "Maillard",
-   "naissance": "1668",
-   "preuve": "arbre",
+   "naissance": "25 octobre 1668 (baptême)",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Guitton et Marie Maillard, Ormeaux, 26 avril 1689",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Maillard, Ormeaux, 25 octobre 1668",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142193/870:991974:18370:142193/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Ormeaux, Seine-et-Marne",
+   "mariage": "26 avril 1689 à Ormeaux"
   },
   {
    "sosa": 1742,
@@ -5957,36 +6582,55 @@
    "sosa": 1744,
    "prenoms": "Germain",
    "nom": "Dorbais",
-   "naissance": "1676",
+   "naissance": "4 février 1676",
    "deces": "avant 1741",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
+    {
+     "nom": "Baptême de Germain Dorbais, le plus ancien, Villegruis, 4 février 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_naissance": "Villegruis, Seine-et-Marne",
+   "mariage": "27 novembre 1703 à Villegruis"
   },
   {
    "sosa": 1745,
    "prenoms": "Marie",
    "nom": "Montigny",
    "deces": "1756",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "27 novembre 1703 à Villegruis"
   },
   {
    "sosa": 1746,
    "prenoms": "Edme",
    "nom": "Bourbonneux",
    "deces": "1708",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Baptême d'Anne Bourbonneux, Villegruis, 24 décembre 1706",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
@@ -5997,13 +6641,18 @@
    "sosa": 1747,
    "prenoms": "Marie",
    "nom": "Boucher",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "sources": [
+    {
+     "nom": "Baptême d'Anne Bourbonneux, Villegruis, 24 décembre 1706",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
     {
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "deces": "avant 1730"
   },
   {
    "sosa": 1768,
@@ -6544,6 +7193,130 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ]
+  },
+  {
+   "sosa": 3472,
+   "prenoms": "Louis",
+   "nom": "Pivert",
+   "preuve": "acte",
+   "metier": "Laboureur",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pivert et Marie Charpentier, Ormeaux, 18 avril 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3473,
+   "prenoms": "Denise",
+   "nom": "Gibert",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pivert et Marie Charpentier, Ormeaux, 18 avril 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3474,
+   "prenoms": "Charles",
+   "nom": "Charpentier",
+   "preuve": "acte",
+   "deces": "avant 1701",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pivert et Marie Charpentier, Ormeaux, 18 avril 1701",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3476,
+   "prenoms": "Claude",
+   "nom": "Guitton",
+   "preuve": "acte",
+   "metier": "Laboureur à Nesles",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Guitton et Marie Maillard, Ormeaux, 26 avril 1689",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3477,
+   "prenoms": "Françoise",
+   "nom": "Castorel",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Guitton et Marie Maillard, Ormeaux, 26 avril 1689",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3478,
+   "prenoms": "Nicolas",
+   "nom": "Maillard",
+   "preuve": "acte",
+   "metier": "Laboureur à Ormeaux",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Guitton et Marie Maillard, Ormeaux, 26 avril 1689",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Maillard, Ormeaux, 25 octobre 1668",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142193/870:991974:18370:142193/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3479,
+   "prenoms": "Marie",
+   "nom": "Legeret",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Guitton et Marie Maillard, Ormeaux, 26 avril 1689",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+    },
+    {
+     "nom": "Baptême de Marie Maillard, Ormeaux, 25 octobre 1668",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142193/870:991974:18370:142193/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3488,
+   "prenoms": "Germain",
+   "nom": "Dorbais",
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    },
+    {
+     "nom": "Baptême de Germain Dorbais, le plus ancien, Villegruis, 4 février 1676",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    }
+   ]
+  },
+  {
+   "sosa": 3489,
+   "prenoms": "Marie",
+   "nom": "Petit",
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Germain Dorbais et Marie Montigny, Villegruis, 27 novembre 1703",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -6603,6 +7376,11 @@
    "sosa": 12,
    "titre": "La mort de Paul Victor Foulon",
    "texte": "Il vit à Lumigny en 1921, et sa femme est veuve en mars 1931. Il n'est pas dans la table des décès de Lumigny de 1913 à 1922. Le registre suivant, coté 6E281/14, est annoncé en ligne mais ne s'affiche pas. L'acte peut se demander à la mairie de Lumigny."
+  },
+  {
+   "sosa": 484,
+   "titre": "Les actes du Loiret et de l'Essonne avant 1800",
+   "texte": "Les dates des Marchand, Dabin, Pouzot, Barre, Pochon, Hamet, Lepage, Moreau, Aubin, Gaurat, Gauberville et Cisse viennent d'arbres en ligne. L'arbre Les Familles du Loiret donne le lien vers beaucoup de leurs actes. Ils ne sont pas encore lus : le site du Loiret affiche une page contre les robots, et celui de l'Essonne demande d'accepter des conditions qui interdisent de diffuser ses images."
   }
  ],
  "parcours": [],
@@ -6782,6 +7560,74 @@
   "Guignonville": [
    48.1936,
    2.1155
+  ],
+  "Selens": [
+   49.4975,
+   3.2018
+  ],
+  "Couilly-Pont-aux-Dames": [
+   48.8817,
+   2.8634
+  ],
+  "Meaux": [
+   48.9573,
+   2.9035
+  ],
+  "Villenoy": [
+   48.9406,
+   2.8516
+  ],
+  "La Celle-sur-Morin": [
+   48.799,
+   2.9681
+  ],
+  "Vaudoy-en-Brie": [
+   48.6977,
+   3.0843
+  ],
+  "Nesles-la-Gilberde": [
+   48.7244,
+   2.9572
+  ],
+  "Beauchery-Saint-Martin": [
+   48.6005,
+   3.4218
+  ],
+  "Villegruis": [
+   48.6101,
+   3.4984
+  ],
+  "Nibelle": [
+   48.0147,
+   2.3121
+  ],
+  "Marsainvilliers": [
+   48.2129,
+   2.2737
+  ],
+  "La Neuville-sur-Essonne": [
+   48.1805,
+   2.3798
+  ],
+  "Boigneville": [
+   48.328,
+   2.3655
+  ],
+  "Blandy": [
+   48.3205,
+   2.2576
+  ],
+  "Ramoulu": [
+   48.2306,
+   2.3043
+  ],
+  "Saint-Loup-des-Vignes": [
+   48.0421,
+   2.4251
+  ],
+  "Barville-en-Gâtinais": [
+   48.1116,
+   2.401
   ]
  },
  "actes": [
@@ -8055,6 +8901,422 @@
    "dit": "Au bourg, maison 41 : Gustave Villain, né à Labrosse en 1862, rentier, et Marie, sa femme, née à Aulnay-la-Rivière en 1870. Page 4.",
    "fichier": "actes/1936-recensement-villain-labrosse.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/recensements-de-population"
+  },
+  {
+   "date": "13 septembre 1864",
+   "titre": "Mariage de Florentin Arsène Élisée Fressart et Marie Léontine Clémence Maréchal",
+   "commune": "Selens",
+   "dit": "Il a vingt ans et onze mois, il est scieur de long, né à Saint-Paul-aux-Bois le 7 octobre 1843. Elle a dix-sept ans, elle est manouvrière, née à Selens en septembre 1847. L'acte nomme leurs parents : Alexis Florentin Fressart et Angélique Julie Campagne, Alexandre Maréchal et Marie Adèle Laire. François Campagne, soixante-dix ans, grand-père du marié, est témoin. Prudent Maréchal, frère de la mariée, aussi. Le registre est une copie refaite après la guerre. Vue 261, acte n° 10.",
+   "fichier": "actes/1864-09-13-mariage-fressart-marechal.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
+  },
+  {
+   "date": "13 novembre 1866",
+   "titre": "Mariage de Pierre Eugène Théophile Fressart et Marie Valentine Maréchal",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Le frère d'Élisée épouse la sœur de Léontine. Il est né le 18 août 1845. Elle est née à Selens le 4 avril 1843. L'acte nomme les mêmes parents : Alexis Florentin Fressart, scieur de long, cinquante et un ans, Angélique Julie Campagne, quarante-neuf ans, Alexandre Maréchal, berger, cinquante-huit ans, et Marie Rose Adèle Laire, cinquante-cinq ans. Vue 148, acte n° 31.",
+   "fichier": "actes/1866-11-13-mariage-fressart-marechal-freres.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/148"
+  },
+  {
+   "date": "7 octobre 1843",
+   "titre": "Naissance de Florentin Arsène Élisée Fressart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est présenté à sept heures du soir par son père, Florentin Alexis Fressart, scieur de long, vingt-huit ans. Sa mère, Angélique Julie Campagne, a vingt-six ans. Le père signe. Vues 16 et 17, acte n° 25.",
+   "fichier": "actes/1843-10-07-naissance-fressart-elisee.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/16"
+  },
+  {
+   "date": "2 juin 1842",
+   "titre": "Mariage d'Alexis Florentin Fressart et Angélique Julie Campagne",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il a vingt-sept ans, né le 1er juin 1815. Il est soldat au troisième régiment de lanciers, renvoyé chez lui par avance, et se marie avec l'accord de l'armée. Son père, Pierre Alexis Fressart, manouvrier, cinquante-trois ans, habite Soissons. Sa mère, Marie Élisabeth Boivin, est morte le 6 février 1825. Elle a vingt-cinq ans, née le 16 mai 1817, fille de Nicolas François Campagne, manouvrier, quarante-neuf ans, et de Marie Thérèse Rosalie Malud, cinquante ans. Le marié signe. Vues 242 et 243, acte n° 23.",
+   "fichier": "actes/1842-06-02-mariage-fressart-campagne.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/242"
+  },
+  {
+   "date": "17 mai 1817",
+   "titre": "Naissance d'Angélique Julie Campagne",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle naît le 16 mai à deux heures du matin. Son père, Nicolas François Campagne, manouvrier, a vingt-trois ans. Sa mère est Marie Thérèse Rosalie Malud. Vue 13, page de droite, acte n° 23.",
+   "fichier": "actes/1817-05-17-naissance-campagne-angelique.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/13"
+  },
+  {
+   "date": "7 février 1825",
+   "titre": "Décès de Marie Élisabeth Boivin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle meurt le 6 février à onze heures du soir, à quarante-deux ans. Son mari, Pierre Alexis Fressart, manouvrier, déclare le décès et ne sait pas signer. Leur fils Alexis Florentin a neuf ans. Vue 239, acte n° 11.",
+   "fichier": "actes/1825-02-07-deces-boivin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/239"
+  },
+  {
+   "date": "12 février 1725",
+   "titre": "Mariage de François Pinart et Marie Magdeleine Berthault",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il a environ vingt-quatre ans, fils de Germain Pinart, marchand, et de Claude Marie Jouvenon. Elle a environ trente-deux ans, fille de maître Noël Berthault, notaire royal, et de Magdeleine Pimot. Les parents sont là et la page est pleine de signatures. Page 89.",
+   "fichier": "actes/1725-02-12-mariage-pinart-berthault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139574/870:991974:18135:139574/1080/1920"
+  },
+  {
+   "date": "21 juin 1728",
+   "titre": "Baptême de Georges François Pinart",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il est né la veille, fils de François Pinart et de Marie Magdeleine Berthault. George Pinart est son parrain, Jeanne Berthault sa marraine. Page 154.",
+   "fichier": "actes/1728-06-21-bapteme-pinart-georges.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139574/870:991974:18135:139574/1080/1920"
+  },
+  {
+   "date": "12 juillet 1695",
+   "titre": "Mariage de Germain Pinart et Claude Marie Jouvenon",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il a vingt-sept ans, fils de feu Louis Pinart et d'Angélique Delalot. Elle a vingt-quatre ans, fille de Thierry Jouvenon et de Nicolle Fatras. Nicolas Pinart, bachelier de Sorbonne et curé de Chailly, les marie. Christophe Pinart, oncle du marié, est curé lui aussi. Page 130.",
+   "fichier": "actes/1695-07-12-mariage-pinart-jouvenon.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+  },
+  {
+   "date": "26 août 1686",
+   "titre": "Mariage de Noël Berthault et Magdeleine Pimot",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il est notaire royal. Sa mère, Élisabeth Denis, et la mère de la mariée, Marie Habit, sont présentes. La mariée ne sait pas signer. Page 34, à gauche.",
+   "fichier": "actes/1686-08-26-mariage-berthault-pimot.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+  },
+  {
+   "date": "29 octobre 1693",
+   "titre": "Baptême de Marie Magdeleine Berthault",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Elle est née le 26 octobre, fille de Noël Berthault, notaire royal, et de Magdeleine Pimot. Page 112, en bas à gauche.",
+   "fichier": "actes/1693-10-29-bapteme-berthault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139571/870:991974:18135:139571/1080/1920"
+  },
+  {
+   "date": "6 juillet 1701",
+   "titre": "Baptême de François Pinart",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il est fils de Germain Pinart et de Claude Marie Jouvenon. François Jouvenon est son parrain. Le parrain et la marraine signent. Page 28, à droite, acte n° 33.",
+   "fichier": "actes/1701-07-06-bapteme-pinart-francois.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139572/870:991974:18135:139572/1080/1920"
+  },
+  {
+   "date": "5 décembre 1733",
+   "titre": "Sépulture de Noël Berthault, notaire royal",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Il est mort la veille, à environ soixante-douze ans. Il est enterré dans l'église. Deux Berthault et un Pinart signent. Page 67, à droite.",
+   "fichier": "actes/1733-12-05-sepulture-berthault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139575/870:991974:18135:139575/1080/1920"
+  },
+  {
+   "date": "24 mai 1744",
+   "titre": "Sépulture de Germain Pinart",
+   "commune": "Couilly-Pont-aux-Dames",
+   "dit": "Ancien marchand, il est mort la veille, à environ soixante-seize ans. Joseph Germain Pinart, maître vitrier à Meaux, François et George Pinart, tonneliers à Couilly, et maître Claude Berthault, notaire royal, signent. Page 81, à gauche.",
+   "fichier": "actes/1744-05-24-sepulture-pinart-germain.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139576/870:991974:18135:139576/1080/1920"
+  },
+  {
+   "date": "11 juillet 1758",
+   "titre": "Mariage de Georges François Pinart et Marie Madeleine Le Duc",
+   "commune": "Meaux",
+   "dit": "À la paroisse Saint-Rémy. Il est marchand à Mortcerf et veuf de Marie Anne Taté. Elle est majeure, fille de feu Jean Le Duc et de Marie Madeleine Serrand, qui est là et ne sait pas signer. Le marchand Nicolas Petit est dit « son maître » : la mariée travaille donc chez lui. François Pinart, père du marié, et Noël Louis Germain, son frère, signent. Pages 226 et 227.",
+   "fichier": "actes/1758-07-11-mariage-pinart-le-duc.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141074/870:991974:18304:141074/1080/1920"
+  },
+  {
+   "date": "2 juillet 1759",
+   "titre": "Baptême de Louis Pinart",
+   "commune": "Mortcerf",
+   "dit": "Il est fils de Georges François Pinart et de Marie Madeleine Le Duc. Page 174.",
+   "fichier": "actes/1759-07-02-bapteme-pinart-louis.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "date": "1er mars 1767",
+   "titre": "Sépulture de Marie Madeleine Le Duc",
+   "commune": "Mortcerf",
+   "dit": "Elle meurt à trente-cinq ans. Son mari, Georges François Pinart, est aubergiste. Noël Louis Germain Pinart est présent. Page 241, à droite.",
+   "fichier": "actes/1767-03-01-sepulture-le-duc.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "date": "16 août 1806",
+   "titre": "Décès de Georges François Pinart",
+   "commune": "Mortcerf",
+   "dit": "Il est mort la veille à sept heures du soir, à soixante-dix-huit ans, dans sa maison, au 118 de la Grande Rue. L'acte nomme ses parents, Georges François Pinart et Marie Magdeleine Berthault : le prénom du père est faux, il s'appelle François. Son fils Louis, propriétaire, quarante-huit ans, déclare le décès. Page 154, à gauche.",
+   "fichier": "actes/1806-08-16-deces-pinart-georges.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
+  },
+  {
+   "date": "27 février 1733",
+   "titre": "Baptême de Marie Magdeleine Le Duc",
+   "commune": "Villenoy",
+   "dit": "Elle est née la veille, fille de Jean Le Duc, vigneron, et de Marie Magdeleine Serrand. Page 23.",
+   "fichier": "actes/1733-02-27-bapteme-le-duc.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370120/870:991974:18550:370120/1080/1920"
+  },
+  {
+   "date": "19 janvier 1750",
+   "titre": "Sépulture de Jean Le Duc",
+   "commune": "Villenoy",
+   "dit": "Vigneron, il est mort la veille, à environ quarante-cinq ans. L'acte rappelle son père, Jean Ambroise Le Duc. Page 101.",
+   "fichier": "actes/1750-01-19-sepulture-le-duc-jean.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370120/870:991974:18550:370120/1080/1920"
+  },
+  {
+   "date": "12 septembre 1701",
+   "titre": "Baptême de Jean Le Duc",
+   "commune": "Villenoy",
+   "dit": "Il est né le jour même, fils de Jean Ambroise Le Duc et de Louise Doigt. Page 143, à droite.",
+   "fichier": "actes/1701-09-12-bapteme-le-duc-jean.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+  },
+  {
+   "date": "24 février 1713",
+   "titre": "Baptême de Marie Madeleine Serrand",
+   "commune": "Villenoy",
+   "dit": "Elle est née la veille, fille d'Antoine Serrand et de Madeleine Platrier. Page 180, à gauche.",
+   "fichier": "actes/1713-02-24-bapteme-serrand.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/370118/870:991974:18550:370118/1080/1920"
+  },
+  {
+   "date": "25 novembre 1773",
+   "titre": "Second mariage de Louis Gabriel Lavigne",
+   "commune": "La Celle-sur-Morin",
+   "dit": "Berger, il est veuf de Marie Louise Benoist. Il épouse une autre Marie Louise Benoist, mineure, fille de Louis Benoist, bûcheron à Courbon, et de Marie Louise Simone Didier. Les deux femmes sont parentes : il a fallu une dispense de l'Église. Il signe « Louis Lavigne ». Page 374.",
+   "fichier": "actes/1773-11-25-mariage-lavigne-benoist.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "date": "8 janvier 1788",
+   "titre": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne",
+   "commune": "Hautefeuille",
+   "dit": "Il a environ vingt-deux ans, manouvrier, déjà veuf de Marie Jeanne Benoist. Elle a environ vingt-deux ans aussi. Ses parents, Louis Gabriel Lavigne, berger à La Celle, et Marie Louise Benoist, sont morts. François Benoist, son oncle maternel, est son tuteur. Louise Sablon, la mère du marié, est présente. Page 162.",
+   "fichier": "actes/1788-01-08-mariage-camus-lavigne.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
+  },
+  {
+   "date": "11 juillet 1741",
+   "titre": "Mariage de Claude Richard et Marie Louise Noel",
+   "commune": "Vaudoy-en-Brie",
+   "dit": "Tous les deux sont mineurs. Il est fils de feu Louis Richard, manouvrier, et de Geneviève Noel. Elle a vingt-quatre ans, fille de Jean Noel, manouvrier, qui signe, et de Madeleine Guillemin. Page 45.",
+   "fichier": "actes/1741-07-11-mariage-richard-noel.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+  },
+  {
+   "date": "23 mai 1748",
+   "titre": "Baptême de Médard Romain Richard",
+   "commune": "Vaudoy-en-Brie",
+   "dit": "Il est né le matin même, fils de Claude Richard et de Marie Louise Noel. Romain Petit est son parrain, Marie Jeanne Richard sa marraine. Page 122, à droite.",
+   "fichier": "actes/1748-05-23-bapteme-richard.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+  },
+  {
+   "date": "31 mars 1749",
+   "titre": "Sépulture de Jean Noel",
+   "commune": "Vaudoy-en-Brie",
+   "dit": "Il est mort à environ soixante-dix ans, veuf de Magdeleine Guillemin. Claude Richard, son gendre, est présent et ne sait pas signer. Page 132, à gauche.",
+   "fichier": "actes/1749-03-31-sepulture-noel.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+  },
+  {
+   "date": "juillet 1752",
+   "titre": "Sépulture de Geneviève Noel",
+   "commune": "Vaudoy-en-Brie",
+   "dit": "Veuve de Louis Richard, elle est morte la veille, à environ soixante-dix ans. Le jour est raturé sur l'acte. Page 168, en bas à droite.",
+   "fichier": "actes/1752-07-sepulture-noel-genevieve.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+  },
+  {
+   "date": "19 mai 1758",
+   "titre": "Sépulture de Marie Louise Noel",
+   "commune": "Vaudoy-en-Brie",
+   "dit": "Elle meurt à environ quarante et un ans. Son mari, Claude Richard, est manouvrier. Page 234.",
+   "fichier": "actes/1758-05-19-sepulture-noel-marie-louise.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140173/870:991974:18599:140173/1080/1920"
+  },
+  {
+   "date": "février 1775",
+   "titre": "Mariage de Médard Romain Richard et Marie Geneviève Pivert",
+   "commune": "Ormeaux",
+   "dit": "Il habite Ormeaux depuis quatre ans environ. Il est fils de Claude Richard, manouvrier à Vaudoy, et de Marie Louise Noel. Elle a vingt ans, fille de feu Pierre Pivert et de Nicole Michel. Aubin Richard, oncle du marié, et Jean Jacques Michel, oncle de la mariée, sont témoins. Le jour ne se lit pas. Pages 300 et 301.",
+   "fichier": "actes/1775-02-mariage-richard-pivert.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+  },
+  {
+   "date": "24 octobre 1775",
+   "titre": "Baptême de Claude Romain Richard",
+   "commune": "Ormeaux",
+   "dit": "C'est le premier enfant de Médard Romain Richard et de Marie Geneviève Pivert. Claude Richard, son grand-père, est son parrain. Nicole Michel, sa grand-mère, veuve de Pierre Pivert, est sa marraine. Page 302.",
+   "fichier": "actes/1775-10-24-bapteme-richard-claude.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+  },
+  {
+   "date": "12 mars 1755",
+   "titre": "Baptême de Marie Geneviève Pivert",
+   "commune": "Ormeaux",
+   "dit": "Elle est fille de Pierre Pivert, laboureur, et de Nicole Michel. Page 229, en haut à gauche.",
+   "fichier": "actes/1755-03-12-bapteme-pivert.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+  },
+  {
+   "date": "11 avril 1756",
+   "titre": "Sépulture de Pierre Pivert",
+   "commune": "Ormeaux",
+   "dit": "Il est mort la veille, à environ trente ans. Sa fille Marie Geneviève a treize mois. L'acte est le deuxième de la page de gauche. Page 232.",
+   "fichier": "actes/1756-04-11-sepulture-pivert.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920"
+  },
+  {
+   "date": "17 janvier 1752",
+   "titre": "Mariage de Pierre Pivert et Nicole Michel",
+   "commune": "Nesles-la-Gilberde",
+   "dit": "L'encre a coulé et l'acte se lit mal. Il est fils de Jacques Pivert, laboureur, et de Marie Françoise Guitton. Elle est fille de Jean Jacques Michel et de Marie Anne Huguenin. François Huguenin, oncle maternel de la mariée, est là. Page 338.",
+   "fichier": "actes/1752-01-17-mariage-pivert-michel.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142209/870:991974:18357:142209/1080/1920"
+  },
+  {
+   "date": "13 juin 1724",
+   "titre": "Mariage de Jacques Pivert et Marie Françoise Guitton",
+   "commune": "Ormeaux",
+   "dit": "Il est fils de Louis Pivert et de Marie Charpentier, d'Ormeaux. Elle est fille de Claude Guitton et de Marie Maillard, de Touquin. Page 9, à droite.",
+   "fichier": "actes/1724-06-13-mariage-pivert-guitton.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+  },
+  {
+   "date": "9 août 1725",
+   "titre": "Baptême de Pierre Pivert",
+   "commune": "Ormeaux",
+   "dit": "Il est né la veille, fils de Jacques Pivert et de Marie Françoise Guitton. Page 14, à gauche.",
+   "fichier": "actes/1725-08-09-bapteme-pivert-pierre.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+  },
+  {
+   "date": "1er janvier 1730",
+   "titre": "Baptême de Nicole Michel",
+   "commune": "Ormeaux",
+   "dit": "Elle est née le 29 décembre 1729, fille de Jean Jacques Michel, meunier, et de Marie Anne Huguenin. Page 32, à droite.",
+   "fichier": "actes/1730-01-01-bapteme-michel.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142196/870:991974:18370:142196/1080/1920"
+  },
+  {
+   "date": "26 avril 1689",
+   "titre": "Mariage de Claude Guitton et Marie Maillard",
+   "commune": "Ormeaux",
+   "dit": "Il est fils de Claude Guitton, laboureur à Nesles, et de Françoise Castorel. Elle est fille de Nicolas Maillard, laboureur à Ormeaux, et de Marie Legeret. Page 14, à gauche.",
+   "fichier": "actes/1689-04-26-mariage-guitton-maillard.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+  },
+  {
+   "date": "25 octobre 1668",
+   "titre": "Baptême de Marie Maillard",
+   "commune": "Ormeaux",
+   "dit": "Elle est fille de Nicolas Maillard et de Marie Legeret. Le curé s'est trompé de prénom pour le père et l'a corrigé. Denise Gibert est sa marraine. Page 44, en haut à droite.",
+   "fichier": "actes/1668-10-25-bapteme-maillard.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142193/870:991974:18370:142193/1080/1920"
+  },
+  {
+   "date": "18 avril 1701",
+   "titre": "Mariage de Louis Pivert et Marie Charpentier",
+   "commune": "Ormeaux",
+   "dit": "Il est fils de Louis Pivert, laboureur, et de Denise Gibert. Elle est fille de feu Charles Charpentier. Page 48, à gauche.",
+   "fichier": "actes/1701-04-18-mariage-pivert-charpentier.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142194/870:991974:18370:142194/1080/1920"
+  },
+  {
+   "date": "8 octobre 1702",
+   "titre": "Baptême de Jacques Pivert",
+   "commune": "Ormeaux",
+   "dit": "Il est né la veille, fils de Louis Pivert le jeune, manouvrier, et de Marie Charpentier. Page 5, en haut à gauche.",
+   "fichier": "actes/1702-10-08-bapteme-pivert-jacques.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142195/870:991974:18370:142195/1080/1920"
+  },
+  {
+   "date": "20 février 1810",
+   "titre": "Mariage de Nicolas Richard et Marie Quintienne Dorbais",
+   "commune": "Bernay-Vilbert",
+   "dit": "Il a vingt-quatre ans, charretier, né à Ormeaux le 15 décembre 1785, fils de Romain Médard Richard et de Geneviève Pivert. Elle est née à Bernay le 29 janvier 1786, fille de Germain Dorbais, charretier, et de Marie Anne Raymond. Nicolas Raymond, son oncle, propriétaire, est témoin. Pages 87 et 88.",
+   "fichier": "actes/1810-02-20-mariage-richard-dorbais.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140354/870:991974:18031:140354/1080/1920"
+  },
+  {
+   "date": "1er février 1786",
+   "titre": "Baptême de Marie Quintienne Dorbais",
+   "commune": "Bernay-Vilbert",
+   "dit": "Elle est fille de Germain Dorbais et de Marie Anne Raymond. Page 291.",
+   "fichier": "actes/1786-02-01-bapteme-dorbais.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "date": "1er novembre 1759",
+   "titre": "Baptême de Germain Dorbais",
+   "commune": "Beauchery-Saint-Martin",
+   "dit": "Il est fils de Germain Dorbais, manouvrier, et de Marie Radegonde Maudier. Page 172, à droite.",
+   "fichier": "actes/1759-11-01-bapteme-dorbais-germain.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144523/870:991974:18025:144523/1080/1920"
+  },
+  {
+   "date": "24 mars 1820",
+   "titre": "Décès de Germain Dorbais",
+   "commune": "Bernay-Vilbert",
+   "dit": "Charretier, il est mort la veille à dix heures du matin, à soixante ans environ. Sa femme, Marie Anne Raymond, a soixante et un ans. Page 95.",
+   "fichier": "actes/1820-03-24-deces-dorbais.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140355/870:991974:18031:140355/1080/1920"
+  },
+  {
+   "date": "18 janvier 1787",
+   "titre": "Sépulture de Germain Dorbais, le père",
+   "commune": "Bernay-Vilbert",
+   "dit": "Charretier, il est mort la veille, à environ cinquante ans. Il est le mari de Marie Radegonde Maudier. Son frère Jacques Dorbais est fermier à Rozoy. Page 303, à gauche.",
+   "fichier": "actes/1787-01-18-sepulture-dorbais-pere.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "date": "germinal an V (avril 1797)",
+   "titre": "Décès de Marie Radegonde Maudier",
+   "commune": "Bernay-Vilbert",
+   "dit": "Elle est veuve de Germain Dorbais. Trois de ses enfants déclarent sa mort : Germain, trente-sept ans, Angélique, vingt-sept ans, et Marguerite, vingt-cinq ans. Page 185, à droite.",
+   "fichier": "actes/1797-04-deces-maudier.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140352/870:991974:18031:140352/1080/1920"
+  },
+  {
+   "date": "7 février 1730",
+   "titre": "Mariage de Jacques Dorbais et Anne Bourbonneux",
+   "commune": "Villegruis",
+   "dit": "Il est fils de Germain Dorbais et de Marie Montigny. Elle est fille de feu Edme Bourbonneux et de feu Marie Boucher. Page 248, à droite.",
+   "fichier": "actes/1730-02-07-mariage-dorbais-bourbonneux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+  },
+  {
+   "date": "27 novembre 1703",
+   "titre": "Mariage de Germain Dorbais et Marie Montigny",
+   "commune": "Villegruis",
+   "dit": "Il est fils de Germain Dorbais et de Marie Petit. Le prénom du père de la mariée ne se lit pas. Sa mère s'appelle Étiennette. Page 123, à droite.",
+   "fichier": "actes/1703-11-27-mariage-dorbais-montigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+  },
+  {
+   "date": "23 février 1707",
+   "titre": "Baptême de Jacques Dorbais",
+   "commune": "Villegruis",
+   "dit": "Il est fils de Germain Dorbais et de Marie Montigny. Page 142, en haut à droite.",
+   "fichier": "actes/1707-02-23-bapteme-dorbais-jacques.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+  },
+  {
+   "date": "24 décembre 1706",
+   "titre": "Baptême d'Anne Bourbonneux",
+   "commune": "Villegruis",
+   "dit": "Elle est fille d'Edme Bourbonneux et de Marie Boucher. François Dorbais est son parrain. Page 140, en bas à droite.",
+   "fichier": "actes/1706-12-24-bapteme-bourbonneux.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
+  },
+  {
+   "date": "4 février 1676",
+   "titre": "Baptême de Germain Dorbais, le plus ancien",
+   "commune": "Villegruis",
+   "dit": "Il est fils de Germain Dorbais. Nicolas Dorbais est son parrain. La page est déchirée et le nom de la mère est abîmé. Page 20, en bas à droite.",
+   "fichier": "actes/1676-02-04-bapteme-dorbais-ancien.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143461/870:991974:18539:143461/1080/1920"
   }
  ],
  "faits": [
@@ -8170,6 +9432,31 @@
      "sosa": 41,
      "titre": "Rose Élisa Fressart meurt huit mois après son mari",
      "texte": "Elle meurt à Saint-Aubin le 31 mai 1890. Son frère Albin Denis, qui a déjà déclaré la mort de son mari, déclare aussi la sienne. Il a perdu sa propre femme, Émélie Cosson, le 7 mars (actes n° 4 et 5)."
+    },
+    {
+     "sosa": 46,
+     "titre": "Deux frères Fressart épousent deux sœurs Maréchal",
+     "texte": "Élisée épouse Léontine à Selens en 1864. Pierre Eugène Théophile épouse Marie Valentine à Saint-Paul-aux-Bois en 1866. Les deux actes nomment les mêmes parents."
+    },
+    {
+     "sosa": 47,
+     "titre": "Léontine Maréchal se marie à dix-sept ans",
+     "texte": "Elle est manouvrière, à Selens, le 13 septembre 1864. Élisée Fressart n'a pas vingt et un ans non plus (acte n° 10)."
+    },
+    {
+     "sosa": 186,
+     "titre": "Un grand-père de soixante-dix ans est témoin",
+     "texte": "François Campagne, manouvrier à Saint-Paul-aux-Bois, est témoin au mariage de son petit-fils Élisée Fressart en 1864."
+    },
+    {
+     "sosa": 92,
+     "titre": "Un lancier demande à l'armée le droit de se marier",
+     "texte": "En juin 1842, Alexis Florentin Fressart est soldat au troisième régiment de lanciers. Renvoyé chez lui par avance, il se marie avec l'autorisation du général qui commande l'Aisne (acte n° 23)."
+    },
+    {
+     "sosa": 92,
+     "titre": "Alexis Fressart perd sa mère à neuf ans",
+     "texte": "Marie Élisabeth Boivin meurt à Saint-Paul-aux-Bois le 6 février 1825, à quarante-deux ans. Son mari déclare le décès et ne sait pas signer (acte n° 11). Le fils, lui, signe son acte de mariage en 1842."
     }
    ]
   },
@@ -8525,6 +9812,66 @@
      "sosa": 52,
      "titre": "Neuf personnes chez Noël Clovis Pinart en 1836",
      "texte": "Veuf, il s'est remarié. Six enfants Pinart et une fille de sa seconde femme vivent avec eux à Mortcerf (recensement)."
+    },
+    {
+     "sosa": 834,
+     "titre": "Un notaire royal à Couilly",
+     "texte": "Noël Berthault est notaire royal quand il se marie, en 1686. Il meurt en décembre 1733 et il est enterré dans l'église. En 1744, un autre Berthault, Claude, est notaire royal au même endroit."
+    },
+    {
+     "sosa": 832,
+     "titre": "Deux Pinart curés au mariage de Germain",
+     "texte": "Le 12 juillet 1695, à Couilly, Nicolas Pinart, bachelier de Sorbonne et curé de Chailly, célèbre le mariage. Christophe Pinart, oncle du marié, est curé aussi."
+    },
+    {
+     "sosa": 416,
+     "titre": "Des tonneliers et un vitrier chez les Pinart",
+     "texte": "À l'enterrement de Germain Pinart, en 1744, François et George Pinart sont tonneliers à Couilly. Joseph Germain Pinart est maître vitrier à Meaux."
+    },
+    {
+     "sosa": 208,
+     "titre": "Georges François Pinart tient une auberge à Mortcerf",
+     "texte": "L'acte de sépulture de sa femme, en 1767, le dit aubergiste. Il meurt en 1806 dans sa maison, au 118 de la Grande Rue."
+    },
+    {
+     "sosa": 209,
+     "titre": "Marie Madeleine Le Duc se marie avec son maître pour témoin",
+     "texte": "Son père est mort. En 1758, à Meaux, sa mère est là et ne sait pas signer. Le marchand Nicolas Petit, « son maître », signe."
+    },
+    {
+     "sosa": 214,
+     "titre": "Louis Gabriel Lavigne épouse deux Marie Louise Benoist",
+     "texte": "Le berger de La Celle-sur-Morin est veuf d'une Marie Louise Benoist. Le 25 novembre 1773, il épouse une autre femme du même nom, parente de la première. L'Église leur donne une dispense."
+    },
+    {
+     "sosa": 107,
+     "titre": "Une orpheline épouse un veuf de vingt-deux ans",
+     "texte": "En janvier 1788, à Hautefeuille, les deux parents de la mariée sont morts et son oncle est son tuteur. Denis Nicolas Camus est déjà veuf."
+    },
+    {
+     "sosa": 434,
+     "titre": "Pierre Pivert meurt à trente ans",
+     "texte": "Sa fille Marie Geneviève a treize mois quand il est enterré à Ormeaux, le 11 avril 1756. En 1775, sa veuve est la marraine de leur premier petit-enfant."
+    },
+    {
+     "sosa": 870,
+     "titre": "Un meunier à Ormeaux",
+     "texte": "Jean Jacques Michel est meunier au baptême de sa fille Nicole, le 1er janvier 1730."
+    },
+    {
+     "sosa": 108,
+     "titre": "Un charretier épouse la fille d'un charretier",
+     "texte": "Nicolas Richard et Germain Dorbais, son beau-père, font le même métier au mariage de 1810, à Bernay."
+    },
+    {
+     "sosa": 437,
+     "titre": "Trois enfants déclarent la mort de leur mère",
+     "texte": "Au printemps 1797, à Bernay, Germain, Angélique et Marguerite Dorbais déclarent ensemble la mort de Marie Radegonde Maudier."
+    },
+    {
+     "sosa": 1744,
+     "titre": "Le prénom Germain revient chez les Dorbais",
+     "texte": "Un Germain Dorbais est baptisé à Villegruis en 1676. Un autre meurt à Bernay en 1787. Le fils de ce dernier, baptisé à Beauchery en 1759, s'appelle Germain aussi."
     }
    ]
   },
