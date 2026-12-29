@@ -6092,7 +6092,7 @@
    "lieu_naissance": "Orveau-Bellesauve, Loiret",
    "lieu_deces": "Coudray, Loiret",
    "mariage": "20 juin 1763 à Coudray",
-   "note": "Sa date de naissance vient de l'arbre."
+   "note": "Sa date de naissance vient de l'arbre. Son baptême n'est pas dans le registre d'Orveau en décembre 1729."
   },
   {
    "sosa": 492,
@@ -7394,10 +7394,14 @@
    "sosa": 980,
    "prenoms": "Sébastien",
    "nom": "Moreau",
-   "naissance": "1712",
+   "naissance": "20 janvier 1712",
    "deces": "avant le 20 juin 1763",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Sébastien Moreau, Coudray, 20 janvier 1712",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -7407,7 +7411,8 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Les années de naissance et de décès de l'arbre sont 1712 et 1763. Il est déjà mort au mariage de son fils."
+   "note": "La date de naissance est celle du baptême. L'arbre le fait mourir en 1763. Il est déjà mort au mariage de son fils.",
+   "lieu_naissance": "Coudray, Loiret"
   },
   {
    "sosa": 981,
@@ -7437,6 +7442,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Pierre Moreau, fils de Jean, Coudray, 6 septembre 1711",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Cantien Moreau, Coudray, 1er juillet 1714",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Marguerite Moreau, Coudray, 19 juin 1716",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -7445,7 +7462,7 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Les années de naissance et de décès viennent de l'arbre."
+   "note": "Les années de naissance et de décès viennent de l'arbre. Leur mariage n'est ni à Coudray de 1705 à 1717, ni à Orveau de 1708 à 1711 et de 1717 à 1723. Leur premier enfant trouvé est baptisé à Coudray le 6 septembre 1711."
   },
   {
    "sosa": 983,
@@ -7456,6 +7473,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Pierre Moreau, fils de Jean, Coudray, 6 septembre 1711",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Cantien Moreau, Coudray, 1er juillet 1714",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Marguerite Moreau, Coudray, 19 juin 1716",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Mariage de Michel Sébastien Moreau et Marie Anne Moreau, Coudray, 20 juin 1763",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -7464,7 +7493,7 @@
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
    ],
-   "note": "Les années de naissance et de décès viennent de l'arbre."
+   "note": "Les années de naissance et de décès viennent de l'arbre. Leur mariage n'est ni à Coudray de 1705 à 1717, ni à Orveau de 1708 à 1711 et de 1717 à 1723. Leur premier enfant trouvé est baptisé à Coudray le 6 septembre 1711."
   },
   {
    "sosa": 988,
@@ -8646,8 +8675,24 @@
    "sosa": 1960,
    "prenoms": "Jacques",
    "nom": "Moreau",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Sébastien Moreau, Coudray, 20 janvier 1712",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Denis Moreau, Coudray, 11 février 1707",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Marie Louise Moreau, Coudray, 3 avril 1710",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Pierre Moreau, fils de Jacques, Coudray, 30 novembre 1716",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
@@ -8660,13 +8705,30 @@
    "nom": "Lebègue",
    "naissance": "vers 1672",
    "deces": "1732",
-   "preuve": "arbre",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Sébastien Moreau, Coudray, 20 janvier 1712",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Denis Moreau, Coudray, 11 février 1707",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Marie Louise Moreau, Coudray, 3 avril 1710",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Baptême de Pierre Moreau, fils de Jacques, Coudray, 30 novembre 1716",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
    "sosa": 1962,
@@ -8708,7 +8770,8 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années viennent de l'arbre. Son lien avec Jean Moreau vient aussi de l'arbre : le mariage de Jean et d'Hélène Gauchet n'est pas retrouvé."
   },
   {
    "sosa": 1965,
@@ -8722,7 +8785,8 @@
      "nom": "Arbre Les Familles du Loiret (Geneanet)",
      "url": "https://gw.geneanet.org/famillesduloiret?lang=fr&n=villain&p=germaine+marie"
     }
-   ]
+   ],
+   "note": "Les années viennent de l'arbre. Son lien avec Jean Moreau vient aussi de l'arbre : le mariage de Jean et d'Hélène Gauchet n'est pas retrouvé."
   },
   {
    "sosa": 1976,
@@ -11879,6 +11943,62 @@
    "dit": "Il est berger, à Guigneville. Elle est la fille de Jacques Cisse, manouvrier, et de Catherine Jardin, morte. Son père et son frère Denis Cisse sont témoins et signent. Archives du Loiret, cote 380 O-SUPPL GG/3, image 30, à droite.",
    "fichier": "actes/1733-04-27-mariage-barbier-cisse-ramoulu.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "11 février 1707",
+   "titre": "Baptême de Denis Moreau",
+   "commune": "Coudray",
+   "dit": "Il est le fils de Jacques Moreau et de Louise Lebègue. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/1, image 50, à droite.",
+   "fichier": "actes/1707-02-11-bapteme-moreau-denis-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "3 avril 1710",
+   "titre": "Baptême de Marie Louise Moreau",
+   "commune": "Coudray",
+   "dit": "Elle est la fille de Jacques Moreau et de Louise Lebègue. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/1, image 66, à gauche.",
+   "fichier": "actes/1710-04-03-bapteme-moreau-marie-louise-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "6 septembre 1711",
+   "titre": "Baptême de Pierre Moreau, fils de Jean",
+   "commune": "Coudray",
+   "dit": "Il est le fils de Jean Moreau et d'Hélène Gauchet. Son parrain est Jean Gauchet et sa marraine Marguerite Gauchet. Ils ne savent pas signer. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/1, image 74, à gauche.",
+   "fichier": "actes/1711-09-06-bapteme-moreau-pierre-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 janvier 1712",
+   "titre": "Baptême de Sébastien Moreau",
+   "commune": "Coudray",
+   "dit": "Il est le fils de Jacques Moreau et de Louise Lebègue. Son parrain est Jacques Moreau. Sa marraine, Magdeleine Chorlay, signe. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/1, image 77, à gauche.",
+   "fichier": "actes/1712-01-20-bapteme-moreau-sebastien-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1er juillet 1714",
+   "titre": "Baptême de Cantien Moreau",
+   "commune": "Coudray",
+   "dit": "Il est le fils de Jean Moreau et d'Hélène Gauchet. Son parrain, Cantien Prévost, signe. Sa marraine, Marguerite Moreau, ne sait pas signer. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/2, image 8, à gauche.",
+   "fichier": "actes/1714-07-01-bapteme-moreau-cantien-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 juin 1716",
+   "titre": "Baptême de Marguerite Moreau",
+   "commune": "Coudray",
+   "dit": "Elle est la fille de Jean Moreau et d'Hélène Gauchet. Son parrain est Jean Moreau et sa marraine Marguerite Prévost. Ils ne savent pas signer. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/2, image 18, à gauche.",
+   "fichier": "actes/1716-06-19-bapteme-moreau-marguerite-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "30 novembre 1716",
+   "titre": "Baptême de Pierre Moreau, fils de Jacques",
+   "commune": "Coudray",
+   "dit": "Il est le fils de Jacques Moreau et de Louise Lebègue. Son parrain est Pierre Pointo et sa marraine Aimée Moreau. Ils ne savent pas signer. Le registre écrit « moiro » pour Moreau. Archives du Loiret, cote 140 O-SUPPL GG/2, image 19, à droite.",
+   "fichier": "actes/1716-11-30-bapteme-moreau-pierre-coudray.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -12133,6 +12253,20 @@
      "texte": "Marie Thérèse Goudmant meurt en mars 1868. Antoine Victor Poittevin, le mari de sa petite-fille, vient déclarer sa mort avec son fils.",
      "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185",
      "document": "Décès de Marie Thérèse Goudmant, 3 mars 1868"
+    },
+    {
+     "sosa": 174,
+     "titre": "Il a quarante ans, elle en a vingt-cinq",
+     "texte": "Antoine Noël Hénon et Marie Thérèse Goudmant se marient le 6 juin 1813. Il a perdu sa mère à treize ans. Elle a perdu son père à dix-huit ans. La mariée signe.",
+     "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152",
+     "document": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, 6 juin 1813"
+    },
+    {
+     "sosa": 168,
+     "titre": "Deux mariés mineurs en 1811",
+     "texte": "Pierre Poittevin a vingt ans et Marie Élisabeth Nouvian en a dix-neuf. Leurs pères sont cultivateurs. Elle signe, lui non.",
+     "lien": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70",
+     "document": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, 30 avril 1811"
     }
    ]
   },
@@ -12894,6 +13028,181 @@
      "texte": "En 1733, à Ramoulu, Jacques Cisse marie sa fille Geneviève le 27 avril, puis sa fille Catherine le 6 juillet. Il signe les deux actes avec son fils Denis.",
      "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
      "document": "Mariage de Nicolas Delouche et Catherine Cisse, 6 juillet 1733"
+    },
+    {
+     "sosa": 30,
+     "titre": "Un frère cultivateur et un frère boulanger",
+     "texte": "Au mariage de Gustave Villain, en 1890, ses deux frères sont témoins. Charles est cultivateur et Léopold est boulanger. Le contrat est passé à Puiseaux onze jours plus tôt.",
+     "lien": "https://www.geneanet.org/archives/actes/view?idacte=4952669",
+     "document": "Mariage de Gustave Villain et Marie Louise Boucheny, 23 octobre 1890"
+    },
+    {
+     "sosa": 12,
+     "titre": "Un grand-oncle de soixante-quatorze ans est témoin",
+     "texte": "Pierre Antoine Adolphe Turgeon, manouvrier à Favières, est témoin au mariage de Paul Victor Foulon en 1889. Il est son grand-oncle. La mère du marié ne sait pas signer.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/521385/873:888295:14306:521385/1080/1920",
+     "document": "Mariage de Paul Victor Foulon et Aline Eugénie Pinard, 8 juin 1889"
+    },
+    {
+     "sosa": 122,
+     "titre": "Garçon charretier à Malesherbes",
+     "texte": "Jean Marchand se marie à vingt-neuf ans, en 1829. Il est garçon charretier. Son père est cultivateur à Gaulinville, un hameau d'Orveau.",
+     "lien": "https://www.geneanet.org/archives/actes/view?idacte=4967081",
+     "document": "Mariage de Jean Marchand et Marie Anne Aubin, 19 mai 1829"
+    },
+    {
+     "sosa": 246,
+     "titre": "Il signe la mort de sa femme à soixante-dix-sept ans",
+     "texte": "Antoine Aubin est manouvrier. Il déclare la mort de Marie Anne Gauberville le 26 août 1830, avec son gendre Jean Marchand. Les deux hommes signent.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès de Marie Anne Gauberville, 26 août 1830"
+    },
+    {
+     "sosa": 119,
+     "titre": "Domestique avant son mariage",
+     "texte": "Amélie Couture est domestique à Boynes quand elle épouse Charles Barre, en 1831. Elle a vingt-deux ans et son père est mort. Les deux mères sont présentes.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Charles Toussaint Barre et Jeanne Louise Couture, 14 février 1831"
+    },
+    {
+     "sosa": 236,
+     "titre": "Charles Barre vient de Mousseaux",
+     "texte": "Charles Barre meurt à Reigneville en 1829, à soixante-quatre ans. Il est né à Mousseaux, un hameau de Boynes. Il est vigneron, comme son père Michel.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès de Charles Barre, vigneron, 15 novembre 1829"
+    },
+    {
+     "sosa": 472,
+     "titre": "Quatre fils à la mort de leur père",
+     "texte": "Michel Barre meurt à Boynes le 11 février 1803, à soixante et onze ans. Il est vigneron. Ses fils Jacques, Louis Eutrope, Jean et Charles sont présents.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès de Michel Barre, vigneron, 12 février 1803"
+    },
+    {
+     "sosa": 473,
+     "titre": "Veuve deux fois, elle meurt à quatre-vingt-quatre ans",
+     "texte": "Suzanne Vigneau est veuve de François Arrault, puis de Michel Barre. Elle meurt chez elle, à Mousseaux, le 22 février 1815. Deux de ses fils déclarent sa mort.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès de Suzanne Vigneau, 22 février 1815"
+    },
+    {
+     "sosa": 238,
+     "titre": "Son fils signe sa mort",
+     "texte": "Étienne Couture est cultivateur à Nancray. Il meurt chez lui en 1818, à soixante-trois ans. Son fils Jean Pierre déclare le décès et signe.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Décès d'Étienne Couture, cultivateur, 26 mars 1818"
+    },
+    {
+     "sosa": 477,
+     "titre": "Deux sœurs au mariage de leur frère",
+     "texte": "En 1751, François Catinot se marie à Nancray. Ses parents sont morts. Ses sœurs Jeanne et Jeanne Radegonde l'assistent, avec leurs maris.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de François Catinot et Catherine Favereau, 12 janvier 1751"
+    },
+    {
+     "sosa": 946,
+     "titre": "Le marié signe en 1730",
+     "texte": "Pierre François Vigneau épouse Jeanne Boussard à Boynes. Ses deux parents sont présents, et le père de la mariée aussi. Le marié signe.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Pierre François Vigneau et Jeanne Boussard, 14 février 1730"
+    },
+    {
+     "sosa": 971,
+     "titre": "Une veuve de La Neuville se remarie",
+     "texte": "Marianne Collinet est veuve de Jacques Villeau. Elle épouse Louis Barre à Boynes en 1744. Le beau-père du marié signe.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Louis Barre et Marianne Collinet, 17 février 1744"
+    },
+    {
+     "sosa": 909,
+     "titre": "Deux oncles à l'enterrement, puis au mariage",
+     "texte": "Pierre Lenoble est enterré le 5 mai 1732. Ses beaux-frères Jean Picar et Charles Villain sont là. Ils reviennent l'année suivante au mariage de sa fille Geneviève.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Pierre Marchand et Geneviève Lenoble, 20 juillet 1733"
+    },
+    {
+     "sosa": 968,
+     "titre": "Un curé malade, un mariage quand même",
+     "texte": "Marie Anne Pouzot, la sœur de Jean, se marie à Labrosse en 1753. Le curé du village est malade. Celui de Coudray vient célébrer le mariage.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Mariage de Guillaume Lesage et Marie Anne Pouzot, 13 février 1753"
+    },
+    {
+     "sosa": 442,
+     "titre": "Le fils du maréchal signe",
+     "texte": "Jean Millot a vingt-neuf ans quand il se marie, en 1753. Son père est maréchal à Lumigny. Il signe. Sa femme, Marie Anne Aubry, ne sait pas signer.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142202/870:991974:18370:142202/1080/1920",
+     "document": "Mariage de Jean Millot et Marie Anne Aubry, 27 novembre 1753"
+    },
+    {
+     "sosa": 216,
+     "titre": "Un grand-père parrain, une grand-mère marraine",
+     "texte": "Claude Romain Richard est baptisé à Ormeaux en 1775. C'est le premier enfant de Romain Richard et de Marie Geneviève Pivert. Son grand-père Claude est le parrain. Sa grand-mère Nicole Michel est la marraine.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142192/870:991974:18370:142192/1080/1920",
+     "document": "Baptême de Claude Romain Richard, 24 octobre 1775"
+    },
+    {
+     "sosa": 217,
+     "titre": "Elle meurt chez son gendre",
+     "texte": "Marie Geneviève Pivert naît et meurt à Ormeaux. Elle a soixante ans et elle est veuve. Elle meurt chez son gendre François Adrot, le 11 décembre 1815.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142198/870:991974:18370:142198/1080/1920",
+     "document": "Décès de Marie Geneviève Pivert, 11 décembre 1815"
+    },
+    {
+     "sosa": 220,
+     "titre": "Un cousin adjoint au maire",
+     "texte": "Pierre François Cavilliers meurt au hameau de Champlet, à Lumigny, en 1808. Son cousin germain Adrien Madin est adjoint au maire. Il déclare le décès avec un gendre du mort.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142205/870:991974:18370:142205/1080/1920",
+     "document": "Décès de Pierre François Nicolas Cavilliers, 29 avril 1808"
+    },
+    {
+     "sosa": 192,
+     "titre": "Les deux mariés signent en 1767",
+     "texte": "Charles Foulon est manouvrier. Anne Gouvion est la fille d'un maître cordonnier de Cucharmoy. Ils signent tous les deux leur acte de mariage.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144394/870:991974:18158:144394/1080/1920",
+     "document": "Mariage de Charles Foulon et Anne Gouvion, 7 juillet 1767"
+    },
+    {
+     "sosa": 192,
+     "titre": "Il signe la mort de son beau-père",
+     "texte": "Le second mari de sa mère, Louis Joseph Debled, est manouvrier. Il meurt à Châteaubleau en 1776, vers cinquante-cinq ans. Charles Foulon signe l'acte.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920",
+     "document": "Décès de Louis Joseph Debled, second mari de Catherine Picard, 23 novembre 1776"
+    },
+    {
+     "sosa": 193,
+     "titre": "L'officier se trompe de prénom",
+     "texte": "Anne Gouvion meurt en 1800. L'officier écrit d'abord « Catherine », puis il corrige en « Anne ». Son mari Charles et son fils Jean signent.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920",
+     "document": "Décès d'Anne Gouvion, 3 septembre 1800"
+    },
+    {
+     "sosa": 96,
+     "titre": "Quatre-vingts et quatre-vingt-un ans",
+     "texte": "Au recensement de 1856, Jean Foulon a quatre-vingts ans et sa femme Catherine Fromont quatre-vingt-un. Il est rentier. Leur voisine est Suzanne Foulon.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/935141/1003719:1039859:1003936:1003937:1038385:17985:206299:935141/1080/1920",
+     "document": "Jean Foulon et Catherine Fromont, recensement, 1856"
+    },
+    {
+     "sosa": 770,
+     "titre": "Alexandre signe pour toute la famille",
+     "texte": "En février 1711, Alexandre Picard signe le mariage de son frère. En mars, il signe l'enterrement de son père. En 1713, il est le seul à signer celui de son beau-frère Pierre Michel, mort à vingt-huit ans.",
+     "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/142059/870:991974:18207:142059/1080/1920",
+     "document": "Sépulture de Pierre Michel, 31 janvier 1713"
+    },
+    {
+     "sosa": 1960,
+     "titre": "Jacques Moreau et Louise Lebègue ont au moins cinq enfants",
+     "texte": "Ils sont baptisés à Coudray de 1707 à 1716 : Denis, Marie Louise, Sébastien, Marguerite et Pierre. Marguerite est baptisée le 2 mars 1714. Le curé écrit « moiro » pour Moreau.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Baptême de Sébastien Moreau, 20 janvier 1712"
+    },
+    {
+     "sosa": 982,
+     "titre": "Trois enfants baptisés à Coudray",
+     "texte": "Jean Moreau et Hélène Gauchet font baptiser Pierre en 1711, Cantien en 1714 et Marguerite en 1716. Le parrain et la marraine de Pierre sont des Gauchet.",
+     "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil",
+     "document": "Baptême de Pierre Moreau, fils de Jean, 6 septembre 1711"
     }
    ]
   },
