@@ -5791,6 +5791,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Aubin, octobre 1807, n° 19, 5Mi0188, vue 87",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/87"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
     }
@@ -5798,12 +5802,18 @@
    "prenoms": "Pierre",
    "nom": "Fressart",
    "metier": "Sabotier",
-   "deces": "après décembre 1796"
+   "deces": "2 octobre 1807",
+   "naissance": "vers 1736",
+   "lieu_deces": "Saint-Aubin, Aisne"
   },
   {
    "sosa": 329,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Aubin, octobre 1807, n° 19, 5Mi0188, vue 87",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/87"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
@@ -5811,7 +5821,7 @@
    ],
    "prenoms": "Marie Marguerite",
    "nom": "Borgne",
-   "deces": "après décembre 1796"
+   "deces": "entre décembre 1796 et octobre 1807"
   },
   {
    "sosa": 330,
@@ -5896,6 +5906,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Aubin, 4 juillet 1806, n° 26, 5Mi0188, vue 77",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/77"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
     },
@@ -5908,7 +5922,8 @@
    "nom": "Mouy",
    "naissance": "vers 1736",
    "metier": "Berger",
-   "deces": "après juillet 1794"
+   "deces": "4 juillet 1806",
+   "lieu_deces": "Saint-Aubin, Aisne"
   },
   {
    "sosa": 335,
@@ -5929,13 +5944,24 @@
    "nom": "Poittevin",
    "preuve": "acte",
    "metier": "Cultivateur",
-   "deces": "avant avril 1811",
+   "deces": "27 novembre 1802",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 7 frimaire an XI (28 novembre 1802), 5Mi0190, vue 121",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
+    },
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 21 janvier 1825, n° 5, 5Mi0190, vue 236",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/236"
+    },
     {
      "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
-   ]
+   ],
+   "naissance": "vers 1744",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 337,
@@ -5944,10 +5970,17 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 21 janvier 1825, n° 5, 5Mi0190, vue 236",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/236"
+    },
+    {
      "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
-   ]
+   ],
+   "naissance": "vers 1754",
+   "deces": "20 janvier 1825",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 338,
@@ -5956,13 +5989,18 @@
    "preuve": "acte",
    "metier": "Cultivateur",
    "naissance": "vers 1757",
-   "deces": "après avril 1811",
+   "deces": "9 avril 1825",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 10 avril 1825, n° 23, 5Mi0190, vues 244 et 245",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/245"
+    },
     {
      "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 339,
@@ -5971,10 +6009,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 26 novembre 1820, n° 48, 5Mi0190, vue 104",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/104"
+    },
+    {
      "nom": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, Saint-Paul-aux-Bois, 30 avril 1811",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
-   ]
+   ],
+   "naissance": "vers 1760",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "deces": "25 novembre 1820",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 340,
@@ -6188,6 +6234,10 @@
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 5 décembre 1806, n° 62, 5Mi0190, vues 205 et 206",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/205"
+    },
+    {
      "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
     },
@@ -6195,7 +6245,8 @@
      "nom": "Décès de Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 3 mars 1868",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 351,
@@ -6204,6 +6255,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 16 novembre 1825, n° 56, 5Mi0190, vue 260",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/260"
+    },
+    {
      "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
     },
@@ -6211,7 +6266,11 @@
      "nom": "Décès de Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 3 mars 1868",
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
     }
-   ]
+   ],
+   "naissance": "vers 1745",
+   "lieu_naissance": "Manicamp, Aisne",
+   "deces": "15 novembre 1825",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 352,
@@ -6246,6 +6305,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Trosly-Loire, 22 mai 1815, n° 23, 5Mi0195, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta5c9fb2f2a4068fc6/daogrp/0/81"
+    },
+    {
      "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
      "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
     }
@@ -6253,12 +6316,19 @@
    "prenoms": "Antoine",
    "nom": "Berthaut",
    "metier": "Manouvrier à Trosly-Loire",
-   "deces": "après septembre 1795"
+   "deces": "21 mai 1815",
+   "naissance": "vers 1743",
+   "lieu_naissance": "Trosly-Loire, Aisne",
+   "lieu_deces": "Trosly-Loire, Aisne"
   },
   {
    "sosa": 355,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Trosly-Loire, 22 mai 1815, n° 23, 5Mi0195, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta5c9fb2f2a4068fc6/daogrp/0/81"
+    },
     {
      "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
      "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
@@ -6266,12 +6336,16 @@
    ],
    "prenoms": "Louise",
    "nom": "Vieville",
-   "deces": "après septembre 1795"
+   "deces": "après mai 1815"
   },
   {
    "sosa": 356,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 21 février 1808, n° 11, 5Mi0190, vue 233",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/233"
+    },
     {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
@@ -6279,8 +6353,10 @@
    ],
    "prenoms": "Nicolas",
    "nom": "Boidart",
-   "metier": "Manouvrier",
-   "deces": "après mai 1798"
+   "metier": "Manouvrier, puis bûcheron",
+   "deces": "19 février 1808",
+   "naissance": "vers 1743",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 357,
@@ -8595,6 +8671,31 @@
    "note": "Les actes de 1797 ne disent pas si elle vit encore."
   },
   {
+   "sosa": 672,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 7 frimaire an XI (28 novembre 1802), 5Mi0190, vue 121",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Poittevin"
+  },
+  {
+   "sosa": 673,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 7 frimaire an XI (28 novembre 1802), 5Mi0190, vue 121",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Tugant",
+   "deces": "avant novembre 1802"
+  },
+  {
    "sosa": 684,
    "preuve": "acte",
    "sources": [
@@ -8654,6 +8755,30 @@
    "deces": "avant mai 1805",
    "lieu_deces": "Sinceny, Aisne",
    "note": "Elle est morte à Autreville, dans la commune de Sinceny."
+  },
+  {
+   "sosa": 700,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 5 décembre 1806, n° 62, 5Mi0190, vues 205 et 206",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/205"
+    }
+   ],
+   "prenoms": "Laurent",
+   "nom": "Goudmant"
+  },
+  {
+   "sosa": 701,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 5 décembre 1806, n° 62, 5Mi0190, vues 205 et 206",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/205"
+    }
+   ],
+   "prenoms": "Marie Barbe",
+   "nom": "Cellier"
   },
   {
    "sosa": 750,
@@ -12433,6 +12558,12 @@
    "titre": "Les parents de Pierre Beaufort",
    "texte": "Un certificat du curé de Guignonville, en 1748, cite un Pierre Beaufort, fils d'Étienne Beaufort et de Joachine Hautin. Rien ne prouve encore que c'est le mari de Barbe Foucher.",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 320,
+   "titre": "Les parents des Lefèvre et des Fressart de Saint-Aubin",
+   "texte": "Victor Lefèvre est mort avant décembre 1796. Marguerite Merlier, Marie Delettre et Marie Marguerite Borgne ne sont pas dans les tables des décès de Saint-Aubin de septembre 1802 à 1822. Leurs actes seraient plus anciens, ou dans une autre commune. Restent à lire les décès de Saint-Aubin avant septembre 1802.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
   },
   {
    "sosa": 484,
@@ -16424,6 +16555,86 @@
    "dit": "Laboureur, il a soixante-huit ans. Sa femme Cécile Valier est là, avec ses fils Nicolas, Gilles, Vincent et Marcellin, sa fille Cécile et son frère Guillaume. Archives du Loiret, cote 558 O-SUPPL GG/6, image 47.",
    "fichier": "actes/1769-03-29-inhumation-tiret-nicolas-bromeilles.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "28 novembre 1802",
+   "titre": "Décès de Joseph Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "L'acte est du 7 frimaire an XI. Joseph Poittevin est mort la veille, le 27 novembre 1802, à midi. Il est cultivateur, il a cinquante-huit ans, il est né dans la commune. Il est le fils de Louis Poittevin et de feue Marie Anne Tugant. Son fils Joseph, cultivateur de vingt-quatre ans, et son gendre François France, cultivateur à Champs, déclarent le décès et signent. L'acte ne nomme pas sa femme. Archives de l'Aisne, cote 5Mi0190, vue 121, à droite.",
+   "fichier": "actes/1802-11-28-deces-poittevin-joseph-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
+  },
+  {
+   "date": "4 juillet 1806",
+   "titre": "Décès de Louis Mouy",
+   "commune": "Saint-Aubin",
+   "dit": "Louis Mouy meurt à deux heures de l'après-midi. L'acte l'appelle ancien berger. Son gendre Charles Roussel, tisserand, déclare le décès. L'acte ne donne ni son âge ni ses parents. Archives de l'Aisne, cote 5Mi0188, vue 77, à droite, acte n° 26.",
+   "fichier": "actes/1806-07-04-deces-mouy-louis-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/77"
+  },
+  {
+   "date": "5 décembre 1806",
+   "titre": "Décès de Nicolas Goudmant",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Nicolas Goudmant est mort la veille, le 4 décembre, à deux heures du matin. Il est cultivateur, marié à Marie Joseph Élisabeth Baudry, qui lui survit. Il est le fils de Laurent Goudmant et de Marie Barbe Cellier. Ses fils Joseph, de Saint-Paul-aux-Bois, et Antoine, cultivateur à Verneuil, déclarent le décès et signent. Archives de l'Aisne, cote 5Mi0190, vues 205 et 206, acte n° 62.",
+   "fichier": "actes/1806-12-05-deces-goudmant-nicolas-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/205"
+  },
+  {
+   "date": "2 octobre 1807",
+   "titre": "Décès de Pierre Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Pierre Fressart meurt à six heures du matin dans sa maison, à soixante et onze ans. Ses fils Pierre et Antoine, sabotiers, déclarent le décès. L'acte ne nomme pas ses parents. L'acte suivant, du même mois, est celui de Marie Françoise Delatte, que les deux fils appellent leur belle-mère : il s'était donc remarié. Archives de l'Aisne, cote 5Mi0188, vue 87, à gauche, acte n° 19.",
+   "fichier": "actes/1807-10-02-deces-fressart-pierre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/87"
+  },
+  {
+   "date": "21 février 1808",
+   "titre": "Décès de Nicolas Boidart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Nicolas Boidart est mort le 19 février à onze heures du soir. Il est bûcheron, il a soixante-cinq ans. Son fils Pierre Alexis, bûcheron, déclare le décès. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0190, vue 233, à droite, acte n° 11.",
+   "fichier": "actes/1808-02-21-deces-boidart-nicolas-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/233"
+  },
+  {
+   "date": "22 mai 1815",
+   "titre": "Décès d'Antoine Berthaut",
+   "commune": "Trosly-Loire",
+   "dit": "Antoine Berthaut est mort la veille, le 21 mai, à huit heures du soir. Il est manouvrier, il a soixante-douze ans, il est né dans la commune. Sa femme Louise Vieville lui survit. Son gendre Jean Louis Godard, tailleur, et son fils Antoine déclarent le décès et signent. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0195, vue 81, à gauche, acte n° 23.",
+   "fichier": "actes/1815-05-22-deces-berthaut-antoine-trosly.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta5c9fb2f2a4068fc6/daogrp/0/81"
+  },
+  {
+   "date": "26 novembre 1820",
+   "titre": "Décès d'Élisabeth Nicq",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Élisabeth Nicq est morte la veille, le 25 novembre, à onze heures du matin. Elle a soixante ans, elle est née dans la commune. Guillaume Nouvian, laboureur, et Jean Pierre Eustache Poittevin, laboureur, déclarent le décès. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0190, vue 104, à gauche, acte n° 48.",
+   "fichier": "actes/1820-11-26-deces-nicq-elisabeth-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/104"
+  },
+  {
+   "date": "21 janvier 1825",
+   "titre": "Décès d'Angélique Dequirez",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Angélique Dequirez est morte la veille, le 20 janvier, à onze heures du matin, à soixante et onze ans. Ses fils Antoine Thimothée et Laurent Joseph Poittevin et son gendre Pierre Bayart déclarent le décès. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0190, vue 236, à droite, acte n° 5.",
+   "fichier": "actes/1825-01-21-deces-dequirez-angelique-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/236"
+  },
+  {
+   "date": "10 avril 1825",
+   "titre": "Décès de Guillaume Nouvian",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Guillaume Nouvian est mort la veille, le 9 avril, à onze heures du matin. L'acte lui donne soixante-dix-sept ans. En 1811, le mariage de sa fille lui en donnait cinquante-quatre. Son gendre Jean Pierre Eustache Poittevin, cultivateur, déclare le décès. L'acte ne nomme pas ses parents. L'image montre la fin de l'acte. Archives de l'Aisne, cote 5Mi0190, vues 244 et 245, acte n° 23.",
+   "fichier": "actes/1825-04-10-deces-nouvian-guillaume-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/245"
+  },
+  {
+   "date": "16 novembre 1825",
+   "titre": "Décès de Marie Joseph Baudry",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Marie Joseph Baudry est morte la veille, le 15 novembre, à onze heures du matin. Elle a quatre-vingts ans, elle est née à Manicamp. Son gendre Antoine Noël Hénon, garde forestier, déclare le décès. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0190, vue 260, acte n° 56.",
+   "fichier": "actes/1825-11-16-deces-baudry-marie-joseph-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/260"
   }
  ],
  "faits": [
@@ -17863,6 +18074,58 @@
      "legende": "Décès de Cécile Courson, 22 septembre 1823",
      "credit": "Archives départementales de l'Aisne, cote 2Mi0557, vue 111, acte n° 22",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
+    },
+    {
+     "sosa": 336,
+     "titre": "Joseph Poittevin meurt à midi, le 27 novembre 1802",
+     "texte": "Il est cultivateur à Saint-Paul-aux-Bois, où il est né cinquante-huit ans plus tôt. L'acte nomme ses parents, Louis Poittevin et Marie Anne Tugant. Sa femme, Angélique Dequirez, lui survit vingt-deux ans.",
+     "confiance": 93,
+     "pourquoi": "L'acte de 1802 ne nomme pas sa femme. Mais le fils qui le déclare s'appelle Joseph et a vingt-quatre ans. En 1825, un fils d'Angélique Dequirez, Laurent Joseph Poittevin, a quarante-six ans : c'est le même âge à un an près.",
+     "sources": [
+      {
+       "document": "Décès de Joseph Poittevin",
+       "date": "1802-11-28",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 121, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
+      },
+      {
+       "document": "Décès d'Angélique Dequirez",
+       "date": "1825-01-21",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 236, à droite, acte n° 5",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/236"
+      }
+     ],
+     "cle": "joseph-poittevin-meurt-a-midi-le-27-novembre-1802",
+     "image": "actes/1802-11-28-deces-poittevin-joseph-saint-paul.png",
+     "legende": "Décès de Joseph Poittevin, 28 novembre 1802",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 121, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
+    },
+    {
+     "sosa": 350,
+     "titre": "Nicolas Goudmant meurt à deux heures du matin, le 4 décembre 1806",
+     "texte": "Il est cultivateur à Saint-Paul-aux-Bois. Deux de ses fils déclarent sa mort et signent. L'acte nomme ses parents, Laurent Goudmant et Marie Barbe Cellier. Sa veuve, née à Manicamp, meurt dans la même commune en 1825, à quatre-vingts ans.",
+     "confiance": 97,
+     "pourquoi": "L'acte de 1806 nomme sa femme, ses parents et ses fils. Celui de 1825 est déclaré par Antoine Noël Hénon, le mari de leur fille Marie Thérèse.",
+     "sources": [
+      {
+       "document": "Décès de Nicolas Goudmant",
+       "date": "1806-12-05",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vues 205 et 206, acte n° 62",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/205"
+      },
+      {
+       "document": "Décès de Marie Joseph Baudry",
+       "date": "1825-11-16",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 260, acte n° 56",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/260"
+      }
+     ],
+     "cle": "nicolas-goudmant-meurt-a-deux-heures-du-matin-le-4-decembre-1806",
+     "image": "actes/1806-12-05-deces-goudmant-nicolas-saint-paul.png",
+     "legende": "Décès de Nicolas Goudmant, 5 décembre 1806",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vues 205 et 206, acte n° 62",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/205"
     }
    ]
   },
