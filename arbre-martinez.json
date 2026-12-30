@@ -8009,6 +8009,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Léouville, 9 janvier 1770, 345 O-SUPPL GG/3, image 117",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de baptême, Charmont-en-Beauce, 10 février 1732, 338 O-SUPPL GG/3, image 276",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -8031,12 +8035,18 @@
    "metier": "Manouvrier, puis cultivateur à Léouville",
    "deces": "19 août 1803",
    "lieu_naissance": "Charmont-en-Beauce, Loiret",
-   "lieu_deces": "Léouville, Loiret"
+   "lieu_deces": "Léouville, Loiret",
+   "mariage": "9 janvier 1770 à Léouville, Loiret",
+   "note": "Il est veuf de Marie Lami quand il épouse Thérèse Boudard."
   },
   {
    "sosa": 471,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 9 janvier 1770, 345 O-SUPPL GG/3, image 117",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de baptême, Charmont-en-Beauce, janvier 1745, 338 O-SUPPL GG/3, image 327",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8058,7 +8068,8 @@
    "nom": "Boudard",
    "naissance": "janvier 1745",
    "deces": "après août 1803",
-   "lieu_naissance": "Charmont-en-Beauce, Loiret"
+   "lieu_naissance": "Charmont-en-Beauce, Loiret",
+   "mariage": "9 janvier 1770 à Léouville, Loiret"
   },
   {
    "sosa": 472,
@@ -8730,6 +8741,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de décès, Aulnay-la-Rivière, 2 ventôse an XI, n° 17, 4 NUM 14/6, image 6",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -8756,12 +8771,17 @@
    "deces": "20 février 1803",
    "note": "Il a soixante-cinq ans au mariage de son fils, en 1797, et soixante-dix-huit ans à son décès, en 1803.",
    "naissance": "entre 1725 et 1732",
-   "lieu_deces": "Aulnay-la-Rivière, Loiret"
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "mariage": "21 juin 1757 à Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 509,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8783,12 +8803,17 @@
    "nom": "Prou",
    "naissance": "vers novembre 1734",
    "deces": "20 avril 1790",
-   "lieu_deces": "Aulnay-la-Rivière, Loiret"
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "mariage": "21 juin 1757 à Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 510,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, Batilly-en-Gâtinais, 7 juillet 1729, 3 NUM 22/2, image 601",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8804,10 +8829,12 @@
    ],
    "prenoms": "Charles",
    "nom": "Barreau",
-   "naissance": "vers 1734",
+   "naissance": "7 juillet 1729",
    "deces": "avant juillet 1797",
    "metier": "Vigneron à Batilly-en-Gâtinais",
-   "mariage": "3 février 1761 à Batilly-en-Gâtinais, Loiret"
+   "mariage": "3 février 1761 à Batilly-en-Gâtinais, Loiret",
+   "lieu_naissance": "Batilly-en-Gâtinais, Loiret",
+   "note": "C'est la date de son baptême. Son mariage lui donne vingt-sept ans en 1761, donc une naissance vers 1734. Aucun autre Charles de ce couple n'est baptisé à Batilly jusqu'en janvier 1737."
   },
   {
    "sosa": 511,
@@ -10487,6 +10514,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Léouville, 9 janvier 1770, 345 O-SUPPL GG/3, image 117",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de baptême, Charmont-en-Beauce, janvier 1745, 338 O-SUPPL GG/3, image 327",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -10511,6 +10542,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Léouville, 9 janvier 1770, 345 O-SUPPL GG/3, image 117",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de baptême, Charmont-en-Beauce, janvier 1745, 338 O-SUPPL GG/3, image 327",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -10525,7 +10560,8 @@
    ],
    "prenoms": "Thérèse",
    "nom": "Bonleu",
-   "deces": "après décembre 1768"
+   "deces": "après janvier 1770",
+   "note": "Le mariage de sa fille, en 1770, écrit son nom Beauleu."
   },
   {
    "sosa": 944,
@@ -11237,9 +11273,71 @@
    "deces": "avant juillet 1763"
   },
   {
+   "sosa": 1016,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Amand",
+   "nom": "Aussenard",
+   "deces": "après juin 1757",
+   "note": "Il habite la paroisse de La Neuville en 1757 et signe au mariage de son fils."
+  },
+  {
+   "sosa": 1017,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Anne",
+   "nom": "Bourassin",
+   "deces": "après juin 1757",
+   "note": "Elle signe au mariage de son fils."
+  },
+  {
+   "sosa": 1018,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Martin",
+   "nom": "Prou",
+   "deces": "avant juin 1757"
+  },
+  {
+   "sosa": 1019,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Laguette",
+   "deces": "avant juin 1757"
+  },
+  {
    "sosa": 1020,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 25 novembre 1721, 3 NUM 22/2, image 526",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Batilly-en-Gâtinais, 7 juillet 1729, 3 NUM 22/2, image 601",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -11247,12 +11345,21 @@
    ],
    "prenoms": "François",
    "nom": "Barreau",
-   "deces": "avant février 1761"
+   "deces": "avant février 1761",
+   "mariage": "25 novembre 1721 à Batilly-en-Gâtinais, Loiret"
   },
   {
    "sosa": 1021,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 25 novembre 1721, 3 NUM 22/2, image 526",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Batilly-en-Gâtinais, 7 juillet 1729, 3 NUM 22/2, image 601",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -11260,7 +11367,8 @@
    ],
    "prenoms": "Louise",
    "nom": "Michault",
-   "deces": "après février 1761"
+   "deces": "après février 1761",
+   "mariage": "25 novembre 1721 à Batilly-en-Gâtinais, Loiret"
   },
   {
    "sosa": 1022,
@@ -12840,6 +12948,71 @@
    "note": "Les années de naissance et de décès viennent de l'arbre."
   },
   {
+   "sosa": 2038,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 21 juin 1757, 400 O-SUPPL GG/4, images 129 et 130",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Laguette",
+   "deces": "après juin 1757",
+   "note": "Le mariage de 1757 l'appelle le grand-père et le tuteur de la mariée. Il porte le nom de la mère de la mariée."
+  },
+  {
+   "sosa": 2040,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 25 novembre 1721, 3 NUM 22/2, image 526",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Étienne",
+   "nom": "Barreau",
+   "deces": "avant novembre 1721"
+  },
+  {
+   "sosa": 2041,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 25 novembre 1721, 3 NUM 22/2, image 526",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Étiennette",
+   "nom": "Girard"
+  },
+  {
+   "sosa": 2042,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 25 novembre 1721, 3 NUM 22/2, image 526",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Étienne",
+   "nom": "Michault",
+   "deces": "après novembre 1721"
+  },
+  {
+   "sosa": 2043,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 25 novembre 1721, 3 NUM 22/2, image 526",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Mery",
+   "deces": "après novembre 1721"
+  },
+  {
    "sosa": 3472,
    "prenoms": "Louis",
    "nom": "Pivert",
@@ -13121,24 +13294,6 @@
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
-   "sosa": 1020,
-   "titre": "Les Barreau et les Laperche avant 1753",
-   "texte": "Charles Barreau est né vers 1734 et Élisabeth Laperche vers 1732, sans doute à Batilly-en-Gâtinais. Leurs baptêmes et les mariages de leurs parents ne sont pas encore cherchés.",
-   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
-   "sosa": 470,
-   "titre": "Le mariage de Charles Malbranche et Marie Thérèse Boudard",
-   "texte": "Leur mariage se place entre 1761 et 1770, mais il n'est pas dans les registres de Charmont-en-Beauce de ces années. Il peut être à Léouville ou dans un village voisin.",
-   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
-   "sosa": 480,
-   "titre": "Les parents de Michel Villain",
-   "texte": "Son mariage avec Charlotte Bizouerne les nommerait. Il n'est pas à Ramoulu de 1753 à avril 1759. Les années suivantes restent à lire.",
-   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
    "sosa": 936,
    "titre": "Les parents de Pierre Beaufort",
    "texte": "Un certificat du curé de Guignonville, en 1748, cite un Pierre Beaufort, fils d'Étienne Beaufort et de Joachine Hautin. Rien ne prouve encore que c'est le mari de Barbe Foucher.",
@@ -13167,6 +13322,18 @@
    "titre": "Les parents d'Antoine Berthaut",
    "texte": "Il meurt en 1815 à soixante-douze ans, donc né vers 1743. Son baptême n'est pas à Trosly-Loire de janvier 1741 au début de 1745. Un couple Pierre Berthaut y vit en 1742, sans lien prouvé avec lui.",
    "lien": "https://archives.aisne.fr/ark:/63271/vta1d2261821661078d/daogrp/0/48"
+  },
+  {
+   "sosa": 1022,
+   "titre": "D'où viennent les Laperche",
+   "texte": "Nicolas Laperche et Catherine Bourassin font baptiser une fille à Batilly-en-Gâtinais en novembre 1734, puis une autre en mars 1736. Le baptême de leur fille Élisabeth, vers 1732, n'y est pas de mai 1729 à janvier 1737. Leur mariage n'y est pas non plus. Ils viennent sans doute d'une autre paroisse, qui n'est pas encore connue.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 480,
+   "titre": "Les parents de Michel Villain",
+   "texte": "Son mariage avec Charlotte Bizouerne les nommerait. Il n'est pas à Ramoulu, le village de Charlotte, de 1753 à octobre 1761. Leur fils Pierre naît vers 1761. Le mariage est sans doute dans une paroisse voisine.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
    "sosa": 484,
@@ -17382,6 +17549,38 @@
    "dit": "L'acte est du 15 floréal an X. Marie Delettre, fileuse, veuve de Charles Rousselle, manouvrier, est née à Saint-Aubin, fille de Jean Delettre. L'acte lui donne soixante-huit ans. Ses fils Charles et Joseph, tisserands, déclarent le décès. Archives de l'Aisne, cote 5Mi0188, vue 34, à droite, acte 9.",
    "fichier": "actes/1802-05-05-deces-delettre-marie-saint-aubin.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
+  },
+  {
+   "date": "25 novembre 1721",
+   "titre": "Mariage de François Barreau et Louise Michault",
+   "commune": "Batilly-en-Gâtinais",
+   "dit": "François est fils de feu Étienne Barreau et d'Étiennette Girard. Louise est fille d'Étienne Michault et de Louise Mery. Louis Mery, Martin Girard et Denis Barreau sont témoins. Archives du Loiret, cote 3 NUM 22/2, image 526.",
+   "fichier": "actes/1721-11-25-mariage-barreau-michault-batilly.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "7 juillet 1729",
+   "titre": "Baptême de Charles Barreau",
+   "commune": "Batilly-en-Gâtinais",
+   "dit": "Il est fils de François Barreau et de Louise Michault. Son parrain s'appelle Charles, sa marraine Étiennette. Une tache cache le nom de la marraine. Archives du Loiret, cote 3 NUM 22/2, image 601.",
+   "fichier": "actes/1729-07-07-bapteme-barreau-charles-batilly.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "9 janvier 1770",
+   "titre": "Mariage de Charles Malbranche et Thérèse Boudard",
+   "commune": "Léouville",
+   "dit": "Charles est veuf de Marie Lami. Thérèse est mineure, fille de feu Jean Boudard et de Thérèse Bonleu, de Charmont. La mère de la mariée donne son accord. Leurs frères Pierre Malbranche et Jean Boudard signent. Archives du Loiret, cote 345 O-SUPPL GG/3, image 117.",
+   "fichier": "actes/1770-01-09-mariage-malbranche-boudard-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "21 juin 1757",
+   "titre": "Mariage d'Amand Aussenard et Marie Anne Prou",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Amand est laboureur, fils d'Amand Aussenard et d'Anne Bourassin, de la paroisse de La Neuville. Marie Anne est mineure. Elle est fille de feu Martin Prou et de feue Marie Anne Laguette. Pierre Laguette, son grand-père et tuteur, est là. Archives du Loiret, cote 400 O-SUPPL GG/4, images 129 et 130.",
+   "fichier": "actes/1757-06-21-mariage-aussenard-prou-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -24019,6 +24218,46 @@
      "image": "actes/1767-11-24-mariage-godeau-malbranche-charmont.png",
      "legende": "Mariage de Louis Godeau et Geneviève Malbranche, 24 novembre 1767",
      "credit": "Archives départementales du Loiret, cote 338 O-SUPPL GG/3, image 475",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 509,
+     "titre": "Une mariée orpheline, avec son grand-père pour tuteur",
+     "texte": "Marie Anne Prou se marie à Aulnay-la-Rivière le 21 juin 1757. Son père et sa mère sont morts et elle est mineure. Son grand-père Pierre Laguette est son tuteur. Il est présent au mariage.",
+     "confiance": 96,
+     "pourquoi": "L'acte de mariage nomme les parents des deux mariés et dit que Pierre Laguette est grand-père et tuteur de la mariée.",
+     "sources": [
+      {
+       "document": "Mariage d'Amand Aussenard et Marie Anne Prou",
+       "date": "1757-06-21",
+       "archives": "Archives départementales du Loiret, cote 400 O-SUPPL GG/4, images 129 et 130",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "une-mariee-orpheline-avec-son-grand-pere-pour-tuteur",
+     "image": "actes/1757-06-21-mariage-aussenard-prou-aulnay.png",
+     "legende": "Mariage d'Amand Aussenard et Marie Anne Prou, 21 juin 1757",
+     "credit": "Archives départementales du Loiret, cote 400 O-SUPPL GG/4, images 129 et 130",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 470,
+     "titre": "Un second mariage en janvier 1770",
+     "texte": "Charles Malbranche est veuf de Marie Lami. Le 9 janvier 1770, à Léouville, il épouse Thérèse Boudard, de Charmont. Il a trente-sept ans, elle en a presque vingt-cinq.",
+     "confiance": 96,
+     "pourquoi": "L'acte de mariage nomme les parents de la mariée. Ce sont ceux de son baptême, à Charmont en janvier 1745.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Malbranche et Thérèse Boudard",
+       "date": "1770-01-09",
+       "archives": "Archives départementales du Loiret, cote 345 O-SUPPL GG/3, image 117",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "un-second-mariage-en-janvier-1770",
+     "image": "actes/1770-01-09-mariage-malbranche-boudard-leouville.png",
+     "legende": "Mariage de Charles Malbranche et Thérèse Boudard, 9 janvier 1770",
+     "credit": "Archives départementales du Loiret, cote 345 O-SUPPL GG/3, image 117",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
