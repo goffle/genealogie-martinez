@@ -6476,6 +6476,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Selens, septembre 1823, n° 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
+    },
+    {
      "nom": "Acte de décès, Selens, 22 germinal an II, n° 2",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
     },
@@ -6492,8 +6496,10 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
     }
    ],
-   "deces": "entre avril 1794 et décembre 1837",
-   "lieu_deces": "Selens, Aisne"
+   "deces": "22 septembre 1823",
+   "lieu_deces": "Selens, Aisne",
+   "naissance": "vers 1746",
+   "note": "Veuve de Côme Duchemin en 1794, elle se remarie avec Pierre Montigny."
   },
   {
    "sosa": 380,
@@ -8467,6 +8473,35 @@
    "prenoms": "Marie Anne",
    "nom": "Lacroix",
    "deces": "avant janvier 1847"
+  },
+  {
+   "sosa": 758,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Selens, septembre 1823, n° 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Courson",
+   "metier": "Cultivateur",
+   "deces": "avant septembre 1823",
+   "lieu_deces": "Selens, Aisne"
+  },
+  {
+   "sosa": 759,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Selens, septembre 1823, n° 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Godard",
+   "deces": "avant septembre 1823",
+   "lieu_deces": "Selens, Aisne"
   },
   {
    "sosa": 768,
@@ -11745,12 +11780,6 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
   },
   {
-   "sosa": 170,
-   "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
-   "texte": "Il donnerait leurs âges exacts. Leur fils Antoine a vingt-huit ans en juillet 1831, le mariage est donc sans doute de 1803 ou d'avant. Il n'est pas à Bichancourt dans les mariages de l'an IX et de l'an X, de septembre 1800 à septembre 1802, ni dans la table de septembre 1802 à la fin de 1812. Il n'est pas non plus à la lettre L de la table de Saint-Paul-aux-Bois. Ceux de l'an VII et de l'an VIII ne sont pas lus.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/184"
-  },
-  {
    "sosa": 341,
    "titre": "Les parents de Marie Anne Dufour à Manicamp",
    "texte": "Elle est née à Manicamp vers 1753, d'après l'acte de décès de son mari. Ni cet acte ni le sien ne nomment ses parents. Son baptême et son mariage ne sont pas encore cherchés.",
@@ -11763,16 +11792,16 @@
    "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
   },
   {
-   "sosa": 379,
-   "titre": "Le décès de Cécile Courson",
-   "texte": "Elle vit encore en avril 1794 et elle est morte avant décembre 1837, à Selens. Elle n'est pas dans les décès de Selens jusqu'en septembre 1796, ni dans la table de septembre 1802 à la fin de 1812. Entre les deux, le registre manque. La lettre C des tables de 1813 à 1832 n'est pas encore lue.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
-  },
-  {
    "sosa": 501,
    "titre": "Le décès d'Élisabeth Prévost",
    "texte": "Elle est morte avant décembre 1842. Elle n'est pas dans les tables de Bromeilles, de 1793 à 1832. Elle est peut-être morte avant 1793 ou dans un autre village.",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 170,
+   "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
+   "texte": "Il donnerait leurs âges exacts. Il n'est pas à Bichancourt dans les mariages de septembre 1800 à septembre 1802, ni dans la table de septembre 1802 à la fin de 1812. Il n'est pas non plus à la lettre L de la table de Saint-Paul-aux-Bois. En l'an VII et en l'an VIII, les mariages de Bichancourt se faisaient à Chauny, d'après une note du registre. Les registres de Chauny manquent de l'an VII à 1806.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/156"
   },
   {
    "sosa": 484,
@@ -15516,6 +15545,14 @@
    "dit": "Il meurt le 20 germinal an V à cinq heures du matin, au hameau de Mainville, à soixante ans. Son fils Étienne, son frère Antoine et deux Étienne Prévost signent avec d'autres parents. L'acte ne nomme pas sa femme. Archives du Loiret, cote 558 O-SUPPL 1 E/3, image 29, acte n° 12.",
    "fichier": "actes/1797-04-09-deces-fouquet-etienne-mainville-bromeilles.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "22 septembre 1823",
+   "titre": "Décès de Cécile Courson",
+   "commune": "Selens",
+   "dit": "Propriétaire, elle meurt à trois heures du matin, à soixante-dix-sept ans, chez son gendre Emmanuel Maréchal, à la Croix Maroye. Elle est veuve en secondes noces de Pierre Montigny. Elle est la fille d'Antoine Courson, cultivateur, et de Marie Anne Godard, morts tous les deux à Selens. Son fils Charles Duchemin, entrepreneur de bâtiments, déclare le décès. La table des décès écrit le 27. Archives de l'Aisne, cote 2Mi0557, vue 111, acte n° 22.",
+   "fichier": "actes/1823-09-22-deces-courson-cecile-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
   }
  ],
  "faits": [
@@ -16935,6 +16972,26 @@
      "legende": "Décès de Côme Gabriel Duchemin, 10 avril 1794",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 183, acte n° 2",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
+    },
+    {
+     "sosa": 379,
+     "titre": "Cécile Courson finit sa vie chez sa fille, à la Croix Maroye",
+     "texte": "Veuve du charpentier Duchemin en 1794, elle se remarie avec Pierre Montigny. Elle meurt à Selens le 22 septembre 1823, à soixante-dix-sept ans, dans la maison de son gendre Emmanuel Maréchal. Sa fille meurt au même endroit en 1837.",
+     "confiance": 96,
+     "pourquoi": "L'acte nomme son gendre et ses parents. Celui de sa fille donne le même lieu.",
+     "sources": [
+      {
+       "document": "Décès de Cécile Courson",
+       "date": "1823-09-22",
+       "archives": "Archives départementales de l'Aisne, cote 2Mi0557, vue 111, acte n° 22",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
+      }
+     ],
+     "cle": "cecile-courson-finit-sa-vie-chez-sa-fille-a-la-croix-maroye",
+     "image": "actes/1823-09-22-deces-courson-cecile-selens.png",
+     "legende": "Décès de Cécile Courson, 22 septembre 1823",
+     "credit": "Archives départementales de l'Aisne, cote 2Mi0557, vue 111, acte n° 22",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
     }
    ]
   },
