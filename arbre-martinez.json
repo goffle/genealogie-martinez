@@ -3166,6 +3166,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de naissance, Aulnay-la-Rivière, 22 thermidor an IV, n° 13, 4 NUM 14/1, image 36",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -3178,11 +3182,12 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "naissance": "vers 1796",
+   "naissance": "8 août 1796",
    "deces": "24 novembre 1856",
    "lieu_deces": "Aulnay-la-Rivière, Loiret",
    "metier": "Cultivateur",
-   "mariage": "10 novembre 1828 à Aulnay-la-Rivière, Loiret"
+   "mariage": "10 novembre 1828 à Aulnay-la-Rivière, Loiret",
+   "lieu_naissance": "Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 127,
@@ -3190,6 +3195,10 @@
    "nom": "Aussenard",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Aulnay-la-Rivière, 14 frimaire an IX, n° 4, 4 NUM 14/1, images 82 et 83",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -3203,11 +3212,12 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "naissance": "vers 1800",
+   "naissance": "4 décembre 1800",
    "deces": "après 1857",
    "metier": "Cultivatrice",
    "mariage": "10 novembre 1828 à Aulnay-la-Rivière, Loiret",
-   "note": "Son mariage l'appelle Poline."
+   "note": "Sa naissance et son mariage l'appellent Poline.",
+   "lieu_naissance": "Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 160,
@@ -5562,6 +5572,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Annonce de mariage, Aulnay-la-Rivière, 27 messidor an V, 4 NUM 14/2, publications de l'an V, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Aulnay-la-Rivière, 14 frimaire an IX, n° 4, 4 NUM 14/1, images 82 et 83",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de décès, Aulnay-la-Rivière, 2 juin 1831, n° 3, 4 NUM 14/12, image 48",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -5580,12 +5602,29 @@
    "metier": "Cultivateur à Aulnay-la-Rivière",
    "naissance": "12 août 1769",
    "lieu_naissance": "Aulnay-la-Rivière, Loiret",
-   "lieu_deces": "Aulnay-la-Rivière, Loiret"
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "mariage": "17 juillet 1797 à Batilly-en-Gâtinais, Loiret"
   },
   {
    "sosa": 255,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, Batilly-en-Gâtinais, 7 mai 1771, 3 NUM 22/6, image 82",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Annonce de mariage, Aulnay-la-Rivière, 27 messidor an V, 4 NUM 14/2, publications de l'an V, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de naissance, Aulnay-la-Rivière, 14 frimaire an IX, n° 4, 4 NUM 14/1, images 82 et 83",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès, Aulnay-la-Rivière, 2 juin 1831, n° 3, 4 NUM 14/12, image 48",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5597,7 +5636,11 @@
    ],
    "prenoms": "Marie Françoise",
    "nom": "Barreau",
-   "deces": "après novembre 1828"
+   "deces": "après novembre 1828",
+   "naissance": "7 mai 1771",
+   "lieu_naissance": "Batilly-en-Gâtinais, Loiret",
+   "mariage": "17 juillet 1797 à Batilly-en-Gâtinais, Loiret",
+   "note": "Son baptême et son mariage l'appellent Françoise."
   },
   {
    "sosa": 320,
@@ -8350,8 +8393,20 @@
   },
   {
    "sosa": 508,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 2 ventôse an XI, n° 17, 4 NUM 14/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Annonce de mariage, Aulnay-la-Rivière, 27 messidor an V, 4 NUM 14/2, publications de l'an V, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de baptême, Aulnay-la-Rivière, 12 août 1769, 400 O-SUPPL GG/5, image 66",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8363,14 +8418,24 @@
    ],
    "prenoms": "Amand",
    "nom": "Aussenard",
-   "metier": "Laboureur",
-   "deces": "après avril 1790",
-   "note": "Le lien avec Charles Hippolyte vient de son baptême, retrouvé par le prénom, le village et l'âge. Son décès ne nomme pas ses parents."
+   "metier": "Laboureur, puis cultivateur",
+   "deces": "20 février 1803",
+   "note": "Il a soixante-cinq ans au mariage de son fils, en 1797, et soixante-dix-huit ans à son décès, en 1803.",
+   "naissance": "entre 1725 et 1732",
+   "lieu_deces": "Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 509,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Annonce de mariage, Aulnay-la-Rivière, 27 messidor an V, 4 NUM 14/2, publications de l'an V, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte d'inhumation, Aulnay-la-Rivière, 21 avril 1790, 400 O-SUPPL GG/6, image 97",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8384,8 +8449,54 @@
    "nom": "Prou",
    "naissance": "vers novembre 1734",
    "deces": "20 avril 1790",
-   "lieu_deces": "Aulnay-la-Rivière, Loiret",
-   "note": "Le lien avec Charles Hippolyte vient de son baptême, retrouvé par le prénom, le village et l'âge. Son décès ne nomme pas ses parents."
+   "lieu_deces": "Aulnay-la-Rivière, Loiret"
+  },
+  {
+   "sosa": 510,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Batilly-en-Gâtinais, 7 mai 1771, 3 NUM 22/6, image 82",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Barreau",
+   "naissance": "vers 1734",
+   "deces": "avant juillet 1797",
+   "metier": "Vigneron à Batilly-en-Gâtinais",
+   "mariage": "3 février 1761 à Batilly-en-Gâtinais, Loiret"
+  },
+  {
+   "sosa": 511,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 29 messidor an V, n° 4, 4 NUM 22/2, images 69 et 70",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Batilly-en-Gâtinais, 7 mai 1771, 3 NUM 22/6, image 82",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Laperche",
+   "naissance": "vers 1732",
+   "mariage": "3 février 1761 à Batilly-en-Gâtinais, Loiret",
+   "note": "Les actes de 1797 ne disent pas si elle vit encore."
   },
   {
    "sosa": 684,
@@ -10063,6 +10174,65 @@
    "mariage": "11 janvier 1734 à Gollainville (Orveau-Bellesauve)"
   },
   {
+   "sosa": 1020,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Barreau",
+   "deces": "avant février 1761"
+  },
+  {
+   "sosa": 1021,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Michault",
+   "deces": "après février 1761"
+  },
+  {
+   "sosa": 1022,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte d'inhumation, Batilly-en-Gâtinais, 15 mars 1762, 3 NUM 22/5, image 89",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Laperche",
+   "naissance": "vers 1700",
+   "deces": "mars 1762",
+   "lieu_deces": "Batilly-en-Gâtinais, Loiret",
+   "metier": "Menuisier à Batilly-en-Gâtinais"
+  },
+  {
+   "sosa": 1023,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Batilly-en-Gâtinais, 3 février 1761, 3 NUM 22/5, image 78",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Bourassin",
+   "deces": "après février 1761"
+  },
+  {
    "sosa": 1540,
    "prenoms": "Pierre",
    "nom": "Picard",
@@ -11696,18 +11866,6 @@
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
-   "sosa": 252,
-   "titre": "Le mariage de Jacques Boutet et Catherine Lebègue",
-   "texte": "Il donnerait les parents de Jacques et confirmerait ceux de Catherine. Leur premier enfant connu est né vers 1780. Le mariage n'est pas à Aulnay-la-Rivière de 1778 à septembre 1780. Les années avant 1778 et celles d'octobre 1780 à juin 1783 ne sont pas lues.",
-   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
-   "sosa": 255,
-   "titre": "Les parents de Marie Françoise Barreau",
-   "texte": "Son mariage avec Charles Hippolyte Aussenard n'est pas à Aulnay-la-Rivière de juillet 1783 à 1792. Il a pu avoir lieu dans le village de la mariée. L'acte de décès de Marie Françoise n'est pas trouvé.",
-   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
    "sosa": 213,
    "titre": "Le mariage de Denis Camus et Louise Sablon",
    "texte": "Leur fils Denis Nicolas naît vers 1766. Les registres d'Amillis ouverts en ligne s'arrêtent à la fin de 1750 et reprennent en 1790. Ses années manquent donc.",
@@ -11802,6 +11960,18 @@
    "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
    "texte": "Il donnerait leurs âges exacts. Il n'est pas à Bichancourt dans les mariages de septembre 1800 à septembre 1802, ni dans la table de septembre 1802 à la fin de 1812. Il n'est pas non plus à la lettre L de la table de Saint-Paul-aux-Bois. En l'an VII et en l'an VIII, les mariages de Bichancourt se faisaient à Chauny, d'après une note du registre. Les registres de Chauny manquent de l'an VII à 1806.",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/156"
+  },
+  {
+   "sosa": 252,
+   "titre": "Le mariage de Jacques Boutet et Catherine Lebègue",
+   "texte": "Il donnerait les parents de Jacques et confirmerait ceux de Catherine. Leur premier enfant connu est né vers 1780. Le mariage n'est pas à Aulnay-la-Rivière de juillet 1775 à septembre 1780. Des frères de Catherine vivent à Château-Landon en 1789 : le mariage peut y être.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 1020,
+   "titre": "Les Barreau et les Laperche avant 1753",
+   "texte": "Charles Barreau est né vers 1734 et Élisabeth Laperche vers 1732, sans doute à Batilly-en-Gâtinais. Leurs baptêmes et les mariages de leurs parents ne sont pas encore cherchés.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
    "sosa": 484,
@@ -12124,6 +12294,10 @@
   "Manicamp": [
    49.567,
    3.172
+  ],
+  "Batilly-en-Gâtinais": [
+   48.0897,
+   2.3836
   ]
  },
  "actes": [
@@ -15553,6 +15727,78 @@
    "dit": "Propriétaire, elle meurt à trois heures du matin, à soixante-dix-sept ans, chez son gendre Emmanuel Maréchal, à la Croix Maroye. Elle est veuve en secondes noces de Pierre Montigny. Elle est la fille d'Antoine Courson, cultivateur, et de Marie Anne Godard, morts tous les deux à Selens. Son fils Charles Duchemin, entrepreneur de bâtiments, déclare le décès. La table des décès écrit le 27. Archives de l'Aisne, cote 2Mi0557, vue 111, acte n° 22.",
    "fichier": "actes/1823-09-22-deces-courson-cecile-selens.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/111"
+  },
+  {
+   "date": "17 juillet 1797",
+   "titre": "Mariage de Charles Hippolyte Aussenard et Françoise Barreau",
+   "commune": "Batilly-en-Gâtinais",
+   "dit": "Il a vingt-sept ans, il est le fils d'Amand Aussenard et de Marie Anne Proux. Elle a vingt-six ans, elle est la fille de feu Charles Barreau et d'Élisabeth Laperche. Amand Aussenard, cultivateur à Aulnay-la-Rivière, soixante-cinq ans, est là, avec Jean Amand Aussenard, trente ans, et Charles Barreau, vingt et un ans. Les mariés ne savent pas signer. Archives du Loiret, cote 4 NUM 22/2, images 69 et 70, acte n° 4.",
+   "fichier": "actes/1797-07-17-mariage-aussenard-barreau-batilly.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 juillet 1797",
+   "titre": "Annonce du mariage Aussenard et Barreau",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "L'annonce est lue à midi devant la porte de la maison commune. Charles Hippolyte Aussenard vit chez son père, Amand Aussenard, cultivateur. Sa mère, Marie Anne Prou, est morte. Françoise Barreau est la fille majeure de feu Charles Barreau, cultivateur à Batilly, et d'Élisabeth Laperche. Archives du Loiret, cote 4 NUM 14/2, publications de l'an V, image 7.",
+   "fichier": "actes/1797-07-15-annonce-mariage-aussenard-barreau-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 février 1803",
+   "titre": "Décès d'Amand Aussenard",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il meurt le 1er ventôse an XI à quatre heures du matin, dans un hameau d'Aulnay, à soixante-dix-huit ans. Il est veuf de Marie Anne Prou. Son fils Jean, trente-neuf ans, déclare le décès. L'acte ne nomme pas ses parents. Archives du Loiret, cote 4 NUM 14/6, image 6, acte n° 17.",
+   "fichier": "actes/1803-02-20-deces-aussenard-amand-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "7 mai 1771",
+   "titre": "Baptême de Françoise Barreau",
+   "commune": "Batilly-en-Gâtinais",
+   "dit": "Elle est la fille de Charles Barreau, vigneron, et d'Élisabeth Laperche. Son parrain est François Barreau, qui signe. Archives du Loiret, cote 3 NUM 22/6, image 82.",
+   "fichier": "actes/1771-05-07-bapteme-barreau-francoise-batilly.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "3 février 1761",
+   "titre": "Mariage de Charles Barreau et Élisabeth Laperche",
+   "commune": "Batilly-en-Gâtinais",
+   "dit": "Il est vigneron, il a vingt-sept ans, il est le fils de feu François Barreau et de Louise Michault. Elle a vingt-neuf ans, elle est la fille de Nicolas Laperche, menuisier, et de Catherine Bourassin. Les mariés ne savent pas signer. Archives du Loiret, cote 3 NUM 22/5, image 78.",
+   "fichier": "actes/1761-02-03-mariage-barreau-laperche-batilly.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 mars 1762",
+   "titre": "Inhumation de Nicolas Laperche",
+   "commune": "Batilly-en-Gâtinais",
+   "dit": "Menuisier, il est enterré à environ soixante-deux ans. Un N. Laperche et deux Barreau signent. L'acte ne nomme pas sa femme. Archives du Loiret, cote 3 NUM 22/5, image 89.",
+   "fichier": "actes/1762-03-15-inhumation-laperche-nicolas-batilly.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "8 août 1796",
+   "titre": "Naissance d'Étienne Pierre Boutet",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il naît la veille de l'acte, à sept heures du soir. Son père, Jacques Boutet, est garçon meunier. Sa mère est Catherine Lebègue. Il porte les noms du premier témoin, Étienne Pierre dit Marotte, garçon meunier lui aussi. Archives du Loiret, cote 4 NUM 14/1, image 36, acte n° 13.",
+   "fichier": "actes/1796-08-08-naissance-boutet-etienne-pierre-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "4 décembre 1800",
+   "titre": "Naissance d'Apolline Aussenard",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "L'acte l'appelle Poline. Elle est la fille de Charles Aussenard, vigneron, et de Françoise Barreau. Le deuxième témoin s'appelle Poline Aurtois, elle a vingt-six ans et elle vit à La Neuville. Archives du Loiret, cote 4 NUM 14/1, images 82 et 83, acte n° 4.",
+   "fichier": "actes/1800-12-04-naissance-aussenard-apolline-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "21 et 22 janvier 1784",
+   "titre": "Baptêmes et inhumation des trois filles Boutet",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Françoise, Marie Madeleine et Marie Edmée naissent et sont baptisées le 21 janvier. Elles sont enterrées ensemble le lendemain, à un jour. Leur père, Jacques Boutet, est garçon meunier, leur mère est Catherine Lebègue. Le parrain de Françoise est François Aussenard. Archives du Loiret, cote 400 O-SUPPL GG/6, image 53.",
+   "fichier": "actes/1784-01-21-baptemes-inhumation-triplees-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -21805,6 +22051,70 @@
      "legende": "Enterrement de Marie Madeleine Fromont, 20 octobre 1770",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI4288, vue 199",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
+     "sosa": 253,
+     "titre": "Trois sœurs naissent et meurent en deux jours",
+     "texte": "Catherine Lebègue met au monde trois filles le 21 janvier 1784 : Françoise, Marie Madeleine et Marie Edmée. Elles sont enterrées ensemble le lendemain. Étienne Pierre, l'ancêtre de Cécile, naît douze ans plus tard.",
+     "confiance": 96,
+     "pourquoi": "Les trois baptêmes et l'enterrement nomment les deux parents.",
+     "sources": [
+      {
+       "document": "Baptêmes et inhumation des trois filles Boutet",
+       "date": "1784-01-21",
+       "archives": "Archives départementales du Loiret, cote 400 O-SUPPL GG/6, image 53",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Naissance d'Étienne Pierre Boutet",
+       "date": "1796-08-08",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 14/1, image 36, acte n° 13",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "trois-surs-naissent-et-meurent-en-deux-jours",
+     "image": "actes/1784-01-21-baptemes-inhumation-triplees-boutet-aulnay.png",
+     "legende": "Baptêmes et inhumation des trois filles Boutet, 21 et 22 janvier 1784",
+     "credit": "Archives départementales du Loiret, cote 400 O-SUPPL GG/6, image 53",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 255,
+     "titre": "La mariée de Batilly retrouvée",
+     "texte": "Françoise Barreau épouse Charles Hippolyte Aussenard à Batilly-en-Gâtinais le 17 juillet 1797. L'annonce lue à Aulnay-la-Rivière disait où chercher. Son baptême et le mariage de ses parents sont dans les registres du même village.",
+     "confiance": 97,
+     "pourquoi": "Le mariage de 1797 nomme les parents des deux mariés. Le baptême de 1771 et le mariage de 1761 donnent les mêmes noms.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Hippolyte Aussenard et Françoise Barreau",
+       "date": "1797-07-17",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 22/2, images 69 et 70, acte n° 4",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Annonce du mariage Aussenard et Barreau",
+       "date": "1797-07-15",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 14/2, publications de l'an V, image 7",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Baptême de Françoise Barreau",
+       "date": "1771-05-07",
+       "archives": "Archives départementales du Loiret, cote 3 NUM 22/6, image 82",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Mariage de Charles Barreau et Élisabeth Laperche",
+       "date": "1761-02-03",
+       "archives": "Archives départementales du Loiret, cote 3 NUM 22/5, image 78",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "la-mariee-de-batilly-retrouvee",
+     "image": "actes/1797-07-17-mariage-aussenard-barreau-batilly.png",
+     "legende": "Mariage de Charles Hippolyte Aussenard et Françoise Barreau, 17 juillet 1797",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 22/2, images 69 et 70, acte n° 4",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
   },
