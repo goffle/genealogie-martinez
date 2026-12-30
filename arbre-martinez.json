@@ -2522,10 +2522,14 @@
    "sosa": 105,
    "prenoms": "Marie Henriette",
    "nom": "Vion",
-   "naissance": "1763",
+   "naissance": "août 1763",
    "deces": "23 octobre 1804",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, La Celle-sur-Morin, août 1763, 5MI818, vue 250",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Acte de décès de Marie Henriette Vion, Mortcerf, 1804",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
@@ -2540,7 +2544,8 @@
     }
    ],
    "lieu_deces": "Mortcerf, Seine-et-Marne",
-   "note": "Son acte de décès la dit née à La Celle, en Seine-et-Marne."
+   "note": "Son acte de décès la dit née à La Celle. Son baptême y est bien, le 13 ou le 15 août 1763.",
+   "lieu_naissance": "La Celle-sur-Morin, Seine-et-Marne"
   },
   {
    "sosa": 106,
@@ -2580,10 +2585,14 @@
    "sosa": 107,
    "prenoms": "Jeanne Louise Véronique",
    "nom": "Lavigne",
-   "naissance": "vers 1766",
+   "naissance": "23 février 1766",
    "deces": "8 novembre 1808",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, La Celle-sur-Morin, 24 février 1766, 5MI818, vue 289",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
@@ -2603,7 +2612,8 @@
    ],
    "lieu_deces": "Amillis, Seine-et-Marne",
    "mariage": "8 janvier 1788 à Hautefeuille",
-   "note": "Son acte de mariage l'appelle Marie Anne Louise Véronique. Orpheline, elle a pour tuteur son oncle François Benoist."
+   "note": "Son baptême et son mariage l'appellent Marie Anne Louise Véronique. Orpheline, elle a pour tuteur son oncle François Benoist.",
+   "lieu_naissance": "La Celle-sur-Morin, Seine-et-Marne"
   },
   {
    "sosa": 108,
@@ -4015,6 +4025,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Vieux-Champagne, 15 janvier 1782, 5MI4873, vues 75 et 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    },
+    {
      "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
     },
@@ -4025,7 +4039,8 @@
    ],
    "naissance": "vers 1753",
    "deces": "après 1809",
-   "metier": "Charretier à Vieux-Champagne"
+   "metier": "Charretier à Vieux-Champagne",
+   "mariage": "15 janvier 1782 à Vieux-Champagne, Seine-et-Marne"
   },
   {
    "sosa": 197,
@@ -4033,6 +4048,10 @@
    "nom": "Bridou",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Vieux-Champagne, 15 janvier 1782, 5MI4873, vues 75 et 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
@@ -4042,7 +4061,8 @@
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
     }
    ],
-   "deces": "avant 1809"
+   "deces": "avant 1809",
+   "mariage": "15 janvier 1782 à Vieux-Champagne, Seine-et-Marne"
   },
   {
    "sosa": 198,
@@ -4050,6 +4070,10 @@
    "nom": "Champy",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1er février 1780, 5MI2814, vues 114 et 115",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
@@ -4063,7 +4087,8 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "metier": "Manouvrier et bûcheron"
+   "metier": "Manouvrier et bûcheron",
+   "mariage": "1er février 1780 à Châteaubleau, Seine-et-Marne"
   },
   {
    "sosa": 199,
@@ -4071,6 +4096,10 @@
    "nom": "Menil",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1er février 1780, 5MI2814, vues 114 et 115",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Châteaubleau, 27 novembre 1809, n° 14",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139476/870:991974:18102:139476/1080/1920"
@@ -4083,7 +4112,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "1er février 1780 à Châteaubleau, Seine-et-Marne"
   },
   {
    "sosa": 200,
@@ -4213,9 +4243,17 @@
    "prenoms": "Pierre",
    "nom": "Vion",
    "naissance": "vers 1717",
-   "deces": "1787",
+   "deces": "6 juillet 1787",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte d'inhumation, La Celle-sur-Morin, 7 juillet 1787, 5MI818, vue 553",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, La Celle-sur-Morin, août 1763, 5MI818, vue 250",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Acte de décès de Marie Henriette Vion, Mortcerf, 1804",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
@@ -4224,7 +4262,9 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "La Celle-sur-Morin, Seine-et-Marne",
+   "metier": "Vigneron à La Celle-sur-Morin"
   },
   {
    "sosa": 211,
@@ -4234,6 +4274,14 @@
    "deces": "1798",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, La Celle-sur-Morin, août 1763, 5MI818, vue 250",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
+    {
+     "nom": "Acte d'inhumation, La Celle-sur-Morin, 7 juillet 1787, 5MI818, vue 553",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Acte de décès de Marie Henriette Vion, Mortcerf, 1804",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139904/870:991974:18339:139904/1080/1920"
@@ -4286,6 +4334,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême, La Celle-sur-Morin, 24 février 1766, 5MI818, vue 289",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
+    {
      "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
     },
@@ -4308,6 +4360,10 @@
    "deces": "avant novembre 1773",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, La Celle-sur-Morin, 24 février 1766, 5MI818, vue 289",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
     {
      "nom": "Mariage de Denis Nicolas Camus et Marie Anne Louise Véronique Lavigne, Hautefeuille, 8 janvier 1788",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139983/870:991974:18239:139983/1080/1920"
@@ -6335,6 +6391,137 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ]
+  },
+  {
+   "sosa": 392,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Vieux-Champagne, 15 janvier 1782, 5MI4873, vues 75 et 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Roche",
+   "metier": "Manouvrier",
+   "deces": "avant janvier 1782"
+  },
+  {
+   "sosa": 393,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Vieux-Champagne, 15 janvier 1782, 5MI4873, vues 75 et 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Crosset",
+   "deces": "avant janvier 1782"
+  },
+  {
+   "sosa": 394,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Vieux-Champagne, 15 janvier 1782, 5MI4873, vues 75 et 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Bridou",
+   "metier": "Manouvrier",
+   "deces": "avant janvier 1782"
+  },
+  {
+   "sosa": 395,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Vieux-Champagne, 15 janvier 1782, 5MI4873, vues 75 et 76",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage de sa fille Marie Magdelaine, Vieux-Champagne, janvier 1783, 5MI4873, vue 80",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Gillier",
+   "deces": "après janvier 1783"
+  },
+  {
+   "sosa": 396,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1er février 1780, 5MI2814, vues 114 et 115",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
+    {
+     "nom": "Acte d'inhumation, Châteaubleau, 19 mai 1778, 5MI2814, vue 108",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    }
+   ],
+   "prenoms": "Joseph",
+   "nom": "Champy",
+   "naissance": "6 janvier 1714",
+   "deces": "18 mai 1778",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "metier": "Manouvrier",
+   "note": "Jeanne Magny est sa seconde femme. La première n'est pas nommée."
+  },
+  {
+   "sosa": 397,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1er février 1780, 5MI2814, vues 114 et 115",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
+    {
+     "nom": "Acte d'inhumation, Châteaubleau, 1780, 5MI2814, vue 116",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
+    {
+     "nom": "Acte d'inhumation, Châteaubleau, 19 mai 1778, 5MI2814, vue 108",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Magny",
+   "naissance": "vers 1720",
+   "deces": "1780",
+   "lieu_deces": "Châteaubleau, Seine-et-Marne",
+   "note": "Elle meurt quelques mois après le mariage de son fils. Le mois se lit mal."
+  },
+  {
+   "sosa": 398,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1er février 1780, 5MI2814, vues 114 et 115",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Menil",
+   "metier": "Manouvrier à Châteaubleau",
+   "deces": "après février 1780"
+  },
+  {
+   "sosa": 399,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Châteaubleau, 1er février 1780, 5MI2814, vues 114 et 115",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Augenant",
+   "deces": "avant février 1780",
+   "note": "Son nom se lit mal, Augenant est la lecture la plus probable."
   },
   {
    "sosa": 416,
@@ -11085,6 +11272,30 @@
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
+   "sosa": 195,
+   "titre": "Le mariage de Jean Fromont et Jeanne Lecray",
+   "texte": "Il donnerait les quatre parents. Leur fille Catherine Françoise est baptisée à Nangis le 20 juin 1775. Le mariage n'est pas à Nangis en 1774, ni de janvier à février 1775. Les années d'avant ne sont pas lues. Le décès de Jeanne, dit de 1802 par un arbre en ligne, n'est ni à Nangis de septembre 1801 à décembre 1802, ni à Châteaubleau en l'an X et l'an XI.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+  },
+  {
+   "sosa": 211,
+   "titre": "Les parents de Pierre Vion et de Marie Vion",
+   "texte": "Leur mariage est d'avant 1763. À La Celle-sur-Morin, le registre en ligne passe de 1704 à 1760. L'enterrement de Pierre, en 1787, ne nomme pas ses parents. Le décès de Marie, dit de 1798 par un arbre en ligne, n'est pas dans l'an VI (septembre 1797 à septembre 1798). Le registre s'arrête là.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "sosa": 213,
+   "titre": "Le mariage de Denis Camus et Louise Sablon",
+   "texte": "Leur fils Denis Nicolas naît vers 1766. Les registres d'Amillis ouverts en ligne s'arrêtent à la fin de 1750 et reprennent en 1790. Ses années manquent donc.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137105/870:991974:17996:137105/1080/1920"
+  },
+  {
+   "sosa": 215,
+   "titre": "Les parents de Louis Gabriel Lavigne et de Marie Louise Benoist",
+   "texte": "Un de leurs enfants meurt à La Celle-sur-Morin en juillet 1761, à deux mois. Leur mariage est donc d'avant. Le registre en ligne passe de 1704 à 1760. Marie Louise a un frère, François Benoist.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
    "sosa": 484,
    "titre": "Les derniers ancêtres connus seulement par un arbre",
    "texte": "Seize ancêtres ne sont encore donnés que par un arbre. Parmi eux : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; mais le registre passe d'octobre 1718 à 1720 : toute l'année 1719 y manque. Il n'est pas non plus à Orveau-Bellesauve, lu d'avril 1714 à décembre 1722. Gollainville n'est pas lu pour ces années-là. Les parents de Catherine Bouchet, Jean Bouchet et Claude Rouan, sont dans le même cas que les Pochon : Labrosse n'est pas en ligne avant 1750."
@@ -14586,6 +14797,54 @@
    "dit": "Il est enterré le 24 avril, mort la veille à cinquante-trois ans environ. Son fils Louis et ses neveux Denis Dupuis et Nicolas Portheault sont présents. Archives du Loiret, cote 345 O-SUPPL GG/4, image 26.",
    "fichier": "actes/1785-04-23-inhumation-cavoisi-nicolas-leouville.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1er février 1780",
+   "titre": "Mariage de Cyprien Champy et Louise Menil",
+   "commune": "Châteaubleau",
+   "dit": "Il est majeur, fils de feu Joseph Champy, manouvrier, et de Jeanne Magny, présente. Elle est mineure, fille de Jean Menil, manouvrier, présent, et de Louise Augenant, morte. Les mariés sont parents au quatrième degré et l'Église leur donne une dispense. Cyprien et son beau-père signent. Archives de Seine-et-Marne, cote 5MI2814, vues 114 et 115.",
+   "fichier": "actes/1780-02-01-mariage-champy-menil-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "18 mai 1778",
+   "titre": "Décès de Joseph Champy",
+   "commune": "Châteaubleau",
+   "dit": "Manouvrier, il est enterré le 19 mai, mort la veille à soixante-quatre ans, quatre mois et treize jours. Le curé écrit qu'il est né le 6 janvier 1714. Jeanne Magny est sa seconde femme. Elle est là, avec leur fils Cyprien, qui signe. Archives de Seine-et-Marne, cote 5MI2814, vue 108.",
+   "fichier": "actes/1778-05-18-inhumation-champy-joseph-chateaubleau.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+  },
+  {
+   "date": "15 janvier 1782",
+   "titre": "Mariage de Nicolas Roche et Geneviève Bridou",
+   "commune": "Vieux-Champagne",
+   "dit": "Il est garçon charretier, majeur, de Jouy-le-Châtel. Son père, Nicolas Roche, manouvrier, et sa mère, Marie Crosset, sont morts. Elle est mineure, fille de feu Claude Bridou, manouvrier, et de Marguerite Gillier, présente. Jacques Roche, le frère du marié, signe avec lui. Archives de Seine-et-Marne, cote 5MI4873, vues 75 et 76.",
+   "fichier": "actes/1782-01-15-mariage-roche-bridou-vieux-champagne.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+  },
+  {
+   "date": "24 février 1766",
+   "titre": "Baptême de Marie Anne Louise Véronique Lavigne",
+   "commune": "La Celle-sur-Morin",
+   "dit": "Elle est née la veille, fille de Louis Gabriel Lavigne, berger à Courbon, et de Marie Louise Benoist. Son parrain est Jean Baptiste Delettain, qui signe. Sa marraine est Marie Jeanne Fleuriot. Archives de Seine-et-Marne, cote 5MI818, vue 289.",
+   "fichier": "actes/1766-02-24-bapteme-lavigne-veronique-la-celle-sur-morin.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "date": "août 1763",
+   "titre": "Baptême de Marie Henriette Vion",
+   "commune": "La Celle-sur-Morin",
+   "dit": "Elle est née la veille, fille de Pierre Vion, vigneron, et de Marie Vion. Le jour se lit 13 ou 15 août. Son parrain est Claude Vion, sa marraine Marie Françoise Chapelain. Archives de Seine-et-Marne, cote 5MI818, vue 250.",
+   "fichier": "actes/1763-08-13-bapteme-vion-marie-henriette-la-celle-sur-morin.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "date": "6 juillet 1787",
+   "titre": "Décès de Pierre Vion",
+   "commune": "La Celle-sur-Morin",
+   "dit": "Vigneron, il est enterré le 7 juillet, mort la veille à soixante-dix ans environ. Il est le mari de Marie Vion. Son fils Pierre Louis Vion et son gendre Noël Benoist, vigneron, signent. Archives de Seine-et-Marne, cote 5MI818, vue 553.",
+   "fichier": "actes/1787-07-06-inhumation-vion-pierre-la-celle-sur-morin.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
   }
  ],
  "faits": [
@@ -20432,6 +20691,118 @@
      "legende": "Décès de Médard Lebègue, 26 janvier 1789",
      "credit": "Archives départementales du Loiret, cote 400 O-SUPPL GG/6, image 87",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 198,
+     "titre": "Cyprien Champy et Louise Menil, cousins éloignés",
+     "texte": "Ils se marient à Châteaubleau le 1er février 1780. Ils sont parents au quatrième degré, et le vicaire général de l'archevêque de Sens leur accorde une dispense.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents. Le nom de la mère de Louise se lit mal.",
+     "sources": [
+      {
+       "document": "Mariage de Cyprien Champy et Louise Menil",
+       "date": "1780-02-01",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI2814, vues 114 et 115",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+      }
+     ],
+     "cle": "cyprien-champy-et-louise-menil-cousins-eloignes",
+     "image": "actes/1780-02-01-mariage-champy-menil-chateaubleau.png",
+     "legende": "Mariage de Cyprien Champy et Louise Menil, 1er février 1780",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI2814, vues 114 et 115",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
+    {
+     "sosa": 396,
+     "titre": "Joseph Champy, né le 6 janvier 1714",
+     "texte": "Manouvrier, il meurt à Châteaubleau le 18 mai 1778. Le curé note son âge au jour près et sa date de naissance.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien. Il nomme sa femme, Jeanne Magny, et leur fils Cyprien, qui signe.",
+     "sources": [
+      {
+       "document": "Décès de Joseph Champy",
+       "date": "1778-05-18",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI2814, vue 108",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+      },
+      {
+       "document": "Mariage de Cyprien Champy et Louise Menil",
+       "date": "1780-02-01",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI2814, vues 114 et 115",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+      }
+     ],
+     "cle": "joseph-champy-ne-le-6-janvier-1714",
+     "image": "actes/1778-05-18-inhumation-champy-joseph-chateaubleau.png",
+     "legende": "Décès de Joseph Champy, 18 mai 1778",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI2814, vue 108",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139475/870:991974:18102:139475/1080/1920"
+    },
+    {
+     "sosa": 196,
+     "titre": "Nicolas Roche, charretier de Jouy-le-Châtel",
+     "texte": "Il épouse Geneviève Bridou à Vieux-Champagne le 15 janvier 1782. Il a perdu ses deux parents. Elle a perdu son père, et sa mère est là.",
+     "confiance": 96,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents.",
+     "sources": [
+      {
+       "document": "Mariage de Nicolas Roche et Geneviève Bridou",
+       "date": "1782-01-15",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4873, vues 75 et 76",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+      }
+     ],
+     "cle": "nicolas-roche-charretier-de-jouy-le-chatel",
+     "image": "actes/1782-01-15-mariage-roche-bridou-vieux-champagne.png",
+     "legende": "Mariage de Nicolas Roche et Geneviève Bridou, 15 janvier 1782",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI4873, vues 75 et 76",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141534/870:991974:18532:141534/1080/1920"
+    },
+    {
+     "sosa": 107,
+     "titre": "Véronique Lavigne, fille d'un berger de Courbon",
+     "texte": "Elle naît à La Celle-sur-Morin le 23 février 1766. Son père, Louis Gabriel Lavigne, est berger à Courbon.",
+     "confiance": 96,
+     "pourquoi": "Le baptême se lit bien. Les prénoms et les parents sont ceux de son acte de mariage.",
+     "sources": [
+      {
+       "document": "Baptême de Marie Anne Louise Véronique Lavigne",
+       "date": "1766-02-24",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI818, vue 289",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+      }
+     ],
+     "cle": "veronique-lavigne-fille-d-un-berger-de-courbon",
+     "image": "actes/1766-02-24-bapteme-lavigne-veronique-la-celle-sur-morin.png",
+     "legende": "Baptême de Marie Anne Louise Véronique Lavigne, 24 février 1766",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI818, vue 289",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
+    {
+     "sosa": 210,
+     "titre": "Pierre Vion, vigneron de La Celle-sur-Morin",
+     "texte": "Il y fait baptiser sa fille Marie Henriette en août 1763. Il y est enterré le 7 juillet 1787, à soixante-dix ans environ.",
+     "confiance": 93,
+     "pourquoi": "Les deux actes nomment sa femme, Marie Vion. L'enterrement ne nomme pas ses parents.",
+     "sources": [
+      {
+       "document": "Décès de Pierre Vion",
+       "date": "1787-07-06",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI818, vue 553",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+      },
+      {
+       "document": "Baptême de Marie Henriette Vion",
+       "date": "1763-08-13",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI818, vue 250",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+      }
+     ],
+     "cle": "pierre-vion-vigneron-de-la-celle-sur-morin",
+     "image": "actes/1787-07-06-inhumation-vion-pierre-la-celle-sur-morin.png",
+     "legende": "Décès de Pierre Vion, 6 juillet 1787",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI818, vue 553",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
     }
    ]
   },
