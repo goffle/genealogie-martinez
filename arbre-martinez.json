@@ -1968,10 +1968,14 @@
    "sosa": 85,
    "prenoms": "Marie Marguerite Rosalie",
    "nom": "Leroy",
-   "naissance": "1814",
+   "naissance": "27 octobre 1814",
    "deces": "10 juillet 1899",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Table des naissances de Bichancourt, 1813-1822, vue 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta71e384131a76864f/daogrp/0/6"
+    },
     {
      "nom": "Acte de décès de Marie Marguerite Rosalie Leroy, Saint-Paul-aux-Bois, 1899, n° 19",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
@@ -3189,8 +3193,12 @@
    "deces": "après 1848",
    "metier": "Domestique, puis rentier",
    "preuve": "acte",
-   "note": "Témoin au mariage de son petit-fils Victor Onézime, en 1848. L'acte le dit grand-père du marié, il porte le même nom.",
+   "note": "Témoin au mariage de son petit-fils Victor Onézime, en 1848. L'acte le dit grand-père du marié, il porte le même nom. Il est le frère de Rosalie Bonne Chrétienne Lefèvre, la femme d'Antoine Fressart.",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
      "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
@@ -3199,21 +3207,28 @@
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
     }
-   ]
+   ],
+   "mariage": "24 octobre 1797 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 161,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
      "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
     }
    ],
-   "prenoms": "Sophie",
+   "prenoms": "Marie Louise Sophie, dite Sophie",
    "nom": "Roussel",
    "deces": "après janvier 1826",
-   "note": "Le mariage d'un autre de ses fils, en 1822, écrit Rousselle."
+   "note": "Le mariage d'un autre de ses fils, en 1822, écrit Rousselle. Elle est la sœur de Charles Roussel, le mari de Marceline Mouy.",
+   "naissance": "vers 1776",
+   "mariage": "24 octobre 1797 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 162,
@@ -3294,19 +3309,30 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
     }
    ],
-   "prenoms": "Antoine, dit Rosalie",
+   "prenoms": "Antoine Joseph, dit Rosalie",
    "nom": "Fressart",
    "deces": "après 1822",
-   "metier": "Sabotier"
+   "metier": "Sabotier",
+   "naissance": "2 novembre 1772",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "28 décembre 1796 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 165,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
@@ -3314,12 +3340,19 @@
    ],
    "prenoms": "Rosalie Bonne Chrétienne",
    "nom": "Lefèvre",
-   "deces": "après 1822"
+   "deces": "après 1822",
+   "naissance": "6 octobre 1773",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "28 décembre 1796 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 166,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
@@ -3328,12 +3361,18 @@
    "prenoms": "Charles",
    "nom": "Rousselle",
    "deces": "après 1822",
-   "metier": "Tisserand"
+   "metier": "Tisserand",
+   "naissance": "vers 1763",
+   "mariage": "14 janvier 1793 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 167,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
@@ -3341,7 +3380,9 @@
    ],
    "prenoms": "Marceline",
    "nom": "Mouy",
-   "deces": "après 1822"
+   "deces": "après 1822",
+   "naissance": "vers 1772",
+   "mariage": "14 janvier 1793 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 168,
@@ -3395,9 +3436,13 @@
    "sosa": 170,
    "prenoms": "Antoine",
    "nom": "Leroy",
-   "deces": "1831",
+   "deces": "4 juillet 1831",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 5 juillet 1831, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
+    },
     {
      "nom": "Acte de décès de Marie Marguerite Rosalie Leroy, Saint-Paul-aux-Bois, 1899, n° 19",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
@@ -3406,16 +3451,24 @@
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "naissance": "vers 1780",
+   "lieu_naissance": "Bichancourt, Aisne",
+   "lieu_deces": "Bichancourt, Aisne",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 171,
-   "prenoms": "Marie Margueritte Rosalie",
+   "prenoms": "Marie Marguerite Rosalie",
    "nom": "Dumenil",
-   "naissance": "1782",
-   "deces": "1862",
+   "naissance": "vers 1782",
+   "deces": "18 septembre 1862",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 19 septembre 1862, n° 46",
+     "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
+    },
     {
      "nom": "Acte de décès de Marie Marguerite Rosalie Leroy, Saint-Paul-aux-Bois, 1899, n° 19",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/255"
@@ -3424,7 +3477,9 @@
      "nom": "Arbre de Maryse Lemaire (Geneanet)",
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
-   ]
+   ],
+   "lieu_naissance": "Bichancourt, Aisne",
+   "lieu_deces": "Bichancourt, Aisne"
   },
   {
    "sosa": 172,
@@ -3538,6 +3593,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    },
+    {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
      "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
     }
@@ -3545,12 +3604,18 @@
    "prenoms": "Alexis",
    "nom": "Tardieu",
    "deces": "après juin 1828",
-   "metier": "Manouvrier à Trosly-Loire"
+   "metier": "Manouvrier à Trosly-Loire",
+   "naissance": "vers 1772",
+   "mariage": "29 septembre 1795 à Trosly-Loire, Aisne"
   },
   {
    "sosa": 177,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    },
     {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
      "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
@@ -3558,12 +3623,19 @@
    ],
    "prenoms": "Marie Élisabeth",
    "nom": "Berthaut",
-   "deces": "après juin 1828"
+   "deces": "après juin 1828",
+   "naissance": "vers 1773",
+   "mariage": "29 septembre 1795 à Trosly-Loire, Aisne",
+   "note": "Son mariage l'appelle Élisabeth."
   },
   {
    "sosa": 178,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    },
     {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
      "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
@@ -3574,12 +3646,18 @@
    "deces": "16 juillet 1825",
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
    "metier": "Manouvrier",
-   "note": "La table des décès l'appelle Pierre Alexis, le mariage de sa fille Alexis."
+   "note": "La table des décès l'appelle Pierre Alexis, le mariage de sa fille Alexis.",
+   "naissance": "vers 1775",
+   "mariage": "8 mai 1798 à Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 179,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    },
     {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
      "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
@@ -3587,7 +3665,10 @@
    ],
    "prenoms": "Thérèse",
    "nom": "Harlé",
-   "deces": "après juin 1828"
+   "deces": "après juin 1828",
+   "naissance": "vers 1777",
+   "mariage": "8 mai 1798 à Saint-Paul-aux-Bois, Aisne",
+   "note": "Son mariage écrit Arlet. Son frère y signe Harlé."
   },
   {
    "sosa": 183,
@@ -5213,6 +5294,84 @@
    "deces": "après novembre 1828"
   },
   {
+   "sosa": 320,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    }
+   ],
+   "prenoms": "Victor",
+   "nom": "Lefèvre",
+   "metier": "Laboureur",
+   "deces": "avant décembre 1796",
+   "note": "Deux de ses enfants sont des ancêtres de Cécile. Il est donc deux fois dans l'arbre, aux numéros 320 et 330."
+  },
+  {
+   "sosa": 321,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Merlier",
+   "deces": "après octobre 1797",
+   "note": "Veuve, elle se remarie avec Pierre Lagny, laboureur. Elle est deux fois dans l'arbre, aux numéros 321 et 331."
+  },
+  {
+   "sosa": 322,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
+    {
+     "nom": "Acte de mariage de sa fille Félicité, Saint-Aubin, 22 juillet 1793, vue 106",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/106"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Roussel",
+   "metier": "Manouvrier",
+   "deces": "entre janvier et juillet 1793",
+   "note": "Vivant au mariage de son fils le 14 janvier 1793, mort à celui de sa fille Félicité le 22 juillet. Il est deux fois dans l'arbre, aux numéros 322 et 332."
+  },
+  {
+   "sosa": 323,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Delettre",
+   "deces": "après octobre 1797",
+   "note": "Elle est deux fois dans l'arbre, aux numéros 323 et 333."
+  },
+  {
    "sosa": 324,
    "prenoms": "Laurent",
    "nom": "Coquelet",
@@ -5279,6 +5438,143 @@
    ]
   },
   {
+   "sosa": 328,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Fressart",
+   "metier": "Sabotier",
+   "deces": "après décembre 1796"
+  },
+  {
+   "sosa": 329,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    }
+   ],
+   "prenoms": "Marie Marguerite",
+   "nom": "Borgne",
+   "deces": "après décembre 1796"
+  },
+  {
+   "sosa": 330,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    }
+   ],
+   "prenoms": "Victor",
+   "nom": "Lefèvre",
+   "metier": "Laboureur",
+   "deces": "avant décembre 1796",
+   "note": "Deux de ses enfants sont des ancêtres de Cécile. Il est donc deux fois dans l'arbre, aux numéros 320 et 330."
+  },
+  {
+   "sosa": 331,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 8 nivôse an V (28 décembre 1796), 5Mi0188, vue 156",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Merlier",
+   "deces": "après octobre 1797",
+   "note": "Veuve, elle se remarie avec Pierre Lagny, laboureur. Elle est deux fois dans l'arbre, aux numéros 321 et 331."
+  },
+  {
+   "sosa": 332,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
+     "nom": "Acte de mariage de sa fille Félicité, Saint-Aubin, 22 juillet 1793, vue 106",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/106"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Roussel",
+   "metier": "Manouvrier",
+   "deces": "entre janvier et juillet 1793",
+   "note": "Vivant au mariage de son fils le 14 janvier 1793, mort à celui de sa fille Félicité le 22 juillet. Il est deux fois dans l'arbre, aux numéros 322 et 332."
+  },
+  {
+   "sosa": 333,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Delettre",
+   "deces": "après octobre 1797",
+   "note": "Elle est deux fois dans l'arbre, aux numéros 323 et 333."
+  },
+  {
+   "sosa": 334,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
+    {
+     "nom": "Acte de naissance de sa petite-fille Marie Sophie Roussel, Saint-Aubin, 21 messidor an II (9 juillet 1794), vue 116",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/116"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Mouy",
+   "naissance": "vers 1736",
+   "metier": "Berger",
+   "deces": "après juillet 1794"
+  },
+  {
+   "sosa": 335,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Fressart",
+   "deces": "après janvier 1793"
+  },
+  {
    "sosa": 336,
    "prenoms": "Joseph",
    "nom": "Poittevin",
@@ -5330,6 +5626,59 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
    ]
+  },
+  {
+   "sosa": 340,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 5 juillet 1831, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Leroy",
+   "metier": "Cultivateur",
+   "deces": "avant juillet 1831"
+  },
+  {
+   "sosa": 341,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 5 juillet 1831, n° 35",
+     "url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Dufour",
+   "deces": "avant juillet 1831"
+  },
+  {
+   "sosa": 342,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 19 septembre 1862, n° 46",
+     "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Duménil",
+   "deces": "avant septembre 1862"
+  },
+  {
+   "sosa": 343,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 19 septembre 1862, n° 46",
+     "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Brochart",
+   "deces": "avant septembre 1862"
   },
   {
    "sosa": 344,
@@ -5476,6 +5825,114 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/185"
     }
    ]
+  },
+  {
+   "sosa": 352,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Tardieu",
+   "metier": "Manouvrier à Trosly-Loire",
+   "deces": "avant septembre 1795"
+  },
+  {
+   "sosa": 353,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    }
+   ],
+   "prenoms": "Marie Françoise",
+   "nom": "Lebessard",
+   "deces": "avant septembre 1795",
+   "note": "Son nom de famille se lit mal dans l'acte, à confirmer."
+  },
+  {
+   "sosa": 354,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Berthaut",
+   "metier": "Manouvrier à Trosly-Loire",
+   "deces": "après septembre 1795"
+  },
+  {
+   "sosa": 355,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Trosly-Loire, 7 vendémiaire an IV (29 septembre 1795), 5Mi0194, vue 39",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Vieville",
+   "deces": "après septembre 1795"
+  },
+  {
+   "sosa": 356,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Boidart",
+   "metier": "Manouvrier",
+   "deces": "après mai 1798"
+  },
+  {
+   "sosa": 357,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    }
+   ],
+   "prenoms": "Victoire",
+   "nom": "Laloue",
+   "deces": "avant mai 1798"
+  },
+  {
+   "sosa": 358,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Harlé",
+   "metier": "Sabotier à Selens",
+   "deces": "avant mai 1798"
+  },
+  {
+   "sosa": 359,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Prieur"
   },
   {
    "sosa": 366,
@@ -10146,6 +10603,12 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/732991/873:11983:1029997:178752:732991/1080/1920"
   },
   {
+   "sosa": 170,
+   "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
+   "texte": "Il donnerait leurs âges exacts et dirait si leurs parents vivaient encore. Leur fils Antoine a vingt-huit ans en juillet 1831, le mariage est donc sans doute de 1803 ou d'avant. Il n'est pas dans la table des mariages de Bichancourt, de septembre 1802 à la fin de 1812, ni à la lettre L de celle de Saint-Paul-aux-Bois pour les mêmes années. Le registre de Bichancourt de 1781 à 1803 n'a pas les années 1792 à 1798, et ses mariages d'après ne sont pas lus.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/200"
+  },
+  {
    "sosa": 484,
    "titre": "Les derniers ancêtres connus seulement par un arbre",
    "texte": "Seize ancêtres ne sont encore donnés que par un arbre. Parmi eux : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; mais le registre passe d'octobre 1718 à 1720 : toute l'année 1719 y manque. Il n'est pas non plus à Orveau-Bellesauve, lu d'avril 1714 à décembre 1722. Gollainville n'est pas lu pour ces années-là. Les parents de Catherine Bouchet, Jean Bouchet et Claude Rouan, sont dans le même cas que les Pochon : Labrosse n'est pas en ligne avant 1750."
@@ -13463,6 +13926,62 @@
    "dit": "Cantonnier, il meurt chez lui, à Pontault, à cinq heures du soir, à soixante et un ans. Il est né à Favières le 12 juin 1813, fils de Félix Turgeon et de Louise Lenfant, morts à Favières. Sa femme, Pauline Caroline Jutteau, cinquante-cinq ans, vit à Pontault. Son gendre Ernest Chalumeau, manouvrier à La Queue-en-Brie, déclare le décès. Archives de Seine-et-Marne, cote 5MI6687, vue 67, à gauche, acte n° 33.",
    "fichier": "actes/1874-08-16-deces-turgeon-felix-pontault.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
+  },
+  {
+   "date": "14 janvier 1793",
+   "titre": "Mariage de Charles Roussel et Marceline Mouy",
+   "commune": "Saint-Aubin",
+   "dit": "Il est tisserand, il a trente ans. Il est le fils de Charles Roussel, manouvrier, et de Marie Delettre. Elle a vingt et un ans. Elle est la fille de Louis Mouy, berger, et de Marguerite Fressart. Les quatre parents vivent. Un oncle de la mariée, Lucien Mouy, est laboureur. La mariée et les deux mères ne savent pas signer. Archives de l'Aisne, cote 5Mi0188, vues 103 et 104.",
+   "fichier": "actes/1793-01-14-mariage-roussel-mouy-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+  },
+  {
+   "date": "28 décembre 1796",
+   "titre": "Mariage d'Antoine Joseph Fressart et Rosalie Bonne Chrétienne Lefèvre",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte est du 8 nivôse an V. Il est né à Saint-Aubin le 2 novembre 1772, fils de Pierre Fressart, sabotier, et de Marguerite Borgne. Elle y est née le 6 octobre 1773, fille de feu Victor Lefèvre, laboureur, et de Marguerite Merlier, remariée à Pierre Lagny. Le frère de la mariée, Joachim Victor, et le frère du marié, Pierre, sont témoins. Les mariés signent. Archives de l'Aisne, cote 5Mi0188, vues 156 et 157.",
+   "fichier": "actes/1796-12-28-mariage-fressart-lefevre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+  },
+  {
+   "date": "24 octobre 1797",
+   "titre": "Mariage de Pierre Éloi Lefèvre et Marie Louise Sophie Roussel",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte est du 3 brumaire an VI. Il a vingt ans passés, il est le fils de feu Victor Lefèvre, cultivateur, et de Marguerite Merlier. Elle a vingt et un ans, elle est la fille de feu Charles Roussel, manouvrier, et de Marie Delettre. Antoine Fressart, sabotier, est là comme beau-frère du marié. Charles Roussel, tisserand, est là comme frère de la mariée. La mère du marié et la mariée ne savent pas signer. Archives de l'Aisne, cote 5Mi0188, vues 168 et 169.",
+   "fichier": "actes/1797-10-24-mariage-lefevre-roussel-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+  },
+  {
+   "date": "8 mai 1798",
+   "titre": "Mariage de Pierre Alexis Boidart et Thérèse Harlé",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "L'acte est du 19 floréal an VI. Il est manouvrier, il a vingt-trois ans. Il est le fils de Nicolas Boidart, manouvrier, présent, et de feue Victoire Laloue. Elle a vingt et un ans. Elle est la fille de feu Antoine Harlé, sabotier à Selens, et de Marie Anne Prieur. L'acte écrit Arlet, mais son frère Antoine signe Harlé. La mariée ne sait pas signer. Archives de l'Aisne, cote 5Mi0190, vues 30 et 31.",
+   "fichier": "actes/1798-05-08-mariage-boidart-harle-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+  },
+  {
+   "date": "29 septembre 1795",
+   "titre": "Mariage d'Alexis Tardieu et Élisabeth Berthaut",
+   "commune": "Trosly-Loire",
+   "dit": "L'acte est du 7 vendémiaire an IV. Il a vingt-trois ans. Il est le fils de Jean Tardieu, manouvrier, et de Marie Françoise Lebessard, morts tous les deux. Elle a vingt-deux ans. Elle est la fille d'Antoine Berthaut, manouvrier, et de Louise Vieville. Jean Tardieu, manouvrier, frère du marié, est témoin. Archives de l'Aisne, cote 5Mi0194, vues 38 et 39.",
+   "fichier": "actes/1795-09-29-mariage-tardieu-berthaut-trosly-loire.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+  },
+  {
+   "date": "4 juillet 1831",
+   "titre": "Décès d'Antoine Leroy",
+   "commune": "Bichancourt",
+   "dit": "Cultivateur, il meurt chez lui, au hameau de Bazin, à huit heures du soir, à cinquante et un ans. Il est le mari de Marie Marguerite Dumenil. Il est le fils d'Antoine Leroy, cultivateur, et de Marie Anne Dufour, morts tous les deux. Son fils Antoine et son gendre Pierre Becqueret déclarent le décès le lendemain. Archives de l'Aisne, cote 5Mi0159, vue 102, acte n° 35.",
+   "fichier": "actes/1831-07-04-deces-leroy-antoine-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
+  },
+  {
+   "date": "18 septembre 1862",
+   "titre": "Décès de Marie Marguerite Rosalie Dumenil",
+   "commune": "Bichancourt",
+   "dit": "Elle meurt chez elle, à Bazin, à neuf heures du soir, à quatre-vingts ans. Elle est née à Bichancourt, elle est veuve d'Antoine Leroy. Elle est la fille de Louis Duménil et de Marguerite Brochart, morts tous les deux. Ses fils Simon Théophile et Louis Remy Leroy, manouvriers, déclarent le décès. Archives de l'Aisne, cote 5Mi0159, vue 60, à droite, acte n° 46.",
+   "fichier": "actes/1862-09-18-deces-dumenil-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
   }
  ],
  "faits": [
@@ -14594,6 +15113,144 @@
      "legende": "Mariage d'Alexis Ferdinand Tardieu et Julie Hyacinthe Boidart, 3 juin 1828",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vues 80 et 81, acte n° 31",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+    },
+    {
+     "sosa": 166,
+     "titre": "Le tisserand Charles Roussel épouse la fille du berger",
+     "texte": "Charles Roussel, tisserand, épouse Marceline Mouy à Saint-Aubin le 14 janvier 1793. Il a trente ans, elle en a vingt et un. Son père à lui est manouvrier, son père à elle est berger.",
+     "confiance": 96,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents, tous vivants.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Roussel et Marceline Mouy",
+       "date": "1793-01-14",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vues 103 et 104",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+      }
+     ],
+     "cle": "le-tisserand-charles-roussel-epouse-la-fille-du-berger",
+     "image": "actes/1793-01-14-mariage-roussel-mouy-saint-aubin.png",
+     "legende": "Mariage de Charles Roussel et Marceline Mouy, 14 janvier 1793",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0188, vues 103 et 104",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+    },
+    {
+     "sosa": 165,
+     "titre": "Rosalie Lefèvre épouse un sabotier",
+     "texte": "Rosalie Bonne Chrétienne Lefèvre épouse Antoine Joseph Fressart à Saint-Aubin le 28 décembre 1796. Elle a vingt-trois ans, il en a vingt-quatre. Son père, Victor Lefèvre, laboureur, est mort. Sa mère s'est remariée.",
+     "confiance": 97,
+     "pourquoi": "L'acte se lit bien. Il donne les deux dates de naissance et les quatre parents.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Joseph Fressart et Rosalie Bonne Chrétienne Lefèvre",
+       "date": "1796-12-28",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vues 156 et 157",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+      }
+     ],
+     "cle": "rosalie-lefevre-epouse-un-sabotier",
+     "image": "actes/1796-12-28-mariage-fressart-lefevre-saint-aubin.png",
+     "legende": "Mariage d'Antoine Joseph Fressart et Rosalie Bonne Chrétienne Lefèvre, 28 décembre 1796",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0188, vues 156 et 157",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+    },
+    {
+     "sosa": 160,
+     "titre": "Un frère et une sœur Lefèvre, deux fois dans l'arbre",
+     "texte": "Pierre Éloi Lefèvre épouse Sophie Roussel à Saint-Aubin le 24 octobre 1797. Il est le frère de Rosalie Lefèvre, la femme d'Antoine Fressart. Elle est la sœur de Charles Roussel, le mari de Marceline Mouy. Leurs parents se trouvent donc deux fois parmi les ancêtres de Cécile.",
+     "confiance": 96,
+     "pourquoi": "Les trois mariages nomment les mêmes parents. Celui de 1797 écrit que Fressart est le beau-frère du marié et Charles Roussel le frère de la mariée.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Éloi Lefèvre et Marie Louise Sophie Roussel",
+       "date": "1797-10-24",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vues 168 et 169",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+      },
+      {
+       "document": "Mariage d'Antoine Joseph Fressart et Rosalie Bonne Chrétienne Lefèvre",
+       "date": "1796-12-28",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vues 156 et 157",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/156"
+      },
+      {
+       "document": "Mariage de Charles Roussel et Marceline Mouy",
+       "date": "1793-01-14",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vues 103 et 104",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
+      }
+     ],
+     "cle": "un-frere-et-une-sur-lefevre-deux-fois-dans-l-arbre",
+     "image": "actes/1797-10-24-mariage-lefevre-roussel-saint-aubin.png",
+     "legende": "Mariage de Pierre Éloi Lefèvre et Marie Louise Sophie Roussel, 24 octobre 1797",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0188, vues 168 et 169",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
+    },
+    {
+     "sosa": 178,
+     "titre": "Pierre Alexis Boidart épouse la fille d'un sabotier de Selens",
+     "texte": "Pierre Alexis Boidart, manouvrier, épouse Thérèse Harlé à Saint-Paul-aux-Bois le 8 mai 1798. Il a vingt-trois ans, elle en a vingt et un. Le père de la mariée, sabotier à Selens, est mort.",
+     "confiance": 93,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents. Il écrit Arlet, mais le frère de la mariée signe Harlé.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Alexis Boidart et Thérèse Harlé",
+       "date": "1798-05-08",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vues 30 et 31",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+      }
+     ],
+     "cle": "pierre-alexis-boidart-epouse-la-fille-d-un-sabotier-de-selens",
+     "image": "actes/1798-05-08-mariage-boidart-harle-saint-paul-aux-bois.png",
+     "legende": "Mariage de Pierre Alexis Boidart et Thérèse Harlé, 8 mai 1798",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vues 30 et 31",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
+    },
+    {
+     "sosa": 176,
+     "titre": "Alexis Tardieu et Élisabeth Berthaut se marient à Trosly-Loire",
+     "texte": "Alexis Tardieu épouse Élisabeth Berthaut à Trosly-Loire le 29 septembre 1795. Il a vingt-trois ans et a déjà perdu ses deux parents. Elle a vingt-deux ans.",
+     "confiance": 92,
+     "pourquoi": "Les noms des mariés se lisent bien, et leur fils naît à Trosly-Loire en 1800. Le nom de la mère du marié, Lebessard, est moins sûr.",
+     "sources": [
+      {
+       "document": "Mariage d'Alexis Tardieu et Élisabeth Berthaut",
+       "date": "1795-09-29",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0194, vues 38 et 39",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+      }
+     ],
+     "cle": "alexis-tardieu-et-elisabeth-berthaut-se-marient-a-trosly-loire",
+     "image": "actes/1795-09-29-mariage-tardieu-berthaut-trosly-loire.png",
+     "legende": "Mariage d'Alexis Tardieu et Élisabeth Berthaut, 29 septembre 1795",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0194, vues 38 et 39",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtabcf88e468f1cec56/daogrp/0/39"
+    },
+    {
+     "sosa": 170,
+     "titre": "Antoine Leroy meurt au hameau de Bazin en 1831",
+     "texte": "Cultivateur à Bichancourt, il meurt le 4 juillet 1831 à cinquante et un ans. Sa femme, Rosalie Dumenil, lui survit trente et un ans. Elle meurt au même endroit le 18 septembre 1862, à quatre-vingts ans.",
+     "confiance": 96,
+     "pourquoi": "Les deux actes de décès se lisent bien, nomment le couple et donnent les parents de chacun.",
+     "sources": [
+      {
+       "document": "Décès d'Antoine Leroy",
+       "date": "1831-07-04",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0159, vue 102, acte n° 35",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
+      },
+      {
+       "document": "Décès de Marie Marguerite Rosalie Dumenil",
+       "date": "1862-09-18",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0159, vue 60, à droite, acte n° 46",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
+      }
+     ],
+     "cle": "antoine-leroy-meurt-au-hameau-de-bazin-en-1831",
+     "image": "actes/1831-07-04-deces-leroy-antoine-bichancourt.png",
+     "legende": "Décès d'Antoine Leroy, 4 juillet 1831",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0159, vue 102, acte n° 35",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
     }
    ]
   },
