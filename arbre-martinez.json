@@ -3933,6 +3933,18 @@
    "deces": "6 août 1835",
    "sources": [
     {
+     "nom": "Baptême d'Étienne Maurice Laire, Saint-Aubin, 3 août 1771, 5Mi0188, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
+    {
+     "nom": "Naissance de Marie Louise Laire, Selens, 23 août 1795, 5Mi0192, vue 189",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/189"
+    },
+    {
      "nom": "Acte de décès, Selens, 6 août 1835, n° 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
     },
@@ -3941,9 +3953,10 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
     }
    ],
-   "naissance": "vers 1771",
+   "naissance": "2 août 1771",
    "lieu_naissance": "Saint-Aubin, Aisne",
-   "lieu_deces": "Selens, Aisne"
+   "lieu_deces": "Selens, Aisne",
+   "mariage": "30 octobre 1794 à Selens"
   },
   {
    "sosa": 191,
@@ -3953,6 +3966,14 @@
    "metier": "Fileuse",
    "deces": "23 janvier 1850",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
+    {
+     "nom": "Naissance de Marie Louise Laire, Selens, 23 août 1795, 5Mi0192, vue 189",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/189"
+    },
     {
      "nom": "Acte de décès, Selens, 24 janvier 1850, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
@@ -3965,7 +3986,8 @@
    "naissance": "vers 1774",
    "lieu_naissance": "Selens, Aisne",
    "lieu_deces": "Selens, Aisne",
-   "note": "Son acte de décès l'appelle Isabelle."
+   "note": "Son acte de décès l'appelle Isabelle.",
+   "mariage": "30 octobre 1794 à Selens"
   },
   {
    "sosa": 192,
@@ -5684,6 +5706,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
     },
@@ -5700,12 +5726,22 @@
    "nom": "Roussel",
    "metier": "Manouvrier",
    "deces": "entre janvier et juillet 1793",
-   "note": "Vivant au mariage de son fils le 14 janvier 1793, mort à celui de sa fille Félicité le 22 juillet. Il est deux fois dans l'arbre, aux numéros 322 et 332."
+   "note": "Vivant au mariage de son fils le 14 janvier 1793, mort à celui de sa fille Félicité le 22 juillet. Il est deux fois dans l'arbre, aux numéros 322 et 332.",
+   "naissance": "vers 1735",
+   "mariage": "25 novembre 1760 à Saint-Aubin"
   },
   {
    "sosa": 323,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "nom": "Décès de Marie Delettre, Saint-Aubin, 5 mai 1802, 5Mi0188, vue 34",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 3 brumaire an VI (24 octobre 1797), 5Mi0188, vue 168",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
@@ -5717,8 +5753,13 @@
    ],
    "prenoms": "Marie",
    "nom": "Delettre",
-   "deces": "après octobre 1797",
-   "note": "Elle est deux fois dans l'arbre, aux numéros 323 et 333."
+   "deces": "5 mai 1802",
+   "note": "Son mariage en 1760 lui donne vingt-quatre ans, son décès en 1802 soixante-huit ans. Elle est deux fois dans l'arbre, aux numéros 323 et 333.",
+   "naissance": "vers 1736",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "metier": "Fileuse",
+   "mariage": "25 novembre 1760 à Saint-Aubin"
   },
   {
    "sosa": 324,
@@ -5791,6 +5832,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+    },
+    {
+     "nom": "Mariage de Pierre Fressart et Marie Madeleine Françoise Delatte, Saint-Aubin, 20 décembre 1800, 5Mi0188, vue 12",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/12"
+    },
+    {
      "nom": "Acte de décès, Saint-Aubin, octobre 1807, n° 19, 5Mi0188, vue 87",
      "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/87"
     },
@@ -5803,13 +5852,24 @@
    "nom": "Fressart",
    "metier": "Sabotier",
    "deces": "2 octobre 1807",
-   "naissance": "vers 1736",
-   "lieu_deces": "Saint-Aubin, Aisne"
+   "naissance": "5 mai 1745",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "1er février 1768 à Saint-Aubin",
+   "note": "Son acte de décès le vieillit de neuf ans. Son mariage de 1768 et son remariage de 1800 donnent la même année de naissance. Veuf, il se remarie le 20 décembre 1800 avec Marie Madeleine Françoise Delatte."
   },
   {
    "sosa": 329,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+    },
+    {
+     "nom": "Décès de Marguerite Borgne, Saint-Aubin, 7 novembre 1800, 5Mi0188, vue 16",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/16"
+    },
     {
      "nom": "Acte de décès, Saint-Aubin, octobre 1807, n° 19, 5Mi0188, vue 87",
      "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/87"
@@ -5821,7 +5881,11 @@
    ],
    "prenoms": "Marie Marguerite",
    "nom": "Borgne",
-   "deces": "entre décembre 1796 et octobre 1807"
+   "deces": "7 novembre 1800",
+   "naissance": "vers 1742",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "mariage": "1er février 1768 à Saint-Aubin"
   },
   {
    "sosa": 330,
@@ -5865,6 +5929,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
     },
@@ -5881,12 +5949,22 @@
    "nom": "Roussel",
    "metier": "Manouvrier",
    "deces": "entre janvier et juillet 1793",
-   "note": "Vivant au mariage de son fils le 14 janvier 1793, mort à celui de sa fille Félicité le 22 juillet. Il est deux fois dans l'arbre, aux numéros 322 et 332."
+   "note": "Vivant au mariage de son fils le 14 janvier 1793, mort à celui de sa fille Félicité le 22 juillet. Il est deux fois dans l'arbre, aux numéros 322 et 332.",
+   "naissance": "vers 1735",
+   "mariage": "25 novembre 1760 à Saint-Aubin"
   },
   {
    "sosa": 333,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "nom": "Décès de Marie Delettre, Saint-Aubin, 5 mai 1802, 5Mi0188, vue 34",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
@@ -5898,8 +5976,13 @@
    ],
    "prenoms": "Marie",
    "nom": "Delettre",
-   "deces": "après octobre 1797",
-   "note": "Elle est deux fois dans l'arbre, aux numéros 323 et 333."
+   "deces": "5 mai 1802",
+   "note": "Son mariage en 1760 lui donne vingt-quatre ans, son décès en 1802 soixante-huit ans. Elle est deux fois dans l'arbre, aux numéros 323 et 333.",
+   "naissance": "vers 1736",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "metier": "Fileuse",
+   "mariage": "25 novembre 1760 à Saint-Aubin"
   },
   {
    "sosa": 334,
@@ -6092,6 +6175,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+    },
+    {
      "nom": "Acte de décès, Bichancourt, 11 septembre 1809",
      "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
     },
@@ -6100,18 +6187,23 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
     }
    ],
-   "prenoms": "Louis",
+   "prenoms": "Jean Louis, dit Louis",
    "nom": "Duménil",
    "deces": "11 septembre 1809",
    "naissance": "vers 1744",
    "lieu_naissance": "Bichancourt, Aisne",
    "lieu_deces": "Bichancourt, Aisne",
-   "metier": "Chanvrier"
+   "metier": "Chanvrier",
+   "mariage": "9 janvier 1769 à Autreville (Sinceny)"
   },
   {
    "sosa": 343,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+    },
     {
      "nom": "Acte de décès, Bichancourt, 25 floréal an XIII",
      "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
@@ -6121,13 +6213,14 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
     }
    ],
-   "prenoms": "Marie Marguerite",
+   "prenoms": "Marie Marguerite Benoîte",
    "nom": "Brochart",
    "deces": "14 mai 1805",
    "naissance": "vers 1744",
    "lieu_naissance": "Sinceny, Aisne",
    "lieu_deces": "Bichancourt, Aisne",
-   "note": "L'acte la dit née à Autreville, dans la commune de Sinceny."
+   "note": "L'acte la dit née à Autreville, dans la commune de Sinceny.",
+   "mariage": "9 janvier 1769 à Autreville (Sinceny)"
   },
   {
    "sosa": 344,
@@ -6649,6 +6742,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+    },
+    {
+     "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
+    {
+     "nom": "Baptême d'Étienne Maurice Laire, Saint-Aubin, 3 août 1771, 5Mi0188, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/109"
+    },
+    {
      "nom": "Acte de décès, Selens, 6 août 1835, n° 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
     }
@@ -6656,29 +6761,57 @@
    "prenoms": "François Jean",
    "nom": "Laire",
    "metier": "Manouvrier",
-   "deces": "avant août 1835",
-   "lieu_deces": "Saint-Aubin, Aisne"
+   "deces": "entre octobre 1794 et août 1835",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "naissance": "vers 1742",
+   "mariage": "7 février 1764 à Saint-Aubin"
   },
   {
    "sosa": 381,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+    },
+    {
+     "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
+    {
+     "nom": "Baptême d'Étienne Maurice Laire, Saint-Aubin, 3 août 1771, 5Mi0188, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/109"
+    },
+    {
+     "nom": "Naissance de Marie Louise Laire, Selens, 23 août 1795, 5Mi0192, vue 189",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/189"
+    },
+    {
      "nom": "Acte de décès, Selens, 6 août 1835, n° 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
     }
    ],
    "prenoms": "Marie Anne",
-   "nom": "Bleté",
+   "nom": "Blitte",
    "metier": "Fileuse",
-   "deces": "avant août 1835",
+   "deces": "entre août 1795 et août 1835",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Son nom se lit mal. Il n'est connu que par l'acte de décès de son fils."
+   "note": "L'acte de décès de son fils écrit un nom qui se lit Bleté. Son mariage écrit Blitte.",
+   "naissance": "vers 1742",
+   "mariage": "7 février 1764 à Saint-Aubin"
   },
   {
    "sosa": 382,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
+    {
+     "nom": "Naissance de Marie Louise Laire, Selens, 23 août 1795, 5Mi0192, vue 189",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/189"
+    },
     {
      "nom": "Acte de décès, Selens, 24 janvier 1850, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
@@ -6686,13 +6819,18 @@
    ],
    "prenoms": "Pierre",
    "nom": "Sellier",
-   "deces": "avant janvier 1850",
-   "lieu_deces": "Selens, Aisne"
+   "deces": "entre août 1795 et janvier 1850",
+   "lieu_deces": "Selens, Aisne",
+   "metier": "Manouvrier"
   },
   {
    "sosa": 383,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
     {
      "nom": "Acte de décès, Selens, 24 janvier 1850, n° 6",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
@@ -6700,7 +6838,7 @@
    ],
    "prenoms": "Marguerite",
    "nom": "Vignon",
-   "deces": "avant janvier 1850",
+   "deces": "entre octobre 1794 et janvier 1850",
    "lieu_deces": "Selens, Aisne"
   },
   {
@@ -8695,6 +8833,255 @@
    "note": "Les actes de 1797 ne disent pas si elle vit encore."
   },
   {
+   "sosa": 644,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Roussel",
+   "metier": "Manouvrier",
+   "deces": "après novembre 1760",
+   "note": "Il vit à Selens. Il est deux fois dans l'arbre, aux numéros 644 et 664."
+  },
+  {
+   "sosa": 645,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Desmonceaux",
+   "note": "Elle vit à Selens. Elle est deux fois dans l'arbre, aux numéros 645 et 665."
+  },
+  {
+   "sosa": 646,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "nom": "Sépulture de Jean Delettre, Saint-Aubin, 7 février 1761, 5Mi0188, vue 34",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/34"
+    },
+    {
+     "nom": "Décès de Marie Delettre, Saint-Aubin, 5 mai 1802, 5Mi0188, vue 34",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
+    },
+    {
+     "nom": "Mariage de Claude Florent Rabeuf et Marguerite Delettre, Saint-Aubin, 1767, 5Mi0188, vue 80",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Delettre",
+   "metier": "Manouvrier",
+   "deces": "6 février 1761",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Il est absent depuis longtemps quand sa fille se marie, en novembre 1760. Il meurt à Saint-Aubin dix semaines plus tard. Des actes plus tardifs le disent laboureur. Il est deux fois dans l'arbre, aux numéros 646 et 666."
+  },
+  {
+   "sosa": 647,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "nom": "Sépulture de Jeanne Coqueret, Saint-Aubin, 23 février 1770, 5Mi0188, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/99"
+    },
+    {
+     "nom": "Mariage de Claude Florent Rabeuf et Marguerite Delettre, Saint-Aubin, 1767, 5Mi0188, vue 80",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Coqueret",
+   "naissance": "vers 1700",
+   "deces": "22 février 1770",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667."
+  },
+  {
+   "sosa": 656,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+    },
+    {
+     "nom": "Mariage de Pierre Fressart et Marie Madeleine Françoise Delatte, Saint-Aubin, 20 décembre 1800, 5Mi0188, vue 12",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/12"
+    },
+    {
+     "nom": "Mariage d'Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    },
+    {
+     "nom": "Mariage de Paul Fressart, Saint-Aubin, 4 février 1772, 5Mi0188, vue 113",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/113"
+    }
+   ],
+   "prenoms": "Joseph Antoine",
+   "nom": "Fressart",
+   "metier": "Sabotier",
+   "deces": "après février 1772",
+   "note": "L'acte de 1800 l'appelle Antoine Joseph."
+  },
+  {
+   "sosa": 657,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+    },
+    {
+     "nom": "Mariage de Pierre Fressart et Marie Madeleine Françoise Delatte, Saint-Aubin, 20 décembre 1800, 5Mi0188, vue 12",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/12"
+    },
+    {
+     "nom": "Mariage d'Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Lefèvre",
+   "deces": "avant novembre 1762"
+  },
+  {
+   "sosa": 658,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+    },
+    {
+     "nom": "Décès de Marguerite Borgne, Saint-Aubin, 7 novembre 1800, 5Mi0188, vue 16",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/16"
+    },
+    {
+     "nom": "Mariage de Louis Borgne, Saint-Aubin, 27 novembre 1764, 5Mi0188, vue 58",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/58"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Borgne",
+   "metier": "Manouvrier",
+   "deces": "avant novembre 1764"
+  },
+  {
+   "sosa": 659,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+    },
+    {
+     "nom": "Sépulture de Marguerite Herbot, Saint-Aubin, mai 1766, 5Mi0188, vue 71",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/71"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Herbot",
+   "naissance": "vers 1706",
+   "deces": "19 mai 1766",
+   "lieu_deces": "Saint-Aubin, Aisne"
+  },
+  {
+   "sosa": 664,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Roussel",
+   "metier": "Manouvrier",
+   "deces": "après novembre 1760",
+   "note": "Il vit à Selens. Il est deux fois dans l'arbre, aux numéros 644 et 664."
+  },
+  {
+   "sosa": 665,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Desmonceaux",
+   "note": "Elle vit à Selens. Elle est deux fois dans l'arbre, aux numéros 645 et 665."
+  },
+  {
+   "sosa": 666,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "nom": "Sépulture de Jean Delettre, Saint-Aubin, 7 février 1761, 5Mi0188, vue 34",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/34"
+    },
+    {
+     "nom": "Décès de Marie Delettre, Saint-Aubin, 5 mai 1802, 5Mi0188, vue 34",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
+    },
+    {
+     "nom": "Mariage de Claude Florent Rabeuf et Marguerite Delettre, Saint-Aubin, 1767, 5Mi0188, vue 80",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Delettre",
+   "metier": "Manouvrier",
+   "deces": "6 février 1761",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Il est absent depuis longtemps quand sa fille se marie, en novembre 1760. Il meurt à Saint-Aubin dix semaines plus tard. Des actes plus tardifs le disent laboureur. Il est deux fois dans l'arbre, aux numéros 646 et 666."
+  },
+  {
+   "sosa": 667,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "nom": "Sépulture de Jeanne Coqueret, Saint-Aubin, 23 février 1770, 5Mi0188, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/99"
+    },
+    {
+     "nom": "Mariage de Claude Florent Rabeuf et Marguerite Delettre, Saint-Aubin, 1767, 5Mi0188, vue 80",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Coqueret",
+   "naissance": "vers 1700",
+   "deces": "22 février 1770",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667."
+  },
+  {
    "sosa": 672,
    "preuve": "acte",
    "sources": [
@@ -8770,14 +9157,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+    },
+    {
      "nom": "Acte de décès, Bichancourt, 11 septembre 1809",
      "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
     }
    ],
    "prenoms": "Jean",
    "nom": "Duménil",
-   "metier": "Chanvrier",
-   "deces": "avant septembre 1809",
+   "metier": "Marchand chanvrier",
+   "deces": "avant janvier 1769",
    "lieu_deces": "Bichancourt, Aisne"
   },
   {
@@ -8785,20 +9176,28 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+    },
+    {
      "nom": "Acte de décès, Bichancourt, 11 septembre 1809",
      "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
     }
    ],
    "prenoms": "Marguerite",
    "nom": "Duel",
-   "deces": "avant septembre 1809",
+   "deces": "entre janvier 1769 et septembre 1809",
    "lieu_deces": "Bichancourt, Aisne",
-   "note": "Son nom se lit mal. Il n'est connu que par l'acte de décès de son fils."
+   "note": "Son nom se lit mal. Le mariage de son fils en 1769 et le décès de celui-ci en 1809 donnent à peu près la même lecture."
   },
   {
    "sosa": 686,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+    },
     {
      "nom": "Acte de décès, Bichancourt, 25 floréal an XIII",
      "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
@@ -8806,8 +9205,8 @@
    ],
    "prenoms": "Claude",
    "nom": "Brochart",
-   "metier": "Cultivateur",
-   "deces": "avant mai 1805",
+   "metier": "Laboureur",
+   "deces": "avant janvier 1769",
    "lieu_deces": "Sinceny, Aisne",
    "note": "Il est mort à Autreville, dans la commune de Sinceny."
   },
@@ -8816,15 +9215,19 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+    },
+    {
      "nom": "Acte de décès, Bichancourt, 25 floréal an XIII",
      "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
     }
    ],
-   "prenoms": "Magdeleine",
+   "prenoms": "Marie Magdeleine",
    "nom": "Remi",
-   "deces": "avant mai 1805",
+   "deces": "entre janvier 1769 et mai 1805",
    "lieu_deces": "Sinceny, Aisne",
-   "note": "Elle est morte à Autreville, dans la commune de Sinceny."
+   "note": "Veuve, elle se remarie avant 1769 avec Hubert Dermigny, laboureur. Elle est morte à Autreville, dans la commune de Sinceny."
   },
   {
    "sosa": 700,
@@ -8946,6 +9349,67 @@
    "nom": "Godard",
    "deces": "avant septembre 1823",
    "lieu_deces": "Selens, Aisne"
+  },
+  {
+   "sosa": 760,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Laire",
+   "metier": "Manouvrier",
+   "deces": "avant février 1764"
+  },
+  {
+   "sosa": 761,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+    },
+    {
+     "nom": "Sépulture de Marie Louise Euphrasine Arlé, Saint-Aubin, 25 septembre 1765, 5Mi0188, vue 64",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/64"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Badier",
+   "deces": "après septembre 1765",
+   "note": "Veuve, elle se remarie avant 1764 avec Antoine Arlé, sabotier."
+  },
+  {
+   "sosa": 762,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+    }
+   ],
+   "prenoms": "Joachim",
+   "nom": "Blitte",
+   "metier": "Manouvrier",
+   "deces": "après février 1764",
+   "note": "Il vit à Pont-Saint-Mard."
+  },
+  {
+   "sosa": 763,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Langonet",
+   "deces": "avant février 1764",
+   "note": "Son nom se lit mal."
   },
   {
    "sosa": 768,
@@ -12633,22 +13097,10 @@
    "lien": "https://archives.aisne.fr/ark:/63271/vta7c08760c3bc481b8/daogrp/0/12"
   },
   {
-   "sosa": 190,
-   "titre": "Le mariage de Maurice Laire et Marie Élisabeth Sellier",
-   "texte": "Il confirmerait le nom de la mère de Maurice, lu Bleté. Il est né à Saint-Aubin vers 1771, elle est née à Selens vers 1774. Leur mariage n'est pas encore cherché.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
-  },
-  {
    "sosa": 195,
    "titre": "Le mariage de Jean Fromont et Jeanne Lecray",
    "texte": "Il donnerait les quatre parents. Leur premier enfant connu est baptisé à Nangis le 20 juin 1770 : le mariage est donc plus ancien. Il n'est pas à Nangis de février 1767 à décembre 1774. Il n'est ni à Châteaubleau de janvier 1768 à juin 1770, ni à Vieux-Champagne de janvier à juin 1770. Il est sans doute dans une autre paroisse voisine, celle de Jeanne. Le décès de Jeanne, dit de 1802 par un arbre en ligne, n'est ni à Nangis de septembre 1801 à décembre 1802, ni à Châteaubleau en l'an X et l'an XI.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
-  },
-  {
-   "sosa": 343,
-   "titre": "Le mariage de Louis Duménil et Marie Marguerite Brochart",
-   "texte": "Il confirmerait le nom de la mère de Louis, lu Duel. Elle est née à Autreville, commune de Sinceny, vers 1744. Leur fils Jean Claude est né vers 1771. Le mariage serait donc à Sinceny vers 1770. Il n'est pas encore cherché.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
   },
   {
    "sosa": 501,
@@ -12693,12 +13145,6 @@
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
-   "sosa": 320,
-   "titre": "Les parents des Lefèvre et des Fressart de Saint-Aubin",
-   "texte": "Victor Lefèvre est mort avant décembre 1796. Marguerite Merlier, Marie Delettre et Marie Marguerite Borgne ne sont pas dans les tables des décès de Saint-Aubin de septembre 1802 à 1822. Leurs actes seraient plus anciens, ou dans une autre commune. Restent à lire les décès de Saint-Aubin avant septembre 1802.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/168"
-  },
-  {
    "sosa": 340,
    "titre": "Les parents d'Antoine Leroy",
    "texte": "Antoine Leroy est né à Bichancourt vers 1747. Son mariage avec Marie Anne Dufour nommerait ses parents. Il n'est pas à Manicamp en 1773, ni de 1775 à 1780. Les mariages de 1774 manquent dans le registre de Manicamp. Restent 1770, 1771 et la fin de 1772, et son baptême à Bichancourt.",
@@ -12709,6 +13155,18 @@
    "titre": "Le mariage de Charles Baudry et Marguerite Gaujoin",
    "texte": "Charles Baudry est meunier à Manicamp en 1746. Leur fils Pierre signe déjà en 1754. Le mariage serait donc à Manicamp ou près de là, avant 1745. Il nommerait les quatre parents.",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/173"
+  },
+  {
+   "sosa": 320,
+   "titre": "Le mariage de Victor Lefèvre et Marguerite Merlier",
+   "texte": "Il nommerait leurs parents. Leur fille Rosalie est baptisée à Saint-Aubin en octobre 1773. Le mariage n'est pas à Saint-Aubin entre novembre 1760 et cette date. Il serait dans une paroisse voisine. Les décès de Victor et de Marguerite ne sont pas trouvés non plus à Saint-Aubin entre 1793 et 1802. Le registre de l'an VIII y manque.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/124"
+  },
+  {
+   "sosa": 354,
+   "titre": "Les parents d'Antoine Berthaut",
+   "texte": "Il meurt en 1815 à soixante-douze ans, donc né vers 1743. Son baptême n'est pas à Trosly-Loire de janvier 1741 au début de 1745. Un couple Pierre Berthaut y vit en 1742, sans lien prouvé avec lui.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta1d2261821661078d/daogrp/0/48"
   },
   {
    "sosa": 484,
@@ -16828,6 +17286,102 @@
    "dit": "Marie Catherine Victoire est la fille de Nicolas Obled, laboureur, et de Marie Marguerite Henriette Boulanger. Sa marraine est Marie Anne Dufour, sa tante, femme d'Antoine Leroy, laboureur à Marizelle, paroisse de Bichancourt. Archives de l'Aisne, cote 5Mi0181, vue 212, à droite.",
    "fichier": "actes/1780-03-31-bapteme-obled-marie-catherine-manicamp.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/212"
+  },
+  {
+   "date": "25 novembre 1760",
+   "titre": "Mariage de Charles Roussel et Marie Delettre",
+   "commune": "Saint-Aubin",
+   "dit": "Charles Roussel a vingt-cinq ans. Il est le fils de Charles Roussel, manouvrier à Selens, et de Geneviève Desmonceaux. Marie Delettre a vingt-quatre ans. Elle est la fille de Jean Delettre et de Jeanne Coqueret. Un jugement de la justice de Coucy, du 27 septembre, autorise la mère à consentir seule, à cause de la longue absence du père. Le marié signe. Archives de l'Aisne, cote 5Mi0188, vue 31, à droite.",
+   "fichier": "actes/1760-11-25-mariage-roussel-delettre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+  },
+  {
+   "date": "7 février 1761",
+   "titre": "Sépulture de Jean Delettre",
+   "commune": "Saint-Aubin",
+   "dit": "Jean Delettre, manouvrier, mari de Jeanne Coqueret, est mort le 6 février. Son frère Nicolas Delettre et ses gendres Charles Roussel et Pierre Thuillier, maître d'école à Bourguignon, signent. Archives de l'Aisne, cote 5Mi0188, vue 34, à gauche.",
+   "fichier": "actes/1761-02-07-sepulture-delettre-jean-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/34"
+  },
+  {
+   "date": "7 février 1764",
+   "titre": "Mariage de Jean Laire et Marie Anne Blitte",
+   "commune": "Saint-Aubin",
+   "dit": "Jean Laire a vingt-deux ans. Il est le fils de défunt Jean Laire, manouvrier, et de Geneviève Badier. Marie Anne Blitte a vingt-deux ans. Elle est la fille de Joachim Blitte, manouvrier à Pont-Saint-Mard, et de défunte Marie Anne Langonet, nom difficile à lire. Antoine Arlé, sabotier, beau-père du marié, est présent. Les mariés ne signent pas. Archives de l'Aisne, cote 5Mi0188, vue 54.",
+   "fichier": "actes/1764-02-07-mariage-laire-blitte-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+  },
+  {
+   "date": "20 mai 1766",
+   "titre": "Sépulture de Marguerite Herbot",
+   "commune": "Saint-Aubin",
+   "dit": "Marguerite Herbot, veuve de François Borgne, manouvrier, est morte le 19 mai, à soixante ans environ. Ses fils François et Louis Borgne et son frère Étienne Herbot sont présents. Archives de l'Aisne, cote 5Mi0188, vue 71, à gauche.",
+   "fichier": "actes/1766-05-20-sepulture-herbot-marguerite-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/71"
+  },
+  {
+   "date": "1er février 1768",
+   "titre": "Mariage de Pierre Fressart et Marguerite Borgne",
+   "commune": "Saint-Aubin",
+   "dit": "Pierre Fressart a vingt-deux ans. Il est le fils de Joseph Antoine Fressart, sabotier, et de défunte Marguerite Lefèvre. Marguerite Borgne est majeure. Elle est la fille des défunts François Borgne, manouvrier, et Marguerite Herbot. Le père du marié est présent. Le marié signe, la mariée fait une croix. Archives de l'Aisne, cote 5Mi0188, vue 86, à droite.",
+   "fichier": "actes/1768-02-01-mariage-fressart-borgne-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+  },
+  {
+   "date": "9 janvier 1769",
+   "titre": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart",
+   "commune": "Sinceny",
+   "dit": "Le mariage est célébré à Autreville. Jean Louis Duménil a environ vingt-quatre ans. Il est le fils de défunt Jean Duménil, marchand chanvrier à Bichancourt, et de Marguerite Duel. Marie Marguerite Benoîte Brochart a environ vingt-cinq ans. Elle est la fille de défunt Claude Brochart, laboureur à Autreville, et de Marie Magdeleine Remy. Hubert Dermigny, laboureur, est le beau-père de la mariée. Les deux mariés signent. Archives de l'Aisne, cote 5Mi0239, vues 3 et 4.",
+   "fichier": "actes/1769-01-09-mariage-dumenil-brochart-autreville.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
+  },
+  {
+   "date": "23 février 1770",
+   "titre": "Sépulture de Jeanne Coqueret",
+   "commune": "Saint-Aubin",
+   "dit": "Jeanne Coqueret, veuve de Jean Delettre, laboureur, est morte le 22 février, à soixante-dix ans environ. Ses trois gendres sont présents : Pierre Thuillier, maître d'école à Bourguignon, Charles Roussel et Florent Rabeuf. Archives de l'Aisne, cote 5Mi0188, vue 99, à droite.",
+   "fichier": "actes/1770-02-23-sepulture-coqueret-jeanne-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/99"
+  },
+  {
+   "date": "3 août 1771",
+   "titre": "Baptême d'Étienne Maurice Laire",
+   "commune": "Saint-Aubin",
+   "dit": "Étienne Maurice est né la veille, le 2 août. Il est le fils de Jean Laire, manouvrier, et de Marie Anne Blitte. Son parrain est Maurice Carrière. Sa marraine est Marie Anne Dupont. Archives de l'Aisne, cote 5Mi0188, vue 109, à gauche.",
+   "fichier": "actes/1771-08-03-bapteme-laire-etienne-maurice-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/109"
+  },
+  {
+   "date": "30 octobre 1794",
+   "titre": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier",
+   "commune": "Selens",
+   "dit": "L'acte est du 9 brumaire an III. Étienne Maurice Laire est le fils de Jean Laire, manouvrier à Saint-Aubin, et de Marianne Blitte. Élisabeth Sellier est la fille de Pierre Sellier, manouvrier à Selens, et de Marguerite Vignon. Les deux pères sont témoins. Pierre Sellier signe. Archives de l'Aisne, cote 5Mi0192, vue 191, à droite.",
+   "fichier": "actes/1794-10-30-mariage-laire-sellier-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+  },
+  {
+   "date": "7 novembre 1800",
+   "titre": "Décès de Marguerite Borgne",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte est du 16 brumaire an IX. Marguerite Borgne est la femme de Pierre Fressart, sabotier. Elle est née à Saint-Aubin, fille de François Borgne, manouvrier. Le nom de la mère est laissé en blanc. Archives de l'Aisne, cote 5Mi0188, vue 16, à droite, acte 4.",
+   "fichier": "actes/1800-11-07-deces-borgne-marguerite-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/16"
+  },
+  {
+   "date": "20 décembre 1800",
+   "titre": "Mariage de Pierre Fressart et Marie Madeleine Françoise Delatte",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte est du 29 frimaire an IX. Pierre Fressart, sabotier, veuf de Marguerite Borgne, est né à Saint-Aubin le 5 mai 1745. Il est le fils d'Antoine Joseph Fressart, sabotier, et de Marguerite Lefèvre. Marie Madeleine Françoise Delatte est veuve de Jean Louis Dupillion. Il signe. Archives de l'Aisne, cote 5Mi0188, vue 12, à gauche.",
+   "fichier": "actes/1800-12-20-mariage-fressart-delatte-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/12"
+  },
+  {
+   "date": "5 mai 1802",
+   "titre": "Décès de Marie Delettre",
+   "commune": "Saint-Aubin",
+   "dit": "L'acte est du 15 floréal an X. Marie Delettre, fileuse, veuve de Charles Rousselle, manouvrier, est née à Saint-Aubin, fille de Jean Delettre. L'acte lui donne soixante-huit ans. Ses fils Charles et Joseph, tisserands, déclarent le décès. Archives de l'Aisne, cote 5Mi0188, vue 34, à droite, acte 9.",
+   "fichier": "actes/1802-05-05-deces-delettre-marie-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
   }
  ],
  "faits": [
@@ -18377,6 +18931,108 @@
      "legende": "Baptême de Marie Joseph Élisabeth Baudry, 19 mars 1746",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0181, vue 173, à droite",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/173"
+    },
+    {
+     "sosa": 323,
+     "titre": "En 1760, un juge remplace le père absent",
+     "texte": "Marie Delettre se marie à Saint-Aubin le 25 novembre 1760. Son père Jean est absent depuis longtemps. La justice de Coucy autorise donc sa mère, Jeanne Coqueret, à consentir seule. Jean Delettre meurt pourtant à Saint-Aubin le 6 février 1761, et son nouveau gendre signe l'acte.",
+     "confiance": 95,
+     "pourquoi": "Le mariage cite le jugement du 27 septembre 1760. La sépulture de 1761 nomme Jeanne Coqueret comme sa femme et Charles Roussel comme son gendre.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Roussel et Marie Delettre",
+       "date": "1760-11-25",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 31, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+      },
+      {
+       "document": "Sépulture de Jean Delettre",
+       "date": "1761-02-07",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 34, à gauche",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/34"
+      },
+      {
+       "document": "Sépulture de Jeanne Coqueret",
+       "date": "1770-02-23",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 99, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/99"
+      },
+      {
+       "document": "Décès de Marie Delettre",
+       "date": "1802-05-05",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 34, à droite, acte 9",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/34"
+      }
+     ],
+     "cle": "en-1760-un-juge-remplace-le-pere-absent",
+     "image": "actes/1760-11-25-mariage-roussel-delettre-saint-aubin.png",
+     "legende": "Mariage de Charles Roussel et Marie Delettre, 25 novembre 1760",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0188, vue 31, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
+    },
+    {
+     "sosa": 328,
+     "titre": "Le sabotier de Saint-Aubin se marie deux fois",
+     "texte": "Pierre Fressart, sabotier comme son père, épouse Marguerite Borgne le 1er février 1768. Elle meurt le 7 novembre 1800. Six semaines plus tard, il épouse Marie Madeleine Françoise Delatte, veuve elle aussi.",
+     "confiance": 96,
+     "pourquoi": "Le second mariage le dit veuf de Marguerite Borgne. Les deux mariages lui donnent les mêmes parents.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Fressart et Marie Madeleine Françoise Delatte",
+       "date": "1800-12-20",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 12, à gauche",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/12"
+      },
+      {
+       "document": "Mariage de Pierre Fressart et Marguerite Borgne",
+       "date": "1768-02-01",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 86, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
+      },
+      {
+       "document": "Décès de Marguerite Borgne",
+       "date": "1800-11-07",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 16, à droite, acte 4",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/16"
+      }
+     ],
+     "cle": "le-sabotier-de-saint-aubin-se-marie-deux-fois",
+     "image": "actes/1800-12-20-mariage-fressart-delatte-saint-aubin.png",
+     "legende": "Mariage de Pierre Fressart et Marie Madeleine Françoise Delatte, 20 décembre 1800",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0188, vue 12, à gauche",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/12"
+    },
+    {
+     "sosa": 190,
+     "titre": "Les deux pères sont témoins à Selens, en 1794",
+     "texte": "Étienne Maurice Laire épouse Élisabeth Sellier à Selens, le 9 brumaire an III. Il est de Saint-Aubin, elle est de Selens. Jean Laire et Pierre Sellier, les deux pères, sont témoins. Seul Pierre Sellier sait signer.",
+     "confiance": 96,
+     "pourquoi": "Le mariage et le baptême de 1771 portent les mêmes prénoms et les mêmes parents.",
+     "sources": [
+      {
+       "document": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier",
+       "date": "1794-10-30",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0192, vue 191, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+      },
+      {
+       "document": "Baptême d'Étienne Maurice Laire",
+       "date": "1771-08-03",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 109, à gauche",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/109"
+      },
+      {
+       "document": "Mariage de Jean Laire et Marie Anne Blitte",
+       "date": "1764-02-07",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 54",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
+      }
+     ],
+     "cle": "les-deux-peres-sont-temoins-a-selens-en-1794",
+     "image": "actes/1794-10-30-mariage-laire-sellier-selens.png",
+     "legende": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, 30 octobre 1794",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 191, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
     }
    ]
   },
