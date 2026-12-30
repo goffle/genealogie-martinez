@@ -2406,6 +2406,10 @@
    "note": "En 1839, à soixante ans, il épouse Marguerite Bierry en secondes noces.",
    "sources": [
     {
+     "nom": "Acte de décès, Favières, 6 février 1838, n° 4, 5MI5142, vue 91",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    },
+    {
      "nom": "Acte de naissance, Favières, 13 juin 1813, 5MI5138, vue 83",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
     },
@@ -2424,6 +2428,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Favières, 6 février 1838, n° 4, 5MI5142, vue 91",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême, Jossigny, 20 mars 1781, 5MI1172, vue 72",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137971/870:991974:18253:137971/1080/1920"
+    },
+    {
      "nom": "Acte de naissance, Favières, 13 juin 1813, 5MI5138, vue 83",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
     },
@@ -2438,8 +2450,10 @@
    ],
    "prenoms": "Louise Antoinette",
    "nom": "Lenfant",
-   "deces": "avant septembre 1838",
-   "lieu_deces": "Favières, Seine-et-Marne"
+   "deces": "5 février 1838",
+   "lieu_deces": "Favières, Seine-et-Marne",
+   "naissance": "20 mars 1781",
+   "lieu_naissance": "Jossigny, Seine-et-Marne"
   },
   {
    "sosa": 102,
@@ -4145,9 +4159,48 @@
    ]
   },
   {
+   "sosa": 202,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Jossigny, 20 mars 1781, 5MI1172, vue 72",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137971/870:991974:18253:137971/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Favières, 6 février 1838, n° 4, 5MI5142, vue 91",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    }
+   ],
+   "prenoms": "Jacques",
+   "nom": "Lenfant",
+   "metier": "Berger à la ferme de Mauny, à Jossigny",
+   "deces": "entre mars 1781 et février 1838"
+  },
+  {
+   "sosa": 203,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Jossigny, 20 mars 1781, 5MI1172, vue 72",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137971/870:991974:18253:137971/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Favières, 6 février 1838, n° 4, 5MI5142, vue 91",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+    }
+   ],
+   "prenoms": "Marie Jeanne",
+   "nom": "Soucieux",
+   "deces": "entre mars 1781 et février 1838"
+  },
+  {
    "sosa": 206,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Crèvecœur-en-Brie, 13 pluviôse an VI, 5MI2197, vue 101",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+    },
     {
      "nom": "Acte de décès, Mortcerf, 12 avril 1838, 5MI3246, vues 115 et 116",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
@@ -4155,12 +4208,18 @@
    ],
    "prenoms": "Jean François",
    "nom": "Legros",
-   "deces": "avant avril 1838"
+   "deces": "31 janvier 1798",
+   "lieu_deces": "Crèvecœur-en-Brie, Seine-et-Marne",
+   "note": "Son acte de décès l'appelle seulement François. L'acte de décès de sa fille dit Jean François."
   },
   {
    "sosa": 207,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+    },
     {
      "nom": "Acte de décès, Mortcerf, 12 avril 1838, 5MI3246, vues 115 et 116",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
@@ -4168,7 +4227,12 @@
    ],
    "prenoms": "Marie Catherine",
    "nom": "Sarrazin",
-   "deces": "avant avril 1838"
+   "deces": "31 janvier 1801",
+   "naissance": "vers 1758",
+   "lieu_naissance": "Mortcerf, Seine-et-Marne",
+   "lieu_deces": "Crèvecœur-en-Brie, Seine-et-Marne",
+   "metier": "Manouvrière",
+   "note": "François Legros est son second mari. Le premier n'est pas connu."
   },
   {
    "sosa": 208,
@@ -4271,9 +4335,13 @@
    "prenoms": "Marie",
    "nom": "Vion",
    "naissance": "vers 1723",
-   "deces": "1798",
+   "deces": "1er octobre 1798",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, La Celle-sur-Morin, 10 vendémiaire an VII, 5MI820, vue 38",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137619/870:991974:18574:137619/1080/1920"
+    },
     {
      "nom": "Acte de baptême, La Celle-sur-Morin, août 1763, 5MI818, vue 250",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
@@ -4290,7 +4358,8 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "lieu_deces": "La Celle-sur-Morin, Seine-et-Marne"
   },
   {
    "sosa": 212,
@@ -4475,6 +4544,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Bernay-Vilbert, 24 décembre 1841, n° 29, 5MI3695, vue 202",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+    },
+    {
      "nom": "Décès de Germain Dorbais, Bernay-Vilbert, 24 mars 1820",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140355/870:991974:18031:140355/1080/1920"
     },
@@ -4491,8 +4564,11 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "naissance": "vers 1759",
-   "deces": "après 1820"
+   "naissance": "vers 1757",
+   "deces": "24 décembre 1841",
+   "lieu_naissance": "Bourgogne",
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
+   "note": "Son nom s'écrit aussi Raimont."
   },
   {
    "sosa": 220,
@@ -6524,6 +6600,31 @@
    "note": "Son nom se lit mal, Augenant est la lecture la plus probable."
   },
   {
+   "sosa": 414,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+    }
+   ],
+   "prenoms": "Thomas",
+   "nom": "Sarrazin"
+  },
+  {
+   "sosa": 415,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Coïenne",
+   "note": "Son nom n'est lu que dans l'acte de décès de sa fille. Il peut s'écrire autrement."
+  },
+  {
    "sosa": 416,
    "prenoms": "François",
    "nom": "Pinart",
@@ -6771,6 +6872,36 @@
     }
    ],
    "lieu_deces": "Bernay-Vilbert, Seine-et-Marne"
+  },
+  {
+   "sosa": 438,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bernay-Vilbert, 24 décembre 1841, n° 29, 5MI3695, vue 202",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Raimont",
+   "metier": "Maçon",
+   "deces": "avant décembre 1841",
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne"
+  },
+  {
+   "sosa": 439,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bernay-Vilbert, 24 décembre 1841, n° 29, 5MI3695, vue 202",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Pirouelle",
+   "deces": "avant décembre 1841",
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
+   "note": "Son nom se lit mal, Pirouelle est la lecture la plus probable."
   },
   {
    "sosa": 440,
@@ -11236,18 +11367,6 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/735804/873:11983:1029994:178915:735804/1080/1920"
   },
   {
-   "sosa": 100,
-   "titre": "Le mariage de Félix Turgeon et Louise Lenfant",
-   "texte": "Cet acte nommerait les parents de Louise Antoinette Lenfant. Leur fils Félix naît à Favières le 12 juin 1813. Le mariage n'est pas aux T de la table de Favières, de septembre 1802 à la fin de 1812. Il est peut-être à Mortagne, d'où vient Félix, mais les Archives de l'Orne ne mettent plus leurs registres en ligne avant mars 2027.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/732524/873:11983:1029994:178726:732524/1080/1920"
-  },
-  {
-   "sosa": 102,
-   "titre": "Le mariage de Jean Pierre Jutteau et Marie Thérèse Legros",
-   "texte": "Cet acte nommerait les parents de Jean Pierre. Il n'est pas dans la table des mariages de Mortcerf de 1813 à 1822. Un Jean Pierre Jutteau y épouse Flodoberte Adélaïde Maurice en 1813 : on ne sait pas si c'est lui. Marie Thérèse est née à Crèvecœur, dont les registres ne sont pas lus.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/732991/873:11983:1029997:178752:732991/1080/1920"
-  },
-  {
    "sosa": 170,
    "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
    "texte": "Il donnerait leurs âges exacts et dirait si leurs parents vivaient encore. Leur fils Antoine a vingt-huit ans en juillet 1831, le mariage est donc sans doute de 1803 ou d'avant. Il n'est pas dans la table des mariages de Bichancourt, de septembre 1802 à la fin de 1812, ni à la lettre L de celle de Saint-Paul-aux-Bois pour les mêmes années. Le registre de Bichancourt de 1781 à 1803 n'a pas les années 1792 à 1798, et ses mariages d'après ne sont pas lus.",
@@ -11278,12 +11397,6 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
   },
   {
-   "sosa": 211,
-   "titre": "Les parents de Pierre Vion et de Marie Vion",
-   "texte": "Leur mariage est d'avant 1763. À La Celle-sur-Morin, le registre en ligne passe de 1704 à 1760. L'enterrement de Pierre, en 1787, ne nomme pas ses parents. Le décès de Marie, dit de 1798 par un arbre en ligne, n'est pas dans l'an VI (septembre 1797 à septembre 1798). Le registre s'arrête là.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
-  },
-  {
    "sosa": 213,
    "titre": "Le mariage de Denis Camus et Louise Sablon",
    "texte": "Leur fils Denis Nicolas naît vers 1766. Les registres d'Amillis ouverts en ligne s'arrêtent à la fin de 1750 et reprennent en 1790. Ses années manquent donc.",
@@ -11294,6 +11407,42 @@
    "titre": "Les parents de Louis Gabriel Lavigne et de Marie Louise Benoist",
    "texte": "Un de leurs enfants meurt à La Celle-sur-Morin en juillet 1761, à deux mois. Leur mariage est donc d'avant. Le registre en ligne passe de 1704 à 1760. Marie Louise a un frère, François Benoist.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "sosa": 100,
+   "titre": "Le mariage de Félix Turgeon et Louise Lenfant",
+   "texte": "Leur fils Félix naît à Favières le 12 juin 1813. Le mariage n'est pas aux T de la table de Favières, de septembre 1802 à la fin de 1822. Il est peut-être à Jossigny, où Louise est née, ou à Mortagne, d'où vient Félix. Les Archives de l'Orne ne mettent plus leurs registres en ligne avant mars 2027.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
+  },
+  {
+   "sosa": 102,
+   "titre": "Les parents de Jean Pierre Jutteau",
+   "texte": "Son mariage avec Marie Thérèse Legros les nommerait. Il n'est ni dans la table de Mortcerf ni dans celle de Crèvecœur-en-Brie, de 1813 à 1822. Son décès n'est pas dans les tables de Mortcerf de 1833 à 1872. Un Jean Pierre Jutteau épouse Flodoberte Adélaïde Maurice à Mortcerf en 1813 : on ne sait pas si c'est lui.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/732991/873:11983:1029997:178752:732991/1080/1920"
+  },
+  {
+   "sosa": 202,
+   "titre": "Le mariage de Jacques Lenfant et Marie Jeanne Soucieux",
+   "texte": "Il donnerait leurs quatre parents. Leur premier enfant connu est baptisé à Jossigny en janvier 1778. Le mariage n'est pas à Jossigny : la table des mariages de 1741 à 1777 ne le donne pas.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137970/870:991974:18253:137970/1080/1920"
+  },
+  {
+   "sosa": 207,
+   "titre": "Le baptême de Marie Catherine Sarrazin",
+   "texte": "Il confirmerait le nom de sa mère. Elle a quarante-trois ans en janvier 1801. Son baptême n'est pas vu à Mortcerf d'octobre 1756 à mai 1758. La suite n'est pas lue.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "sosa": 211,
+   "titre": "Les parents de Pierre Vion et de Marie Vion",
+   "texte": "Leur mariage est d'avant 1763. À La Celle-sur-Morin, le registre en ligne passe de 1704 à 1760. Ni l'enterrement de Pierre, en 1787, ni le décès de Marie, en 1798, ne nomment leurs parents.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "sosa": 219,
+   "titre": "D'où viennent les Raimont",
+   "texte": "Marie Anne est née en Bourgogne, mais l'acte ne dit pas dans quel village. Ses parents, Nicolas Raimont et Marie Pirouelle, meurent à Bernay-Vilbert. Leurs décès, qui pourraient le dire, ne sont pas lus.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
   },
   {
    "sosa": 484,
@@ -14845,6 +14994,54 @@
    "dit": "Vigneron, il est enterré le 7 juillet, mort la veille à soixante-dix ans environ. Il est le mari de Marie Vion. Son fils Pierre Louis Vion et son gendre Noël Benoist, vigneron, signent. Archives de Seine-et-Marne, cote 5MI818, vue 553.",
    "fichier": "actes/1787-07-06-inhumation-vion-pierre-la-celle-sur-morin.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+  },
+  {
+   "date": "5 février 1838",
+   "titre": "Décès de Louise Antoinette Lenfant",
+   "commune": "Favières",
+   "dit": "Elle meurt à cinq heures du matin, à cinquante-huit ans selon l'acte. Elle est née à Jossigny, fille de feu Jacques Lenfant et de feu Marie Jeanne Soucieux. Son mari, Félix Turgeon, tisserand, soixante-deux ans, lui survit. Archives de Seine-et-Marne, cote 5MI5142, vue 91.",
+   "fichier": "actes/1838-02-05-deces-lenfant-louise-antoinette-favieres.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+  },
+  {
+   "date": "20 mars 1781",
+   "titre": "Baptême de Louise Antoinette Lenfant",
+   "commune": "Jossigny",
+   "dit": "Elle est née le jour même, fille de Jacques Lenfant, berger à Mauny, et de Marie Jeanne Soucieux. Son parrain est jardinier et sa marraine domestique, tous deux chez M. Bigot. Archives de Seine-et-Marne, cote 5MI1172, vue 72.",
+   "fichier": "actes/1781-03-20-bapteme-lenfant-louise-antoinette-jossigny.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137971/870:991974:18253:137971/1080/1920"
+  },
+  {
+   "date": "31 janvier 1798",
+   "titre": "Décès de François Legros",
+   "commune": "Crèvecœur-en-Brie",
+   "dit": "Il meurt chez lui à trois heures du matin, le 12 pluviôse an VI. Il est l'époux de Marie Sarrazin. Son beau-frère Nicolas Étienne Sarrazin, manouvrier à Mortcerf, vient le déclarer. L'acte ne donne ni son âge ni ses parents. Archives de Seine-et-Marne, cote 5MI2197, vue 101.",
+   "fichier": "actes/1798-01-31-deces-legros-francois-crevecoeur-en-brie.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+  },
+  {
+   "date": "31 janvier 1801",
+   "titre": "Décès de Marie Catherine Sarrazin",
+   "commune": "Crèvecœur-en-Brie",
+   "dit": "Manouvrière, elle meurt à huit heures du soir, le 11 pluviôse an IX, à quarante-trois ans. Elle est née à Mortcerf, fille de Thomas Sarrazin et de Marie Coïenne. François Legros, mort avant elle, était son second mari. Son frère Nicolas Étienne signe. Archives de Seine-et-Marne, cote 5MI2197, vue 165.",
+   "fichier": "actes/1801-01-31-deces-sarrazin-marie-catherine-crevecoeur-en-brie.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+  },
+  {
+   "date": "1er octobre 1798",
+   "titre": "Décès de Marie Vion",
+   "commune": "La Celle-sur-Morin",
+   "dit": "Elle meurt à neuf heures du matin, le 10 vendémiaire an VII, à soixante-quinze ans, chez son gendre Noël Benoist, vigneron à Montbardon. Son fils Pierre Louis Vion et un second gendre, Louis Pinard, de Mortcerf, signent avec lui. Archives de Seine-et-Marne, cote 5MI820, vue 38.",
+   "fichier": "actes/1798-10-01-deces-vion-marie-la-celle-sur-morin.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137619/870:991974:18574:137619/1080/1920"
+  },
+  {
+   "date": "24 décembre 1841",
+   "titre": "Décès de Marie Anne Raymond",
+   "commune": "Bernay-Vilbert",
+   "dit": "L'acte l'appelle Marie Raimont. Elle meurt à huit heures du matin, à quatre-vingt-cinq ans, veuve de Germain Dorbais. Elle est née en Bourgogne, fille de Nicolas Raimont, maçon, et de Marie Pirouelle, tous deux morts à Bernay. Son gendre Nicolas Placide Deslimonds la déclare. Archives de Seine-et-Marne, cote 5MI3695, vue 202.",
+   "fichier": "actes/1841-12-24-deces-raimont-marie-bernay-vilbert.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
   }
  ],
  "faits": [
@@ -20803,6 +21000,98 @@
      "legende": "Décès de Pierre Vion, 6 juillet 1787",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI818, vue 553",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
+    },
+    {
+     "sosa": 101,
+     "titre": "Louise Antoinette Lenfant, fille d'un berger de Jossigny",
+     "texte": "Elle naît à Jossigny le 20 mars 1781. Son père, Jacques Lenfant, est berger à la ferme de Mauny. Elle meurt à Favières le 5 février 1838.",
+     "confiance": 96,
+     "pourquoi": "Le baptême et le décès nomment les mêmes parents et le même village. Le décès la dit âgée de cinquante-huit ans, elle en a cinquante-six.",
+     "sources": [
+      {
+       "document": "Baptême de Louise Antoinette Lenfant",
+       "date": "1781-03-20",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI1172, vue 72",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137971/870:991974:18253:137971/1080/1920"
+      },
+      {
+       "document": "Décès de Louise Antoinette Lenfant",
+       "date": "1838-02-05",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI5142, vue 91",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
+      }
+     ],
+     "cle": "louise-antoinette-lenfant-fille-d-un-berger-de-jossigny",
+     "image": "actes/1781-03-20-bapteme-lenfant-louise-antoinette-jossigny.png",
+     "legende": "Baptême de Louise Antoinette Lenfant, 20 mars 1781",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI1172, vue 72",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137971/870:991974:18253:137971/1080/1920"
+    },
+    {
+     "sosa": 207,
+     "titre": "Les époux Legros meurent à trois ans d'écart",
+     "texte": "François Legros meurt à Crèvecœur-en-Brie le 31 janvier 1798. Sa veuve, Marie Catherine Sarrazin, y meurt le 31 janvier 1801, à quarante-trois ans. Leur fille Marie Thérèse a environ douze ans.",
+     "confiance": 94,
+     "pourquoi": "Les deux actes se lisent bien, et le même frère Sarrazin, de Mortcerf, déclare les deux décès.",
+     "sources": [
+      {
+       "document": "Décès de Marie Catherine Sarrazin",
+       "date": "1801-01-31",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI2197, vue 165",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+      },
+      {
+       "document": "Décès de François Legros",
+       "date": "1798-01-31",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI2197, vue 101",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+      }
+     ],
+     "cle": "les-epoux-legros-meurent-a-trois-ans-d-ecart",
+     "image": "actes/1801-01-31-deces-sarrazin-marie-catherine-crevecoeur-en-brie.png",
+     "legende": "Décès de Marie Catherine Sarrazin, 31 janvier 1801",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI2197, vue 165",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
+    },
+    {
+     "sosa": 219,
+     "titre": "Marie Anne Raymond, venue de Bourgogne",
+     "texte": "Veuve de Germain Dorbais, elle meurt à Bernay-Vilbert le 24 décembre 1841, à quatre-vingt-cinq ans. Elle est née en Bourgogne. Son père, Nicolas Raimont, était maçon.",
+     "confiance": 95,
+     "pourquoi": "L'acte nomme son mari et ses parents. Le nom de sa mère se lit mal.",
+     "sources": [
+      {
+       "document": "Décès de Marie Anne Raymond",
+       "date": "1841-12-24",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3695, vue 202",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+      }
+     ],
+     "cle": "marie-anne-raymond-venue-de-bourgogne",
+     "image": "actes/1841-12-24-deces-raimont-marie-bernay-vilbert.png",
+     "legende": "Décès de Marie Anne Raymond, 24 décembre 1841",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3695, vue 202",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+    },
+    {
+     "sosa": 211,
+     "titre": "Marie Vion meurt chez son gendre",
+     "texte": "Elle meurt à Montbardon, un hameau de La Celle-sur-Morin, le 1er octobre 1798, à soixante-quinze ans.",
+     "confiance": 95,
+     "pourquoi": "Son fils et ses deux gendres signent l'acte. Il ne nomme pas ses parents.",
+     "sources": [
+      {
+       "document": "Décès de Marie Vion",
+       "date": "1798-10-01",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI820, vue 38",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137619/870:991974:18574:137619/1080/1920"
+      }
+     ],
+     "cle": "marie-vion-meurt-chez-son-gendre",
+     "image": "actes/1798-10-01-deces-vion-marie-la-celle-sur-morin.png",
+     "legende": "Décès de Marie Vion, 1er octobre 1798",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI820, vue 38",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137619/870:991974:18574:137619/1080/1920"
     }
    ]
   },
