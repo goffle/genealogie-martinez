@@ -4031,6 +4031,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême de Marie Madeleine Fromont, Nangis, 20 juin 1770",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
+     "nom": "Acte d'enterrement de Marie Madeleine Fromont, Nangis, 20 octobre 1770",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême de Jean Louis Fromont, Nangis, 6 septembre 1773",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
      "nom": "Acte de mariage, Nangis, 7 février 1798",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
     },
@@ -4044,16 +4056,29 @@
     }
    ],
    "lieu_deces": "Nangis, Seine-et-Marne",
-   "metier": "Manouvrier"
+   "metier": "Manouvrier",
+   "mariage": "avant juin 1770"
   },
   {
    "sosa": 195,
-   "prenoms": "Jeanne",
+   "prenoms": "Marie Jeanne",
    "nom": "Lecray",
    "naissance": "vers 1749",
    "deces": "1802",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême de Marie Madeleine Fromont, Nangis, 20 juin 1770",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
+     "nom": "Acte d'enterrement de Marie Madeleine Fromont, Nangis, 20 octobre 1770",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
+    {
+     "nom": "Acte de baptême de Jean Louis Fromont, Nangis, 6 septembre 1773",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+    },
     {
      "nom": "Acte de mariage, Nangis, 7 février 1798",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140951/870:991974:18349:140951/1080/1920"
@@ -4062,7 +4087,9 @@
      "nom": "Arbre d’Eric Flagey (Geneanet)",
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
-   ]
+   ],
+   "mariage": "avant juin 1770",
+   "note": "Son nom s'écrit Lecray, Lecrai ou Lecrait. L'acte de mariage de sa fille l'appelle Jeanne."
   },
   {
    "sosa": 196,
@@ -11537,12 +11564,6 @@
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
-   "sosa": 195,
-   "titre": "Le mariage de Jean Fromont et Jeanne Lecray",
-   "texte": "Il donnerait les quatre parents. Leur fille Catherine Françoise est baptisée à Nangis le 20 juin 1775. Le mariage n'est pas à Nangis en 1774, ni de janvier à février 1775. Les années d'avant ne sont pas lues. Le décès de Jeanne, dit de 1802 par un arbre en ligne, n'est ni à Nangis de septembre 1801 à décembre 1802, ni à Châteaubleau en l'an X et l'an XI.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
-  },
-  {
    "sosa": 213,
    "titre": "Le mariage de Denis Camus et Louise Sablon",
    "texte": "Leur fils Denis Nicolas naît vers 1766. Les registres d'Amillis ouverts en ligne s'arrêtent à la fin de 1750 et reprennent en 1790. Ses années manquent donc.",
@@ -11607,6 +11628,12 @@
    "titre": "Les parents de Marie Thérèse Landa à Manicamp",
    "texte": "Antoine Landa et Marie Anne Lacroix sont connus par son décès, en 1847. Son baptême serait à Manicamp vers 1757. Il n'est pas encore cherché.",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+  },
+  {
+   "sosa": 195,
+   "titre": "Le mariage de Jean Fromont et Jeanne Lecray",
+   "texte": "Il donnerait les quatre parents. Leur premier enfant connu est baptisé à Nangis le 20 juin 1770 : le mariage est donc plus ancien. Il n'est pas à Nangis de février 1767 à décembre 1774. Il n'est ni à Châteaubleau de janvier 1768 à juin 1770, ni à Vieux-Champagne de janvier à juin 1770. Il est sans doute dans une autre paroisse voisine, celle de Jeanne. Le décès de Jeanne, dit de 1802 par un arbre en ligne, n'est ni à Nangis de septembre 1801 à décembre 1802, ni à Châteaubleau en l'an X et l'an XI.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
   },
   {
    "sosa": 484,
@@ -15254,6 +15281,30 @@
    "dit": "Elle meurt chez elle à sept heures du matin, à quatre-vingt-neuf ans. Elle est née à Manicamp. Elle est veuve en secondes noces de Jean Baptiste Malud. Elle est la fille d'Antoine Landa et de Marie Anne Lacroix, morts tous les deux. Pierre Prudent Derlincourt, marchand de gibier, et Élisée Campagne, manouvrier, déclarent le décès. Archives de l'Aisne, cote 5Mi0191, vues 111 et 112, acte n° 1.",
    "fichier": "actes/1847-01-01-deces-landa-marie-therese-saint-paul-aux-bois.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+  },
+  {
+   "date": "20 juin 1770",
+   "titre": "Baptême de Marie Madeleine Fromont",
+   "commune": "Nangis, Seine-et-Marne",
+   "dit": "Marie Madeleine, née la veille, est la fille de Jean Fromont. Le vicaire appelle la mère Françoise Élisabeth Lecrai. Quatre mois plus tard, l'enterrement de l'enfant la nomme Marie Jeanne Lecrai. Le parrain est Charles Fromont. Archives de Seine-et-Marne, cote 5MI4288, vue 192.",
+   "fichier": "actes/1770-06-20-bapteme-marie-madeleine-fromont-1770.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+  },
+  {
+   "date": "20 octobre 1770",
+   "titre": "Enterrement de Marie Madeleine Fromont",
+   "commune": "Nangis, Seine-et-Marne",
+   "dit": "Marie Madeleine meurt à Nangis à quatre mois. Elle est la fille de Jean Fromont et de Marie Jeanne Lecrai, qui assiste à l'enterrement et ne sait pas signer. Archives de Seine-et-Marne, cote 5MI4288, vue 199.",
+   "fichier": "actes/1770-10-20-enterrement-marie-madeleine-fromont-1770.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+  },
+  {
+   "date": "6 septembre 1773",
+   "titre": "Baptême de Jean Louis Fromont",
+   "commune": "Nangis, Seine-et-Marne",
+   "dit": "Jean Louis, né la veille, est le fils de Jean Fromont et de Marie Jeanne Lecrait, mariés. Le parrain est Louis Étienne Suinot, la marraine Catherine Tassin. Archives de Seine-et-Marne, cote 5MI4288, vue 280.",
+   "fichier": "actes/1773-09-06-bapteme-jean-louis-fromont-1773.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
   }
  ],
  "faits": [
@@ -21382,6 +21433,38 @@
      "legende": "Décès de Marie Vion, 1er octobre 1798",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI820, vue 38",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137619/870:991974:18574:137619/1080/1920"
+    },
+    {
+     "sosa": 195,
+     "titre": "Deux enfants Fromont avant Catherine Françoise",
+     "texte": "Jean Fromont et Marie Jeanne Lecray font baptiser à Nangis Marie Madeleine, le 20 juin 1770, puis Jean Louis, le 6 septembre 1773. Marie Madeleine meurt à quatre mois, le 20 octobre 1770. Leur fille Catherine Françoise, l’ancêtre de Cécile, naît en 1775.",
+     "confiance": 93,
+     "pourquoi": "Les trois actes nomment Jean Fromont et une mère Lecray. Le baptême de 1770 lui donne d'autres prénoms, mais l'enterrement du même enfant dit bien Marie Jeanne.",
+     "sources": [
+      {
+       "document": "Enterrement de Marie Madeleine Fromont",
+       "date": "1770-10-20",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4288, vue 199",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+      },
+      {
+       "document": "Baptême de Marie Madeleine Fromont",
+       "date": "1770-06-20",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4288, vue 192",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+      },
+      {
+       "document": "Baptême de Jean Louis Fromont",
+       "date": "1773-09-06",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI4288, vue 280",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+      }
+     ],
+     "cle": "deux-enfants-fromont-avant-catherine-francoise",
+     "image": "actes/1770-10-20-enterrement-marie-madeleine-fromont-1770.png",
+     "legende": "Enterrement de Marie Madeleine Fromont, 20 octobre 1770",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI4288, vue 199",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
     }
    ]
   },
