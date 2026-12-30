@@ -4800,6 +4800,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Léouville, 22 août 1833, n° 3, EC 4081, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -4808,14 +4816,24 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "metier": "Cultivateur à Léouville"
+   "metier": "Cultivateur, puis vigneron",
+   "naissance": "1763",
+   "lieu_naissance": "Charmont, Loiret",
+   "deces": "22 août 1833",
+   "lieu_deces": "Léouville, Loiret",
+   "mariage": "2 décembre 1794 à Léouville, Loiret",
+   "note": "Son mariage donne le 21 comme jour de naissance. Le mois se lit mal, janvier ou février."
   },
   {
    "sosa": 233,
-   "prenoms": "Catherine",
+   "prenoms": "Marie Catherine",
    "nom": "Cavoisi",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4824,7 +4842,10 @@
      "nom": "Arbre de Jean Pierre Barre (Geneanet)",
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
-   ]
+   ],
+   "naissance": "9 décembre 1766",
+   "lieu_naissance": "Léouville, Loiret",
+   "mariage": "2 décembre 1794 à Léouville, Loiret"
   },
   {
    "sosa": 234,
@@ -4833,6 +4854,14 @@
    "deces": "20 octobre 1796",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Guignonville, 29 vendémiaire an V (20 octobre 1796), 307 O-SUPPL 1 E/1, image 13",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4843,15 +4872,26 @@
     }
    ],
    "lieu_deces": "Guignonville, Loiret",
-   "metier": "Cordonnier"
+   "metier": "Cordonnier",
+   "naissance": "30 août 1768",
+   "lieu_naissance": "Guignonville, Loiret",
+   "mariage": "3 décembre 1793 à Léouville, Loiret"
   },
   {
    "sosa": 235,
    "prenoms": "Marie Thérèse",
    "nom": "Malbranche",
-   "deces": "1er novembre 1798",
+   "deces": "31 octobre 1798",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Guignonville, 11 brumaire an VII (1er novembre 1798), 307 O-SUPPL 1 E/1, image 25",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 31 mai 1824, 4 NUM 181/11, images 5 et 6",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -4861,7 +4901,11 @@
      "url": "https://gw.geneanet.org/barrejp?lang=fr&n=longuet&p=leon+paul"
     }
    ],
-   "lieu_deces": "Guignonville, Loiret"
+   "lieu_deces": "Guignonville, Loiret",
+   "naissance": "31 décembre 1771",
+   "lieu_naissance": "Léouville, Loiret",
+   "mariage": "3 décembre 1793 à Léouville, Loiret",
+   "note": "Veuve, elle se remarie avec Pierre Beaufort, manouvrier. Le mariage de sa fille donne sa mort au 1er novembre, le jour de la déclaration."
   },
   {
    "sosa": 236,
@@ -4969,6 +5013,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de décès de Pierre Villain, Manchecourt, 1817 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -4982,7 +5030,8 @@
     }
    ],
    "lieu_deces": "Manchecourt, Loiret",
-   "metier": "Manouvrier"
+   "metier": "Manouvrier",
+   "mariage": "28 janvier 1788 à Manchecourt, Loiret"
   },
   {
    "sosa": 241,
@@ -4992,6 +5041,10 @@
    "deces": "4 janvier 1833",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès de Marie Françoise Levert, Manchecourt, 1833 (archives du Loiret)",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5006,7 +5059,8 @@
     }
    ],
    "lieu_deces": "Manchecourt, Loiret",
-   "note": "L'acte l'appelle Marie Françoise. La marge et la table du registre écrivent Marie Madeleine."
+   "note": "L'acte l'appelle Marie Françoise. La marge et la table du registre écrivent Marie Madeleine.",
+   "mariage": "28 janvier 1788 à Manchecourt, Loiret"
   },
   {
    "sosa": 242,
@@ -5181,6 +5235,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
@@ -5188,12 +5246,19 @@
    "prenoms": "Mathurin",
    "nom": "Boucheny",
    "deces": "après juillet 1823",
-   "metier": "Cultivateur à Bromeilles"
+   "metier": "Cultivateur à Bromeilles",
+   "naissance": "28 novembre 1776",
+   "lieu_naissance": "Gironville, Seine-et-Marne",
+   "mariage": "27 octobre 1796 à Bromeilles, Loiret"
   },
   {
    "sosa": 249,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5201,12 +5266,23 @@
    ],
    "prenoms": "Geneviève",
    "nom": "Tiret",
-   "deces": "après juillet 1823"
+   "deces": "après juillet 1823",
+   "naissance": "28 août 1775",
+   "lieu_naissance": "Bromeilles, Loiret",
+   "mariage": "27 octobre 1796 à Bromeilles, Loiret"
   },
   {
    "sosa": 250,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Bromeilles, 25 décembre 1842, n° 12, EC 3643, image 59",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Table des mariages de Bromeilles, 4 NUM 56/1, image 16",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5214,21 +5290,35 @@
    ],
    "prenoms": "Étienne",
    "nom": "Fouquet",
-   "deces": "après juillet 1823",
-   "metier": "Vigneron"
+   "deces": "25 décembre 1842",
+   "metier": "Vigneron",
+   "naissance": "vers 1766",
+   "lieu_deces": "Bromeilles, Loiret",
+   "mariage": "30 décembre 1798 à Bromeilles, Loiret"
   },
   {
    "sosa": 251,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Bromeilles, 2 septembre 1835, n° 7, EC 3643, image 14",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Table des mariages de Bromeilles, 4 NUM 56/1, image 16",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "prenoms": "Marianne",
+   "prenoms": "Marie Anne",
    "nom": "Prévost",
-   "deces": "après juillet 1823"
+   "deces": "2 septembre 1835",
+   "naissance": "vers 1767",
+   "lieu_deces": "Bromeilles, Loiret",
+   "mariage": "30 décembre 1798 à Bromeilles, Loiret"
   },
   {
    "sosa": 252,
@@ -5236,6 +5326,10 @@
    "nom": "Boutet",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte d'inhumation, Aulnay-la-Rivière, 27 janvier 1789, 400 O-SUPPL GG/6, image 87",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5246,7 +5340,7 @@
     }
    ],
    "deces": "avant novembre 1828",
-   "metier": "Vigneron"
+   "metier": "Meunier, puis vigneron"
   },
   {
    "sosa": 253,
@@ -5254,6 +5348,10 @@
    "nom": "Lebègue",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 2 avril 1833, n° 1, EC 3490, image 1",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5263,33 +5361,50 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "deces": "entre 1828 et 1856",
-   "note": "Le mariage de son fils, en 1828, écrit Le Beguet."
+   "deces": "2 avril 1833",
+   "note": "Le mariage de son fils, en 1828, écrit Le Beguet.",
+   "naissance": "vers 1757",
+   "lieu_deces": "Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 254,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 2 juin 1831, n° 3, 4 NUM 14/12, image 48",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Aulnay-la-Rivière, 12 août 1769, 400 O-SUPPL GG/5, image 66",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "prenoms": "Charles",
+   "prenoms": "Charles Hippolyte",
    "nom": "Aussenard",
-   "deces": "après novembre 1828",
-   "metier": "Cultivateur à Aulnay-la-Rivière"
+   "deces": "2 juin 1831",
+   "metier": "Cultivateur à Aulnay-la-Rivière",
+   "naissance": "12 août 1769",
+   "lieu_naissance": "Aulnay-la-Rivière, Loiret",
+   "lieu_deces": "Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 255,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Aulnay-la-Rivière, 2 juin 1831, n° 3, 4 NUM 14/12, image 48",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "prenoms": "Françoise",
+   "prenoms": "Marie Françoise",
    "nom": "Barreau",
    "deces": "après novembre 1828"
   },
@@ -6955,6 +7070,137 @@
    ]
   },
   {
+   "sosa": 464,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Paul",
+   "nom": "Sagot",
+   "metier": "Manouvrier à Charmont",
+   "deces": "avant décembre 1794",
+   "lieu_deces": "Charmont, Loiret"
+  },
+  {
+   "sosa": 465,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie Geneviève",
+   "nom": "Chaumette",
+   "deces": "avant décembre 1794",
+   "lieu_deces": "Charmont, Loiret",
+   "note": "Le mariage de son fils écrit Chomette."
+  },
+  {
+   "sosa": 466,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Léouville, 24 avril 1785, 345 O-SUPPL GG/4, image 26",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Cavoisi",
+   "naissance": "vers 1732",
+   "deces": "23 avril 1785",
+   "lieu_deces": "Léouville, Loiret",
+   "metier": "Vigneron"
+  },
+  {
+   "sosa": 467,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de sa fille Véronique, Léouville, 15 messidor an II (3 juillet 1794), 4 NUM 181/2, image 4",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Beauvallet",
+   "naissance": "vers 1731",
+   "deces": "après juillet 1794"
+  },
+  {
+   "sosa": 468,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Guignonville, 11 brumaire an VII (1er novembre 1798), 307 O-SUPPL 1 E/1, image 25",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Louis Jacques",
+   "nom": "Beaufort",
+   "naissance": "vers 1734",
+   "metier": "Manouvrier, puis cultivateur à Onville",
+   "deces": "après octobre 1798"
+  },
+  {
+   "sosa": 469,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Heursin",
+   "naissance": "vers 1733",
+   "deces": "après décembre 1793",
+   "note": "La table des mariages de Guignonville écrit Ursin."
+  },
+  {
+   "sosa": 470,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Malbranche",
+   "naissance": "vers 1731",
+   "metier": "Manouvrier à Léouville",
+   "deces": "après décembre 1793"
+  },
+  {
+   "sosa": 471,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie Thérèse",
+   "nom": "Boudard",
+   "naissance": "vers 1743",
+   "deces": "après décembre 1793"
+  },
+  {
    "sosa": 472,
    "prenoms": "Michel",
    "nom": "Barre",
@@ -7100,6 +7346,68 @@
    ],
    "mariage": "avant le 12 janvier 1751",
    "note": "L'année de décès vient de l'arbre."
+  },
+  {
+   "sosa": 480,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Michel",
+   "nom": "Villain",
+   "deces": "avant janvier 1788"
+  },
+  {
+   "sosa": 481,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Charlotte",
+   "nom": "Bizouerne",
+   "deces": "après janvier 1788"
+  },
+  {
+   "sosa": 482,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Manchecourt, 22 juin 1787, 428 O-SUPPL GG/2, image 38",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Levert",
+   "naissance": "vers 1717",
+   "deces": "21 juin 1787",
+   "lieu_deces": "Manchecourt, Loiret"
+  },
+  {
+   "sosa": 483,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Manchecourt, 22 juin 1787, 428 O-SUPPL GG/2, image 38",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Villain",
+   "deces": "avant juin 1787"
   },
   {
    "sosa": 484,
@@ -7403,6 +7711,156 @@
    "lieu_deces": "Césarville-Dossainville, Loiret",
    "mariage": "7 janvier 1758 à Césarville",
    "note": "Son décès vient de l'arbre."
+  },
+  {
+   "sosa": 496,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Mathurin",
+   "nom": "Boucheny",
+   "metier": "Cultivateur",
+   "deces": "avant octobre 1796"
+  },
+  {
+   "sosa": 497,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Françoise",
+   "nom": "Paillard",
+   "deces": "après octobre 1796",
+   "note": "Veuve, elle se remarie avec Laurent Boulet."
+  },
+  {
+   "sosa": 498,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Vincent",
+   "nom": "Tiret",
+   "metier": "Cultivateur à Bromeilles",
+   "deces": "après octobre 1796"
+  },
+  {
+   "sosa": 499,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Edmée",
+   "nom": "Filleau",
+   "deces": "après octobre 1796"
+  },
+  {
+   "sosa": 500,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bromeilles, 25 décembre 1842, n° 12, EC 3643, image 59",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Étienne",
+   "nom": "Fouquet",
+   "deces": "avant décembre 1842"
+  },
+  {
+   "sosa": 501,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bromeilles, 25 décembre 1842, n° 12, EC 3643, image 59",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Prévost",
+   "deces": "avant décembre 1842"
+  },
+  {
+   "sosa": 506,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte d'inhumation, Aulnay-la-Rivière, 27 janvier 1789, 400 O-SUPPL GG/6, image 87",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Médard",
+   "nom": "Lebègue",
+   "naissance": "vers 1723",
+   "deces": "26 janvier 1789",
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "note": "L'acte nomme Jacques Boutet parmi ses gendres, sans nommer sa femme. Le lien avec Catherine Lebègue est donc déduit."
+  },
+  {
+   "sosa": 507,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte d'inhumation, Aulnay-la-Rivière, 27 janvier 1789, 400 O-SUPPL GG/6, image 87",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Grenier",
+   "deces": "avant janvier 1789",
+   "note": "Le lien avec Catherine Lebègue est déduit de l'enterrement de son mari."
+  },
+  {
+   "sosa": 508,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Aulnay-la-Rivière, 12 août 1769, 400 O-SUPPL GG/5, image 66",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Aulnay-la-Rivière, 21 avril 1790, 400 O-SUPPL GG/6, image 97",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Amand",
+   "nom": "Aussenard",
+   "metier": "Laboureur",
+   "deces": "après avril 1790",
+   "note": "Le lien avec Charles Hippolyte vient de son baptême, retrouvé par le prénom, le village et l'âge. Son décès ne nomme pas ses parents."
+  },
+  {
+   "sosa": 509,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte d'inhumation, Aulnay-la-Rivière, 21 avril 1790, 400 O-SUPPL GG/6, image 97",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Aulnay-la-Rivière, 12 août 1769, 400 O-SUPPL GG/5, image 66",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Prou",
+   "naissance": "vers novembre 1734",
+   "deces": "20 avril 1790",
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "note": "Le lien avec Charles Hippolyte vient de son baptême, retrouvé par le prénom, le village et l'âge. Son décès ne nomme pas ses parents."
   },
   {
    "sosa": 768,
@@ -10607,6 +11065,24 @@
    "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
    "texte": "Il donnerait leurs âges exacts et dirait si leurs parents vivaient encore. Leur fils Antoine a vingt-huit ans en juillet 1831, le mariage est donc sans doute de 1803 ou d'avant. Il n'est pas dans la table des mariages de Bichancourt, de septembre 1802 à la fin de 1812, ni à la lettre L de celle de Saint-Paul-aux-Bois pour les mêmes années. Le registre de Bichancourt de 1781 à 1803 n'a pas les années 1792 à 1798, et ses mariages d'après ne sont pas lus.",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/200"
+  },
+  {
+   "sosa": 251,
+   "titre": "Les parents de Marie Anne Prévost",
+   "texte": "Son mariage avec Étienne Fouquet est du 30 décembre 1798 à Bromeilles, d'après la table. Le registre de cette année-là manque en ligne. Son décès, en 1835, ne nomme pas ses parents. Son baptême n'est pas à Bromeilles entre juillet 1766 et début février 1767. Plusieurs couples Prévost y ont des enfants à la même époque.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 252,
+   "titre": "Le mariage de Jacques Boutet et Catherine Lebègue",
+   "texte": "Il donnerait les parents de Jacques et confirmerait ceux de Catherine. Leur premier enfant connu est né vers 1780. Le mariage n'est pas à Aulnay-la-Rivière de 1778 à septembre 1780. Les années avant 1778 et celles d'octobre 1780 à juin 1783 ne sont pas lues.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 255,
+   "titre": "Les parents de Marie Françoise Barreau",
+   "texte": "Son mariage avec Charles Hippolyte Aussenard n'est pas à Aulnay-la-Rivière de juillet 1783 à 1792. Il a pu avoir lieu dans le village de la mariée. L'acte de décès de Marie Françoise n'est pas trouvé.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
    "sosa": 484,
@@ -13982,6 +14458,134 @@
    "dit": "Elle meurt chez elle, à Bazin, à neuf heures du soir, à quatre-vingts ans. Elle est née à Bichancourt, elle est veuve d'Antoine Leroy. Elle est la fille de Louis Duménil et de Marguerite Brochart, morts tous les deux. Ses fils Simon Théophile et Louis Remy Leroy, manouvriers, déclarent le décès. Archives de l'Aisne, cote 5Mi0159, vue 60, à droite, acte n° 46.",
    "fichier": "actes/1862-09-18-deces-dumenil-bichancourt.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
+  },
+  {
+   "date": "28 janvier 1788",
+   "titre": "Mariage de Pierre Villain et Marie Françoise Levert",
+   "commune": "Manchecourt",
+   "dit": "Il est majeur, fils de feu Michel Villain et de Charlotte Bizouerne, présente. Elle est majeure, fille de Louis Levert et de Marie Villain, morts tous les deux. Michel, le frère du marié, et Louis et Bernard, les frères de la mariée, sont témoins. Le marié signe, la mariée ne sait pas signer. Le curé écrit Lever. Archives du Loiret, cote 428 O-SUPPL GG/2, images 41 et 42.",
+   "fichier": "actes/1788-01-28-mariage-villain-levert-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "21 juin 1787",
+   "titre": "Décès de Louis Levert",
+   "commune": "Manchecourt",
+   "dit": "Il est enterré le 22 juin, mort la veille à environ soixante-dix ans. Il est veuf de Marie Villain. Ses fils Louis et Bernard sont présents et signent. Archives du Loiret, cote 428 O-SUPPL GG/2, image 38.",
+   "fichier": "actes/1787-06-21-inhumation-levert-louis-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "27 octobre 1796",
+   "titre": "Mariage de Mathurin Boucheny et Geneviève Tiret",
+   "commune": "Bromeilles",
+   "dit": "L'acte est du 6 brumaire an V. Il est vigneron à Gironville, en Seine-et-Marne, et il y est né le 28 novembre 1776. Il est le fils de feu Mathurin Boucheny, cultivateur, et de Françoise Paillard. Elle est née à Bromeilles le 28 août 1775, fille de Vincent Tiret, cultivateur, et d'Edmée Filleau, qui y vivent. Laurent Boulet, beau-père du marié, et son oncle Laurent Boucheny sont là. Archives du Loiret, cote 558 O-SUPPL 1 E/2, images 2 et 3.",
+   "fichier": "actes/1796-10-27-mariage-boucheny-tiret-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "25 décembre 1842",
+   "titre": "Décès d'Étienne Fouquet",
+   "commune": "Bromeilles",
+   "dit": "Vigneron, il meurt chez lui, à Bainvilliers, à soixante-seize ans. Il est le fils d'Étienne Fouquet et d'Élisabeth Prévost, morts tous les deux. Son gendre Séverin Victor Boucheny et son fils Étienne déclarent le décès. Archives du Loiret, cote EC 3643, image 59, acte n° 12.",
+   "fichier": "actes/1842-12-25-deces-fouquet-etienne-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "2 septembre 1835",
+   "titre": "Décès de Marie Anne Prévost",
+   "commune": "Bromeilles",
+   "dit": "Elle meurt à Bainvilliers à soixante-huit ans. Elle est la femme d'Étienne Fouquet. L'acte ne nomme pas ses parents. Archives du Loiret, cote EC 3643, image 14, acte n° 7.",
+   "fichier": "actes/1835-09-02-deces-prevost-marie-anne-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "2 juin 1831",
+   "titre": "Décès de Charles Hippolyte Aussenard",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il meurt chez lui à trois heures du matin, à soixante-deux ans. Il est le mari de Marie Françoise Barreau. Son fils Jacques Amand, tonnelier, vingt-cinq ans, déclare le décès. Archives du Loiret, cote 4 NUM 14/12, image 48, à droite, acte n° 3.",
+   "fichier": "actes/1831-06-02-deces-aussenard-charles-hippolyte-aulnay-la-riviere.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "12 août 1769",
+   "titre": "Baptême de Charles Hippolyte Aussenard",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il est né le jour même, fils d'Amand Aussenard, laboureur, et de Marie Anne Prou. Son parrain est Charles Baudichon, sa marraine Geneviève Delorme. Le curé écrit Ossenard. Archives du Loiret, cote 400 O-SUPPL GG/5, image 66.",
+   "fichier": "actes/1769-08-12-bapteme-aussenard-charles-hippolyte-aulnay-la-riviere.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 avril 1790",
+   "titre": "Décès de Marie Anne Prou",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Elle est enterrée le 21 avril, morte la veille à cinquante-cinq ans et cinq mois environ. Elle est la femme d'Amand Aussenard, laboureur, présent. Ses fils François, Jean, Charles et Félix sont là. Archives du Loiret, cote 400 O-SUPPL GG/6, image 97, à gauche.",
+   "fichier": "actes/1790-04-20-inhumation-prou-marie-anne-aulnay-la-riviere.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "2 avril 1833",
+   "titre": "Décès de Catherine Lebègue",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Elle meurt chez elle à soixante-seize ans, veuve de Boutet. Son fils Pierre Boutet, vigneron, trente-sept ans, déclare le décès. L'acte ne nomme pas ses parents. Archives du Loiret, cote EC 3490, image 1, à droite, acte n° 1.",
+   "fichier": "actes/1833-04-02-deces-lebegue-catherine-aulnay-la-riviere.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 janvier 1789",
+   "titre": "Décès de Médard Lebègue",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il est enterré le 27 janvier, mort la veille à environ soixante-six ans. Il est veuf de Catherine Grenier. Ses fils Médard et Jean viennent de Château-Landon. Ses gendres Laurent Chagot et Jacques Boutet sont là. Archives du Loiret, cote 400 O-SUPPL GG/6, image 87.",
+   "fichier": "actes/1789-01-26-inhumation-lebegue-medard-aulnay-la-riviere.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "3 décembre 1793",
+   "titre": "Mariage d'André Félix Beaufort et Marie Thérèse Malbranche",
+   "commune": "Léouville",
+   "dit": "Il est cordonnier, né à Guignonville le 30 août 1768. Son père, Louis Jacques Beaufort, manouvrier, a cinquante-neuf ans. Sa mère, Geneviève Heursin, en a soixante. Elle est née à Léouville le 31 décembre 1771. Son père, Charles Malbranche, manouvrier, a soixante-deux ans. Sa mère, Marie Thérèse Boudard, en a cinquante. Les quatre parents sont présents. Les pères signent, les mères ne savent pas. Archives du Loiret, cote 4 NUM 181/2, images 2 et 3, acte n° 1.",
+   "fichier": "actes/1793-12-03-mariage-beaufort-malbranche-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 octobre 1796",
+   "titre": "Décès d'André Félix Beaufort",
+   "commune": "Guignonville",
+   "dit": "L'acte est du 29 vendémiaire an V. Il est cordonnier, il a vingt-huit ans, il est le mari de Marie Thérèse Malbranche. Archives du Loiret, cote 307 O-SUPPL 1 E/1, image 13, à gauche.",
+   "fichier": "actes/1796-10-20-deces-beaufort-andre-felix-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "31 octobre 1798",
+   "titre": "Décès de Marie Thérèse Malbranche",
+   "commune": "Guignonville",
+   "dit": "Elle meurt à huit heures du soir au hameau d'Onville, à vingt-sept ans. Elle s'est remariée avec Pierre Beaufort, manouvrier. Il déclare le décès le lendemain avec Louis Beaufort, cultivateur, soixante-cinq ans. Archives du Loiret, cote 307 O-SUPPL 1 E/1, image 25, à gauche, acte n° 1.",
+   "fichier": "actes/1798-10-31-deces-malbranche-marie-therese-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "2 décembre 1794",
+   "titre": "Mariage d'Éloi Sagot et Marie Catherine Cavoisi",
+   "commune": "Léouville",
+   "dit": "L'acte est du 12 frimaire an III. Il est cultivateur à Charmont, où il est né en 1763. Ses parents, Paul Sagot, manouvrier, et Marie Geneviève Chaumette, sont morts à Charmont. Elle est née à Léouville le 9 décembre 1766, fille de feu Nicolas Cavoisi, vigneron, et de Marie Anne Beauvallet. L'oncle du marié, Charles Sagot, tisserand, est témoin. Les mariés ne savent pas signer. Archives du Loiret, cote 4 NUM 181/2, images 5 et 6, acte n° 1.",
+   "fichier": "actes/1794-12-02-mariage-sagot-cavoisi-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "22 août 1833",
+   "titre": "Décès d'Éloi Sagot",
+   "commune": "Léouville",
+   "dit": "Il meurt chez lui à trois heures du matin. L'acte lui donne soixante-neuf ans. Il était vigneron, mari de Marie Catherine Cavoisi. Son fils Jean Sagot, marchand mercier, trente-six ans, déclare le décès. Archives du Loiret, cote EC 4081, image 2, acte n° 3.",
+   "fichier": "actes/1833-08-22-deces-sagot-eloi-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "23 avril 1785",
+   "titre": "Décès de Nicolas Cavoisi",
+   "commune": "Léouville",
+   "dit": "Il est enterré le 24 avril, mort la veille à cinquante-trois ans environ. Son fils Louis et ses neveux Denis Dupuis et Nicolas Portheault sont présents. Archives du Loiret, cote 345 O-SUPPL GG/4, image 26.",
+   "fichier": "actes/1785-04-23-inhumation-cavoisi-nicolas-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -19640,6 +20244,194 @@
      "legende": "Décès de Félix Rémi Louis Turgeon, 16 août 1874",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI6687, vue 67, à gauche, acte n° 33",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
+    },
+    {
+     "sosa": 240,
+     "titre": "Pierre Villain épouse Marie Françoise Levert en 1788",
+     "texte": "Ils se marient à Manchecourt le 28 janvier 1788. Il a perdu son père, elle a perdu ses deux parents. Son père à elle, Louis Levert, est mort sept mois plus tôt.",
+     "confiance": 96,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents. L'enterrement de Louis Levert nomme les deux mêmes fils.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Villain et Marie Françoise Levert",
+       "date": "1788-01-28",
+       "archives": "Archives départementales du Loiret, cote 428 O-SUPPL GG/2, images 41 et 42",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Louis Levert",
+       "date": "1787-06-21",
+       "archives": "Archives départementales du Loiret, cote 428 O-SUPPL GG/2, image 38",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "pierre-villain-epouse-marie-francoise-levert-en-1788",
+     "image": "actes/1788-01-28-mariage-villain-levert-manchecourt.png",
+     "legende": "Mariage de Pierre Villain et Marie Françoise Levert, 28 janvier 1788",
+     "credit": "Archives départementales du Loiret, cote 428 O-SUPPL GG/2, images 41 et 42",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 248,
+     "titre": "Mathurin Boucheny vient de Seine-et-Marne",
+     "texte": "Vigneron à Gironville, il épouse Geneviève Tiret à Bromeilles le 27 octobre 1796. Il a dix-neuf ans, elle en a vingt et un.",
+     "confiance": 96,
+     "pourquoi": "L'acte se lit bien. Il donne les deux dates de naissance et les quatre parents. Il écrit vingt ans pour le marié, qui les a un mois plus tard.",
+     "sources": [
+      {
+       "document": "Mariage de Mathurin Boucheny et Geneviève Tiret",
+       "date": "1796-10-27",
+       "archives": "Archives départementales du Loiret, cote 558 O-SUPPL 1 E/2, images 2 et 3",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "mathurin-boucheny-vient-de-seine-et-marne",
+     "image": "actes/1796-10-27-mariage-boucheny-tiret-bromeilles.png",
+     "legende": "Mariage de Mathurin Boucheny et Geneviève Tiret, 27 octobre 1796",
+     "credit": "Archives départementales du Loiret, cote 558 O-SUPPL 1 E/2, images 2 et 3",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 234,
+     "titre": "Le cordonnier André Félix Beaufort meurt à vingt-huit ans",
+     "texte": "Il épouse Marie Thérèse Malbranche à Léouville le 3 décembre 1793. Les quatre parents sont là. Il meurt le 20 octobre 1796, sept mois avant la naissance de sa fille Marie Françoise. Sa veuve se remarie et meurt à vingt-six ans, le 31 octobre 1798.",
+     "confiance": 96,
+     "pourquoi": "Les trois actes se lisent bien et nomment le couple. L'acte de décès de Marie Thérèse lui donne vingt-sept ans.",
+     "sources": [
+      {
+       "document": "Mariage d'André Félix Beaufort et Marie Thérèse Malbranche",
+       "date": "1793-12-03",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 181/2, images 2 et 3, acte n° 1",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès d'André Félix Beaufort",
+       "date": "1796-10-20",
+       "archives": "Archives départementales du Loiret, cote 307 O-SUPPL 1 E/1, image 13, à gauche",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Marie Thérèse Malbranche",
+       "date": "1798-10-31",
+       "archives": "Archives départementales du Loiret, cote 307 O-SUPPL 1 E/1, image 25, à gauche, acte n° 1",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "le-cordonnier-andre-felix-beaufort-meurt-a-vingt-huit-ans",
+     "image": "actes/1793-12-03-mariage-beaufort-malbranche-leouville.png",
+     "legende": "Mariage d'André Félix Beaufort et Marie Thérèse Malbranche, 3 décembre 1793",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 181/2, images 2 et 3, acte n° 1",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 232,
+     "titre": "Éloi Sagot, de Charmont, s'installe à Léouville",
+     "texte": "Il épouse Marie Catherine Cavoisi à Léouville le 2 décembre 1794. Ses parents à lui sont morts à Charmont. Il meurt vigneron à Léouville le 22 août 1833.",
+     "confiance": 95,
+     "pourquoi": "Le mariage se lit bien et nomme les quatre parents. Le mois de naissance du marié se lit mal.",
+     "sources": [
+      {
+       "document": "Mariage d'Éloi Sagot et Marie Catherine Cavoisi",
+       "date": "1794-12-02",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 181/2, images 5 et 6, acte n° 1",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès d'Éloi Sagot",
+       "date": "1833-08-22",
+       "archives": "Archives départementales du Loiret, cote EC 4081, image 2, acte n° 3",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "eloi-sagot-de-charmont-s-installe-a-leouville",
+     "image": "actes/1794-12-02-mariage-sagot-cavoisi-leouville.png",
+     "legende": "Mariage d'Éloi Sagot et Marie Catherine Cavoisi, 2 décembre 1794",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 181/2, images 5 et 6, acte n° 1",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 254,
+     "titre": "Charles Aussenard, fils d'un laboureur d'Aulnay",
+     "texte": "Il naît à Aulnay-la-Rivière le 12 août 1769. Sa mère, Marie Anne Prou, meurt en 1790, et quatre de ses fils sont à l'enterrement. Lui meurt dans le même village le 2 juin 1831.",
+     "confiance": 93,
+     "pourquoi": "Le nom, le prénom rare et l'âge au décès concordent. L'acte de décès ne nomme pas les parents.",
+     "sources": [
+      {
+       "document": "Baptême de Charles Hippolyte Aussenard",
+       "date": "1769-08-12",
+       "archives": "Archives départementales du Loiret, cote 400 O-SUPPL GG/5, image 66",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Marie Anne Prou",
+       "date": "1790-04-20",
+       "archives": "Archives départementales du Loiret, cote 400 O-SUPPL GG/6, image 97, à gauche",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Charles Hippolyte Aussenard",
+       "date": "1831-06-02",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 14/12, image 48, à droite, acte n° 3",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "charles-aussenard-fils-d-un-laboureur-d-aulnay",
+     "image": "actes/1769-08-12-bapteme-aussenard-charles-hippolyte-aulnay-la-riviere.png",
+     "legende": "Baptême de Charles Hippolyte Aussenard, 12 août 1769",
+     "credit": "Archives départementales du Loiret, cote 400 O-SUPPL GG/5, image 66",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 250,
+     "titre": "Étienne Fouquet meurt à Bainvilliers en 1842",
+     "texte": "Vigneron, il y meurt le 25 décembre 1842 à soixante-seize ans. Sa femme, Marie Anne Prévost, y est morte le 2 septembre 1835.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien, nomme ses parents et son gendre Séverin Victor Boucheny.",
+     "sources": [
+      {
+       "document": "Décès d'Étienne Fouquet",
+       "date": "1842-12-25",
+       "archives": "Archives départementales du Loiret, cote EC 3643, image 59, acte n° 12",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Marie Anne Prévost",
+       "date": "1835-09-02",
+       "archives": "Archives départementales du Loiret, cote EC 3643, image 14, acte n° 7",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "etienne-fouquet-meurt-a-bainvilliers-en-1842",
+     "image": "actes/1842-12-25-deces-fouquet-etienne-bromeilles.png",
+     "legende": "Décès d'Étienne Fouquet, 25 décembre 1842",
+     "credit": "Archives départementales du Loiret, cote EC 3643, image 59, acte n° 12",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 253,
+     "titre": "Médard Lebègue, le père probable de Catherine",
+     "texte": "Il est enterré à Aulnay-la-Rivière le 27 janvier 1789, à environ soixante-six ans. Jacques Boutet est là comme gendre. Catherine Lebègue est la femme de Jacques Boutet.",
+     "confiance": 80,
+     "pourquoi": "L'acte ne dit pas quelle fille Jacques Boutet a épousée. Le lien est déduit du nom et du village.",
+     "sources": [
+      {
+       "document": "Décès de Médard Lebègue",
+       "date": "1789-01-26",
+       "archives": "Archives départementales du Loiret, cote 400 O-SUPPL GG/6, image 87",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Catherine Lebègue",
+       "date": "1833-04-02",
+       "archives": "Archives départementales du Loiret, cote EC 3490, image 1, à droite, acte n° 1",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "medard-lebegue-le-pere-probable-de-catherine",
+     "image": "actes/1789-01-26-inhumation-lebegue-medard-aulnay-la-riviere.png",
+     "legende": "Décès de Médard Lebègue, 26 janvier 1789",
+     "credit": "Archives départementales du Loiret, cote 400 O-SUPPL GG/6, image 87",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
   },
