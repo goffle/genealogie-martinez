@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
  "personnes": [
   {
    "sosa": 1,
@@ -1001,7 +1001,7 @@
     }
    ],
    "metier": "Tisseur en coton, puis cultivateur",
-   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime. Son acte de décès appelle son père Joseph Victor, et non Joseph Éloi.",
+   "note": "L'arbre l'appelle Charles Onézime. Le mariage et le décès de son fils écrivent Victor Onézime.",
    "lieu_naissance": "Saint-Aubin, Aisne",
    "mariage": "13 décembre 1848 à Saint-Aubin, Aisne",
    "deces": "30 septembre 1889",
@@ -1347,6 +1347,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de naissance, Favières, 13 juin 1813, 5MI5138, vue 83",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Mortcerf, 8 septembre 1838, 5MI3246, vue 125",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Pontault, 17 août 1874, n° 33, 5MI6687, vue 67",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
+    },
+    {
      "nom": "Acte de mariage de Félix Turgeon père, Favières, 1839, n° 16",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
     },
@@ -1363,17 +1375,33 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "naissance": "vers 1813",
+   "naissance": "12 juin 1813",
    "metier": "Manouvrier, puis cantonnier",
    "bref": "De Favières à Pontault",
-   "note": "En mai 1839, il a vingt-cinq ans et habite Neufmoutiers. L'acte de mariage de son père ne nomme pas sa mère."
+   "note": "En mai 1839, il habite Neufmoutiers.",
+   "lieu_naissance": "Favières, Seine-et-Marne",
+   "mariage": "8 septembre 1838 à Mortcerf, Seine-et-Marne",
+   "deces": "16 août 1874",
+   "lieu_deces": "Pontault-Combault, Seine-et-Marne"
   },
   {
    "sosa": 51,
    "prenoms": "Pauline Caroline",
-   "nom": "Jutteaux",
+   "nom": "Jutteau",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de naissance, Mortcerf, 5 mai 1819, 5MI3244, vue 166",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Mortcerf, 8 septembre 1838, 5MI3246, vue 125",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Pontault, 17 août 1874, n° 33, 5MI6687, vue 67",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
+    },
     {
      "nom": "Acte de naissance de sa fille Denise, Favières, 1843",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141804/870:991974:18191:141804/1080/1920"
@@ -1383,8 +1411,11 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "naissance": "vers 1819",
-   "note": "Ses parents ne sont pas connus. Son mariage avec Félix n'est pas à Favières de 1839 à 1842, ni à Neufmoutiers de 1838 à 1842."
+   "naissance": "4 mai 1819",
+   "note": "L'acte de naissance de sa fille, en 1843, écrit Jutteaux. Elle est veuve à Pontault en août 1874.",
+   "lieu_naissance": "Mortcerf, Seine-et-Marne",
+   "mariage": "8 septembre 1838 à Mortcerf, Seine-et-Marne",
+   "deces": "après 1874"
   },
   {
    "sosa": 52,
@@ -1811,6 +1842,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    },
+    {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
     },
@@ -1823,8 +1858,11 @@
      "url": "https://gw.geneanet.org/jacquesmoulin?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "naissance": "vers 1797",
-   "metier": "Tisseur en coton"
+   "naissance": "30 juillet 1798",
+   "metier": "Tisseur en coton",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "17 janvier 1826 à Saint-Aubin, Aisne",
+   "note": "Son mariage, en 1826, et le décès de son fils, en 1889, l'appellent Joseph Victor. Le mariage de son fils, en 1848, écrit Joseph Éloi."
   },
   {
    "sosa": 81,
@@ -1833,6 +1871,10 @@
    "deces": "1875",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    },
     {
      "nom": "Naissance de Marie Louise Claudine Coquelet, Saint-Aubin, 22 août 1795",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
@@ -1852,7 +1894,8 @@
    ],
    "naissance": "21 août 1795",
    "metier": "Tisseuse",
-   "lieu_naissance": "Saint-Aubin, Aisne"
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "17 janvier 1826 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 82,
@@ -1860,6 +1903,10 @@
    "nom": "Fressart",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
@@ -1870,7 +1917,9 @@
     }
    ],
    "naissance": "vers 1800",
-   "metier": "Sabotier"
+   "metier": "Sabotier",
+   "mariage": "30 décembre 1822 à Saint-Aubin, Aisne",
+   "note": "Son mariage le dit né un 26 vendémiaire, donc un 18 octobre. L'année est surchargée : an VIII, donc 1799, ne va pas avec les vingt-deux ans et trois mois que l'acte lui donne."
   },
   {
    "sosa": 83,
@@ -1878,6 +1927,10 @@
    "nom": "Rousselle",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
@@ -1887,7 +1940,8 @@
      "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
     }
    ],
-   "naissance": "vers 1798"
+   "naissance": "21 juillet 1798",
+   "mariage": "30 décembre 1822 à Saint-Aubin, Aisne"
   },
   {
    "sosa": 84,
@@ -1992,22 +2046,9 @@
    "preuve": "acte",
    "sources": [
     {
-     "nom": "Acte de décès de Louis Alexis Élie Tardieu, Saint-Paul-aux-Bois, 1895, n° 23",
-     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
     },
-    {
-     "nom": "Arbre de Maryse Lemaire (Geneanet)",
-     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
-    }
-   ],
-   "deces": "avant 1895"
-  },
-  {
-   "sosa": 89,
-   "prenoms": "Julie Hyacinthe",
-   "nom": "Boidart",
-   "preuve": "acte",
-   "sources": [
     {
      "nom": "Acte de décès de Louis Alexis Élie Tardieu, Saint-Paul-aux-Bois, 1895, n° 23",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
@@ -2018,7 +2059,35 @@
     }
    ],
    "deces": "avant 1895",
-   "note": "L'acte de décès de son fils écrit Boidard."
+   "naissance": "17 mars 1800",
+   "lieu_naissance": "Trosly-Loire, Aisne",
+   "mariage": "3 juin 1828 à Saint-Paul-aux-Bois, Aisne",
+   "metier": "Manouvrier"
+  },
+  {
+   "sosa": 89,
+   "prenoms": "Julie Hyacinthe",
+   "nom": "Boidart",
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+    },
+    {
+     "nom": "Acte de décès de Louis Alexis Élie Tardieu, Saint-Paul-aux-Bois, 1895, n° 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa8372692dbcab499/daogrp/0/168"
+    },
+    {
+     "nom": "Arbre de Maryse Lemaire (Geneanet)",
+     "url": "https://gw.geneanet.org/cccpas?lang=fr&n=lefevre&p=marie+lucienne+juliette"
+    }
+   ],
+   "deces": "avant 1895",
+   "note": "L'acte de décès de son fils écrit Boidard.",
+   "naissance": "1er novembre 1801",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "3 juin 1828 à Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 91,
@@ -2330,13 +2399,90 @@
    "metier": "Tisserand à Favières",
    "preuve": "acte",
    "bref": "Venu de Mortagne, dans l'Orne",
-   "note": "En 1839, à soixante ans, il épouse Marguerite Bierry. L'acte ne nomme pas la mère de ses deux fils.",
+   "note": "En 1839, à soixante ans, il épouse Marguerite Bierry en secondes noces.",
    "sources": [
+    {
+     "nom": "Acte de naissance, Favières, 13 juin 1813, 5MI5138, vue 83",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Mortcerf, 8 septembre 1838, 5MI3246, vue 125",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
     {
      "nom": "Acte de mariage de Félix Turgeon père, Favières, 1839, n° 16",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
     }
    ]
+  },
+  {
+   "sosa": 101,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de naissance, Favières, 13 juin 1813, 5MI5138, vue 83",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Mortcerf, 8 septembre 1838, 5MI3246, vue 125",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Pontault, 17 août 1874, n° 33, 5MI6687, vue 67",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
+    }
+   ],
+   "prenoms": "Louise Antoinette",
+   "nom": "Lenfant",
+   "deces": "avant septembre 1838",
+   "lieu_deces": "Favières, Seine-et-Marne"
+  },
+  {
+   "sosa": 102,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Mortcerf, 8 septembre 1838, 5MI3246, vue 125",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de décès, Mortcerf, 12 avril 1838, 5MI3246, vues 115 et 116",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de naissance, Mortcerf, 5 mai 1819, 5MI3244, vue 166",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    }
+   ],
+   "prenoms": "Jean Pierre",
+   "nom": "Jutteau",
+   "naissance": "vers 1792",
+   "deces": "après septembre 1838",
+   "metier": "Manouvrier à Mortcerf"
+  },
+  {
+   "sosa": 103,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Mortcerf, 12 avril 1838, 5MI3246, vues 115 et 116",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage, Mortcerf, 8 septembre 1838, 5MI3246, vue 125",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "nom": "Acte de naissance, Mortcerf, 5 mai 1819, 5MI3244, vue 166",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+    }
+   ],
+   "prenoms": "Marie Thérèse",
+   "nom": "Legros",
+   "naissance": "vers 1789",
+   "lieu_naissance": "Crèvecœur-en-Brie, Seine-et-Marne",
+   "deces": "12 avril 1838",
+   "lieu_deces": "Mortcerf, Seine-et-Marne"
   },
   {
    "sosa": 104,
@@ -2944,6 +3090,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -2952,9 +3102,11 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "naissance": "vers 1800",
+   "naissance": "24 mars 1800",
    "metier": "Vigneron, puis cultivateur à Bainvilliers",
-   "deces": "après 1857"
+   "deces": "après 1857",
+   "mariage": "22 juillet 1823 à Bromeilles, Loiret",
+   "note": "Son mariage l'appelle Séverin Victor."
   },
   {
    "sosa": 125,
@@ -2963,6 +3115,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -2971,8 +3127,9 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "naissance": "vers 1801",
-   "deces": "après 1857"
+   "naissance": "21 février 1801",
+   "deces": "après 1857",
+   "mariage": "22 juillet 1823 à Bromeilles, Loiret"
   },
   {
    "sosa": 126,
@@ -2980,6 +3137,10 @@
    "nom": "Boutet",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de décès, Aulnay-la-Rivière, 24 novembre 1856, EC 3492, image 21",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -2992,7 +3153,8 @@
    "naissance": "vers 1796",
    "deces": "24 novembre 1856",
    "lieu_deces": "Aulnay-la-Rivière, Loiret",
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "mariage": "10 novembre 1828 à Aulnay-la-Rivière, Loiret"
   },
   {
    "sosa": 127,
@@ -3000,6 +3162,10 @@
    "nom": "Aussenard",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Aulnay-la-Rivière, 25 juin 1857, EC 3492, images 31 et 32",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -3009,9 +3175,11 @@
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "naissance": "vers 1799",
+   "naissance": "vers 1800",
    "deces": "après 1857",
-   "metier": "Cultivatrice"
+   "metier": "Cultivatrice",
+   "mariage": "10 novembre 1828 à Aulnay-la-Rivière, Loiret",
+   "note": "Son mariage l'appelle Poline."
   },
   {
    "sosa": 160,
@@ -3019,15 +3187,33 @@
    "nom": "Lefèvre",
    "naissance": "vers 1777",
    "deces": "après 1848",
-   "metier": "Rentier",
+   "metier": "Domestique, puis rentier",
    "preuve": "acte",
    "note": "Témoin au mariage de son petit-fils Victor Onézime, en 1848. L'acte le dit grand-père du marié, il porte le même nom.",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 1848, n° 24 (archives de l'Aisne)",
      "url": "https://archives.aisne.fr/ark:/63271/vtad4db40becb6afaab/daogrp/0/53"
     }
    ]
+  },
+  {
+   "sosa": 161,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    }
+   ],
+   "prenoms": "Sophie",
+   "nom": "Roussel",
+   "deces": "après janvier 1826",
+   "note": "Le mariage d'un autre de ses fils, en 1822, écrit Rousselle."
   },
   {
    "sosa": 162,
@@ -3037,6 +3223,10 @@
    "deces": "1842",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    },
     {
      "nom": "Naissance de Marie Louise Claudine Coquelet, Saint-Aubin, 22 août 1795",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
@@ -3061,7 +3251,7 @@
    "lieu_naissance": "Saint-Aubin, Aisne",
    "mariage": "23 avril 1793 à Saint-Aubin",
    "note": "Son baptême l'appelle Antoine, son mariage Gervais. La naissance de sa fille, en 1795, écrit Antoine Gervais.",
-   "metier": "Manouvrier"
+   "metier": "Manouvrier, puis jardinier"
   },
   {
    "sosa": 163,
@@ -3071,6 +3261,10 @@
    "deces": "1854",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 17 janvier 1826, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    },
     {
      "nom": "Naissance de Marie Louise Claudine Coquelet, Saint-Aubin, 22 août 1795",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/129"
@@ -3094,6 +3288,60 @@
    ],
    "lieu_naissance": "Saint-Aubin, Aisne",
    "mariage": "23 avril 1793 à Saint-Aubin"
+  },
+  {
+   "sosa": 164,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    }
+   ],
+   "prenoms": "Antoine, dit Rosalie",
+   "nom": "Fressart",
+   "deces": "après 1822",
+   "metier": "Sabotier"
+  },
+  {
+   "sosa": 165,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    }
+   ],
+   "prenoms": "Rosalie Bonne Chrétienne",
+   "nom": "Lefèvre",
+   "deces": "après 1822"
+  },
+  {
+   "sosa": 166,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Rousselle",
+   "deces": "après 1822",
+   "metier": "Tisserand"
+  },
+  {
+   "sosa": 167,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Aubin, 30 décembre 1822, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    }
+   ],
+   "prenoms": "Marceline",
+   "nom": "Mouy",
+   "deces": "après 1822"
   },
   {
    "sosa": 168,
@@ -3284,6 +3532,62 @@
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
    "mariage": "6 juin 1813 à Saint-Paul-aux-Bois",
    "note": "Les actes écrivent aussi Goudment et Goudemand."
+  },
+  {
+   "sosa": 176,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Alexis",
+   "nom": "Tardieu",
+   "deces": "après juin 1828",
+   "metier": "Manouvrier à Trosly-Loire"
+  },
+  {
+   "sosa": 177,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Marie Élisabeth",
+   "nom": "Berthaut",
+   "deces": "après juin 1828"
+  },
+  {
+   "sosa": 178,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Pierre Alexis",
+   "nom": "Boidart",
+   "deces": "16 juillet 1825",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Manouvrier",
+   "note": "La table des décès l'appelle Pierre Alexis, le mariage de sa fille Alexis."
+  },
+  {
+   "sosa": 179,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Saint-Paul-aux-Bois, 3 juin 1828, n° 31",
+     "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+    }
+   ],
+   "prenoms": "Thérèse",
+   "nom": "Harlé",
+   "deces": "après juin 1828"
   },
   {
    "sosa": 183,
@@ -3728,6 +4032,32 @@
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141803/870:991974:18191:141803/1080/1920"
     }
    ]
+  },
+  {
+   "sosa": 206,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Mortcerf, 12 avril 1838, 5MI3246, vues 115 et 116",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    }
+   ],
+   "prenoms": "Jean François",
+   "nom": "Legros",
+   "deces": "avant avril 1838"
+  },
+  {
+   "sosa": 207,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Mortcerf, 12 avril 1838, 5MI3246, vues 115 et 116",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    }
+   ],
+   "prenoms": "Marie Catherine",
+   "nom": "Sarrazin",
+   "deces": "avant avril 1838"
   },
   {
    "sosa": 208,
@@ -4766,17 +5096,76 @@
    "lieu_naissance": "Césarville-Dossainville, Loiret"
   },
   {
+   "sosa": 248,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Mathurin",
+   "nom": "Boucheny",
+   "deces": "après juillet 1823",
+   "metier": "Cultivateur à Bromeilles"
+  },
+  {
+   "sosa": 249,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Tiret",
+   "deces": "après juillet 1823"
+  },
+  {
+   "sosa": 250,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Étienne",
+   "nom": "Fouquet",
+   "deces": "après juillet 1823",
+   "metier": "Vigneron"
+  },
+  {
+   "sosa": 251,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 22 juillet 1823, 558 O-SUPPL 1 E/11, image 7",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marianne",
+   "nom": "Prévost",
+   "deces": "après juillet 1823"
+  },
+  {
    "sosa": 252,
    "prenoms": "Jacques",
    "nom": "Boutet",
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de décès, Aulnay-la-Rivière, 24 novembre 1856, EC 3492, image 21",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "deces": "avant 1856"
+   "deces": "avant novembre 1828",
+   "metier": "Vigneron"
   },
   {
    "sosa": 253,
@@ -4785,11 +5174,43 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de décès, Aulnay-la-Rivière, 24 novembre 1856, EC 3492, image 21",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
-   "deces": "avant 1856"
+   "deces": "entre 1828 et 1856",
+   "note": "Le mariage de son fils, en 1828, écrit Le Beguet."
+  },
+  {
+   "sosa": 254,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Charles",
+   "nom": "Aussenard",
+   "deces": "après novembre 1828",
+   "metier": "Cultivateur à Aulnay-la-Rivière"
+  },
+  {
+   "sosa": 255,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Aulnay-la-Rivière, 10 novembre 1828, 4 NUM 14/11, image 35",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Françoise",
+   "nom": "Barreau",
+   "deces": "après novembre 1828"
   },
   {
    "sosa": 324,
@@ -9707,10 +10128,22 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/804301/873:888295:14215:804301/1080/1920"
   },
   {
-   "sosa": 50,
-   "titre": "La naissance de Félix Turgeon, à Mortagne",
-   "texte": "Il naît vers 1813, sans doute à Mortagne, dans l'Orne, d'où vient son père. Le nom de sa mère manque encore. Les Archives de l'Orne ne mettent plus leurs registres en ligne avant mars 2027.",
-   "lien": "https://archives.orne.fr/"
+   "sosa": 51,
+   "titre": "Le décès de Pauline Jutteau",
+   "texte": "Elle vit encore à Pontault en août 1874, veuve à cinquante-cinq ans. Elle n'est ni aux J ni aux T des tables de décès de Pontault de 1863 à 1882. Restent les années d'après, et La Queue-en-Brie, où vit son gendre Ernest Chalumeau en 1874.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/735804/873:11983:1029994:178915:735804/1080/1920"
+  },
+  {
+   "sosa": 100,
+   "titre": "Le mariage de Félix Turgeon et Louise Lenfant",
+   "texte": "Cet acte nommerait les parents de Louise Antoinette Lenfant. Leur fils Félix naît à Favières le 12 juin 1813. Le mariage n'est pas aux T de la table de Favières, de septembre 1802 à la fin de 1812. Il est peut-être à Mortagne, d'où vient Félix, mais les Archives de l'Orne ne mettent plus leurs registres en ligne avant mars 2027.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/732524/873:11983:1029994:178726:732524/1080/1920"
+  },
+  {
+   "sosa": 102,
+   "titre": "Le mariage de Jean Pierre Jutteau et Marie Thérèse Legros",
+   "texte": "Cet acte nommerait les parents de Jean Pierre. Il n'est pas dans la table des mariages de Mortcerf de 1813 à 1822. Un Jean Pierre Jutteau y épouse Flodoberte Adélaïde Maurice en 1813 : on ne sait pas si c'est lui. Marie Thérèse est née à Crèvecœur, dont les registres ne sont pas lus.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/732991/873:11983:1029997:178752:732991/1080/1920"
   },
   {
    "sosa": 484,
@@ -10017,6 +10450,14 @@
   "Nancray-sur-Rimarde": [
    48.0661,
    2.3239
+  ],
+  "Trosly-Loire": [
+   49.5167,
+   3.2298
+  ],
+  "Crèvecœur-en-Brie": [
+   48.7578,
+   2.9143
   ]
  },
  "actes": [
@@ -12942,6 +13383,86 @@
    "dit": "Le curé de Ramoulu écrit à celui de Gollainville que les bans sont publiés. Il nomme lui aussi Charles Bonleu, manouvrier, et Marie Chaline, et souhaite « une bonne et heureuse année ». Archives du Loiret, cote 625 O-SUPPL GG/2, image 71.",
    "fichier": "actes/1734-01-06-certificat-cisse-bonleu-ramoulu.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "30 décembre 1822",
+   "titre": "Mariage d'Antoine Timothée Fressart et Marguerite Euphrasine Rousselle",
+   "commune": "Saint-Aubin",
+   "dit": "Il est sabotier, fils d'Antoine Fressart, dit Rosalie, sabotier, et de Rosalie Bonne Chrétienne Lefèvre. L'acte lui donne vingt-deux ans et trois mois. Elle a vingt-quatre ans et demi, elle est née le 3 thermidor an VI, le 21 juillet 1798. Elle est la fille de Charles Rousselle, tisserand, et de Marceline Mouy. Les quatre parents sont là. Le marié signe, la mariée ne sait pas signer. Archives de l'Aisne, cote 5Mi0189, vues 109 et 110, acte n° 6.",
+   "fichier": "actes/1822-12-30-mariage-fressart-rousselle-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+  },
+  {
+   "date": "17 janvier 1826",
+   "titre": "Mariage de Joseph Victor Lefèvre et Marie Louise Claudine Coquelet",
+   "commune": "Saint-Aubin",
+   "dit": "Il est tisseur en coton, né le 12 thermidor an VI, le 30 juillet 1798. Il est le fils de Pierre Éloi Lefèvre, domestique, et de Sophie Roussel. Elle est la fille d'Antoine Gervais Coquelet, jardinier, et de Prudencienne Mouy. Les quatre parents sont là. Un oncle du marié, Victor Joachim Lefèvre, est garde particulier dans l'Oise. La mariée ne sait pas signer. Archives de l'Aisne, cote 5Mi0189, vue 165, acte n° 2.",
+   "fichier": "actes/1826-01-17-mariage-lefevre-coquelet-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+  },
+  {
+   "date": "3 juin 1828",
+   "titre": "Mariage d'Alexis Ferdinand Tardieu et Julie Hyacinthe Boidart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est manouvrier, né à Trosly-Loire le 26 ventôse an VIII, le 17 mars 1800, fils d'Alexis Tardieu, manouvrier, et de Marie Élisabeth Berthaut. Elle est née à Saint-Paul-aux-Bois le 10 brumaire an X, le 1er novembre 1801. Son père, Alexis Boidart, manouvrier, y est mort le 16 juillet 1825. Sa mère est Thérèse Harlé. Les mariés, le père et les deux mères ne savent pas signer. La table des mariages dit le 12 juin, l'acte dit le 3. Archives de l'Aisne, cote 5Mi0190, vues 80 et 81, acte n° 31.",
+   "fichier": "actes/1828-06-03-mariage-tardieu-boidart-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+  },
+  {
+   "date": "22 juillet 1823",
+   "titre": "Mariage de Séverin Victor Boucheny et Marie Michelle Fouquet",
+   "commune": "Bromeilles",
+   "dit": "Il est cultivateur, né le 3 germinal an VIII, le 24 mars 1800, fils de Mathurin Boucheny, cultivateur, et de Geneviève Tiret, de Bromeilles. Elle est née le 2 ventôse an IX, le 21 février 1801, et vit au hameau de Bainvilliers. Elle est la fille d'Étienne Fouquet, vigneron, et de Marianne Prévost. Les quatre parents sont là. Un oncle du marié, Victor Boucheny, est cultivateur à Gironville, en Seine-et-Marne. Archives du Loiret, cote 558 O-SUPPL 1 E/11, image 7, acte n° 8.",
+   "fichier": "actes/1823-07-22-mariage-boucheny-fouquet-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 novembre 1828",
+   "titre": "Mariage d'Étienne Pierre Boutet et Apolline Aussenard",
+   "commune": "Aulnay-la-Rivière",
+   "dit": "Il a trente-deux ans. Il est le fils de feu Jacques Boutet, vigneron, et de Catherine Le Beguet, présente. Elle a vingt-huit ans, l'acte l'appelle Poline. Elle est la fille de Charles Aussenard, cultivateur à Aulnay, et de Françoise Barreau, présents tous les deux. Ses frères Étienne, vigneron, et Aimé, tonnelier, sont témoins. Archives du Loiret, cote 4 NUM 14/11, image 35.",
+   "fichier": "actes/1828-11-10-mariage-boutet-aussenard-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "8 septembre 1838",
+   "titre": "Mariage de Félix Rémi Louis Turgeon et Pauline Caroline Jutteau",
+   "commune": "Mortcerf",
+   "dit": "Il a vingt-cinq ans, il est manouvrier à Favières, fils de Félix Turgeon, tisserand, et de feue Louise Antoinette Lenfant. Elle a dix-neuf ans et vit chez son père, Jean Pierre Jutteau, manouvrier à Mortcerf. Sa mère, Marie Thérèse Legros, y est morte le 12 avril précédent. Les frères des mariés, Arsène Pierre Adolphe Turgeon et Romain Victor Jutteau, sont témoins. La mariée et son père ne savent pas signer. Archives de Seine-et-Marne, cote 5MI3246, vue 125, à gauche.",
+   "fichier": "actes/1838-09-08-mariage-turgeon-jutteau-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+  },
+  {
+   "date": "12 avril 1838",
+   "titre": "Décès de Marie Thérèse Legros",
+   "commune": "Mortcerf",
+   "dit": "Elle meurt chez elle, au Vieux Château, à Mortcerf, à six heures du matin. Elle a quarante-neuf ans, elle est née à Crèvecœur. Elle est la fille de Jean François Legros et de Marie Catherine Sarrazin, morts tous les deux, et la femme de Jean Pierre Jutteau, manouvrier, quarante-six ans. Archives de Seine-et-Marne, cote 5MI3246, vues 115 et 116, acte n° 12.",
+   "fichier": "actes/1838-04-12-deces-legros-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+  },
+  {
+   "date": "4 mai 1819",
+   "titre": "Naissance de Pauline Caroline Jutteau",
+   "commune": "Mortcerf",
+   "dit": "Son père, Jean Pierre Jutteau, manouvrier à Mortcerf, vingt-sept ans, la déclare le 5 mai et la dit née la veille au soir. Sa mère est Marie Thérèse Legros. Deux cordonniers, Claude et Hubert Renard, sont témoins. Archives de Seine-et-Marne, cote 5MI3244, vue 166, à droite.",
+   "fichier": "actes/1819-05-04-naissance-jutteau-pauline-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+  },
+  {
+   "date": "12 juin 1813",
+   "titre": "Naissance de Félix Rémi Louis Turgeon",
+   "commune": "Favières",
+   "dit": "Son père, Félix Turgeon, tisserand, trente-cinq ans, le déclare le dimanche 13 juin et le dit né la veille à une heure du matin. Sa mère est Louise Antoinette Lenfant. Le père signe. Archives de Seine-et-Marne, cote 5MI5138, vue 83, à droite.",
+   "fichier": "actes/1813-06-12-naissance-turgeon-felix-favieres.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
+  },
+  {
+   "date": "16 août 1874",
+   "titre": "Décès de Félix Rémi Louis Turgeon",
+   "commune": "Pontault-Combault",
+   "dit": "Cantonnier, il meurt chez lui, à Pontault, à cinq heures du soir, à soixante et un ans. Il est né à Favières le 12 juin 1813, fils de Félix Turgeon et de Louise Lenfant, morts à Favières. Sa femme, Pauline Caroline Jutteau, cinquante-cinq ans, vit à Pontault. Son gendre Ernest Chalumeau, manouvrier à La Queue-en-Brie, déclare le décès. Archives de Seine-et-Marne, cote 5MI6687, vue 67, à gauche, acte n° 33.",
+   "fichier": "actes/1874-08-16-deces-turgeon-felix-pontault.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
   }
  ],
  "faits": [
@@ -14013,6 +14534,66 @@
      "legende": "Mariage de Jean Pierre Eustache Poittevin et Marie Élisabeth Marguerite Nouvian, 30 avril 1811",
      "credit": "Archives départementales de l'Aisne, vues 70 et 71, acte n° 22",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
+    },
+    {
+     "sosa": 82,
+     "titre": "Un sabotier épouse une fille de tisserand",
+     "texte": "Antoine Timothée Fressart, sabotier comme son père, épouse Marguerite Euphrasine Rousselle à Saint-Aubin le 30 décembre 1822. Leurs quatre parents sont là. Le père du marié, Antoine, est dit Rosalie, le prénom de sa femme.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents. L'année de naissance du marié est surchargée.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Timothée Fressart et Marguerite Euphrasine Rousselle",
+       "date": "1822-12-30",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vues 109 et 110, acte n° 6",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+      }
+     ],
+     "cle": "un-sabotier-epouse-une-fille-de-tisserand",
+     "image": "actes/1822-12-30-mariage-fressart-rousselle-saint-aubin.png",
+     "legende": "Mariage d'Antoine Timothée Fressart et Marguerite Euphrasine Rousselle, 30 décembre 1822",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0189, vues 109 et 110, acte n° 6",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/109"
+    },
+    {
+     "sosa": 80,
+     "titre": "Joseph Lefèvre épouse la fille d'un jardinier",
+     "texte": "Joseph Victor Lefèvre, tisseur en coton, épouse Marie Louise Claudine Coquelet à Saint-Aubin le 17 janvier 1826. Il a vingt-sept ans, elle en a trente. Son père est domestique, celui de la mariée est jardinier.",
+     "confiance": 95,
+     "pourquoi": "Les noms des mariés et des quatre parents se lisent bien. L'acte de 1848 l'appelle Joseph Éloi, mais nomme la même femme.",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Victor Lefèvre et Marie Louise Claudine Coquelet",
+       "date": "1826-01-17",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 165, acte n° 2",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+      }
+     ],
+     "cle": "joseph-lefevre-epouse-la-fille-d-un-jardinier",
+     "image": "actes/1826-01-17-mariage-lefevre-coquelet-saint-aubin.png",
+     "legende": "Mariage de Joseph Victor Lefèvre et Marie Louise Claudine Coquelet, 17 janvier 1826",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0189, vue 165, acte n° 2",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta35b8f2c8a9450ee3/dao/0/165"
+    },
+    {
+     "sosa": 88,
+     "titre": "Alexis Tardieu vient de Trosly-Loire se marier",
+     "texte": "Alexis Ferdinand Tardieu, manouvrier né à Trosly-Loire, épouse Julie Hyacinthe Boidart à Saint-Paul-aux-Bois le 3 juin 1828. Le père de la mariée est mort trois ans plus tôt. Les mariés et leurs parents présents ne savent pas signer.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien. La table des mariages donne le 12 juin, l'acte écrit le troisième jour du mois.",
+     "sources": [
+      {
+       "document": "Mariage d'Alexis Ferdinand Tardieu et Julie Hyacinthe Boidart",
+       "date": "1828-06-03",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vues 80 et 81, acte n° 31",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
+      }
+     ],
+     "cle": "alexis-tardieu-vient-de-trosly-loire-se-marier",
+     "image": "actes/1828-06-03-mariage-tardieu-boidart-saint-paul-aux-bois.png",
+     "legende": "Mariage d'Alexis Ferdinand Tardieu et Julie Hyacinthe Boidart, 3 juin 1828",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vues 80 et 81, acte n° 31",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/80"
     }
    ]
   },
@@ -18304,6 +18885,104 @@
      "legende": "Mariage de Denis Cisse et Catherine Bonleu, 11 janvier 1734",
      "credit": "Archives départementales du Loiret, cote 625 O-SUPPL GG/2, image 70, à droite",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 124,
+     "titre": "Les Boucheny et les Fouquet se marient à Bromeilles",
+     "texte": "Séverin Victor Boucheny, cultivateur, épouse Marie Michelle Fouquet, du hameau de Bainvilliers, le 22 juillet 1823. Il a vingt-trois ans, elle en a vingt-deux. Leur fils Pierre Vincent naît à Bainvilliers six ans plus tard.",
+     "confiance": 96,
+     "pourquoi": "L'acte se lit bien, il donne les deux dates de naissance et les quatre parents.",
+     "sources": [
+      {
+       "document": "Mariage de Séverin Victor Boucheny et Marie Michelle Fouquet",
+       "date": "1823-07-22",
+       "archives": "Archives départementales du Loiret, cote 558 O-SUPPL 1 E/11, image 7, acte n° 8",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "les-boucheny-et-les-fouquet-se-marient-a-bromeilles",
+     "image": "actes/1823-07-22-mariage-boucheny-fouquet-bromeilles.png",
+     "legende": "Mariage de Séverin Victor Boucheny et Marie Michelle Fouquet, 22 juillet 1823",
+     "credit": "Archives départementales du Loiret, cote 558 O-SUPPL 1 E/11, image 7, acte n° 8",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 127,
+     "titre": "Apolline Aussenard se marie devant ses deux frères",
+     "texte": "Étienne Pierre Boutet épouse Apolline Aussenard à Aulnay-la-Rivière le 10 novembre 1828. Les deux frères de la mariée, un vigneron et un tonnelier, sont témoins. Le père du marié est déjà mort.",
+     "confiance": 94,
+     "pourquoi": "L'acte et la table des mariages donnent le même couple. L'acte écrit Poline, la table Pauline.",
+     "sources": [
+      {
+       "document": "Mariage d'Étienne Pierre Boutet et Apolline Aussenard",
+       "date": "1828-11-10",
+       "archives": "Archives départementales du Loiret, cote 4 NUM 14/11, image 35",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "apolline-aussenard-se-marie-devant-ses-deux-freres",
+     "image": "actes/1828-11-10-mariage-boutet-aussenard-aulnay.png",
+     "legende": "Mariage d'Étienne Pierre Boutet et Apolline Aussenard, 10 novembre 1828",
+     "credit": "Archives départementales du Loiret, cote 4 NUM 14/11, image 35",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 51,
+     "titre": "Pauline Jutteau se marie à dix-neuf ans",
+     "texte": "Pauline Caroline Jutteau épouse Félix Rémi Louis Turgeon à Mortcerf, son village, le 8 septembre 1838. Sa mère est morte cinq mois plus tôt, au Vieux Château. Le frère de chaque marié est témoin.",
+     "confiance": 97,
+     "pourquoi": "L'acte de mariage, le décès de la mère et la naissance de Pauline se lisent bien et nomment les mêmes parents.",
+     "sources": [
+      {
+       "document": "Mariage de Félix Rémi Louis Turgeon et Pauline Caroline Jutteau",
+       "date": "1838-09-08",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3246, vue 125, à gauche",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+      },
+      {
+       "document": "Décès de Marie Thérèse Legros",
+       "date": "1838-04-12",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3246, vues 115 et 116, acte n° 12",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+      },
+      {
+       "document": "Naissance de Pauline Caroline Jutteau",
+       "date": "1819-05-04",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3244, vue 166, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139905/870:991974:18339:139905/1080/1920"
+      }
+     ],
+     "cle": "pauline-jutteau-se-marie-a-dix-neuf-ans",
+     "image": "actes/1838-09-08-mariage-turgeon-jutteau-mortcerf.png",
+     "legende": "Mariage de Félix Rémi Louis Turgeon et Pauline Caroline Jutteau, 8 septembre 1838",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3246, vue 125, à gauche",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139907/870:991974:18339:139907/1080/1920"
+    },
+    {
+     "sosa": 50,
+     "titre": "Félix Turgeon meurt à Pontault en 1874",
+     "texte": "Cantonnier à Pontault, il meurt chez lui le 16 août 1874, à soixante et un ans. Sa femme Pauline vit encore. Son gendre Ernest Chalumeau, manouvrier à La Queue-en-Brie, déclare le décès. L'acte le dit né à Favières le 12 juin 1813, et son acte de naissance donne le même jour.",
+     "confiance": 98,
+     "pourquoi": "Les deux actes se lisent bien et donnent la même date et les mêmes parents.",
+     "sources": [
+      {
+       "document": "Décès de Félix Rémi Louis Turgeon",
+       "date": "1874-08-16",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI6687, vue 67, à gauche, acte n° 33",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
+      },
+      {
+       "document": "Naissance de Félix Rémi Louis Turgeon",
+       "date": "1813-06-12",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI5138, vue 83, à droite",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/141799/870:991974:18191:141799/1080/1920"
+      }
+     ],
+     "cle": "felix-turgeon-meurt-a-pontault-en-1874",
+     "image": "actes/1874-08-16-deces-turgeon-felix-pontault.png",
+     "legende": "Décès de Félix Rémi Louis Turgeon, 16 août 1874",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI6687, vue 67, à gauche, acte n° 33",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/143348/870:991974:18398:143348/1080/1920"
     }
    ]
   },
