@@ -5019,7 +5019,7 @@
    ],
    "metier": "Cultivateur, puis vigneron",
    "naissance": "1763",
-   "lieu_naissance": "Charmont, Loiret",
+   "lieu_naissance": "Charmont-en-Beauce, Loiret",
    "deces": "22 août 1833",
    "lieu_deces": "Léouville, Loiret",
    "mariage": "2 décembre 1794 à Léouville, Loiret",
@@ -7643,7 +7643,7 @@
    "nom": "Sagot",
    "metier": "Manouvrier à Charmont",
    "deces": "avant décembre 1794",
-   "lieu_deces": "Charmont, Loiret"
+   "lieu_deces": "Charmont-en-Beauce, Loiret"
   },
   {
    "sosa": 465,
@@ -7657,7 +7657,7 @@
    "prenoms": "Marie Geneviève",
    "nom": "Chaumette",
    "deces": "avant décembre 1794",
-   "lieu_deces": "Charmont, Loiret",
+   "lieu_deces": "Charmont-en-Beauce, Loiret",
    "note": "Le mariage de son fils écrit Chomette."
   },
   {
@@ -7685,6 +7685,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Léouville, 2 frimaire an XIV, n° 1, 4 NUM 181/6, image 9",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Léouville, 12 frimaire an III (2 décembre 1794), n° 1, 4 NUM 181/2, images 5 et 6",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -7695,13 +7699,26 @@
    ],
    "prenoms": "Marie Anne",
    "nom": "Beauvallet",
-   "naissance": "vers 1731",
-   "deces": "après juillet 1794"
+   "naissance": "vers 1732",
+   "deces": "22 novembre 1805",
+   "lieu_deces": "Léouville, Loiret"
   },
   {
    "sosa": 468,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, Guignonville, 19 novembre 1734, 307 O-SUPPL GG/7, image 59",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Guignonville, 8 janvier 1757, 307 O-SUPPL GG/8, image 86",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Guignonville, 10 thermidor an XII, n° 8, 307 O-SUPPL 1 E/2, image 4",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -7713,14 +7730,29 @@
    ],
    "prenoms": "Louis Jacques",
    "nom": "Beaufort",
-   "naissance": "vers 1734",
+   "naissance": "novembre 1734",
    "metier": "Manouvrier, puis cultivateur à Onville",
-   "deces": "après octobre 1798"
+   "deces": "29 juillet 1804",
+   "lieu_naissance": "Guignonville, Loiret",
+   "lieu_deces": "Guignonville, Loiret",
+   "mariage": "8 janvier 1757 à Guignonville, Loiret"
   },
   {
    "sosa": 469,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, Guignonville, 15 mai 1732, 307 O-SUPPL GG/7, image 51",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Guignonville, 8 janvier 1757, 307 O-SUPPL GG/8, image 86",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Guignonville, 10 thermidor an XII, n° 8, 307 O-SUPPL 1 E/2, image 4",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -7728,14 +7760,28 @@
    ],
    "prenoms": "Geneviève",
    "nom": "Heursin",
-   "naissance": "vers 1733",
-   "deces": "après décembre 1793",
-   "note": "La table des mariages de Guignonville écrit Ursin."
+   "naissance": "15 mai 1732",
+   "deces": "après juillet 1804",
+   "note": "Son baptême et son mariage l'appellent Ursin.",
+   "lieu_naissance": "Guignonville, Loiret",
+   "mariage": "8 janvier 1757 à Guignonville, Loiret"
   },
   {
    "sosa": 470,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, Charmont-en-Beauce, 10 février 1732, 338 O-SUPPL GG/3, image 276",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de leur fille Geneviève, Charmont-en-Beauce, 24 novembre 1767, 338 O-SUPPL GG/3, image 475",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Léouville, 1er fructidor an XI, n° 4, 4 NUM 181/6, image 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -7743,14 +7789,28 @@
    ],
    "prenoms": "Charles",
    "nom": "Malbranche",
-   "naissance": "vers 1731",
-   "metier": "Manouvrier à Léouville",
-   "deces": "après décembre 1793"
+   "naissance": "10 février 1732",
+   "metier": "Manouvrier, puis cultivateur à Léouville",
+   "deces": "19 août 1803",
+   "lieu_naissance": "Charmont-en-Beauce, Loiret",
+   "lieu_deces": "Léouville, Loiret"
   },
   {
    "sosa": 471,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de baptême, Charmont-en-Beauce, janvier 1745, 338 O-SUPPL GG/3, image 327",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de leur fils Jean, Charmont-en-Beauce, 20 janvier 1770, 338 O-SUPPL GG/3, image 494",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Léouville, 1er fructidor an XI, n° 4, 4 NUM 181/6, image 3",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Léouville, 3 décembre 1793, n° 1, 4 NUM 181/2, images 2 et 3",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -7758,8 +7818,9 @@
    ],
    "prenoms": "Marie Thérèse",
    "nom": "Boudard",
-   "naissance": "vers 1743",
-   "deces": "après décembre 1793"
+   "naissance": "janvier 1745",
+   "deces": "après août 1803",
+   "lieu_naissance": "Charmont-en-Beauce, Loiret"
   },
   {
    "sosa": 472,
@@ -7926,13 +7987,24 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême, Ramoulu, 18 juillet 1734, 380 O-SUPPL GG/3, image 34",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Manchecourt, 12 messidor an IX, n° 11, 428 O-SUPPL 1 E/1, image 4",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Manchecourt, 28 janvier 1788, 428 O-SUPPL GG/2, images 41 et 42",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
    "prenoms": "Charlotte",
    "nom": "Bizouerne",
-   "deces": "après janvier 1788"
+   "deces": "1er juillet 1801",
+   "naissance": "18 juillet 1734",
+   "lieu_naissance": "Ramoulu, Loiret",
+   "lieu_deces": "Manchecourt, Loiret"
   },
   {
    "sosa": 482,
@@ -8306,6 +8378,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bromeilles, 26 juillet 1763, 558 O-SUPPL GG/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Bromeilles, 29 mars 1769, 558 O-SUPPL GG/6, image 47",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Bromeilles, 14 brumaire an V, n° 2, 558 O-SUPPL 1 E/3, image 26",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
@@ -8313,12 +8397,23 @@
    "prenoms": "Vincent",
    "nom": "Tiret",
    "metier": "Cultivateur à Bromeilles",
-   "deces": "après octobre 1796"
+   "deces": "3 novembre 1796",
+   "naissance": "vers 1731",
+   "lieu_deces": "Bromeilles, Loiret",
+   "mariage": "26 juillet 1763 à Bromeilles, Loiret"
   },
   {
    "sosa": 499,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 26 juillet 1763, 558 O-SUPPL GG/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de décès, Bromeilles, 14 brumaire an V, n° 2, 558 O-SUPPL 1 E/3, image 26",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
     {
      "nom": "Acte de mariage, Bromeilles, 6 brumaire an V (27 octobre 1796), 558 O-SUPPL 1 E/2, image 2",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -8326,7 +8421,8 @@
    ],
    "prenoms": "Edmée",
    "nom": "Filleau",
-   "deces": "après octobre 1796"
+   "deces": "après octobre 1796",
+   "mariage": "26 juillet 1763 à Bromeilles, Loiret"
   },
   {
    "sosa": 500,
@@ -9556,6 +9652,181 @@
    "note": "L'arbre la fait mourir en 1765. Le mariage de sa fille, le 11 janvier 1763, la dit déjà morte."
   },
   {
+   "sosa": 936,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 8 janvier 1757, 307 O-SUPPL GG/8, image 86",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Guignonville, 19 novembre 1734, 307 O-SUPPL GG/7, image 59",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Guignonville, 10 janvier 1719, 307 O-SUPPL GG/6, image 45",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Beaufort",
+   "deces": "après janvier 1757",
+   "metier": "Vigneron et tonnelier à Onville",
+   "mariage": "10 janvier 1719 à Guignonville, Loiret"
+  },
+  {
+   "sosa": 937,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 8 janvier 1757, 307 O-SUPPL GG/8, image 86",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Guignonville, 19 novembre 1734, 307 O-SUPPL GG/7, image 59",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Guignonville, 10 janvier 1719, 307 O-SUPPL GG/6, image 45",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Barbe",
+   "nom": "Foucher",
+   "mariage": "10 janvier 1719 à Guignonville, Loiret"
+  },
+  {
+   "sosa": 938,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 8 janvier 1757, 307 O-SUPPL GG/8, image 86",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Guignonville, 15 mai 1732, 307 O-SUPPL GG/7, image 51",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Ursin",
+   "deces": "après janvier 1757",
+   "metier": "Vigneron à Guignonville",
+   "mariage": "17 janvier 1730 à Guignonville, Loiret"
+  },
+  {
+   "sosa": 939,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 8 janvier 1757, 307 O-SUPPL GG/8, image 86",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de baptême, Guignonville, 15 mai 1732, 307 O-SUPPL GG/7, image 51",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Renard",
+   "deces": "avant janvier 1757",
+   "mariage": "17 janvier 1730 à Guignonville, Loiret"
+  },
+  {
+   "sosa": 940,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Charmont-en-Beauce, 10 février 1732, 338 O-SUPPL GG/3, image 276",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Charmont-en-Beauce, 10 juillet 1764, 338 O-SUPPL GG/3, image 450",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de leur fille Geneviève, Charmont-en-Beauce, 24 novembre 1767, 338 O-SUPPL GG/3, image 475",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Malbranche",
+   "naissance": "vers 1696",
+   "deces": "juillet 1764",
+   "lieu_deces": "Charmont-en-Beauce, Loiret",
+   "metier": "Manouvrier au hameau d'Armerville"
+  },
+  {
+   "sosa": 941,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Charmont-en-Beauce, 10 février 1732, 338 O-SUPPL GG/3, image 276",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de leur fille Geneviève, Charmont-en-Beauce, 24 novembre 1767, 338 O-SUPPL GG/3, image 475",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Boisset",
+   "deces": "après novembre 1767"
+  },
+  {
+   "sosa": 942,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Charmont-en-Beauce, janvier 1745, 338 O-SUPPL GG/3, image 327",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Charmont-en-Beauce, 13 décembre 1768, 338 O-SUPPL GG/3, image 484",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de leur fils Jean, Charmont-en-Beauce, 20 janvier 1770, 338 O-SUPPL GG/3, image 494",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Boudard",
+   "naissance": "vers 1712",
+   "deces": "12 décembre 1768",
+   "lieu_deces": "Charmont-en-Beauce, Loiret",
+   "metier": "Vigneron, puis manouvrier à Charmont"
+  },
+  {
+   "sosa": 943,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Charmont-en-Beauce, janvier 1745, 338 O-SUPPL GG/3, image 327",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Charmont-en-Beauce, 13 décembre 1768, 338 O-SUPPL GG/3, image 484",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte de mariage de leur fils Jean, Charmont-en-Beauce, 20 janvier 1770, 338 O-SUPPL GG/3, image 494",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Thérèse",
+   "nom": "Bonleu",
+   "deces": "après décembre 1768"
+  },
+  {
    "sosa": 944,
    "prenoms": "Michel",
    "nom": "Barre",
@@ -9696,6 +9967,33 @@
     }
    ],
    "deces": "avant le 12 janvier 1751"
+  },
+  {
+   "sosa": 962,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Ramoulu, 18 juillet 1734, 380 O-SUPPL GG/3, image 34",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Gabriel",
+   "nom": "Bizouerne",
+   "metier": "Manœuvrier à Ramoulu",
+   "deces": "après juillet 1734"
+  },
+  {
+   "sosa": 963,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de baptême, Ramoulu, 18 juillet 1734, 380 O-SUPPL GG/3, image 34",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Charlotte",
+   "nom": "Simon",
+   "deces": "après juillet 1734"
   },
   {
    "sosa": 968,
@@ -10172,6 +10470,70 @@
    ],
    "note": "Elle est déjà morte en 1758. Les années de naissance et de décès viennent de l'arbre.",
    "mariage": "11 janvier 1734 à Gollainville (Orveau-Bellesauve)"
+  },
+  {
+   "sosa": 996,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 26 juillet 1763, 558 O-SUPPL GG/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Bromeilles, 29 mars 1769, 558 O-SUPPL GG/6, image 47",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Tiret",
+   "naissance": "vers 1701",
+   "deces": "mars 1769",
+   "lieu_deces": "Bromeilles, Loiret",
+   "metier": "Laboureur à Bromeilles"
+  },
+  {
+   "sosa": 997,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 26 juillet 1763, 558 O-SUPPL GG/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "nom": "Acte d'inhumation, Bromeilles, 29 mars 1769, 558 O-SUPPL GG/6, image 47",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Cécile",
+   "nom": "Valier",
+   "deces": "après mars 1769"
+  },
+  {
+   "sosa": 998,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 26 juillet 1763, 558 O-SUPPL GG/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Laurent",
+   "nom": "Filleau",
+   "deces": "après juillet 1763",
+   "metier": "Manouvrier à Bromeilles"
+  },
+  {
+   "sosa": 999,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Bromeilles, 26 juillet 1763, 558 O-SUPPL GG/6, image 6",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Anne",
+   "nom": "Refort",
+   "deces": "avant juillet 1763"
   },
   {
    "sosa": 1020,
@@ -11112,6 +11474,73 @@
    "note": "Le mariage de sa fille l'appelle Geneviève. Les années de naissance et de décès viennent de l'arbre."
   },
   {
+   "sosa": 1874,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte de baptême où Barbe Foucher est marraine, Guignonville, août 1718, 307 O-SUPPL GG/6, image 43",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Foucher",
+   "metier": "Vigneron à Onville",
+   "deces": "après août 1718",
+   "note": "Un baptême de 1718 nomme Barbe Foucher, fille de Jean Foucher d'Onville. Barbe se marie cinq mois plus tard dans le même village, mais son mariage ne nomme pas ses parents."
+  },
+  {
+   "sosa": 1876,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Jacques",
+   "nom": "Ursin",
+   "deces": "avant janvier 1730"
+  },
+  {
+   "sosa": 1877,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Marlet",
+   "deces": "avant janvier 1730"
+  },
+  {
+   "sosa": 1878,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Renard",
+   "deces": "après janvier 1730",
+   "metier": "Vigneron à Guignonville"
+  },
+  {
+   "sosa": 1879,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Charlotte",
+   "nom": "Genty"
+  },
+  {
    "sosa": 1888,
    "prenoms": "Michel",
    "nom": "Barre",
@@ -11803,6 +12232,20 @@
    "note": "Il manque l'acte qui dit que Germain Dorbais, marié à Marie Radegonde Maudier, est le fils de Jacques Dorbais et d'Anne Bourbonneux. Son baptême, vers 1736 à Villegruis, tombe dans un trou des registres en ligne, de 1731 à 1755."
   },
   {
+   "sosa": 3756,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Acte de mariage, Guignonville, 17 janvier 1730, 307 O-SUPPL GG/7, image 44",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    }
+   ],
+   "prenoms": "Jacques",
+   "nom": "Renard",
+   "deces": "après janvier 1730",
+   "note": "Le mariage de 1730 l'appelle l'aïeul de la mariée. Il porte le nom du père de la mariée, mais l'acte ne dit pas de quel côté il est."
+  },
+  {
    "sosa": 3782,
    "prenoms": "Pierre",
    "nom": "Le Gouas",
@@ -11971,6 +12414,24 @@
    "sosa": 1020,
    "titre": "Les Barreau et les Laperche avant 1753",
    "texte": "Charles Barreau est né vers 1734 et Élisabeth Laperche vers 1732, sans doute à Batilly-en-Gâtinais. Leurs baptêmes et les mariages de leurs parents ne sont pas encore cherchés.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 470,
+   "titre": "Le mariage de Charles Malbranche et Marie Thérèse Boudard",
+   "texte": "Leur mariage se place entre 1761 et 1770, mais il n'est pas dans les registres de Charmont-en-Beauce de ces années. Il peut être à Léouville ou dans un village voisin.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 480,
+   "titre": "Les parents de Michel Villain",
+   "texte": "Son mariage avec Charlotte Bizouerne les nommerait. Il n'est pas à Ramoulu de 1753 à avril 1759. Les années suivantes restent à lire.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 936,
+   "titre": "Les parents de Pierre Beaufort",
+   "texte": "Un certificat du curé de Guignonville, en 1748, cite un Pierre Beaufort, fils d'Étienne Beaufort et de Joachine Hautin. Rien ne prouve encore que c'est le mari de Barbe Foucher.",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
@@ -12298,6 +12759,10 @@
   "Batilly-en-Gâtinais": [
    48.0897,
    2.3836
+  ],
+  "Charmont-en-Beauce": [
+   48.228,
+   2.106
   ]
  },
  "actes": [
@@ -15798,6 +16263,166 @@
    "commune": "Aulnay-la-Rivière",
    "dit": "Françoise, Marie Madeleine et Marie Edmée naissent et sont baptisées le 21 janvier. Elles sont enterrées ensemble le lendemain, à un jour. Leur père, Jacques Boutet, est garçon meunier, leur mère est Catherine Lebègue. Le parrain de Françoise est François Aussenard. Archives du Loiret, cote 400 O-SUPPL GG/6, image 53.",
    "fichier": "actes/1784-01-21-baptemes-inhumation-triplees-boutet-aulnay.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "1er juillet 1801",
+   "titre": "Décès de Charlotte Bizouerne",
+   "commune": "Manchecourt",
+   "dit": "Elle a soixante-sept ans, elle est née à Ramoulu, elle est veuve de Michel Villain. Ses fils Michel et Pierre Villain déclarent le décès et signent. Archives du Loiret, cote 428 O-SUPPL 1 E/1, décès de l'an IX, image 4, acte n° 11.",
+   "fichier": "actes/1801-07-01-deces-bizouerne-charlotte-manchecourt.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "18 juillet 1734",
+   "titre": "Baptême de Charlotte Bizouerne",
+   "commune": "Ramoulu",
+   "dit": "Elle est née le jour même. Son père est Gabriel Bizouarne, manœuvrier, sa mère est Charlotte Simon. Le parrain est Claude Perrault, la marraine Simonne Bizouarne, veuve de Jean Minier. Archives du Loiret, cote 380 O-SUPPL GG/3, image 34.",
+   "fichier": "actes/1734-07-18-bapteme-bizouerne-charlotte-ramoulu.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 août 1803",
+   "titre": "Décès de Charles Malbranche",
+   "commune": "Léouville",
+   "dit": "Il a soixante et onze ans, il est né à Charmont, il est cultivateur et mari de Thérèse Boudard. Son neveu Pierre Rousseau et son beau-frère Jean Boudard, cultivateur à Charmont, déclarent le décès. Archives du Loiret, cote 4 NUM 181/6, image 3, acte n° 4.",
+   "fichier": "actes/1803-08-19-deces-malbranche-charles-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 février 1732",
+   "titre": "Baptême de Charles Malbranche",
+   "commune": "Charmont-en-Beauce",
+   "dit": "Il est né le jour même. Il est le fils de Nicolas Malbranche et de Marie Boisset. Le parrain est Charles Rousseau, la marraine Étiennette Chaumette. Archives du Loiret, cote 338 O-SUPPL GG/3, image 276.",
+   "fichier": "actes/1732-02-10-bapteme-malbranche-charles-charmont.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 juillet 1764",
+   "titre": "Inhumation de Nicolas Malbranche",
+   "commune": "Charmont-en-Beauce",
+   "dit": "Il est mort la nuit précédente, à environ soixante-huit ans. Ses fils Nicolas, Barthélemy, Alexis et Pierre sont là. Archives du Loiret, cote 338 O-SUPPL GG/3, image 450.",
+   "fichier": "actes/1764-07-10-inhumation-malbranche-nicolas-charmont.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "24 novembre 1767",
+   "titre": "Mariage de Louis Godeau et Geneviève Malbranche",
+   "commune": "Charmont-en-Beauce",
+   "dit": "Louis Godeau est meunier et veuf. Geneviève est la fille de feu Nicolas Malbranche, manouvrier au hameau d'Armerville, et de Marie Boisette, qui est là. Ses cinq frères aussi : Nicolas, Barthélemy, Charles, Alexis et Pierre. Archives du Loiret, cote 338 O-SUPPL GG/3, image 475.",
+   "fichier": "actes/1767-11-24-mariage-godeau-malbranche-charmont.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "16 janvier 1745",
+   "titre": "Baptême de Thérèse Boudard",
+   "commune": "Charmont-en-Beauce",
+   "dit": "Elle est née le jour même. Son père est Jean Boudard, vigneron, sa mère est Thérèse Bonleu. Le parrain est Pierre Bouvard, la marraine Élisabeth Jeanne Bonleu. L'écriture est difficile et le jour est à relire. Archives du Loiret, cote 338 O-SUPPL GG/3, image 327.",
+   "fichier": "actes/1745-01-16-bapteme-boudard-therese-charmont.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "13 décembre 1768",
+   "titre": "Inhumation de Jean Boudard",
+   "commune": "Charmont-en-Beauce",
+   "dit": "Manouvrier, il est mort la veille à environ cinquante-six ans. Sa femme Thérèse Bonleu et ses fils Jean et François sont là. Archives du Loiret, cote 338 O-SUPPL GG/3, image 484.",
+   "fichier": "actes/1768-12-13-inhumation-boudard-jean-charmont.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "20 janvier 1770",
+   "titre": "Mariage de Jean Boudard et Marie Françoise Chaumette",
+   "commune": "Charmont-en-Beauce",
+   "dit": "Jean est le fils de feu Jean Boudard et de Thérèse Bonleu. Charles Malbranche, son beau-frère, est témoin et signe. Archives du Loiret, cote 338 O-SUPPL GG/3, image 494.",
+   "fichier": "actes/1770-01-20-mariage-boudard-chaumette-charmont.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "22 novembre 1805",
+   "titre": "Décès de Marie Anne Beauvallet",
+   "commune": "Léouville",
+   "dit": "Elle meurt à soixante-treize ans, veuve de Nicolas Cavoisié. Ses gendres Éloi et Louis Sagot déclarent le décès le lendemain. L'acte ne nomme pas ses parents. Archives du Loiret, cote 4 NUM 181/6, image 9, acte n° 1.",
+   "fichier": "actes/1805-11-22-deces-beauvallet-marie-anne-leouville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "29 juillet 1804",
+   "titre": "Décès de Louis Jacques Beaufort",
+   "commune": "Guignonville",
+   "dit": "Cultivateur, il a soixante et onze ans. Sa femme Geneviève Heursin vit encore. Ses fils François, cabaretier, et Jules, cordonnier, signent. Archives du Loiret, cote 307 O-SUPPL 1 E/2, décès de l'an XII, image 4, acte n° 8.",
+   "fichier": "actes/1804-07-29-deces-beaufort-louis-jacques-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "19 novembre 1734",
+   "titre": "Baptême de Louis Jacques Beaufort",
+   "commune": "Guignonville",
+   "dit": "La sage-femme Marguerite Gilbert l'a baptisé à la maison, car il était en danger de mort. Son père est Pierre Beaufort, vigneron à Onville, sa mère est Barbe Foucher. Archives du Loiret, cote 307 O-SUPPL GG/7, image 59.",
+   "fichier": "actes/1734-11-19-bapteme-beaufort-louis-jacques-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "8 janvier 1757",
+   "titre": "Mariage de Louis Beaufort et Geneviève Ursin",
+   "commune": "Guignonville",
+   "dit": "Tous deux sont mineurs. Il est le fils de Pierre Beaufort, vigneron et tonnelier, et de Barbe Foucher. Elle est la fille de Louis Ursin, vigneron, et de feu Geneviève Renard. Archives du Loiret, cote 307 O-SUPPL GG/8, image 86.",
+   "fichier": "actes/1757-01-08-mariage-beaufort-ursin-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "15 mai 1732",
+   "titre": "Baptême de Geneviève Ursin",
+   "commune": "Guignonville",
+   "dit": "Elle est la fille de Louis Ursin et de Geneviève Renard. Le parrain est Antoine Sevin, la marraine Charlotte Renard. Archives du Loiret, cote 307 O-SUPPL GG/7, image 51.",
+   "fichier": "actes/1732-05-15-bapteme-ursin-genevieve-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "17 janvier 1730",
+   "titre": "Mariage de Louis Ursin et Geneviève Renard",
+   "commune": "Guignonville",
+   "dit": "Il est majeur, fils de feu Jacques Ursin et de feu Catherine Marlet. Elle est mineure, fille de Jean Renard, vigneron, et de Charlotte Genty. Jacques Renard, son aïeul, est témoin. Archives du Loiret, cote 307 O-SUPPL GG/7, image 44.",
+   "fichier": "actes/1730-01-17-mariage-ursin-renard-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 janvier 1719",
+   "titre": "Mariage de Pierre Beaufort et Barbe Foucher",
+   "commune": "Guignonville",
+   "dit": "Les mariés sont de Guignonville. L'acte ne nomme pas leurs parents. Pierre Beaufort signe. Archives du Loiret, cote 307 O-SUPPL GG/6, image 45.",
+   "fichier": "actes/1719-01-10-mariage-beaufort-foucher-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "août 1718",
+   "titre": "Baptême de Louis Charles Renard",
+   "commune": "Guignonville",
+   "dit": "La marraine est Barbe Foucher, fille de Jean Foucher, vigneron à Onville. Archives du Loiret, cote 307 O-SUPPL GG/6, image 43.",
+   "fichier": "actes/1718-08-bapteme-renard-louis-charles-guignonville.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "3 novembre 1796",
+   "titre": "Décès de Vincent Tiret",
+   "commune": "Bromeilles",
+   "dit": "Cultivateur, il meurt chez lui à neuf heures du matin, à soixante-cinq ans. Il est le mari d'Edmée Filleau. Ses gendres Étienne Prévost et Mathurin Boucheny, ses frères Gilles et Marcellin et son beau-frère Jean Guyard sont là. L'acte est écrit le lendemain. Archives du Loiret, cote 558 O-SUPPL 1 E/3, image 26, acte n° 2.",
+   "fichier": "actes/1796-11-03-deces-tiret-vincent-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "26 juillet 1763",
+   "titre": "Mariage de Vincent Tiret et Edmée Filleau",
+   "commune": "Bromeilles",
+   "dit": "Il est le fils de Nicolas Tiret, laboureur, et de Cécile Valier. Elle est la fille de Laurent Filleau, manouvrier, et de feu Anne Refort. Tous sont de Bromeilles. Archives du Loiret, cote 558 O-SUPPL GG/6, image 6.",
+   "fichier": "actes/1763-07-26-mariage-tiret-filleau-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "29 mars 1769",
+   "titre": "Inhumation de Nicolas Tiret",
+   "commune": "Bromeilles",
+   "dit": "Laboureur, il a soixante-huit ans. Sa femme Cécile Valier est là, avec ses fils Nicolas, Gilles, Vincent et Marcellin, sa fille Cécile et son frère Guillaume. Archives du Loiret, cote 558 O-SUPPL GG/6, image 47.",
+   "fichier": "actes/1769-03-29-inhumation-tiret-nicolas-bromeilles.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
@@ -22114,6 +22739,116 @@
      "image": "actes/1797-07-17-mariage-aussenard-barreau-batilly.png",
      "legende": "Mariage de Charles Hippolyte Aussenard et Françoise Barreau, 17 juillet 1797",
      "credit": "Archives départementales du Loiret, cote 4 NUM 22/2, images 69 et 70, acte n° 4",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 498,
+     "titre": "Il meurt une semaine après le mariage de sa fille",
+     "texte": "Geneviève Tiret épouse Mathurin Boucheny à Bromeilles le 27 octobre 1796. Son père, Vincent Tiret, meurt le 3 novembre. Son nouveau gendre est là pour l'acte de décès et signe.",
+     "confiance": 97,
+     "pourquoi": "L'acte de décès nomme sa femme, Edmée Filleau, et son gendre Mathurin Boucheny.",
+     "sources": [
+      {
+       "document": "Décès de Vincent Tiret",
+       "date": "1796-11-03",
+       "archives": "Archives départementales du Loiret, cote 558 O-SUPPL 1 E/3, image 26, acte n° 2",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Mariage de Vincent Tiret et Edmée Filleau",
+       "date": "1763-07-26",
+       "archives": "Archives départementales du Loiret, cote 558 O-SUPPL GG/6, image 6",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "il-meurt-une-semaine-apres-le-mariage-de-sa-fille",
+     "image": "actes/1796-11-03-deces-tiret-vincent-bromeilles.png",
+     "legende": "Décès de Vincent Tiret, 3 novembre 1796",
+     "credit": "Archives départementales du Loiret, cote 558 O-SUPPL 1 E/3, image 26, acte n° 2",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 468,
+     "titre": "Baptisé à la maison par la sage-femme",
+     "texte": "Louis Jacques Beaufort est en danger de mort à sa naissance, en novembre 1734. La sage-femme Marguerite Gilbert le baptise à la maison. Il vit jusqu'en juillet 1804.",
+     "confiance": 96,
+     "pourquoi": "Le baptême et le mariage de 1757 donnent les mêmes parents. Son décès de 1804 nomme la même femme.",
+     "sources": [
+      {
+       "document": "Baptême de Louis Jacques Beaufort",
+       "date": "1734-11-19",
+       "archives": "Archives départementales du Loiret, cote 307 O-SUPPL GG/7, image 59",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Mariage de Louis Beaufort et Geneviève Ursin",
+       "date": "1757-01-08",
+       "archives": "Archives départementales du Loiret, cote 307 O-SUPPL GG/8, image 86",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Décès de Louis Jacques Beaufort",
+       "date": "1804-07-29",
+       "archives": "Archives départementales du Loiret, cote 307 O-SUPPL 1 E/2, décès de l'an XII, image 4, acte n° 8",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "baptise-a-la-maison-par-la-sage-femme",
+     "image": "actes/1734-11-19-bapteme-beaufort-louis-jacques-guignonville.png",
+     "legende": "Baptême de Louis Jacques Beaufort, 19 novembre 1734",
+     "credit": "Archives départementales du Loiret, cote 307 O-SUPPL GG/7, image 59",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 939,
+     "titre": "Un grand-père témoin en 1730",
+     "texte": "Geneviève Renard se marie à Guignonville le 17 janvier 1730. Son père, Jean Renard, et son aïeul, Jacques Renard, sont tous les deux là.",
+     "confiance": 95,
+     "pourquoi": "L'acte de mariage nomme les parents des deux mariés et l'aïeul de la mariée.",
+     "sources": [
+      {
+       "document": "Mariage de Louis Ursin et Geneviève Renard",
+       "date": "1730-01-17",
+       "archives": "Archives départementales du Loiret, cote 307 O-SUPPL GG/7, image 44",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "un-grand-pere-temoin-en-1730",
+     "image": "actes/1730-01-17-mariage-ursin-renard-guignonville.png",
+     "legende": "Mariage de Louis Ursin et Geneviève Renard, 17 janvier 1730",
+     "credit": "Archives départementales du Loiret, cote 307 O-SUPPL GG/7, image 44",
+     "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 941,
+     "titre": "Cinq frères au mariage de leur sœur",
+     "texte": "Geneviève Malbranche épouse un meunier à Charmont le 24 novembre 1767. Sa mère, Marie Boisset, est là avec ses cinq fils. L'un d'eux est Charles, l'ancêtre de Cécile.",
+     "confiance": 95,
+     "pourquoi": "L'acte nomme la mère et les cinq frères. Le baptême de Charles, en 1732, donne les mêmes parents.",
+     "sources": [
+      {
+       "document": "Mariage de Louis Godeau et Geneviève Malbranche",
+       "date": "1767-11-24",
+       "archives": "Archives départementales du Loiret, cote 338 O-SUPPL GG/3, image 475",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Baptême de Charles Malbranche",
+       "date": "1732-02-10",
+       "archives": "Archives départementales du Loiret, cote 338 O-SUPPL GG/3, image 276",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      },
+      {
+       "document": "Inhumation de Nicolas Malbranche",
+       "date": "1764-07-10",
+       "archives": "Archives départementales du Loiret, cote 338 O-SUPPL GG/3, image 450",
+       "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+      }
+     ],
+     "cle": "cinq-freres-au-mariage-de-leur-sur",
+     "image": "actes/1767-11-24-mariage-godeau-malbranche-charmont.png",
+     "legende": "Mariage de Louis Godeau et Geneviève Malbranche, 24 novembre 1767",
+     "credit": "Archives départementales du Loiret, cote 338 O-SUPPL GG/3, image 475",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ]
