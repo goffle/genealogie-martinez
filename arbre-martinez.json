@@ -5938,6 +5938,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Bichancourt, 30 janvier 1808, n° 8",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+    },
+    {
+     "nom": "Acte de décès de Marie Louise Leroy, Bichancourt, 29 janvier 1808, n° 7",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+    },
+    {
      "nom": "Acte de décès, Bichancourt, 5 juillet 1831, n° 35",
      "url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
     }
@@ -5945,12 +5953,23 @@
    "prenoms": "Antoine",
    "nom": "Leroy",
    "metier": "Cultivateur",
-   "deces": "avant juillet 1831"
+   "deces": "30 janvier 1808",
+   "naissance": "vers 1747",
+   "lieu_naissance": "Bichancourt, Aisne",
+   "lieu_deces": "Bichancourt, Aisne"
   },
   {
    "sosa": 341,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 23 décembre 1819, n° 58",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaaf4e30b4e4ee3a96/daogrp/0/210"
+    },
+    {
+     "nom": "Acte de décès, Bichancourt, 30 janvier 1808, n° 8",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+    },
     {
      "nom": "Acte de décès, Bichancourt, 5 juillet 1831, n° 35",
      "url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
@@ -5958,12 +5977,19 @@
    ],
    "prenoms": "Marie Anne",
    "nom": "Dufour",
-   "deces": "avant juillet 1831"
+   "deces": "23 décembre 1819",
+   "naissance": "vers 1753",
+   "lieu_naissance": "Manicamp, Aisne",
+   "lieu_deces": "Bichancourt, Aisne"
   },
   {
    "sosa": 342,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 11 septembre 1809",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
+    },
     {
      "nom": "Acte de décès, Bichancourt, 19 septembre 1862, n° 46",
      "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
@@ -5971,20 +5997,32 @@
    ],
    "prenoms": "Louis",
    "nom": "Duménil",
-   "deces": "avant septembre 1862"
+   "deces": "11 septembre 1809",
+   "naissance": "vers 1744",
+   "lieu_naissance": "Bichancourt, Aisne",
+   "lieu_deces": "Bichancourt, Aisne",
+   "metier": "Chanvrier"
   },
   {
    "sosa": 343,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Bichancourt, 25 floréal an XIII",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
+    },
+    {
      "nom": "Acte de décès, Bichancourt, 19 septembre 1862, n° 46",
      "url": "https://archives.aisne.fr/ark:/63271/vta25a6baa1b82e7bd1/daogrp/0/60"
     }
    ],
-   "prenoms": "Marguerite",
+   "prenoms": "Marie Marguerite",
    "nom": "Brochart",
-   "deces": "avant septembre 1862"
+   "deces": "14 mai 1805",
+   "naissance": "vers 1744",
+   "lieu_naissance": "Sinceny, Aisne",
+   "lieu_deces": "Bichancourt, Aisne",
+   "note": "L'acte la dit née à Autreville, dans la commune de Sinceny."
   },
   {
    "sosa": 344,
@@ -6410,6 +6448,10 @@
    "metier": "Charpentier à Selens",
    "sources": [
     {
+     "nom": "Acte de décès, Selens, 22 germinal an II, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
+    },
+    {
      "nom": "Acte de décès, Selens, 23 décembre 1837, n° 19",
      "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/107"
     },
@@ -6422,9 +6464,10 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
     }
    ],
-   "deces": "entre juin 1792 et décembre 1837",
+   "deces": "10 avril 1794",
    "lieu_deces": "Selens, Aisne",
-   "note": "L'acte de décès de sa fille l'appelle Côme Gabriel."
+   "note": "Son acte de décès et celui de sa fille l'appellent Côme Gabriel. Le baptême de sa fille, en 1770, l'appelle Côme Daniel.",
+   "naissance": "vers 1742"
   },
   {
    "sosa": 379,
@@ -6433,6 +6476,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Selens, 22 germinal an II, n° 2",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
+    },
+    {
      "nom": "Acte de décès, Selens, 23 décembre 1837, n° 19",
      "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/107"
     },
@@ -6445,7 +6492,7 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
     }
    ],
-   "deces": "avant décembre 1837",
+   "deces": "entre avril 1794 et décembre 1837",
    "lieu_deces": "Selens, Aisne"
   },
   {
@@ -8237,13 +8284,20 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Bromeilles, 21 germinal an V, n° 12, 558 O-SUPPL 1 E/3, image 29",
+     "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
      "nom": "Acte de décès, Bromeilles, 25 décembre 1842, n° 12, EC 3643, image 59",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     }
    ],
    "prenoms": "Étienne",
    "nom": "Fouquet",
-   "deces": "avant décembre 1842"
+   "deces": "sans doute le 9 avril 1797",
+   "naissance": "vers 1737",
+   "lieu_deces": "Bromeilles, Loiret",
+   "note": "L'acte de 1797 ne nomme pas sa femme. La date est retenue parce que son fils Étienne signe, avec deux Étienne Prévost, et qu'aucun autre Étienne Fouquet ne meurt à Bromeilles dans les tables de 1793 à 1832."
   },
   {
    "sosa": 501,
@@ -8326,6 +8380,67 @@
    "deces": "20 avril 1790",
    "lieu_deces": "Aulnay-la-Rivière, Loiret",
    "note": "Le lien avec Charles Hippolyte vient de son baptême, retrouvé par le prénom, le village et l'âge. Son décès ne nomme pas ses parents."
+  },
+  {
+   "sosa": 684,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 11 septembre 1809",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Duménil",
+   "metier": "Chanvrier",
+   "deces": "avant septembre 1809",
+   "lieu_deces": "Bichancourt, Aisne"
+  },
+  {
+   "sosa": 685,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 11 septembre 1809",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Duel",
+   "deces": "avant septembre 1809",
+   "lieu_deces": "Bichancourt, Aisne",
+   "note": "Son nom se lit mal. Il n'est connu que par l'acte de décès de son fils."
+  },
+  {
+   "sosa": 686,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 25 floréal an XIII",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Brochart",
+   "metier": "Cultivateur",
+   "deces": "avant mai 1805",
+   "lieu_deces": "Sinceny, Aisne",
+   "note": "Il est mort à Autreville, dans la commune de Sinceny."
+  },
+  {
+   "sosa": 687,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Bichancourt, 25 floréal an XIII",
+     "url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
+    }
+   ],
+   "prenoms": "Magdeleine",
+   "nom": "Remi",
+   "deces": "avant mai 1805",
+   "lieu_deces": "Sinceny, Aisne",
+   "note": "Elle est morte à Autreville, dans la commune de Sinceny."
   },
   {
    "sosa": 750,
@@ -11540,12 +11655,6 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/735804/873:11983:1029994:178915:735804/1080/1920"
   },
   {
-   "sosa": 170,
-   "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
-   "texte": "Il donnerait leurs âges exacts et dirait si leurs parents vivaient encore. Leur fils Antoine a vingt-huit ans en juillet 1831, le mariage est donc sans doute de 1803 ou d'avant. Il n'est pas dans la table des mariages de Bichancourt, de septembre 1802 à la fin de 1812, ni à la lettre L de celle de Saint-Paul-aux-Bois pour les mêmes années. Le registre de Bichancourt de 1781 à 1803 n'a pas les années 1792 à 1798, et ses mariages d'après ne sont pas lus.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/200"
-  },
-  {
    "sosa": 251,
    "titre": "Les parents de Marie Anne Prévost",
    "texte": "Son mariage avec Étienne Fouquet est du 30 décembre 1798 à Bromeilles, d'après la table. Le registre de cette année-là manque en ligne. Son décès, en 1835, ne nomme pas ses parents. Son baptême n'est pas à Bromeilles entre juillet 1766 et début février 1767. Plusieurs couples Prévost y ont des enfants à la même époque.",
@@ -11634,6 +11743,36 @@
    "titre": "Le mariage de Jean Fromont et Jeanne Lecray",
    "texte": "Il donnerait les quatre parents. Leur premier enfant connu est baptisé à Nangis le 20 juin 1770 : le mariage est donc plus ancien. Il n'est pas à Nangis de février 1767 à décembre 1774. Il n'est ni à Châteaubleau de janvier 1768 à juin 1770, ni à Vieux-Champagne de janvier à juin 1770. Il est sans doute dans une autre paroisse voisine, celle de Jeanne. Le décès de Jeanne, dit de 1802 par un arbre en ligne, n'est ni à Nangis de septembre 1801 à décembre 1802, ni à Châteaubleau en l'an X et l'an XI.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+  },
+  {
+   "sosa": 170,
+   "titre": "Le mariage d'Antoine Leroy et Rosalie Dumenil",
+   "texte": "Il donnerait leurs âges exacts. Leur fils Antoine a vingt-huit ans en juillet 1831, le mariage est donc sans doute de 1803 ou d'avant. Il n'est pas à Bichancourt dans les mariages de l'an IX et de l'an X, de septembre 1800 à septembre 1802, ni dans la table de septembre 1802 à la fin de 1812. Il n'est pas non plus à la lettre L de la table de Saint-Paul-aux-Bois. Ceux de l'an VII et de l'an VIII ne sont pas lus.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/184"
+  },
+  {
+   "sosa": 341,
+   "titre": "Les parents de Marie Anne Dufour à Manicamp",
+   "texte": "Elle est née à Manicamp vers 1753, d'après l'acte de décès de son mari. Ni cet acte ni le sien ne nomment ses parents. Son baptême et son mariage ne sont pas encore cherchés.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+  },
+  {
+   "sosa": 343,
+   "titre": "Le mariage de Louis Duménil et Marie Marguerite Brochart",
+   "texte": "Il confirmerait le nom de la mère de Louis, lu Duel. Elle est née à Autreville, commune de Sinceny, vers 1744. Leur fils Jean Claude est né vers 1771. Le mariage serait donc à Sinceny vers 1770. Il n'est pas encore cherché.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
+  },
+  {
+   "sosa": 379,
+   "titre": "Le décès de Cécile Courson",
+   "texte": "Elle vit encore en avril 1794 et elle est morte avant décembre 1837, à Selens. Elle n'est pas dans les décès de Selens jusqu'en septembre 1796, ni dans la table de septembre 1802 à la fin de 1812. Entre les deux, le registre manque. La lettre C des tables de 1813 à 1832 n'est pas encore lue.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
+  },
+  {
+   "sosa": 501,
+   "titre": "Le décès d'Élisabeth Prévost",
+   "texte": "Elle est morte avant décembre 1842. Elle n'est pas dans les tables de Bromeilles, de 1793 à 1832. Elle est peut-être morte avant 1793 ou dans un autre village.",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
    "sosa": 484,
@@ -11948,6 +12087,14 @@
   "Crèvecœur-en-Brie": [
    48.7578,
    2.9143
+  ],
+  "Sinceny": [
+   49.595,
+   3.247
+  ],
+  "Manicamp": [
+   49.567,
+   3.172
   ]
  },
  "actes": [
@@ -15305,6 +15452,70 @@
    "dit": "Jean Louis, né la veille, est le fils de Jean Fromont et de Marie Jeanne Lecrait, mariés. Le parrain est Louis Étienne Suinot, la marraine Catherine Tassin. Archives de Seine-et-Marne, cote 5MI4288, vue 280.",
    "fichier": "actes/1773-09-06-bapteme-jean-louis-fromont-1773.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140949/870:991974:18349:140949/1080/1920"
+  },
+  {
+   "date": "29 janvier 1808",
+   "titre": "Décès de Marie Louise Leroy",
+   "commune": "Bichancourt",
+   "dit": "Elle meurt à onze heures du soir, à Marizelle, à seize ans. Elle est la fille d'Antoine Leroy, cultivateur, soixante et un ans, né à Bichancourt, et de Marie Anne Dufour, née à Manicamp. Son frère Antoine, chanvrier, et son beau-frère Polycarpe Descarsin déclarent le décès. Archives de l'Aisne, cote 5Mi0158, vue 92, acte n° 7.",
+   "fichier": "actes/1808-01-29-deces-leroy-marie-louise-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+  },
+  {
+   "date": "30 janvier 1808",
+   "titre": "Décès d'Antoine Leroy",
+   "commune": "Bichancourt",
+   "dit": "Cultivateur, il meurt à cinq heures du matin, à Marizelle, à soixante et un ans. Il y est né. Sa femme, Marie Anne Dufour, née à Manicamp, lui survit. Ses fils Antoine, trente-quatre ans, et Louis, vingt-cinq ans, chanvriers, déclarent le décès. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0158, vue 92, acte n° 8.",
+   "fichier": "actes/1808-01-30-deces-leroy-antoine-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+  },
+  {
+   "date": "23 décembre 1819",
+   "titre": "Décès de Marie Anne Dufour",
+   "commune": "Bichancourt",
+   "dit": "Veuve d'Antoine Leroy, elle meurt à une heure du matin, à Marizelle, à soixante-six ans. Son fils Antoine Leroy, cultivateur à Bazin, et son gendre Simon Descarsin, chanvrier, déclarent le décès. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0158, vue 210, acte n° 58.",
+   "fichier": "actes/1819-12-23-deces-dufour-marie-anne-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaaf4e30b4e4ee3a96/daogrp/0/210"
+  },
+  {
+   "date": "11 septembre 1809",
+   "titre": "Décès de Louis Duménil",
+   "commune": "Bichancourt",
+   "dit": "Chanvrier, il meurt à une heure de l'après-midi, à Bazin, à soixante-cinq ans. Il y est né. Il est le fils de Jean Duménil, chanvrier, et de Marguerite Duel, morts tous les deux au même lieu, et le veuf de Marie Marguerite Brochart. Son fils Jean Claude et son gendre Antoine Leroy, mari de Marie Marguerite Duménil, déclarent le décès. Archives de l'Aisne, cote 5Mi0158, vue 136.",
+   "fichier": "actes/1809-09-11-deces-dumenil-louis-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
+  },
+  {
+   "date": "14 mai 1805",
+   "titre": "Décès de Marie Marguerite Brochart",
+   "commune": "Bichancourt",
+   "dit": "Elle meurt le 24 floréal an XIII à neuf heures du soir, à Bazin, à soixante et un ans. Elle est née à Autreville, commune de Sinceny. Elle est la femme de Louis Duménil et la fille de Claude Brochart, cultivateur, et de Magdeleine Remi, morts tous les deux à Autreville. Son mari et son fils Jean Claude déclarent le décès. Archives de l'Aisne, cote 5Mi0158, vue 39.",
+   "fichier": "actes/1805-05-14-deces-brochart-marie-marguerite-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/39"
+  },
+  {
+   "date": "21 mai 1809",
+   "titre": "Décès de Pierre Simon Duménil",
+   "commune": "Bichancourt",
+   "dit": "Canonnier de première classe à la seizième compagnie du septième régiment d'artillerie à pied, il meurt à cinq heures du soir d'un coup de boulet reçu au passage du Danube. Il est né à Bichancourt le 2 mars 1778, fils de Louis Duménil et de Marguerite Brochart. L'acte est dressé à Ebersdorf le 22 mai et recopié à Bichancourt le 13 août 1809. Archives de l'Aisne, cote 5Mi0158, vue 135.",
+   "fichier": "actes/1809-05-21-deces-dumenil-pierre-simon-danube.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/135"
+  },
+  {
+   "date": "10 avril 1794",
+   "titre": "Décès de Côme Gabriel Duchemin",
+   "commune": "Selens",
+   "dit": "Charpentier, il meurt le 21 germinal an II à dix heures du soir, dans la maison de sa femme, Cécile Courson, à cinquante-deux ans. Son beau-frère Antoine Courson et Charles Prieur, cultivateurs, déclarent le décès. Un Maréchal et deux Duchemin signent. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0192, vue 183, acte n° 2.",
+   "fichier": "actes/1794-04-10-deces-duchemin-come-gabriel-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
+  },
+  {
+   "date": "9 avril 1797",
+   "titre": "Décès d'Étienne Fouquet, à Mainville",
+   "commune": "Bromeilles",
+   "dit": "Il meurt le 20 germinal an V à cinq heures du matin, au hameau de Mainville, à soixante ans. Son fils Étienne, son frère Antoine et deux Étienne Prévost signent avec d'autres parents. L'acte ne nomme pas sa femme. Archives du Loiret, cote 558 O-SUPPL 1 E/3, image 29, acte n° 12.",
+   "fichier": "actes/1797-04-09-deces-fouquet-etienne-mainville-bromeilles.png",
+   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   }
  ],
  "faits": [
@@ -16652,6 +16863,78 @@
      "legende": "Décès de Maurice Laire, 6 août 1835",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 75, acte n° 14",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
+    },
+    {
+     "sosa": 340,
+     "titre": "Un père et sa fille meurent à six heures d'écart",
+     "texte": "Marie Louise Leroy, seize ans, meurt à Marizelle le 29 janvier 1808 à onze heures du soir. Son père, Antoine Leroy, cultivateur, meurt le lendemain à cinq heures du matin, à soixante et un ans. Les actes ne disent pas de quoi.",
+     "confiance": 97,
+     "pourquoi": "Les deux actes se suivent sur la même page. Celui de la fille nomme ses deux parents.",
+     "sources": [
+      {
+       "document": "Décès d'Antoine Leroy",
+       "date": "1808-01-30",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 92, acte n° 8",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+      },
+      {
+       "document": "Décès de Marie Louise Leroy",
+       "date": "1808-01-29",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 92, acte n° 7",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+      }
+     ],
+     "cle": "un-pere-et-sa-fille-meurent-a-six-heures-d-ecart",
+     "image": "actes/1808-01-30-deces-leroy-antoine-bichancourt.png",
+     "legende": "Décès d'Antoine Leroy, 30 janvier 1808",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0158, vue 92, acte n° 8",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/92"
+    },
+    {
+     "sosa": 342,
+     "titre": "Un canonnier de Bichancourt meurt au passage du Danube",
+     "texte": "Pierre Simon Duménil, trente et un ans, est tué par un boulet le 21 mai 1809 en passant le Danube. Il est le fils de Louis Duménil et de Marguerite Brochart. Son père meurt à Bichancourt quatre mois plus tard.",
+     "confiance": 96,
+     "pourquoi": "L'acte de l'armée nomme ses deux parents et sa commune de naissance.",
+     "sources": [
+      {
+       "document": "Décès de Pierre Simon Duménil",
+       "date": "1809-05-21",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 135",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/135"
+      },
+      {
+       "document": "Décès de Louis Duménil",
+       "date": "1809-09-11",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 136",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/136"
+      }
+     ],
+     "cle": "un-canonnier-de-bichancourt-meurt-au-passage-du-danube",
+     "image": "actes/1809-05-21-deces-dumenil-pierre-simon-danube.png",
+     "legende": "Décès de Pierre Simon Duménil, 21 mai 1809",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0158, vue 135",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta624463f7efd89810/daogrp/0/135"
+    },
+    {
+     "sosa": 378,
+     "titre": "Le charpentier de Selens meurt en avril 1794",
+     "texte": "Côme Gabriel Duchemin meurt le 10 avril 1794, à cinquante-deux ans, moins de deux ans après le mariage de sa fille Élisabeth.",
+     "confiance": 96,
+     "pourquoi": "L'acte nomme sa femme, Cécile Courson, et son métier, charpentier, comme les actes de sa fille.",
+     "sources": [
+      {
+       "document": "Décès de Côme Gabriel Duchemin",
+       "date": "1794-04-10",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0192, vue 183, acte n° 2",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
+      }
+     ],
+     "cle": "le-charpentier-de-selens-meurt-en-avril-1794",
+     "image": "actes/1794-04-10-deces-duchemin-come-gabriel-selens.png",
+     "legende": "Décès de Côme Gabriel Duchemin, 10 avril 1794",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 183, acte n° 2",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/183"
     }
    ]
   },
