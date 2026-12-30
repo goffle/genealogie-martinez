@@ -3788,10 +3788,14 @@
    "nom": "Campagne",
    "preuve": "acte",
    "naissance": "2 juillet 1792",
-   "deces": "après 1864",
+   "deces": "1er mars 1876",
    "metier": "Manouvrier",
    "note": "C'est un enfant de l'hôpital de Soissons. Ses parents ne sont pas connus. À soixante-douze ans, il est témoin au mariage de son petit-fils Élisée.",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1er mars 1876, n° 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vta8179e92b1b773b21/daogrp/0/192"
+    },
     {
      "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
@@ -3809,7 +3813,8 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/261"
     }
    ],
-   "mariage": "19 octobre 1814 à Saint-Paul-aux-Bois"
+   "mariage": "19 octobre 1814 à Saint-Paul-aux-Bois",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 187,
@@ -3817,8 +3822,12 @@
    "nom": "Malud",
    "preuve": "acte",
    "naissance": "19 septembre 1791",
-   "deces": "après 1842",
+   "deces": "27 avril 1866",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 27 avril 1866, n° 13",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/140"
+    },
     {
      "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
@@ -3832,7 +3841,10 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/13"
     }
    ],
-   "mariage": "19 octobre 1814 à Saint-Paul-aux-Bois"
+   "mariage": "19 octobre 1814 à Saint-Paul-aux-Bois",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "metier": "Manouvrière"
   },
   {
    "sosa": 188,
@@ -3873,9 +3885,13 @@
    "prenoms": "Marie Élisabeth",
    "nom": "Duchemin",
    "naissance": "11 avril 1770",
-   "deces": "1837",
+   "deces": "22 décembre 1837",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de décès, Selens, 23 décembre 1837, n° 19",
+     "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/107"
+    },
     {
      "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
      "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
@@ -3895,21 +3911,29 @@
    ],
    "lieu_naissance": "Selens, Aisne",
    "metier": "Fileuse",
-   "mariage": "26 juin 1792 à Selens"
+   "mariage": "26 juin 1792 à Selens",
+   "lieu_deces": "Selens, Aisne"
   },
   {
    "sosa": 190,
-   "prenoms": "Maurice",
+   "prenoms": "Étienne Maurice, dit Maurice",
    "nom": "Laire",
    "preuve": "acte",
    "metier": "Valet de labour à Selens",
-   "deces": "après avril 1830",
+   "deces": "6 août 1835",
    "sources": [
+    {
+     "nom": "Acte de décès, Selens, 6 août 1835, n° 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
+    },
     {
      "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
      "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
     }
-   ]
+   ],
+   "naissance": "vers 1771",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "lieu_deces": "Selens, Aisne"
   },
   {
    "sosa": 191,
@@ -3917,13 +3941,21 @@
    "nom": "Sellier",
    "preuve": "acte",
    "metier": "Fileuse",
-   "deces": "après avril 1830",
+   "deces": "23 janvier 1850",
    "sources": [
+    {
+     "nom": "Acte de décès, Selens, 24 janvier 1850, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
+    },
     {
      "nom": "Mariage de Pierre Alexandre Maréchal et Marie Adèle Laire, Selens, 20 avril 1830",
      "url": "https://archives.aisne.fr/ark:/63271/vtac97a31a513d1cae3/daogrp/0/209"
     }
-   ]
+   ],
+   "naissance": "vers 1774",
+   "lieu_naissance": "Selens, Aisne",
+   "lieu_deces": "Selens, Aisne",
+   "note": "Son acte de décès l'appelle Isabelle."
   },
   {
    "sosa": 192,
@@ -6265,8 +6297,12 @@
    "prenoms": "Jean Baptiste",
    "nom": "Malud",
    "preuve": "acte",
-   "deces": "après octobre 1814",
+   "deces": "entre octobre 1814 et janvier 1847",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1er janvier 1847, n° 1",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+    },
     {
      "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
@@ -6276,15 +6312,27 @@
   {
    "sosa": 375,
    "prenoms": "Marie Thérèse",
-   "nom": "Lauda",
+   "nom": "Landa",
    "preuve": "acte",
-   "deces": "après octobre 1814",
+   "deces": "1er janvier 1847",
    "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1er janvier 1847, n° 1",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+    },
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 27 avril 1866, n° 13",
+     "url": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/140"
+    },
     {
      "nom": "Mariage de Nicolas François Campagne et Marie Thérèse Rosalie Malud, Saint-Paul-aux-Bois, 19 octobre 1814",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/206"
     }
-   ]
+   ],
+   "naissance": "vers 1757",
+   "lieu_naissance": "Manicamp, Aisne",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "note": "Jean Baptiste Malud est son second mari. Le premier n'est pas connu."
   },
   {
    "sosa": 376,
@@ -6335,6 +6383,10 @@
    "metier": "Charpentier à Selens",
    "sources": [
     {
+     "nom": "Acte de décès, Selens, 23 décembre 1837, n° 19",
+     "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/107"
+    },
+    {
      "nom": "Baptême de Marie Élisabeth Duchemin, Selens, 11 avril 1770",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
     },
@@ -6342,7 +6394,10 @@
      "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
     }
-   ]
+   ],
+   "deces": "entre juin 1792 et décembre 1837",
+   "lieu_deces": "Selens, Aisne",
+   "note": "L'acte de décès de sa fille l'appelle Côme Gabriel."
   },
   {
    "sosa": 379,
@@ -6351,6 +6406,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de décès, Selens, 23 décembre 1837, n° 19",
+     "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/107"
+    },
+    {
      "nom": "Baptême de Marie Élisabeth Duchemin, Selens, 11 avril 1770",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/22"
     },
@@ -6358,7 +6417,68 @@
      "nom": "Mariage d'Emmanuel Maréchal et Élisabeth Duchemin, Selens, 26 juin 1792",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
     }
-   ]
+   ],
+   "deces": "avant décembre 1837",
+   "lieu_deces": "Selens, Aisne"
+  },
+  {
+   "sosa": 380,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Selens, 6 août 1835, n° 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
+    }
+   ],
+   "prenoms": "François Jean",
+   "nom": "Laire",
+   "metier": "Manouvrier",
+   "deces": "avant août 1835",
+   "lieu_deces": "Saint-Aubin, Aisne"
+  },
+  {
+   "sosa": 381,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Selens, 6 août 1835, n° 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Bleté",
+   "metier": "Fileuse",
+   "deces": "avant août 1835",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Son nom se lit mal. Il n'est connu que par l'acte de décès de son fils."
+  },
+  {
+   "sosa": 382,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Selens, 24 janvier 1850, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Sellier",
+   "deces": "avant janvier 1850",
+   "lieu_deces": "Selens, Aisne"
+  },
+  {
+   "sosa": 383,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Selens, 24 janvier 1850, n° 6",
+     "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Vignon",
+   "deces": "avant janvier 1850",
+   "lieu_deces": "Selens, Aisne"
   },
   {
    "sosa": 384,
@@ -8179,6 +8299,32 @@
    "deces": "20 avril 1790",
    "lieu_deces": "Aulnay-la-Rivière, Loiret",
    "note": "Le lien avec Charles Hippolyte vient de son baptême, retrouvé par le prénom, le village et l'âge. Son décès ne nomme pas ses parents."
+  },
+  {
+   "sosa": 750,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1er janvier 1847, n° 1",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Landa",
+   "deces": "avant janvier 1847"
+  },
+  {
+   "sosa": 751,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de décès, Saint-Paul-aux-Bois, 1er janvier 1847, n° 1",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Lacroix",
+   "deces": "avant janvier 1847"
   },
   {
    "sosa": 768,
@@ -11443,6 +11589,24 @@
    "titre": "D'où viennent les Raimont",
    "texte": "Marie Anne est née en Bourgogne, mais l'acte ne dit pas dans quel village. Ses parents, Nicolas Raimont et Marie Pirouelle, meurent à Bernay-Vilbert. Leurs décès, qui pourraient le dire, ne sont pas lus.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+  },
+  {
+   "sosa": 91,
+   "titre": "Le décès de Marie Louise Sophie Leclerc",
+   "texte": "Elle vit encore en avril 1829, elle a trente-trois ans. Son décès n'est pas dans les tables de Saint-Paul-aux-Bois, de 1833 à 1882. Elle est peut-être morte dans un autre village.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7c08760c3bc481b8/daogrp/0/12"
+  },
+  {
+   "sosa": 190,
+   "titre": "Le mariage de Maurice Laire et Marie Élisabeth Sellier",
+   "texte": "Il confirmerait le nom de la mère de Maurice, lu Bleté. Il est né à Saint-Aubin vers 1771, elle est née à Selens vers 1774. Leur mariage n'est pas encore cherché.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/155"
+  },
+  {
+   "sosa": 375,
+   "titre": "Les parents de Marie Thérèse Landa à Manicamp",
+   "texte": "Antoine Landa et Marie Anne Lacroix sont connus par son décès, en 1847. Son baptême serait à Manicamp vers 1757. Il n'est pas encore cherché.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
   },
   {
    "sosa": 484,
@@ -15042,6 +15206,54 @@
    "dit": "L'acte l'appelle Marie Raimont. Elle meurt à huit heures du matin, à quatre-vingt-cinq ans, veuve de Germain Dorbais. Elle est née en Bourgogne, fille de Nicolas Raimont, maçon, et de Marie Pirouelle, tous deux morts à Bernay. Son gendre Nicolas Placide Deslimonds la déclare. Archives de Seine-et-Marne, cote 5MI3695, vue 202.",
    "fichier": "actes/1841-12-24-deces-raimont-marie-bernay-vilbert.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
+  },
+  {
+   "date": "22 décembre 1837",
+   "titre": "Décès de Marie Élisabeth Duchemin",
+   "commune": "Selens",
+   "dit": "Fileuse, elle meurt à neuf heures du soir au lieu-dit la Croix Maroye. L'acte lui donne soixante-huit ans. Elle est née à Selens et mariée à Emmanuel Maréchal, ancien berger. Elle est la fille de Côme Gabriel Duchemin, charpentier, et de Cécile Courson, morts tous les deux à Selens. Un cousin de sa mère, Charles Victor Lefèvre, cultivateur, déclare le décès. Archives de l'Aisne, cote 5Mi0192, vue 107, acte n° 19.",
+   "fichier": "actes/1837-12-22-deces-duchemin-marie-elisabeth-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/107"
+  },
+  {
+   "date": "6 août 1835",
+   "titre": "Décès de Maurice Laire",
+   "commune": "Selens",
+   "dit": "L'acte l'appelle Étienne Maurice. Il meurt à cinq heures du soir, à soixante-quatre ans. Il est né à Saint-Aubin et vit de mendicité. Il est marié à Marie Élisabeth Sellier, fileuse. Il est le fils de François Jean Laire, manouvrier, et de Marie Anne Bleté, fileuse, morts tous les deux à Saint-Aubin. Archives de l'Aisne, cote 5Mi0192, vue 75, acte n° 14.",
+   "fichier": "actes/1835-08-06-deces-laire-maurice-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
+  },
+  {
+   "date": "23 janvier 1850",
+   "titre": "Décès de Marie Élisabeth Sellier",
+   "commune": "Selens",
+   "dit": "L'acte l'appelle Isabelle. Fileuse, elle meurt à sept heures du soir, à soixante-seize ans. Elle est née à Selens et veuve de Maurice Laire. Elle est la fille de Pierre Sellier et de Marguerite Vignon, morts tous les deux à Selens. Ses deux gendres, Jean Baptiste Alexandre et Frédéric Maréchal, bergers, déclarent le décès. Archives de l'Aisne, cote 5Mi0192, vue 103, acte n° 6.",
+   "fichier": "actes/1850-01-23-deces-sellier-marie-elisabeth-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
+  },
+  {
+   "date": "1er mars 1876",
+   "titre": "Décès de Nicolas François Campagne",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Manouvrier, il meurt chez lui vers quatre heures du matin, à quatre-vingt-trois ans. L'acte le dit enfant de l'hospice de Soissons. Il est veuf de Marie Thérèse Rosalie Malud. Ses petits-fils Florentin Arsène Élisée et Pierre Eugène Théophile Fressart déclarent le décès. Archives de l'Aisne, cote 5Mi0191, vue 192, acte n° 5.",
+   "fichier": "actes/1876-03-01-deces-campagne-nicolas-francois-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta8179e92b1b773b21/daogrp/0/192"
+  },
+  {
+   "date": "27 avril 1866",
+   "titre": "Décès de Marie Thérèse Rosalie Malud",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Manouvrière, elle meurt chez elle à six heures du matin, à soixante-quatorze ans. Elle est née à Saint-Paul-aux-Bois et mariée à Nicolas François Campagne. Elle est la fille de Jean Baptiste Malud et de Marie Thérèse Landa, morts tous les deux. Un cousin germain, Pierre Éléonor Malud, chanvrier, déclare le décès. Archives de l'Aisne, cote 5Mi0191, vue 140, acte n° 13.",
+   "fichier": "actes/1866-04-27-deces-malud-marie-therese-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/140"
+  },
+  {
+   "date": "1er janvier 1847",
+   "titre": "Décès de Marie Thérèse Landa",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle meurt chez elle à sept heures du matin, à quatre-vingt-neuf ans. Elle est née à Manicamp. Elle est veuve en secondes noces de Jean Baptiste Malud. Elle est la fille d'Antoine Landa et de Marie Anne Lacroix, morts tous les deux. Pierre Prudent Derlincourt, marchand de gibier, et Élisée Campagne, manouvrier, déclarent le décès. Archives de l'Aisne, cote 5Mi0191, vues 111 et 112, acte n° 1.",
+   "fichier": "actes/1847-01-01-deces-landa-marie-therese-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
   }
  ],
  "faits": [
@@ -16311,6 +16523,84 @@
      "legende": "Décès d'Antoine Leroy, 4 juillet 1831",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0159, vue 102, acte n° 35",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vta84184d0556f31e4d/daogrp/0/102"
+    },
+    {
+     "sosa": 186,
+     "titre": "Un enfant de l'hospice de Soissons vit quatre-vingt-trois ans",
+     "texte": "Nicolas François Campagne, manouvrier, meurt à Saint-Paul-aux-Bois le 1er mars 1876. L'acte le dit toujours enfant de l'hospice de Soissons. Deux de ses petits-fils Fressart déclarent son décès.",
+     "confiance": 97,
+     "pourquoi": "L'acte nomme sa femme et ses petits-fils, et son âge correspond à sa naissance en 1792.",
+     "sources": [
+      {
+       "document": "Décès de Nicolas François Campagne",
+       "date": "1876-03-01",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0191, vue 192, acte n° 5",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta8179e92b1b773b21/daogrp/0/192"
+      },
+      {
+       "document": "Décès de Marie Thérèse Rosalie Malud",
+       "date": "1866-04-27",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0191, vue 140, acte n° 13",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/140"
+      }
+     ],
+     "cle": "un-enfant-de-l-hospice-de-soissons-vit-quatre-vingt-trois-ans",
+     "image": "actes/1876-03-01-deces-campagne-nicolas-francois-saint-paul-aux-bois.png",
+     "legende": "Décès de Nicolas François Campagne, 1er mars 1876",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vue 192, acte n° 5",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta8179e92b1b773b21/daogrp/0/192"
+    },
+    {
+     "sosa": 375,
+     "titre": "Marie Thérèse Landa meurt le jour de l'an 1847",
+     "texte": "Née à Manicamp, elle meurt à Saint-Paul-aux-Bois le 1er janvier 1847, à quatre-vingt-neuf ans. Elle est veuve de son second mari, Jean Baptiste Malud.",
+     "confiance": 95,
+     "pourquoi": "L'acte nomme son mari et ses parents. L'acte de décès de sa fille, en 1866, donne le même nom de mère.",
+     "sources": [
+      {
+       "document": "Décès de Marie Thérèse Landa",
+       "date": "1847-01-01",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0191, vues 111 et 112, acte n° 1",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+      },
+      {
+       "document": "Décès de Marie Thérèse Rosalie Malud",
+       "date": "1866-04-27",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0191, vue 140, acte n° 13",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta86ecc2bcfb6f746a/daogrp/0/140"
+      }
+     ],
+     "cle": "marie-therese-landa-meurt-le-jour-de-l-an-1847",
+     "image": "actes/1847-01-01-deces-landa-marie-therese-saint-paul-aux-bois.png",
+     "legende": "Décès de Marie Thérèse Landa, 1er janvier 1847",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0191, vues 111 et 112, acte n° 1",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtaeafcfc5e256eaf3b/daogrp/0/111"
+    },
+    {
+     "sosa": 190,
+     "titre": "Maurice Laire finit sa vie en mendiant",
+     "texte": "Ancien valet de labour, né à Saint-Aubin, il meurt à Selens le 6 août 1835, à soixante-quatre ans. L'acte le dit mendiant. Sa veuve, fileuse, meurt au même village le 23 janvier 1850.",
+     "confiance": 95,
+     "pourquoi": "Les deux actes nomment le couple. Le nom de la mère de Maurice se lit mal.",
+     "sources": [
+      {
+       "document": "Décès de Maurice Laire",
+       "date": "1835-08-06",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0192, vue 75, acte n° 14",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
+      },
+      {
+       "document": "Décès de Marie Élisabeth Sellier",
+       "date": "1850-01-23",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0192, vue 103, acte n° 6",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/103"
+      }
+     ],
+     "cle": "maurice-laire-finit-sa-vie-en-mendiant",
+     "image": "actes/1835-08-06-deces-laire-maurice-selens.png",
+     "legende": "Décès de Maurice Laire, 6 août 1835",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 75, acte n° 14",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta9a2d963e6d694295/daogrp/0/75"
     }
    ]
   },
