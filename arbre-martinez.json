@@ -6243,6 +6243,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Marguerite Benoîte Brochart, Sinceny, 13 octobre 1743, 5Mi0239, vue 159",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/159"
+    },
+    {
      "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
      "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
     },
@@ -6258,7 +6262,7 @@
    "prenoms": "Marie Marguerite Benoîte",
    "nom": "Brochart",
    "deces": "14 mai 1805",
-   "naissance": "vers 1744",
+   "naissance": "13 octobre 1743",
    "lieu_naissance": "Sinceny, Aisne",
    "lieu_deces": "Bichancourt, Aisne",
    "note": "L'acte la dit née à Autreville, dans la commune de Sinceny.",
@@ -9452,6 +9456,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Claude Brochart et Marie Magdeleine Remi, Sinceny, 16 mai 1740, 5Mi0239, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage de François Brochart et Marie Benoîte Remy, Sinceny, 6 février 1741, 5Mi0239, vue 120",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Benoîte Brochart, Sinceny, 13 octobre 1743, 5Mi0239, vue 159",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/159"
+    },
+    {
      "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
      "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
     },
@@ -9465,12 +9481,26 @@
    "metier": "Laboureur",
    "deces": "avant janvier 1769",
    "lieu_deces": "Sinceny, Aisne",
-   "note": "Il est mort à Autreville, dans la commune de Sinceny."
+   "note": "Il est mort à Autreville, dans la commune de Sinceny.",
+   "mariage": "16 mai 1740 à Sinceny",
+   "naissance": "vers 1716"
   },
   {
    "sosa": 687,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Claude Brochart et Marie Magdeleine Remi, Sinceny, 16 mai 1740, 5Mi0239, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage de François Brochart et Marie Benoîte Remy, Sinceny, 6 février 1741, 5Mi0239, vue 120",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Benoîte Brochart, Sinceny, 13 octobre 1743, 5Mi0239, vue 159",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/159"
+    },
     {
      "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
      "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
@@ -9484,7 +9514,9 @@
    "nom": "Remi",
    "deces": "entre janvier 1769 et mai 1805",
    "lieu_deces": "Sinceny, Aisne",
-   "note": "Veuve, elle se remarie avant 1769 avec Hubert Dermigny, laboureur. Elle est morte à Autreville, dans la commune de Sinceny."
+   "note": "Veuve, elle se remarie avant 1769 avec Hubert Dermigny, laboureur. Elle est morte à Autreville, dans la commune de Sinceny.",
+   "mariage": "16 mai 1740 à Sinceny",
+   "naissance": "vers 1720"
   },
   {
    "sosa": 700,
@@ -12175,6 +12207,76 @@
    "prenoms": "Marguerite",
    "nom": "Lamand",
    "deces": "avant août 1726"
+  },
+  {
+   "sosa": 1372,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Brochart et Marie Magdeleine Remi, Sinceny, 16 mai 1740, 5Mi0239, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage de François Brochart et Marie Benoîte Remy, Sinceny, 6 février 1741, 5Mi0239, vue 120",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Brochart",
+   "metier": "Laboureur",
+   "deces": "avant mai 1740"
+  },
+  {
+   "sosa": 1373,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Brochart et Marie Magdeleine Remi, Sinceny, 16 mai 1740, 5Mi0239, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage de François Brochart et Marie Benoîte Remy, Sinceny, 6 février 1741, 5Mi0239, vue 120",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Nouviant",
+   "deces": "après février 1741"
+  },
+  {
+   "sosa": 1374,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Brochart et Marie Magdeleine Remi, Sinceny, 16 mai 1740, 5Mi0239, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage de François Brochart et Marie Benoîte Remy, Sinceny, 6 février 1741, 5Mi0239, vue 120",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Remy",
+   "metier": "Laboureur",
+   "deces": "avant mai 1740"
+  },
+  {
+   "sosa": 1375,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Claude Brochart et Marie Magdeleine Remi, Sinceny, 16 mai 1740, 5Mi0239, vue 109",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+    },
+    {
+     "nom": "Mariage de François Brochart et Marie Benoîte Remy, Sinceny, 6 février 1741, 5Mi0239, vue 120",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    }
+   ],
+   "prenoms": "Benoîte",
+   "nom": "Decarsin",
+   "deces": "après février 1741"
   },
   {
    "sosa": 1404,
@@ -18882,6 +18984,30 @@
    "dit": "Fille de Jean Duménil, manouvrier, et de Marguerite Duet. Elle est née le 14 septembre. Son frère Jean Louis naît quelques années plus tard. Archives de l'Aisne, cote 5Mi0158, vue 149, à gauche.",
    "fichier": "actes/1741-09-16-bapteme-marie-madeleine-dumenil-bichancourt.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/149"
+  },
+  {
+   "date": "16 mai 1740",
+   "titre": "Mariage de Claude Brochart et Marie Magdeleine Remi",
+   "commune": "Sinceny",
+   "dit": "Claude a vingt-quatre ans. Il est fils de défunt Louis Brochart, laboureur, et de Marguerite Nouviant. Marie Magdeleine a vingt ans. Elle est fille de défunt Claude Remy, laboureur, et de Benoîte Decarsin. Les deux mariés signent. Archives de l'Aisne, cote 5Mi0239, vue 109, à gauche.",
+   "fichier": "actes/1740-05-16-mariage-brochart-remy-sinceny.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+  },
+  {
+   "date": "6 février 1741",
+   "titre": "Mariage de François Brochart et Marie Benoîte Remy",
+   "commune": "Sinceny",
+   "dit": "François est le frère de Claude Brochart, et Marie Benoîte la sœur de Marie Magdeleine Remi. L'acte nomme les mêmes parents. Les deux mères sont présentes et font une croix. Archives de l'Aisne, cote 5Mi0239, vue 120.",
+   "fichier": "actes/1741-02-06-mariage-francois-brochart-sinceny.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+  },
+  {
+   "date": "13 octobre 1743",
+   "titre": "Baptême de Marie Marguerite Benoîte Brochart",
+   "commune": "Sinceny",
+   "dit": "Fille de Claude Brochart, laboureur, et de Magdeleine Remy, d'Autreville. Elle est née le même jour. Son parrain est Jean Louis Brochart. Sa marraine est Marie Benoîte Remy, femme de François Brochart. Archives de l'Aisne, cote 5Mi0239, vue 159, à gauche.",
+   "fichier": "actes/1743-10-13-bapteme-marie-marguerite-brochart-sinceny.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/159"
   }
  ],
  "faits": [
@@ -20637,6 +20763,32 @@
      "legende": "Baptême de Marie Marguerite Hallade, 6 juin 1719",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0158, vue 314, à droite",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/314"
+    },
+    {
+     "sosa": 686,
+     "titre": "Deux frères épousent deux sœurs",
+     "texte": "Claude Brochart épouse Marie Magdeleine Remi à Sinceny en mai 1740. Neuf mois plus tard, son frère François épouse Marie Benoîte, la sœur de Marie Magdeleine. François a environ vingt-deux ans, Marie Benoîte environ quinze.",
+     "confiance": 97,
+     "pourquoi": "Les deux actes de mariage nomment les mêmes parents.",
+     "sources": [
+      {
+       "document": "Mariage de François Brochart et Marie Benoîte Remy",
+       "date": "1741-02-06",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0239, vue 120",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+      },
+      {
+       "document": "Mariage de Claude Brochart et Marie Magdeleine Remi",
+       "date": "1740-05-16",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0239, vue 109, à gauche",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/109"
+      }
+     ],
+     "cle": "deux-freres-epousent-deux-surs",
+     "image": "actes/1741-02-06-mariage-francois-brochart-sinceny.png",
+     "legende": "Mariage de François Brochart et Marie Benoîte Remy, 6 février 1741",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0239, vue 120",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
     }
    ]
   },
