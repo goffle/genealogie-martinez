@@ -6149,10 +6149,14 @@
    "prenoms": "Guillaume",
    "nom": "Nouvian",
    "preuve": "acte",
-   "metier": "Cultivateur",
+   "metier": "Charron, puis cultivateur",
    "naissance": "vers 1757",
    "deces": "9 avril 1825",
    "sources": [
+    {
+     "nom": "Mariage de Guillaume Nouvian et Marie Élisabeth Nicq, Saint-Paul-aux-Bois, 9 janvier 1776, 5Mi0190, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/149"
+    },
     {
      "nom": "Acte de décès, Saint-Paul-aux-Bois, 10 avril 1825, n° 23, 5Mi0190, vues 244 et 245",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/245"
@@ -6162,14 +6166,24 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
    ],
-   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "9 janvier 1776 à Saint-Paul-aux-Bois",
+   "note": "Son mariage le dit fils naturel. Il ne nomme pas son père, alors la branche s'arrête à sa mère. Son décès le fait naître vers 1757, mais il est déjà majeur en 1776 : il est sans doute né un peu avant."
   },
   {
    "sosa": 339,
-   "prenoms": "Élisabeth",
+   "prenoms": "Marie Élisabeth",
    "nom": "Nicq",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Guillaume Nouvian et Marie Élisabeth Nicq, Saint-Paul-aux-Bois, 9 janvier 1776, 5Mi0190, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/149"
+    },
+    {
+     "nom": "Reconnaissance des enfants Nicq, Saint-Paul-aux-Bois, 27 janvier 1772, 5Mi0190, vue 111",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/111"
+    },
     {
      "nom": "Acte de décès, Saint-Paul-aux-Bois, 26 novembre 1820, n° 48, 5Mi0190, vue 104",
      "url": "https://archives.aisne.fr/ark:/63271/vtaa709b8967bc05fd3/daogrp/0/104"
@@ -6179,10 +6193,11 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
    ],
-   "naissance": "vers 1760",
+   "naissance": "10 août 1757",
    "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
    "deces": "25 novembre 1820",
-   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "9 janvier 1776 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 340,
@@ -6328,6 +6343,10 @@
    "deces": "avant 1798",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    },
+    {
      "nom": "Décès de Louis Patrice Laurent Blondeaux, Saint-Paul-aux-Bois, 24 mai 1834",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/13"
     },
@@ -6335,7 +6354,8 @@
      "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
     }
-   ]
+   ],
+   "mariage": "19 janvier 1779 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 345,
@@ -6345,6 +6365,10 @@
    "deces": "avant 1798",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    },
+    {
      "nom": "Décès de Louis Patrice Laurent Blondeaux, Saint-Paul-aux-Bois, 24 mai 1834",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/13"
     },
@@ -6352,7 +6376,8 @@
      "nom": "Mariage de Louis Patrice Blondeaux et Marie Catherine Bayart, Saint-Paul-aux-Bois, 13 février 1798",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
     }
-   ]
+   ],
+   "mariage": "19 janvier 1779 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 346,
@@ -6363,6 +6388,10 @@
    "deces": "après 1798",
    "sources": [
     {
+     "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+    },
+    {
      "nom": "Décès de Marie Catherine Bayart, Saint-Paul-aux-Bois, 16 mars 1832",
      "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/180"
     },
@@ -6374,7 +6403,8 @@
      "nom": "Baptême de Marie Catherine Bayart, Saint-Paul-aux-Bois, 2 avril 1773",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
     }
-   ]
+   ],
+   "mariage": "25 février 1772 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 347,
@@ -6383,6 +6413,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+    },
+    {
      "nom": "Décès de Marie Catherine Bayart, Saint-Paul-aux-Bois, 16 mars 1832",
      "url": "https://archives.aisne.fr/ark:/63271/vtade0745230190710b/daogrp/0/180"
     },
@@ -6394,7 +6428,8 @@
      "nom": "Baptême de Marie Catherine Bayart, Saint-Paul-aux-Bois, 2 avril 1773",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
     }
-   ]
+   ],
+   "mariage": "25 février 1772 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 348,
@@ -6553,6 +6588,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    },
+    {
      "nom": "Acte de décès, Saint-Paul-aux-Bois, 21 février 1808, n° 11, 5Mi0190, vue 233",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/233"
     },
@@ -6566,20 +6605,28 @@
    "metier": "Manouvrier, puis bûcheron",
    "deces": "19 février 1808",
    "naissance": "vers 1743",
-   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "15 janvier 1771 à Saint-Paul-aux-Bois",
+   "lieu_naissance": "Tracy-le-Mont, Oise"
   },
   {
    "sosa": 357,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    },
+    {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
     }
    ],
-   "prenoms": "Victoire",
+   "prenoms": "Marguerite Victoire",
    "nom": "Laloue",
-   "deces": "avant mai 1798"
+   "deces": "avant mai 1798",
+   "mariage": "15 janvier 1771 à Saint-Paul-aux-Bois",
+   "note": "Marguerite Laloue, femme de Lucien Mouy et autre ancêtre de Cécile, est sa sœur."
   },
   {
    "sosa": 358,
@@ -6740,6 +6787,10 @@
    "metier": "Berger",
    "sources": [
     {
+     "nom": "Mariage de Pierre André Maréchal et Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    },
+    {
      "nom": "Baptême d'Emmanuel Maréchal, Saint-Paul-aux-Bois, 4 septembre 1773",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/127"
     },
@@ -6751,7 +6802,9 @@
      "nom": "Décès d'Emmanuel Maréchal, Selens, 3 août 1849",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/91"
     }
-   ]
+   ],
+   "mariage": "23 novembre 1762 à Saint-Aubin",
+   "note": "Il est veuf de Marguerite Fosset, morte en octobre 1762."
   },
   {
    "sosa": 377,
@@ -6760,6 +6813,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre André Maréchal et Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    },
+    {
      "nom": "Baptême d'Emmanuel Maréchal, Saint-Paul-aux-Bois, 4 septembre 1773",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/127"
     },
@@ -6771,7 +6828,8 @@
      "nom": "Décès d'Emmanuel Maréchal, Selens, 3 août 1849",
      "url": "https://archives.aisne.fr/ark:/63271/vta6697167e50386c02/daogrp/0/91"
     }
-   ]
+   ],
+   "mariage": "23 novembre 1762 à Saint-Aubin"
   },
   {
    "sosa": 378,
@@ -9230,6 +9288,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    },
+    {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    },
+    {
      "nom": "Mariage de Lucien Mouy et Marguerite Laloue, Saint-Paul-aux-Bois, 21 avril 1766, 5Mi0190, vue 50",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
     }
@@ -9237,12 +9303,17 @@
    "prenoms": "Claude",
    "nom": "Laloue",
    "metier": "Tisserand à Saint-Paul-aux-Bois",
-   "deces": "après avril 1766"
+   "deces": "après janvier 1779",
+   "note": "Cécile descend de trois de ses enfants : Marguerite, Victoire et Laurent."
   },
   {
    "sosa": 655,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    },
     {
      "nom": "Mariage de Lucien Mouy et Marguerite Laloue, Saint-Paul-aux-Bois, 21 avril 1766, 5Mi0190, vue 50",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
@@ -9627,6 +9698,64 @@
    "note": "L'acte de décès de son fils, en 1802, écrit « Tugant »."
   },
   {
+   "sosa": 677,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Nouvian et Marie Élisabeth Nicq, Saint-Paul-aux-Bois, 9 janvier 1776, 5Mi0190, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/149"
+    }
+   ],
+   "prenoms": "Marie Magdeleine",
+   "nom": "Godemet",
+   "deces": "après janvier 1776",
+   "note": "Elle habite Selens. Son fils Guillaume est né hors mariage."
+  },
+  {
+   "sosa": 678,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Nouvian et Marie Élisabeth Nicq, Saint-Paul-aux-Bois, 9 janvier 1776, 5Mi0190, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/149"
+    },
+    {
+     "nom": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet, Saint-Paul-aux-Bois, 27 janvier 1772, 5Mi0190, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+    },
+    {
+     "nom": "Sépulture de François Étienne Nicq, Saint-Paul-aux-Bois, 18 août 1775, 5Mi0190, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/144"
+    }
+   ],
+   "prenoms": "François Étienne",
+   "nom": "Nicq",
+   "metier": "Laboureur",
+   "naissance": "vers 1719",
+   "deces": "17 août 1775",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "10 février 1756",
+   "note": "Il est d'abord marié à Marguerite Thérèse Vignon."
+  },
+  {
+   "sosa": 679,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Nouvian et Marie Élisabeth Nicq, Saint-Paul-aux-Bois, 9 janvier 1776, 5Mi0190, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/149"
+    },
+    {
+     "nom": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet, Saint-Paul-aux-Bois, 27 janvier 1772, 5Mi0190, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+    }
+   ],
+   "prenoms": "Marie Élisabeth",
+   "nom": "Clouet",
+   "mariage": "10 février 1756",
+   "deces": "après janvier 1776"
+  },
+  {
    "sosa": 680,
    "preuve": "acte",
    "sources": [
@@ -9874,6 +10003,117 @@
    "naissance": "vers 1720"
   },
   {
+   "sosa": 688,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Blondeaux",
+   "metier": "Laboureur à Saint-Paul-aux-Bois",
+   "deces": "avant janvier 1779"
+  },
+  {
+   "sosa": 689,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    }
+   ],
+   "prenoms": "Anne",
+   "nom": "Borgne",
+   "deces": "après janvier 1779",
+   "note": "Veuve, elle se remarie avec Louis Poittevin."
+  },
+  {
+   "sosa": 690,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    },
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Laurent",
+   "nom": "Laloue",
+   "metier": "Laboureur à Saint-Paul-aux-Bois",
+   "deces": "après janvier 1779"
+  },
+  {
+   "sosa": 691,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    }
+   ],
+   "prenoms": "Marie Josèphe",
+   "nom": "Gaujoin"
+  },
+  {
+   "sosa": 692,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Bayart",
+   "metier": "Laboureur à Saint-Paul-aux-Bois",
+   "deces": "avant février 1772"
+  },
+  {
+   "sosa": 693,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+    }
+   ],
+   "prenoms": "Véronique",
+   "nom": "Wilfroy"
+  },
+  {
+   "sosa": 694,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Raverdy",
+   "metier": "Berger à Saint-Paul-aux-Bois",
+   "deces": "avant février 1772"
+  },
+  {
+   "sosa": 695,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+    }
+   ],
+   "prenoms": "Cécile",
+   "nom": "Pierrot",
+   "note": "Veuve, elle se remarie avec Jean Vignon."
+  },
+  {
    "sosa": 700,
    "preuve": "acte",
    "sources": [
@@ -9955,6 +10195,61 @@
    "lieu_naissance": "Manicamp, Aisne"
   },
   {
+   "sosa": 712,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Boidart",
+   "metier": "Manouvrier à Tracy-le-Mont",
+   "deces": "avant janvier 1771"
+  },
+  {
+   "sosa": 713,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Gentel",
+   "deces": "après janvier 1771"
+  },
+  {
+   "sosa": 714,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Laloue",
+   "metier": "Tisserand à Saint-Paul-aux-Bois",
+   "deces": "après janvier 1779",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy."
+  },
+  {
+   "sosa": 715,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Rady",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy."
+  },
+  {
    "sosa": 750,
    "preuve": "acte",
    "sources": [
@@ -10000,6 +10295,86 @@
    "deces": "avant janvier 1847",
    "note": "Son prénom est Marie Thérèse au baptême de sa fille en 1758, Marie Anne au décès de sa fille en 1847.",
    "mariage": "25 novembre 1755 à Saint-Paul-aux-Bois"
+  },
+  {
+   "sosa": 752,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Sépulture de Marie Vignon, Saint-Paul-aux-Bois, 16 août 1771, 5Mi0190, vue 107",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/107"
+    },
+    {
+     "nom": "Mariage de Louis Labruyère et Marie Angélique Maréchal, Saint-Paul-aux-Bois, 28 novembre 1769, 5Mi0190, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/86"
+    },
+    {
+     "nom": "Mariage de Pierre André Maréchal et Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Maréchal",
+   "metier": "Berger à Camelin",
+   "deces": "avant novembre 1769",
+   "note": "Le mariage de Pierre André ne nomme pas ses parents. Sa signature est la même au mariage d'Angélique Maréchal, sa sœur, et à l'enterrement de Marie Vignon, leur mère."
+  },
+  {
+   "sosa": 753,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Sépulture de Marie Vignon, Saint-Paul-aux-Bois, 16 août 1771, 5Mi0190, vue 107",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/107"
+    },
+    {
+     "nom": "Mariage de Louis Labruyère et Marie Angélique Maréchal, Saint-Paul-aux-Bois, 28 novembre 1769, 5Mi0190, vue 86",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/86"
+    },
+    {
+     "nom": "Mariage de Pierre André Maréchal et Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Vignon",
+   "naissance": "vers 1703",
+   "deces": "15 août 1771",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "note": "Le mariage de Pierre André ne nomme pas ses parents. Sa signature est la même au mariage d'Angélique Maréchal, sa sœur, et à l'enterrement de Marie Vignon, leur mère."
+  },
+  {
+   "sosa": 754,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre André Maréchal et Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    }
+   ],
+   "prenoms": "Joseph Antoine",
+   "nom": "Fressart",
+   "metier": "Sabotier",
+   "deces": "après février 1772",
+   "mariage": "15 janvier 1732 à Saint-Aubin",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Pierre Fressart et de Marguerite Fressart."
+  },
+  {
+   "sosa": 755,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre André Maréchal et Élisabeth Fressart, Saint-Aubin, 23 novembre 1762, 5Mi0188, vue 44",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Lefèvre",
+   "naissance": "vers 1713",
+   "deces": "18 janvier 1754",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "mariage": "15 janvier 1732 à Saint-Aubin",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Pierre Fressart et de Marguerite Fressart."
   },
   {
    "sosa": 758,
@@ -12495,6 +12870,32 @@
    "note": "Un baptême de 1720 l'appelle Marie. Celui de son petit-fils, en 1723, la dit femme de Louis Tugault. Le mariage de sa fille nomme Anne et Antoine."
   },
   {
+   "sosa": 1358,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet, Saint-Paul-aux-Bois, 27 janvier 1772, 5Mi0190, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+    }
+   ],
+   "prenoms": "Étienne",
+   "nom": "Clouet",
+   "metier": "Laboureur à Tartiers"
+  },
+  {
+   "sosa": 1359,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet, Saint-Paul-aux-Bois, 27 janvier 1772, 5Mi0190, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+    }
+   ],
+   "prenoms": "Marie Élisabeth",
+   "nom": "Baillet",
+   "note": "La fin de son nom se lit mal."
+  },
+  {
    "sosa": 1360,
    "preuve": "acte",
    "sources": [
@@ -12813,6 +13214,38 @@
    "prenoms": "Benoîte",
    "nom": "Decarsin",
    "deces": "après février 1741"
+  },
+  {
+   "sosa": 1380,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+    },
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Laloue",
+   "metier": "Tisserand à Saint-Paul-aux-Bois",
+   "deces": "après janvier 1779",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy. Claude est au mariage de sa petite-fille en 1779, et Laurent est nommé frère de Victoire en 1771."
+  },
+  {
+   "sosa": 1381,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Rady",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy. Claude est au mariage de sa petite-fille en 1779, et Laurent est nommé frère de Victoire en 1771."
   },
   {
    "sosa": 1404,
@@ -19946,6 +20379,86 @@
    "dit": "Lucien est laboureur à Saint-Aubin et veuf de Marie Cécile Maréchal. Marguerite est mineure. Elle est fille de Claude Laloue, tisserand, et d'Isabelle Rady. Luc Picot, oncle et parrain de Lucien, est témoin, avec le père et deux frères de Marguerite. Lucien signe, Marguerite ne sait pas. Archives de l'Aisne, cote 5Mi0190, vue 50.",
    "fichier": "actes/1766-04-21-mariage-mouy-laloue-saint-paul-aux-bois.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
+  },
+  {
+   "date": "19 janvier 1779",
+   "titre": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est le fils majeur de feu Pierre Blondeaux, laboureur, et d'Anne Borgne. Elle est la fille mineure de Laurent Laloue, laboureur, et de Marie Josèphe Gaujoin. Son père et son grand-père Claude Laloue sont présents. Archives de l'Aisne, cote 5Mi0190, vue 182.",
+   "fichier": "actes/1779-01-19-mariage-blondeaux-laloue-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+  },
+  {
+   "date": "25 février 1772",
+   "titre": "Mariage de François Bayart et Cécile Raverdy",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est le fils majeur de feu Pierre Bayart, laboureur, et de Véronique Wilfroy. Elle est la fille de feu François Raverdy, berger, et de Cécile Pierrot. Ses frères François et Joseph sont présents. Archives de l'Aisne, cote 5Mi0190, vue 112.",
+   "fichier": "actes/1772-02-25-mariage-bayart-raverdy-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
+  },
+  {
+   "date": "9 janvier 1776",
+   "titre": "Mariage de Guillaume Nouvian et Marie Élisabeth Nicq",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est charron, fils naturel et majeur de Marie Magdeleine Godemet, de Selens. Elle est la fille mineure de feu François Étienne Nicq, laboureur, et de Marie Élisabeth Clouet. Les deux mères sont présentes. Archives de l'Aisne, cote 5Mi0190, vue 149.",
+   "fichier": "actes/1776-01-09-mariage-nouvian-nicq-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/149"
+  },
+  {
+   "date": "27 janvier 1772",
+   "titre": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Ils se sont mariés le 10 février 1756, sans savoir qu'ils étaient parents au quatrième degré. Il est laboureur et veuf de Marguerite Thérèse Vignon. Elle est la fille d'Étienne Clouet, laboureur à Tartiers, et de Marie Élisabeth Baillet. Archives de l'Aisne, cote 5Mi0190, vue 110.",
+   "fichier": "actes/1772-01-27-rehabilitation-mariage-nicq-clouet-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+  },
+  {
+   "date": "27 janvier 1772",
+   "titre": "Reconnaissance des enfants Nicq",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Le couple nomme ses cinq enfants. Marie Élisabeth, l'aînée, est née le 10 août 1757 et baptisée le 11. Archives de l'Aisne, cote 5Mi0190, vue 111.",
+   "fichier": "actes/1772-01-27-reconnaissance-enfants-nicq-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/111"
+  },
+  {
+   "date": "18 août 1775",
+   "titre": "Sépulture de François Étienne Nicq",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Laboureur, mort la veille à environ cinquante-six ans. Ses fils signent. Archives de l'Aisne, cote 5Mi0190, vue 144.",
+   "fichier": "actes/1775-08-18-sepulture-francois-etienne-nicq-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/144"
+  },
+  {
+   "date": "23 novembre 1762",
+   "titre": "Mariage de Pierre André Maréchal et Élisabeth Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Il est berger à Saint-Paul-aux-Bois et veuf de Marguerite Fosset. Elle est la fille de Joseph Antoine Fressart et de feu Marguerite Lefèvre. Son père est présent. L'acte ne nomme pas les parents du marié. Archives de l'Aisne, cote 5Mi0188, vue 44.",
+   "fichier": "actes/1762-11-23-mariage-marechal-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/44"
+  },
+  {
+   "date": "16 août 1771",
+   "titre": "Sépulture de Marie Vignon",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Veuve d'Antoine Maréchal, berger à Camelin. Elle a environ soixante-huit ans. Ses fils Joseph et Pierre sont présents. Pierre signe « pierre andré marechal ». Archives de l'Aisne, cote 5Mi0190, vue 107.",
+   "fichier": "actes/1771-08-16-sepulture-marie-vignon-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/107"
+  },
+  {
+   "date": "28 novembre 1769",
+   "titre": "Mariage de Louis Labruyère et Marie Angélique Maréchal",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Marie Angélique est la fille de feu Antoine Maréchal, berger à Camelin, et de Marie Vignon. Ses frères Joseph et Pierre sont témoins. Pierre signe « pierre andré marechal ». Archives de l'Aisne, cote 5Mi0190, vues 86 et 87.",
+   "fichier": "actes/1769-11-28-mariage-labruyere-marechal-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/86"
+  },
+  {
+   "date": "15 janvier 1771",
+   "titre": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est né à Tracy-le-Mont. Il est le fils majeur de feu Antoine Boidart, manouvrier, et de Catherine Gentel. Elle est la fille majeure de Claude Laloue, tisserand, et d'Élisabeth Rady. Ses frères Claude et Laurent sont présents. Archives de l'Aisne, cote 5Mi0190, vue 100.",
+   "fichier": "actes/1771-01-15-mariage-boidart-laloue-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
   }
  ],
  "faits": [
@@ -21875,6 +22388,58 @@
      "legende": "Mariage de Laurent Coquelet et Marie Barbe Fressart, 15 janvier 1754",
      "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 220",
      "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "sosa": 678,
+     "titre": "Mariés deux fois, à seize ans d'écart",
+     "texte": "François Étienne Nicq et Élisabeth Clouet se marient en février 1756. Ils découvrent ensuite qu'ils sont parents au quatrième degré. Le 27 janvier 1772, le curé de Saint-Paul-aux-Bois les remarie. Ils reconnaissent leurs cinq enfants le même jour. L'aînée, Élisabeth, est l'ancêtre de Cécile.",
+     "confiance": 97,
+     "pourquoi": "Les deux actes se suivent dans le registre, vues 110 et 111.",
+     "sources": [
+      {
+       "document": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet",
+       "date": "1772-01-27",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 110",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+      },
+      {
+       "document": "Reconnaissance des enfants Nicq",
+       "date": "1772-01-27",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 111",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/111"
+      }
+     ],
+     "cle": "maries-deux-fois-a-seize-ans-d-ecart",
+     "image": "actes/1772-01-27-rehabilitation-mariage-nicq-clouet-saint-paul-aux-bois.png",
+     "legende": "Réhabilitation du mariage de François Étienne Nicq et Élisabeth Clouet, 27 janvier 1772",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 110",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/110"
+    },
+    {
+     "sosa": 654,
+     "titre": "Cécile descend trois fois du tisserand Laloue",
+     "texte": "Claude Laloue tisse à Saint-Paul-aux-Bois. Sa fille Marguerite se marie en 1766, sa fille Victoire en 1771. En 1779, il assiste au mariage de Rose, la fille de son fils Laurent. Les trois branches mènent à Cécile.",
+     "confiance": 94,
+     "pourquoi": "Le mariage de 1771 nomme les parents de Victoire et son frère Laurent. Celui de 1779 nomme Claude comme grand-père de Rose.",
+     "sources": [
+      {
+       "document": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue",
+       "date": "1771-01-15",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 100",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+      },
+      {
+       "document": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue",
+       "date": "1779-01-19",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 182",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
+      }
+     ],
+     "cle": "cecile-descend-trois-fois-du-tisserand-laloue",
+     "image": "actes/1771-01-15-mariage-boidart-laloue-saint-paul-aux-bois.png",
+     "legende": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, 15 janvier 1771",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 100",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
     }
    ]
   },
