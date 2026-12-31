@@ -6792,6 +6792,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Jean Laire, Saint-Aubin, 15 septembre 1743, 1 E 751/1, vue 160",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/160"
+    },
+    {
      "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
     },
@@ -6813,8 +6817,10 @@
    "metier": "Manouvrier",
    "deces": "entre octobre 1794 et août 1835",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "naissance": "vers 1742",
-   "mariage": "7 février 1764 à Saint-Aubin"
+   "naissance": "15 septembre 1743",
+   "mariage": "7 février 1764 à Saint-Aubin",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "note": "Baptisé Jean. Son mariage, en 1764, lui donne vingt-deux ans : il en a vingt."
   },
   {
    "sosa": 381,
@@ -9740,6 +9746,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Laire et Geneviève Badier, Saint-Aubin, 20 novembre 1742, 1 E 751/1, vue 155",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    },
+    {
+     "nom": "Baptême de Jean Laire, Saint-Aubin, 15 septembre 1743, 1 E 751/1, vue 160",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/160"
+    },
+    {
      "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
     }
@@ -9747,12 +9761,23 @@
    "prenoms": "Jean",
    "nom": "Laire",
    "metier": "Manouvrier",
-   "deces": "avant février 1764"
+   "deces": "avant février 1764",
+   "naissance": "vers 1714",
+   "mariage": "20 novembre 1742 à Saint-Aubin",
+   "note": "Domestique chez un laboureur de Saint-Aubin quand il se marie."
   },
   {
    "sosa": 761,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Geneviève Badier, Saint-Aubin, 20 novembre 1742, 1 E 751/1, vue 155",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    },
+    {
+     "nom": "Baptême de Jean Laire, Saint-Aubin, 15 septembre 1743, 1 E 751/1, vue 160",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/160"
+    },
     {
      "nom": "Mariage de Jean Laire et Marie Anne Blitte, Saint-Aubin, 7 février 1764, 5Mi0188, vue 54",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/54"
@@ -9765,7 +9790,8 @@
    "prenoms": "Geneviève",
    "nom": "Badier",
    "deces": "après septembre 1765",
-   "note": "Veuve, elle se remarie avant 1764 avec Antoine Arlé, sabotier."
+   "note": "Veuve, elle se remarie avant 1764 avec Antoine Arlé, sabotier.",
+   "mariage": "20 novembre 1742 à Saint-Aubin"
   },
   {
    "sosa": 762,
@@ -12506,8 +12532,8 @@
     }
    ],
    "prenoms": "Marie",
-   "nom": "Lorrée",
-   "note": "Lecture du nom incertaine : Lorrée ou Porrée."
+   "nom": "Poiret",
+   "note": "Lecture du nom incertaine : Poiret ou Poirée."
   },
   {
    "sosa": 1502,
@@ -12535,6 +12561,60 @@
    "prenoms": "Marianne",
    "nom": "Sénéchal",
    "deces": "après novembre 1755"
+  },
+  {
+   "sosa": 1520,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Geneviève Badier, Saint-Aubin, 20 novembre 1742, 1 E 751/1, vue 155",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Laire",
+   "note": "De Béthancourt, au diocèse de Noyon."
+  },
+  {
+   "sosa": 1521,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Geneviève Badier, Saint-Aubin, 20 novembre 1742, 1 E 751/1, vue 155",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Dostriaux",
+   "note": "De Béthancourt, au diocèse de Noyon. Lecture du nom incertaine."
+  },
+  {
+   "sosa": 1522,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Geneviève Badier, Saint-Aubin, 20 novembre 1742, 1 E 751/1, vue 155",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Badier",
+   "metier": "Manouvrier",
+   "deces": "avant novembre 1742"
+  },
+  {
+   "sosa": 1523,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Laire et Geneviève Badier, Saint-Aubin, 20 novembre 1742, 1 E 751/1, vue 155",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Guilbert",
+   "metier": "Manouvrière",
+   "deces": "après novembre 1742"
   },
   {
    "sosa": 1540,
@@ -19335,7 +19415,7 @@
    "date": "25 novembre 1755",
    "titre": "Mariage d'Antoine Landa et Marie Thérèse Lacroix",
    "commune": "Saint-Paul-aux-Bois",
-   "dit": "Antoine est berger, habitant de Manicamp et veuf d'Angélique Berthaud. Il est fils de Gilles Landa, berger, et de Marie Lorrée. Marie Thérèse est mineure, fille de feu Claude Lacroix, manouvrier, et de Marianne Sénéchal, présente. Il signe en capitales, elle ne sait pas écrire. Archives de l'Aisne, cote 5Mi0190, vue 135.",
+   "dit": "Antoine est berger, habitant de Manicamp et veuf d'Angélique Berthaud. Il est fils de Gilles Landa, berger, et de Marie Poiret. Marie Thérèse est mineure, fille de feu Claude Lacroix, manouvrier, et de Marianne Sénéchal, présente. Il signe en capitales, elle ne sait pas écrire. Archives de l'Aisne, cote 5Mi0190, vue 135.",
    "fichier": "actes/1755-11-25-mariage-landa-lacroix-saint-paul.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
   },
@@ -19386,6 +19466,22 @@
    "dit": "Fille de Louis Gaujoin, laboureur, et de Marguerite Obled, mariés ensemble. Son parrain est Jean Pouvellet, sa marraine Catherine Obled. Archives de l'Aisne, cote 5Mi0181, vue 221.",
    "fichier": "actes/1712-06-12-bapteme-marie-marguerite-gaujoin-manicamp.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/221"
+  },
+  {
+   "date": "20 novembre 1742",
+   "titre": "Mariage de Jean Laire et Geneviève Badier",
+   "commune": "Saint-Aubin",
+   "dit": "Jean a vingt-huit ans. Il est domestique chez Charles Dutailly, laboureur, et fils de Jean Laire et de Catherine Dostriaux, de Béthancourt, diocèse de Noyon. Geneviève est fille de feu Claude Badier et de Jeanne Guilbert, manouvriers de la paroisse. Aucun des deux ne sait signer. Archives de l'Aisne, cote 1 E 751/1, vue 155.",
+   "fichier": "actes/1742-11-20-mariage-laire-badier-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+  },
+  {
+   "date": "15 septembre 1743",
+   "titre": "Baptême de Jean Laire",
+   "commune": "Saint-Aubin",
+   "dit": "Fils de Jean Laire et de Geneviève Badier, manouvriers. Son parrain est Pierre Lefebvre, sa marraine Marguerite Badier. Le bord droit de la page est déchiré. Archives de l'Aisne, cote 1 E 751/1, vue 160.",
+   "fichier": "actes/1743-09-15-bapteme-jean-laire-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/160"
   }
  ],
  "faits": [
@@ -21225,6 +21321,32 @@
      "legende": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, 25 novembre 1755",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 135",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    },
+    {
+     "sosa": 760,
+     "titre": "Un domestique épouse une fille du village",
+     "texte": "Jean Laire a vingt-huit ans. Il vient de Béthancourt et travaille chez Charles Dutailly, laboureur à Saint-Aubin. Le 20 novembre 1742, il épouse Geneviève Badier. Son patron signe l'acte. Les mariés tracent une marque. Leur fils Jean naît dix mois plus tard.",
+     "confiance": 96,
+     "pourquoi": "L'acte de mariage et le baptême du fils se suivent dans le même registre.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Laire et Geneviève Badier",
+       "date": "1742-11-20",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 155",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+      },
+      {
+       "document": "Baptême de Jean Laire",
+       "date": "1743-09-15",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 160",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/160"
+      }
+     ],
+     "cle": "un-domestique-epouse-une-fille-du-village",
+     "image": "actes/1742-11-20-mariage-laire-badier-saint-aubin.png",
+     "legende": "Mariage de Jean Laire et Geneviève Badier, 20 novembre 1742",
+     "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 155",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
     }
    ]
   },
