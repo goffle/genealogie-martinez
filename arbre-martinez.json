@@ -5564,6 +5564,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de sa fille Catherine, Château-Landon (Saint-Séverin), 26 décembre 1779, 1MI375, page 223",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
+    },
+    {
      "nom": "Acte d'inhumation, Aulnay-la-Rivière, 27 janvier 1789, 400 O-SUPPL GG/6, image 87",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
     },
@@ -5577,7 +5581,8 @@
     }
    ],
    "deces": "avant novembre 1828",
-   "metier": "Meunier, puis vigneron"
+   "metier": "Meunier, puis vigneron",
+   "mariage": "avant décembre 1779"
   },
   {
    "sosa": 253,
@@ -5585,6 +5590,10 @@
    "nom": "Lebègue",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de sa fille Catherine, Château-Landon (Saint-Séverin), 26 décembre 1779, 1MI375, page 223",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
+    },
     {
      "nom": "Acte de décès, Aulnay-la-Rivière, 2 avril 1833, n° 1, EC 3490, image 1",
      "url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
@@ -5601,7 +5610,8 @@
    "deces": "2 avril 1833",
    "note": "Le mariage de son fils, en 1828, écrit Le Beguet.",
    "naissance": "vers 1757",
-   "lieu_deces": "Aulnay-la-Rivière, Loiret"
+   "lieu_deces": "Aulnay-la-Rivière, Loiret",
+   "mariage": "avant décembre 1779"
   },
   {
    "sosa": 254,
@@ -13331,12 +13341,6 @@
    "lien": "https://archives.aisne.fr/ark:/63271/vtaa7ecc734fc9465d9/daogrp/0/156"
   },
   {
-   "sosa": 252,
-   "titre": "Le mariage de Jacques Boutet et Catherine Lebègue",
-   "texte": "Il donnerait les parents de Jacques et confirmerait ceux de Catherine. Leur premier enfant connu est né vers 1780. Le mariage n'est pas à Aulnay-la-Rivière de juillet 1775 à septembre 1780. Des frères de Catherine vivent à Château-Landon en 1789 : le mariage peut y être.",
-   "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
    "sosa": 936,
    "titre": "Les parents de Pierre Beaufort",
    "texte": "Un certificat du curé de Guignonville, en 1748, cite un Pierre Beaufort, fils d'Étienne Beaufort et de Joachine Hautin. Rien ne prouve encore que c'est le mari de Barbe Foucher.",
@@ -13383,6 +13387,12 @@
    "titre": "D'où viennent les Raimont",
    "texte": "Le frère de Marie Anne est né à Avreuil, dans l'Aube, vers 1759. Marie Anne y est peut-être née aussi, vers 1757. Son baptême et le mariage de ses parents y sont à chercher. Le site des archives de l'Aube demande une vérification du navigateur : ces registres ne sont pas lus.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "sosa": 252,
+   "titre": "Le mariage de Jacques Boutet et Catherine Lebègue",
+   "texte": "Il donnerait les parents de Jacques et confirmerait ceux de Catherine. Le couple vit à Château-Landon en décembre 1779. Le mariage n'est ni à la paroisse Saint-Séverin de janvier 1775 à décembre 1779, ni à Saint-Thugal de 1775 à 1778. Il n'est pas non plus à Aulnay-la-Rivière de juillet 1775 à septembre 1780. Reste la troisième paroisse de la ville, Notre-Dame.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/177545/870:991974:18101:177545/1080/1920"
   },
   {
    "sosa": 484,
@@ -13713,6 +13723,10 @@
   "Charmont-en-Beauce": [
    48.228,
    2.106
+  ],
+  "Château-Landon": [
+   48.1483,
+   2.7053
   ]
  },
  "actes": [
@@ -17662,6 +17676,14 @@
    "dit": "Elle est morte la veille, à soixante-huit ans environ. L'acte la dit veuve de Nicolas Rémond. Son fils Nicolas et son gendre Germain Dorbais sont présents. Le curé écrit son nom Pirvelle. Archives de Seine-et-Marne, cote 5MI3690, page 316.",
    "fichier": "actes/1788-03-16-enterrement-marie-pirouelle-bernay.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "date": "26 décembre 1779",
+   "titre": "Baptême de Catherine Boutet",
+   "commune": "Château-Landon, Seine-et-Marne",
+   "dit": "Elle est née le jour même. Son père Jacques Boutet demeure à Pontfraud, sur la paroisse Saint-Séverin. Sa mère est Catherine Lebègue. Le parrain est Jean Lapierre, fils de maçon, la marraine Marie Jeanne Poisson. Archives de Seine-et-Marne, cote 1MI375, page 223.",
+   "fichier": "actes/1779-12-26-bapteme-catherine-boutet-chateau-landon.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
   }
  ],
  "faits": [
@@ -24366,6 +24388,26 @@
      "legende": "Mariage de Nicolas Raymond et Marie Marguerite Blard, 25 juillet 1786",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI3690, pages 297 et 298",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "sosa": 252,
+     "titre": "Jacques Boutet vit à Château-Landon en 1779",
+     "texte": "Le 26 décembre 1779, Jacques Boutet et Catherine Lebègue font baptiser une fille, Catherine, à Château-Landon. Ils habitent Pontfraud, dans la paroisse Saint-Séverin. C'est aussi la paroisse des frères Lebègue, Médard et Jean, en 1789. Le couple part ensuite à Aulnay-la-Rivière, dans le Loiret, où naît leur fils Pierre en 1796.",
+     "confiance": 85,
+     "pourquoi": "L'acte donne les deux noms du couple, au lieu où vivent les frères Lebègue. Il ne nomme pas les grands-parents.",
+     "sources": [
+      {
+       "document": "Baptême de Catherine Boutet",
+       "date": "1779-12-26",
+       "archives": "Archives départementales de Seine-et-Marne, cote 1MI375, page 223",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
+      }
+     ],
+     "cle": "jacques-boutet-vit-a-chateau-landon-en-1779",
+     "image": "actes/1779-12-26-bapteme-catherine-boutet-chateau-landon.png",
+     "legende": "Baptême de Catherine Boutet, 26 décembre 1779",
+     "credit": "Archives départementales de Seine-et-Marne, cote 1MI375, page 223",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
     }
    ]
   },
