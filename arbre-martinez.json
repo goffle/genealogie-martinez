@@ -4308,6 +4308,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême, Mortcerf, 4 juin 1758, 5MI3239, page 166",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
+    {
      "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
     },
@@ -4319,7 +4323,7 @@
    "prenoms": "Marie Catherine",
    "nom": "Sarrazin",
    "deces": "31 janvier 1801",
-   "naissance": "vers 1758",
+   "naissance": "3 juin 1758",
    "lieu_naissance": "Mortcerf, Seine-et-Marne",
    "lieu_deces": "Crèvecœur-en-Brie, Seine-et-Marne",
    "metier": "Manouvrière",
@@ -7109,25 +7113,41 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême, Mortcerf, 4 juin 1758, 5MI3239, page 166",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
+    {
+     "nom": "Enterrement de son fils Claude, Mortcerf, 15 juillet 1759, 5MI3239, page 174",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
+    {
      "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
     }
    ],
    "prenoms": "Thomas",
-   "nom": "Sarrazin"
+   "nom": "Sarrazin",
+   "metier": "Manouvrier",
+   "mariage": "avant juin 1758",
+   "note": "Marie Catherine Couesne est sa seconde femme. La première, Catherine Philippe, est morte avant juillet 1759. Il sait signer."
   },
   {
    "sosa": 415,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême, Mortcerf, 4 juin 1758, 5MI3239, page 166",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
+    {
      "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
     }
    ],
-   "prenoms": "Marie",
-   "nom": "Coïenne",
-   "note": "Son nom n'est lu que dans l'acte de décès de sa fille. Il peut s'écrire autrement."
+   "prenoms": "Marie Catherine",
+   "nom": "Couesne",
+   "note": "Son nom s'écrit Couesne au baptême de sa fille en 1758. L'acte de décès de sa fille, en 1801, l'appelle Marie Coïenne.",
+   "mariage": "avant juin 1758"
   },
   {
    "sosa": 416,
@@ -13305,12 +13325,6 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137970/870:991974:18253:137970/1080/1920"
   },
   {
-   "sosa": 207,
-   "titre": "Le baptême de Marie Catherine Sarrazin",
-   "texte": "Il confirmerait le nom de sa mère. Elle a quarante-trois ans en janvier 1801. Son baptême n'est pas vu à Mortcerf d'octobre 1756 à mai 1758. La suite n'est pas lue.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
-  },
-  {
    "sosa": 211,
    "titre": "Les parents de Pierre Vion et de Marie Vion",
    "texte": "Leur mariage est d'avant 1763. À La Celle-sur-Morin, le registre en ligne passe de 1704 à 1760. Ni l'enterrement de Pierre, en 1787, ni le décès de Marie, en 1798, ne nomment leurs parents.",
@@ -13393,6 +13407,12 @@
    "titre": "Le mariage de Jacques Boutet et Catherine Lebègue",
    "texte": "Il donnerait les parents de Jacques et confirmerait ceux de Catherine. Le couple vit à Château-Landon en décembre 1779. Le mariage n'est ni à la paroisse Saint-Séverin de janvier 1775 à décembre 1779, ni à Saint-Thugal de 1775 à 1778. Il n'est pas non plus à Aulnay-la-Rivière de juillet 1775 à septembre 1780. Reste la troisième paroisse de la ville, Notre-Dame.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/177545/870:991974:18101:177545/1080/1920"
+  },
+  {
+   "sosa": 414,
+   "titre": "Le mariage de Thomas Sarrazin et Marie Catherine Couesne",
+   "texte": "Il donnerait les parents de Marie Catherine. Il est célébré avant juin 1758. Il n'est pas à Mortcerf de janvier 1757 à mai 1758. L'année 1756 y est à relire, et il peut être dans la paroisse de la mariée.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
   },
   {
    "sosa": 484,
@@ -17684,6 +17704,22 @@
    "dit": "Elle est née le jour même. Son père Jacques Boutet demeure à Pontfraud, sur la paroisse Saint-Séverin. Sa mère est Catherine Lebègue. Le parrain est Jean Lapierre, fils de maçon, la marraine Marie Jeanne Poisson. Archives de Seine-et-Marne, cote 1MI375, page 223.",
    "fichier": "actes/1779-12-26-bapteme-catherine-boutet-chateau-landon.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
+  },
+  {
+   "date": "4 juin 1758",
+   "titre": "Baptême de Marie Catherine Sarrazin",
+   "commune": "Mortcerf, Seine-et-Marne",
+   "dit": "Elle est née la veille. Son père Thomas Sarrazin est manouvrier. Sa mère est Marie Catherine Couesne. Le parrain est François Denis Benoist, qui signe, la marraine Marguerite Maurice. Archives de Seine-et-Marne, cote 5MI3239, page 166.",
+   "fichier": "actes/1758-06-04-bapteme-marie-catherine-sarrazin-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "date": "15 juillet 1759",
+   "titre": "Enterrement de Claude Sarrazin",
+   "commune": "Mortcerf, Seine-et-Marne",
+   "dit": "Il a environ sept ans. Il est le fils de Thomas Sarrazin et de feue Catherine Philippe. Son père signe. Archives de Seine-et-Marne, cote 5MI3239, page 174.",
+   "fichier": "actes/1759-07-15-enterrement-claude-sarrazin-mortcerf.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
   }
  ],
  "faits": [
@@ -24408,6 +24444,32 @@
      "legende": "Baptême de Catherine Boutet, 26 décembre 1779",
      "credit": "Archives départementales de Seine-et-Marne, cote 1MI375, page 223",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/134866/870:991974:18101:134866/1080/1920"
+    },
+    {
+     "sosa": 414,
+     "titre": "Thomas Sarrazin enterre un fils de sept ans",
+     "texte": "Le 15 juillet 1759, Claude Sarrazin est enterré à Mortcerf, à environ sept ans. Il est né d'un premier mariage de Thomas, avec Catherine Philippe, déjà morte. Thomas est alors remarié avec Marie Catherine Couesne, qui lui a donné une fille en juin 1758.",
+     "confiance": 85,
+     "pourquoi": "Les deux actes se lisent bien et sont du même village. Le nom de Thomas Sarrazin est le même, mais aucun des deux actes ne parle de l'autre mariage.",
+     "sources": [
+      {
+       "document": "Enterrement de Claude Sarrazin",
+       "date": "1759-07-15",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3239, page 174",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+      },
+      {
+       "document": "Baptême de Marie Catherine Sarrazin",
+       "date": "1758-06-04",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3239, page 166",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+      }
+     ],
+     "cle": "thomas-sarrazin-enterre-un-fils-de-sept-ans",
+     "image": "actes/1759-07-15-enterrement-claude-sarrazin-mortcerf.png",
+     "legende": "Enterrement de Claude Sarrazin, 15 juillet 1759",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3239, page 174",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
     }
    ]
   },
