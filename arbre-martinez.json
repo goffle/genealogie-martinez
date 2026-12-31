@@ -8981,6 +8981,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
      "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
     },
@@ -9002,12 +9006,17 @@
    "metier": "Manouvrier",
    "deces": "6 février 1761",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Il est absent depuis longtemps quand sa fille se marie, en novembre 1760. Il meurt à Saint-Aubin dix semaines plus tard. Des actes plus tardifs le disent laboureur. Il est deux fois dans l'arbre, aux numéros 646 et 666."
+   "note": "Il est absent depuis longtemps quand sa fille se marie, en novembre 1760. Il meurt à Saint-Aubin dix semaines plus tard. Des actes plus tardifs le disent laboureur. Il est deux fois dans l'arbre, aux numéros 646 et 666.",
+   "mariage": "26 juillet 1729 à Saint-Aubin"
   },
   {
    "sosa": 647,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
     {
      "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
@@ -9026,12 +9035,17 @@
    "naissance": "vers 1700",
    "deces": "22 février 1770",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667."
+   "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667.",
+   "mariage": "26 juillet 1729 à Saint-Aubin"
   },
   {
    "sosa": 656,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+    },
     {
      "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
@@ -9053,12 +9067,17 @@
    "nom": "Fressart",
    "metier": "Sabotier",
    "deces": "après février 1772",
-   "note": "L'acte de 1800 l'appelle Antoine Joseph."
+   "note": "L'acte de 1800 l'appelle Antoine Joseph.",
+   "mariage": "15 janvier 1732 à Saint-Aubin"
   },
   {
    "sosa": 657,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+    },
     {
      "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
@@ -9074,12 +9093,21 @@
    ],
    "prenoms": "Marguerite",
    "nom": "Lefèvre",
-   "deces": "avant novembre 1762"
+   "deces": "avant novembre 1762",
+   "mariage": "15 janvier 1732 à Saint-Aubin"
   },
   {
    "sosa": 658,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 116",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/116"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    },
     {
      "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
@@ -9096,12 +9124,18 @@
    "prenoms": "François",
    "nom": "Borgne",
    "metier": "Manouvrier",
-   "deces": "avant novembre 1764"
+   "deces": "avant novembre 1764",
+   "mariage": "5 mai 1733 à Saint-Aubin",
+   "note": "Veuf de Marie Jeanne Gorju, épousée le 4 juillet 1730."
   },
   {
    "sosa": 659,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    },
     {
      "nom": "Mariage de Pierre Fressart et Marguerite Borgne, Saint-Aubin, 1er février 1768, 5Mi0188, vue 86",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/86"
@@ -9115,7 +9149,8 @@
    "nom": "Herbot",
    "naissance": "vers 1706",
    "deces": "19 mai 1766",
-   "lieu_deces": "Saint-Aubin, Aisne"
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "mariage": "5 mai 1733 à Saint-Aubin"
   },
   {
    "sosa": 664,
@@ -9150,6 +9185,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
      "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
     },
@@ -9171,12 +9210,17 @@
    "metier": "Manouvrier",
    "deces": "6 février 1761",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Il est absent depuis longtemps quand sa fille se marie, en novembre 1760. Il meurt à Saint-Aubin dix semaines plus tard. Des actes plus tardifs le disent laboureur. Il est deux fois dans l'arbre, aux numéros 646 et 666."
+   "note": "Il est absent depuis longtemps quand sa fille se marie, en novembre 1760. Il meurt à Saint-Aubin dix semaines plus tard. Des actes plus tardifs le disent laboureur. Il est deux fois dans l'arbre, aux numéros 646 et 666.",
+   "mariage": "26 juillet 1729 à Saint-Aubin"
   },
   {
    "sosa": 667,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
     {
      "nom": "Mariage de Charles Roussel et Marie Delettre, Saint-Aubin, 25 novembre 1760, 5Mi0188, vue 31",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/31"
@@ -9195,7 +9239,8 @@
    "naissance": "vers 1700",
    "deces": "22 février 1770",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667."
+   "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667.",
+   "mariage": "26 juillet 1729 à Saint-Aubin"
   },
   {
    "sosa": 672,
@@ -11561,6 +11606,298 @@
    "deces": "après février 1761"
   },
   {
+   "sosa": 1292,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 107",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/107"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Delettre",
+   "metier": "Laboureur",
+   "deces": "mai ou juin 1729",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Il est deux fois dans l'arbre, aux numéros 1292 et 1332."
+  },
+  {
+   "sosa": 1293,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 107",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/107"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Dupont",
+   "naissance": "vers 1675",
+   "deces": "10 janvier 1727",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Elle est deux fois dans l'arbre, aux numéros 1293 et 1333."
+  },
+  {
+   "sosa": 1294,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/110"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Coqueret",
+   "metier": "Laboureur",
+   "note": "L'acte de juillet 1729 ne le dit pas défunt. Il est deux fois dans l'arbre, aux numéros 1294 et 1334."
+  },
+  {
+   "sosa": 1295,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/110"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/103"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Gorju",
+   "deces": "février 1725",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Le mariage de sa fille Jeanne ne garde que son prénom. Le nom vient des mariages de Marie, en 1723, et de Christophe, en 1728. Elle est deux fois dans l'arbre, aux numéros 1295 et 1335."
+  },
+  {
+   "sosa": 1312,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 113",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/113"
+    }
+   ],
+   "prenoms": "Joseph",
+   "nom": "Fressart",
+   "metier": "Manouvrier"
+  },
+  {
+   "sosa": 1313,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 113",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/113"
+    }
+   ],
+   "prenoms": "Barbe",
+   "nom": "Juvigny",
+   "deces": "janvier 1729",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Le mariage de son fils ne garde que son nom. Le prénom vient de sa sépulture."
+  },
+  {
+   "sosa": 1314,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 97",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/97"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Lefèvre",
+   "metier": "Boucher",
+   "deces": "mai 1722",
+   "lieu_deces": "Saint-Aubin, Aisne"
+  },
+  {
+   "sosa": 1315,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Cronier",
+   "note": "Le mariage de sa fille Marguerite ne garde que son nom. Le prénom vient du mariage de son fils Augustin, en 1723."
+  },
+  {
+   "sosa": 1316,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 116",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/116"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Borgne",
+   "deces": "avant juillet 1730"
+  },
+  {
+   "sosa": 1318,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    }
+   ],
+   "prenoms": "Gabriel",
+   "nom": "Herbot",
+   "deces": "après mai 1733"
+  },
+  {
+   "sosa": 1319,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Anguy"
+  },
+  {
+   "sosa": 1332,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 107",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/107"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Delettre",
+   "metier": "Laboureur",
+   "deces": "mai ou juin 1729",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Il est deux fois dans l'arbre, aux numéros 1292 et 1332."
+  },
+  {
+   "sosa": 1333,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 107",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/107"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Dupont",
+   "naissance": "vers 1675",
+   "deces": "10 janvier 1727",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Elle est deux fois dans l'arbre, aux numéros 1293 et 1333."
+  },
+  {
+   "sosa": 1334,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/110"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Coqueret",
+   "metier": "Laboureur",
+   "note": "L'acte de juillet 1729 ne le dit pas défunt. Il est deux fois dans l'arbre, aux numéros 1294 et 1334."
+  },
+  {
+   "sosa": 1335,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 114",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 110",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/110"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 103",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/103"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Gorju",
+   "deces": "février 1725",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Le mariage de sa fille Jeanne ne garde que son prénom. Le nom vient des mariages de Marie, en 1723, et de Christophe, en 1728. Elle est deux fois dans l'arbre, aux numéros 1295 et 1335."
+  },
+  {
    "sosa": 1360,
    "preuve": "acte",
    "sources": [
@@ -13566,6 +13903,24 @@
    "titre": "Le mariage de Thomas Sarrazin et Marie Catherine Couesne",
    "texte": "Il donnerait les parents de Marie Catherine. Il est célébré avant juin 1758. Il n'est pas à Mortcerf de janvier 1752 à mai 1758. L'enterrement de Catherine Philippe, la femme d'un Thomas Sarrazin de Mortcerf, n'y est pas non plus sur ces années. Le mariage peut être dans la paroisse de la mariée.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "sosa": 658,
+   "titre": "La mère de François Borgne",
+   "texte": "Le mariage de 1730 la nommait, mais le bord de la page est déchiré. Un Jean Borgne, manouvrier, est enterré à Saint-Aubin en novembre 1725. Sa femme est Charlotte Duchemin. Rien ne dit encore que François est leur fils.",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/104"
+  },
+  {
+   "sosa": 644,
+   "titre": "Le mariage de Charles Roussel et Geneviève Desmonceaux",
+   "texte": "Il est attendu à Selens avant 1735. Les registres de Selens en ligne commencent en 1766. Il faudrait lire les années plus anciennes aux archives de l'Aisne.",
+   "lien": "https://archives.aisne.fr/archive/resultats/etatcivil/n:11?RECH_commune=Selens+%28Aisne%2C+France%29&RECH_dates_debut=1600&RECH_dates_fin=1792&type=etatcivil"
+  },
+  {
+   "sosa": 762,
+   "titre": "Le mariage de Joachim Blitte et Marie Anne Langonet",
+   "texte": "Il est attendu à Pont-Saint-Mard. Les registres de Pont-Saint-Mard en ligne commencent en 1775. Il faudrait lire les années plus anciennes aux archives de l'Aisne.",
+   "lien": "https://archives.aisne.fr/archive/resultats/etatcivil/n:11?RECH_commune=Pont-Saint-Mard+%28Aisne%2C+France%29&RECH_dates_debut=1600&RECH_dates_fin=1792&type=etatcivil"
   },
   {
    "sosa": 484,
@@ -17905,6 +18260,102 @@
    "dit": "Louise Decarsin, veuve de Louis Leroy, est morte la veille, à soixante-six ans. Son fils Antoine Leroy, laboureur, et son gendre Jacques Trécat, laboureur à Champs, signent. Archives de l'Aisne, cote 5Mi0158, vue 175, à gauche.",
    "fichier": "actes/1744-12-21-sepulture-decarsin-louise-bichancourt.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/175"
+  },
+  {
+   "date": "26 juillet 1729",
+   "titre": "Mariage de Jean Delettre et Jeanne Coqueret",
+   "commune": "Saint-Aubin",
+   "dit": "« Jean Delettre, fils de défunt Nicolas Delettre et Marie Dupont ». « Jeanne Coqueret, fille de Jean Coqueret et de défunte Catherine » : le bord déchiré emporte le nom de la mère. Un des bans est publié dans le diocèse de Paris, qui dispense des deux autres. Le chiffre du jour est surchargé. Archives de l'Aisne, cote 1 E 751/1, vue 114, à droite.",
+   "fichier": "actes/1729-07-26-mariage-delettre-coqueret-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+  },
+  {
+   "date": "mai ou juin 1729",
+   "titre": "Sépulture de Nicolas Delettre",
+   "commune": "Saint-Aubin",
+   "dit": "Nicolas Delettre, laboureur. Présents : Dupont, Jean Delettre et Philippe Rabeuf. Le bord déchiré emporte le jour et l'âge. Archives de l'Aisne, cote 1 E 751/1, vue 114, à droite.",
+   "fichier": "actes/1729-06-sepulture-nicolas-delettre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+  },
+  {
+   "date": "10 janvier 1727",
+   "titre": "Sépulture de Marie Dupont",
+   "commune": "Saint-Aubin",
+   "dit": "Femme de Nicolas Delettre, 52 ans environ. Archives de l'Aisne, cote 1 E 751/1, vue 107, à gauche.",
+   "fichier": "actes/1727-01-10-sepulture-marie-dupont-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/107"
+  },
+  {
+   "date": "février 1727",
+   "titre": "Mariage de Philippe Rabeuf et Marie Delettre",
+   "commune": "Saint-Aubin",
+   "dit": "Marie Delettre, fille de Nicolas Delettre et de feu Marie Dupont, est la sœur de Jean. Archives de l'Aisne, cote 1 E 751/1, vue 107, à droite.",
+   "fichier": "actes/1727-02-mariage-rabeuf-delettre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/107"
+  },
+  {
+   "date": "avril 1728",
+   "titre": "Mariage de Christophe Coqueret et Marie Guérin",
+   "commune": "Saint-Aubin",
+   "dit": "Christophe est fils de Jean Coqueret et de défunte Catherine Gorju. En 1731, il est parrain d'une fille de Jean Delettre et Jeanne Coqueret. Archives de l'Aisne, cote 1 E 751/1, vue 110, à droite.",
+   "fichier": "actes/1728-04-mariage-coqueret-guerin-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/110"
+  },
+  {
+   "date": "février 1725",
+   "titre": "Sépulture de Catherine Gorju",
+   "commune": "Saint-Aubin",
+   "dit": "Femme de Jean Coqueret, laboureur. Enterrée le dix-sept. Archives de l'Aisne, cote 1 E 751/1, vue 103, à droite.",
+   "fichier": "actes/1725-02-sepulture-catherine-gorju-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/103"
+  },
+  {
+   "date": "15 janvier 1732",
+   "titre": "Mariage de Joseph Antoine Fressart et Marguerite Lefèvre",
+   "commune": "Saint-Aubin",
+   "dit": "Il est fils de Joseph Fressart et de défunte … Juvigny. Elle est fille de défunt Antoine Lefèvre et de … Cronier. Le bord déchiré emporte les deux prénoms des mères. Archives de l'Aisne, cote 1 E 751/1, vue 119, à droite.",
+   "fichier": "actes/1732-01-15-mariage-fressart-lefevre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+  },
+  {
+   "date": "janvier 1729",
+   "titre": "Sépulture de Barbe Juvigny",
+   "commune": "Saint-Aubin",
+   "dit": "Femme de Joseph Fressart, manouvrier. Archives de l'Aisne, cote 1 E 751/1, vue 113, à droite.",
+   "fichier": "actes/1729-01-sepulture-barbe-juvigny-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/113"
+  },
+  {
+   "date": "15 juin 1723",
+   "titre": "Mariage d'Augustin Lefèvre et Marie Coqueret",
+   "commune": "Saint-Aubin",
+   "dit": "Augustin est fils de défunt Antoine Lefèvre, boucher, et de Jeanne Cronier. Marie est fille de Jean Coqueret, laboureur, et de Catherine Gorju. Les quatre parents sont dans l'arbre. Archives de l'Aisne, cote 1 E 751/1, vue 99, à gauche.",
+   "fichier": "actes/1723-06-15-mariage-lefevre-coqueret-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+  },
+  {
+   "date": "mai 1722",
+   "titre": "Sépulture d'Antoine Lefèvre",
+   "commune": "Saint-Aubin",
+   "dit": "Antoine Lefèvre, boucher, enterré en présence d'Augustin et Simon, ses enfants. Archives de l'Aisne, cote 1 E 751/1, vue 97, à droite.",
+   "fichier": "actes/1722-05-sepulture-antoine-lefevre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/97"
+  },
+  {
+   "date": "4 juillet 1730",
+   "titre": "Premier mariage de François Borgne, avec Marie Jeanne Gorju",
+   "commune": "Saint-Aubin",
+   "dit": "François Borgne est fils de défunt Jean Borgne. Le bord déchiré emporte le nom de sa mère. Archives de l'Aisne, cote 1 E 751/1, vue 116.",
+   "fichier": "actes/1730-07-04-mariage-borgne-gorju-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/116"
+  },
+  {
+   "date": "5 mai 1733",
+   "titre": "Mariage de François Borgne et Marguerite Herbot",
+   "commune": "Saint-Aubin",
+   "dit": "François Borgne, manouvrier, veuf de Marie Jeanne Gorju. Marguerite est fille de Gabriel Herbot et Marguerite Anguy. Gabriel Herbot signe. Archives de l'Aisne, cote 1 E 751/1, vue 123, à droite.",
+   "fichier": "actes/1733-05-05-mariage-borgne-herbot-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
   }
  ],
  "faits": [
@@ -19556,6 +20007,58 @@
      "legende": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, 30 octobre 1794",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 191, à droite",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
+    },
+    {
+     "sosa": 646,
+     "titre": "Des bans publiés dans le diocèse de Paris",
+     "texte": "Quand Jean Delettre épouse Jeanne Coqueret à Saint-Aubin, en juillet 1729, un ban est publié dans une paroisse du diocèse de Paris. L'archevêché dispense des deux autres. L'acte ne dit pas lequel des deux y a vécu.",
+     "confiance": 92,
+     "pourquoi": "Le nom de la paroisse est sur le bord déchiré. Le diocèse et la dispense se lisent bien.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Delettre et Jeanne Coqueret",
+       "date": "1729-07-26",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 114, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+      }
+     ],
+     "cle": "des-bans-publies-dans-le-diocese-de-paris",
+     "image": "actes/1729-07-26-mariage-delettre-coqueret-saint-aubin.png",
+     "legende": "Mariage de Jean Delettre et Jeanne Coqueret, 26 juillet 1729",
+     "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 114, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+    },
+    {
+     "sosa": 1294,
+     "titre": "Deux familles de l'arbre déjà alliées en 1723",
+     "texte": "Augustin Lefèvre épouse Marie Coqueret à Saint-Aubin en juin 1723. Il est le frère de Marguerite Lefèvre, elle est la sœur de Jeanne Coqueret. Marguerite et Jeanne sont toutes les deux des ancêtres de Cécile.",
+     "confiance": 93,
+     "pourquoi": "L'acte nomme les quatre parents. Le mariage de Marguerite, en 1732, donne le même père et le même nom de mère.",
+     "sources": [
+      {
+       "document": "Mariage d'Augustin Lefèvre et Marie Coqueret",
+       "date": "1723-06-15",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 99, à gauche",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+      },
+      {
+       "document": "Mariage de Joseph Antoine Fressart et Marguerite Lefèvre",
+       "date": "1732-01-15",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 119, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
+      },
+      {
+       "document": "Mariage de Jean Delettre et Jeanne Coqueret",
+       "date": "1729-07-26",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 114, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/114"
+      }
+     ],
+     "cle": "deux-familles-de-l-arbre-deja-alliees-en-1723",
+     "image": "actes/1723-06-15-mariage-lefevre-coqueret-saint-aubin.png",
+     "legende": "Mariage d'Augustin Lefèvre et Marie Coqueret, 15 juin 1723",
+     "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 99, à gauche",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
     }
    ]
   },
