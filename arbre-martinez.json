@@ -6058,6 +6058,10 @@
    "deces": "27 novembre 1802",
    "sources": [
     {
+     "nom": "Baptême de Joseph Poittevin, Saint-Paul-aux-Bois, 14 juillet 1743, 5Mi0190, vue 20",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/20"
+    },
+    {
      "nom": "Acte de décès, Saint-Paul-aux-Bois, 7 frimaire an XI (28 novembre 1802), 5Mi0190, vue 121",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
     },
@@ -6070,7 +6074,7 @@
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/70"
     }
    ],
-   "naissance": "vers 1744",
+   "naissance": "14 juillet 1743",
    "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
    "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
@@ -9251,25 +9255,71 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Sépulture de Marie Pottel, première femme de Louis Poittevin, Saint-Paul-aux-Bois, 3 février 1722, 5Mi0189, vue 151",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/151"
+    },
+    {
+     "nom": "Mariage de Louis Poittevin et Marie Anne Tugault, Saint-Paul-aux-Bois, 22 septembre 1722, 5Mi0189, vue 154",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/154"
+    },
+    {
+     "nom": "Baptême de Louis Poittevin, frère aîné de Joseph, Saint-Paul-aux-Bois, 16 septembre 1723, 5Mi0189, vue 161",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/161"
+    },
+    {
+     "nom": "Baptême de Joseph Poittevin, Saint-Paul-aux-Bois, 14 juillet 1743, 5Mi0190, vue 20",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/20"
+    },
+    {
+     "nom": "Mariage de Louis Poittevin et Anne Borgne, Saint-Paul-aux-Bois, 22 octobre 1743, 5Mi0190, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+    },
+    {
      "nom": "Acte de décès, Saint-Paul-aux-Bois, 7 frimaire an XI (28 novembre 1802), 5Mi0190, vue 121",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
     }
    ],
    "prenoms": "Louis",
-   "nom": "Poittevin"
+   "nom": "Poittevin",
+   "metier": "Laboureur et marguillier",
+   "mariage": "22 septembre 1722 à Saint-Paul-aux-Bois",
+   "deces": "après octobre 1743",
+   "note": "Veuf de Marie Pottel, morte le 2 février 1722, quand il épouse Marie Anne Tugault."
   },
   {
    "sosa": 673,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Bocquet, filleule de Marie Anne Tugault, Saint-Paul-aux-Bois, 22 octobre 1720, 5Mi0189, vue 142",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/142"
+    },
+    {
+     "nom": "Mariage de Louis Poittevin et Marie Anne Tugault, Saint-Paul-aux-Bois, 22 septembre 1722, 5Mi0189, vue 154",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/154"
+    },
+    {
+     "nom": "Baptême de Louis Poittevin, frère aîné de Joseph, Saint-Paul-aux-Bois, 16 septembre 1723, 5Mi0189, vue 161",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/161"
+    },
+    {
+     "nom": "Baptême de Joseph Poittevin, Saint-Paul-aux-Bois, 14 juillet 1743, 5Mi0190, vue 20",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/20"
+    },
+    {
+     "nom": "Mariage de Louis Poittevin et Anne Borgne, Saint-Paul-aux-Bois, 22 octobre 1743, 5Mi0190, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+    },
+    {
      "nom": "Acte de décès, Saint-Paul-aux-Bois, 7 frimaire an XI (28 novembre 1802), 5Mi0190, vue 121",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/121"
     }
    ],
    "prenoms": "Marie Anne",
-   "nom": "Tugant",
-   "deces": "avant novembre 1802"
+   "nom": "Tugault",
+   "deces": "avant novembre 1802",
+   "mariage": "22 septembre 1722 à Saint-Paul-aux-Bois",
+   "note": "L'acte de décès de son fils, en 1802, écrit « Tugant »."
   },
   {
    "sosa": 680,
@@ -11967,6 +12017,45 @@
    "deces": "février 1725",
    "lieu_deces": "Saint-Aubin, Aisne",
    "note": "Le mariage de sa fille Jeanne ne garde que son prénom. Le nom vient des mariages de Marie, en 1723, et de Christophe, en 1728. Elle est deux fois dans l'arbre, aux numéros 1295 et 1335."
+  },
+  {
+   "sosa": 1346,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Bocquet, filleule de Marie Anne Tugault, Saint-Paul-aux-Bois, 22 octobre 1720, 5Mi0189, vue 142",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/142"
+    },
+    {
+     "nom": "Mariage de Louis Poittevin et Marie Anne Tugault, Saint-Paul-aux-Bois, 22 septembre 1722, 5Mi0189, vue 154",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/154"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Tugault",
+   "metier": "Laboureur"
+  },
+  {
+   "sosa": 1347,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Bocquet, filleule de Marie Anne Tugault, Saint-Paul-aux-Bois, 22 octobre 1720, 5Mi0189, vue 142",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/142"
+    },
+    {
+     "nom": "Mariage de Louis Poittevin et Marie Anne Tugault, Saint-Paul-aux-Bois, 22 septembre 1722, 5Mi0189, vue 154",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/154"
+    },
+    {
+     "nom": "Baptême de Louis Poittevin, frère aîné de Joseph, Saint-Paul-aux-Bois, 16 septembre 1723, 5Mi0189, vue 161",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/161"
+    }
+   ],
+   "prenoms": "Anne",
+   "nom": "Baudrimont",
+   "deces": "après septembre 1723",
+   "note": "Un baptême de 1720 l'appelle Marie. Celui de son petit-fils, en 1723, la dit femme de Louis Tugault. Le mariage de sa fille nomme Anne et Antoine."
   },
   {
    "sosa": 1360,
@@ -19008,6 +19097,54 @@
    "dit": "Fille de Claude Brochart, laboureur, et de Magdeleine Remy, d'Autreville. Elle est née le même jour. Son parrain est Jean Louis Brochart. Sa marraine est Marie Benoîte Remy, femme de François Brochart. Archives de l'Aisne, cote 5Mi0239, vue 159, à gauche.",
    "fichier": "actes/1743-10-13-bapteme-marie-marguerite-brochart-sinceny.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/159"
+  },
+  {
+   "date": "22 octobre 1720",
+   "titre": "Baptême de Marie Bocquet, filleule de Marie Anne Tugault",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "La marraine est Marie Anne Tugault. L'acte la dit fille d'Antoine Tugault et de Marie Baudrimont, de cette paroisse. Archives de l'Aisne, cote 5Mi0189, vue 142.",
+   "fichier": "actes/1720-10-22-bapteme-marie-bocquet-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/142"
+  },
+  {
+   "date": "3 février 1722",
+   "titre": "Sépulture de Marie Pottel, première femme de Louis Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle est morte la veille, à quarante-huit ans. Elle était veuve de Jean Beaulieu, puis femme de Louis Poittevin, laboureur. Son mari et son fils Louis Beaulieu sont témoins. Archives de l'Aisne, cote 5Mi0189, vue 151.",
+   "fichier": "actes/1722-02-03-sepulture-marie-pottel-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/151"
+  },
+  {
+   "date": "22 septembre 1722",
+   "titre": "Mariage de Louis Poittevin et Marie Anne Tugault",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Louis est laboureur de cette paroisse et veuf de Marie Pottel. Marie Anne est fille d'Antoine Tugault et d'Anne Baudrimont, de cette paroisse. Les parents de Louis ne sont pas nommés. Archives de l'Aisne, cote 5Mi0189, vue 154.",
+   "fichier": "actes/1722-09-22-mariage-poittevin-tugault-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/154"
+  },
+  {
+   "date": "16 septembre 1723",
+   "titre": "Baptême de Louis Poittevin, frère aîné de Joseph",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Fils de Louis Poittevin, laboureur et marguillier, et de Marie Anne Tugault. La marraine est sa grand-mère, Anne Baudrimont. L'acte la dit épouse de Louis Tugault, alors que le mariage de 1722 nomme Antoine. Archives de l'Aisne, cote 5Mi0189, vue 161.",
+   "fichier": "actes/1723-09-16-bapteme-louis-poittevin-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/161"
+  },
+  {
+   "date": "14 juillet 1743",
+   "titre": "Baptême de Joseph Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Fils de Louis Poittevin, laboureur, et de Marie Anne Tugault. Son parrain est son frère Louis, qui signe. Sa marraine est Thérèse Roblot, de Manicamp. Archives de l'Aisne, cote 5Mi0190, vue 20.",
+   "fichier": "actes/1743-07-14-bapteme-joseph-poittevin-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/20"
+  },
+  {
+   "date": "22 octobre 1743",
+   "titre": "Mariage de Louis Poittevin et Anne Borgne",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Louis est le frère aîné de Joseph. Il épouse Anne Borgne, veuve de Pierre Blondeaux. Son père Louis est présent, ainsi que son oncle Antoine Tugault, laboureur. Archives de l'Aisne, cote 5Mi0190, vue 23.",
+   "fichier": "actes/1743-10-22-mariage-louis-poittevin-borgne-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
   }
  ],
  "faits": [
@@ -20789,6 +20926,44 @@
      "legende": "Mariage de François Brochart et Marie Benoîte Remy, 6 février 1741",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0239, vue 120",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtaa17e88af6aaa6285/daogrp/0/120"
+    },
+    {
+     "sosa": 672,
+     "titre": "À vingt ans, Louis Poittevin épouse une veuve",
+     "texte": "Louis naît en septembre 1723. En juillet 1743, il est le parrain de son petit frère Joseph, l'ancêtre de Cécile. Trois mois plus tard, il épouse Anne Borgne, veuve de Pierre Blondeaux. Son père avait fait de même : sa première femme était veuve de Jean Beaulieu.",
+     "confiance": 97,
+     "pourquoi": "Les actes de 1722, 1723 et 1743 nomment les mêmes parents.",
+     "sources": [
+      {
+       "document": "Mariage de Louis Poittevin et Anne Borgne",
+       "date": "1743-10-22",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 23",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+      },
+      {
+       "document": "Baptême de Louis Poittevin, frère aîné de Joseph",
+       "date": "1723-09-16",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 161",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/161"
+      },
+      {
+       "document": "Baptême de Joseph Poittevin",
+       "date": "1743-07-14",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 20",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/20"
+      },
+      {
+       "document": "Sépulture de Marie Pottel, première femme de Louis Poittevin",
+       "date": "1722-02-03",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 151",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/151"
+      }
+     ],
+     "cle": "a-vingt-ans-louis-poittevin-epouse-une-veuve",
+     "image": "actes/1743-10-22-mariage-louis-poittevin-borgne-saint-paul.png",
+     "legende": "Mariage de Louis Poittevin et Anne Borgne, 22 octobre 1743",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 23",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
     }
    ]
   },
