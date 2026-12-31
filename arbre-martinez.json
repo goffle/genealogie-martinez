@@ -9359,6 +9359,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 59",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/59"
+    },
+    {
      "nom": "Acte de mariage de sa fille Marie Anne, Manicamp, 5 février 1771, 5Mi0181, vue 81",
      "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
     },
@@ -9379,7 +9383,7 @@
    "nom": "Chatelain",
    "mariage": "5 février 1750 à Manicamp",
    "deces": "après janvier 1778",
-   "note": "Veuve de Pierre Obled, laboureur, quand elle épouse Pierre Dufour. Leur fils Nicolas Obled se marie en 1778."
+   "note": "Mariée d'abord à Pierre Obled, laboureur, le 8 février 1735 à Manicamp. Leur fils Nicolas Obled se marie en 1778."
   },
   {
    "sosa": 684,
@@ -9487,6 +9491,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    },
+    {
      "nom": "Baptême, Manicamp, 19 mars 1746, 5Mi0181, vue 173",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/173"
     }
@@ -9494,12 +9502,18 @@
    "prenoms": "Charles",
    "nom": "Baudry",
    "metier": "Meunier",
-   "deces": "entre mars 1746 et novembre 1756"
+   "deces": "entre mars 1746 et novembre 1756",
+   "mariage": "18 juin 1737 à Saint-Paul-aux-Bois",
+   "note": "Veuf d'Anne Bertaux quand il épouse Marguerite Gaujoin."
   },
   {
    "sosa": 703,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    },
     {
      "nom": "Baptême, Manicamp, 19 mars 1746, 5Mi0181, vue 173",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/173"
@@ -9512,7 +9526,8 @@
    "prenoms": "Marguerite",
    "nom": "Gaujoin",
    "deces": "après novembre 1756",
-   "note": "Remariée avant novembre 1756 à Louis Desmajaux, fermier du moulin. Son fils Pierre Baudry est alors parrain de sa demi-sœur."
+   "note": "Remariée avant novembre 1756 à Louis Desmajaux, fermier du moulin. Son fils Pierre Baudry est alors parrain de sa demi-sœur.",
+   "mariage": "18 juin 1737 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 750,
@@ -12012,6 +12027,103 @@
    "lieu_deces": "Manicamp, Aisne"
   },
   {
+   "sosa": 1366,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 59",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/59"
+    },
+    {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 87",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/87"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Chatelain",
+   "metier": "Laboureur",
+   "naissance": "vers 1685",
+   "deces": "22 août 1738",
+   "lieu_deces": "Manicamp, Aisne"
+  },
+  {
+   "sosa": 1367,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 59",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/59"
+    },
+    {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 126",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/126"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Vitri",
+   "naissance": "vers 1682",
+   "deces": "5 août 1742",
+   "lieu_deces": "Manicamp, Aisne"
+  },
+  {
+   "sosa": 1404,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    }
+   ],
+   "prenoms": "Jacques",
+   "nom": "Baudry"
+  },
+  {
+   "sosa": 1405,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Dupont",
+   "note": "L'acte écrit « Dupond »."
+  },
+  {
+   "sosa": 1406,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    },
+    {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 146",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/146"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Gaujoin",
+   "metier": "Fermier de Favette",
+   "naissance": "vers 1672",
+   "deces": "15 avril 1744",
+   "lieu_deces": "Manicamp, Aisne"
+  },
+  {
+   "sosa": 1407,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Obled",
+   "note": "L'acte écrit « Oblé »."
+  },
+  {
    "sosa": 1540,
    "prenoms": "Pierre",
    "nom": "Picard",
@@ -13855,12 +13967,6 @@
    "titre": "Les parents de Pierre Beaufort",
    "texte": "Un certificat du curé de Guignonville, en 1748, cite un Pierre Beaufort, fils d'Étienne Beaufort et de Joachine Hautin. Rien ne prouve encore que c'est le mari de Barbe Foucher.",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
-  },
-  {
-   "sosa": 702,
-   "titre": "Le mariage de Charles Baudry et Marguerite Gaujoin",
-   "texte": "Charles Baudry est meunier à Manicamp en 1746. Leur fils Pierre signe déjà en 1754. Le mariage serait donc à Manicamp ou près de là, avant 1745. Il nommerait les quatre parents.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/173"
   },
   {
    "sosa": 320,
@@ -18356,6 +18462,46 @@
    "dit": "François Borgne, manouvrier, veuf de Marie Jeanne Gorju. Marguerite est fille de Gabriel Herbot et Marguerite Anguy. Gabriel Herbot signe. Archives de l'Aisne, cote 1 E 751/1, vue 123, à droite.",
    "fichier": "actes/1733-05-05-mariage-borgne-herbot-saint-aubin.png",
    "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+  },
+  {
+   "date": "18 juin 1737",
+   "titre": "Mariage de Charles Baudry et Marguerite Gaujoin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Charles Baudry, meunier de Manicamp, est fils de Jacques Baudry et de Jeanne « Dupond », et veuf d'Anne Bertaux. Marie Marguerite Gaujoin est fille de Louis Gaujoin et de Marguerite « Oblé », fermiers de la ferme de Favette, à Manicamp. Présents : Léon Baudry, frère du marié et meunier, le père de la mariée et son frère Antoine, fermier du prieuré de Saint-Paul-aux-Bois. Les mariés signent. Archives de l'Aisne, cote 5Mi0189, vue 240.",
+   "fichier": "actes/1737-06-18-mariage-baudry-gaujoin-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+  },
+  {
+   "date": "8 février 1735",
+   "titre": "Premier mariage d'Anne Chatelain, avec Pierre Obled",
+   "commune": "Manicamp",
+   "dit": "Pierre Obled est fils de défunts Jean Obled et Marguerite Bayard. Anne Chatelain est fille d'Antoine Chatelain et de Marguerite Vitri. Son père est présent, avec Antoine Desmajaux, son beau-frère. Archives de l'Aisne, cote 5Mi0181, vue 59, à gauche.",
+   "fichier": "actes/1735-02-08-mariage-obled-chatelain-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/59"
+  },
+  {
+   "date": "22 août 1738",
+   "titre": "Sépulture d'Antoine Chatelain",
+   "commune": "Manicamp",
+   "dit": "Laboureur, cinquante-trois ans environ, mort et enterré le même jour. Antoine Desmajaux signe. Archives de l'Aisne, cote 5Mi0181, vue 87, à gauche.",
+   "fichier": "actes/1738-08-22-sepulture-antoine-chatelain-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/87"
+  },
+  {
+   "date": "5 août 1742",
+   "titre": "Sépulture de Marguerite Vitri",
+   "commune": "Manicamp",
+   "dit": "Marguerite Vitri, « d'Antoine Châtelain », soixante ans environ, morte le jour même. Présents : Antoine Desmajaux et Pierre Obled, ses gendres. La fin de son nom et le mot suivant sont pris dans la reliure. Archives de l'Aisne, cote 5Mi0181, vue 126.",
+   "fichier": "actes/1742-08-05-sepulture-marguerite-vitri-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/126"
+  },
+  {
+   "date": "16 avril 1744",
+   "titre": "Sépulture de Louis Gaujoin",
+   "commune": "Manicamp",
+   "dit": "Fermier de Favette, hameau de Manicamp, mort la veille, soixante-douze ans environ. Présents : Antoine, Pierre et Jean Gaujoin, ses fils, Charles Baudry, meunier de Manicamp, et Simon Bayart, laboureur, ses gendres. Archives de l'Aisne, cote 5Mi0181, vue 146, à droite.",
+   "fichier": "actes/1744-04-16-sepulture-louis-gaujoin-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/146"
   }
  ],
  "faits": [
@@ -20059,6 +20205,32 @@
      "legende": "Mariage d'Augustin Lefèvre et Marie Coqueret, 15 juin 1723",
      "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 99, à gauche",
      "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
+     "sosa": 702,
+     "titre": "Le meunier de Manicamp épouse la fille de la ferme de Favette",
+     "texte": "Charles Baudry, meunier de Manicamp, se marie en juin 1737 avec Marguerite Gaujoin. Son frère Léon est meunier aussi. Le père de Marguerite tient la ferme de Favette, à Manicamp. Son frère Antoine tient celle du prieuré de Saint-Paul-aux-Bois, où le mariage est célébré.",
+     "confiance": 95,
+     "pourquoi": "Le registre donne le métier de chacun. Sept ans plus tard, la sépulture de Louis Gaujoin nomme encore Charles Baudry, meunier, comme son gendre.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Baudry et Marguerite Gaujoin",
+       "date": "1737-06-18",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 240",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+      },
+      {
+       "document": "Sépulture de Louis Gaujoin",
+       "date": "1744-04-16",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0181, vue 146, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/146"
+      }
+     ],
+     "cle": "le-meunier-de-manicamp-epouse-la-fille-de-la-ferme-de-favette",
+     "image": "actes/1737-06-18-mariage-baudry-gaujoin-saint-paul-aux-bois.png",
+     "legende": "Mariage de Charles Baudry et Marguerite Gaujoin, 18 juin 1737",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0189, vue 240",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
     }
    ]
   },
