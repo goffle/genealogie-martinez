@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-30",
+ "mis_a_jour": "2026-12-31",
  "personnes": [
   {
    "sosa": 1,
@@ -4608,6 +4608,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bernay-Vilbert, 10 janvier 1780, 5MI3690, pages 219 et 220",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
      "nom": "Baptême de Germain Dorbais, Beauchery-Saint-Martin, 1er novembre 1759",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/144523/870:991974:18025:144523/1080/1920"
     },
@@ -4624,9 +4628,10 @@
      "url": "https://gw.geneanet.org/eflagey?lang=fr&n=foulon&p=paul+victor"
     }
    ],
-   "metier": "Charretier",
+   "metier": "Maçon couvreur, puis charretier",
    "lieu_naissance": "Beauchery-Saint-Martin, Seine-et-Marne",
-   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne"
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
+   "mariage": "10 janvier 1780 à Bernay-Vilbert, Seine-et-Marne"
   },
   {
    "sosa": 219,
@@ -4634,6 +4639,14 @@
    "nom": "Raymond",
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Bernay-Vilbert, 10 janvier 1780, 5MI3690, pages 219 et 220",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage de son frère Nicolas, Bernay-Vilbert, 25 juillet 1786, 5MI3690, pages 297 et 298",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
     {
      "nom": "Acte de décès, Bernay-Vilbert, 24 décembre 1841, n° 29, 5MI3695, vue 202",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
@@ -4659,7 +4672,8 @@
    "deces": "24 décembre 1841",
    "lieu_naissance": "Bourgogne",
    "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
-   "note": "Son nom s'écrit aussi Raimont."
+   "note": "Son nom s'écrit aussi Raimont, Rémond ou Remont. Son frère Nicolas est né à Avreuil, dans l'Aube.",
+   "mariage": "10 janvier 1780 à Bernay-Vilbert, Seine-et-Marne"
   },
   {
    "sosa": 220,
@@ -7317,6 +7331,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bernay-Vilbert, 10 janvier 1780, 5MI3690, pages 219 et 220",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
      "nom": "Sépulture de Germain Dorbais, le père, Bernay-Vilbert, 18 janvier 1787",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
     },
@@ -7340,6 +7358,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bernay-Vilbert, 10 janvier 1780, 5MI3690, pages 219 et 220",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
      "nom": "Décès de Marie Radegonde Maudier, Bernay-Vilbert, germinal an V (avril 1797)",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140352/870:991974:18031:140352/1080/1920"
     },
@@ -7359,20 +7381,46 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Bernay-Vilbert, 10 janvier 1780, 5MI3690, pages 219 et 220",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "nom": "Acte d'enterrement, Bernay-Vilbert, 8 août 1783, 5MI3690, page 258",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage de son frère Nicolas, Bernay-Vilbert, 25 juillet 1786, 5MI3690, pages 297 et 298",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
      "nom": "Acte de décès, Bernay-Vilbert, 24 décembre 1841, n° 29, 5MI3695, vue 202",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
     }
    ],
    "prenoms": "Nicolas",
    "nom": "Raimont",
-   "metier": "Maçon",
-   "deces": "avant décembre 1841",
-   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne"
+   "metier": "Manouvrier",
+   "deces": "7 août 1783",
+   "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
+   "naissance": "vers 1723",
+   "note": "L'acte de décès de sa fille, en 1841, le dit maçon. Son nom s'écrit aussi Rémond ou Raymond."
   },
   {
    "sosa": 439,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Bernay-Vilbert, 10 janvier 1780, 5MI3690, pages 219 et 220",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "nom": "Acte d'enterrement, Bernay-Vilbert, mars 1788, 5MI3690, page 316",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
+    {
+     "nom": "Acte de mariage de son frère Nicolas, Bernay-Vilbert, 25 juillet 1786, 5MI3690, pages 297 et 298",
+     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+    },
     {
      "nom": "Acte de décès, Bernay-Vilbert, 24 décembre 1841, n° 29, 5MI3695, vue 202",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
@@ -7380,9 +7428,10 @@
    ],
    "prenoms": "Marie",
    "nom": "Pirouelle",
-   "deces": "avant décembre 1841",
+   "deces": "15 mars 1788",
    "lieu_deces": "Bernay-Vilbert, Seine-et-Marne",
-   "note": "Son nom se lit mal, Pirouelle est la lecture la plus probable."
+   "note": "Son nom s'écrit Pirouelle au mariage de sa fille en 1780, et aussi Pirvelle à son enterrement.",
+   "naissance": "vers 1720"
   },
   {
    "sosa": 440,
@@ -13258,12 +13307,6 @@
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/137617/870:991974:18574:137617/1080/1920"
   },
   {
-   "sosa": 219,
-   "titre": "D'où viennent les Raimont",
-   "texte": "Marie Anne est née en Bourgogne, mais l'acte ne dit pas dans quel village. Ses parents, Nicolas Raimont et Marie Pirouelle, meurent à Bernay-Vilbert. Leurs décès, qui pourraient le dire, ne sont pas lus.",
-   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140356/870:991974:18031:140356/1080/1920"
-  },
-  {
    "sosa": 91,
    "titre": "Le décès de Marie Louise Sophie Leclerc",
    "texte": "Elle vit encore en avril 1829, elle a trente-trois ans. Son décès n'est pas dans les tables de Saint-Paul-aux-Bois, de 1833 à 1882. Elle est peut-être morte dans un autre village.",
@@ -13334,6 +13377,12 @@
    "titre": "Les parents de Michel Villain",
    "texte": "Son mariage avec Charlotte Bizouerne les nommerait. Il n'est pas à Ramoulu, le village de Charlotte, de 1753 à octobre 1761. Leur fils Pierre naît vers 1761. Le mariage est sans doute dans une paroisse voisine.",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "sosa": 219,
+   "titre": "D'où viennent les Raimont",
+   "texte": "Le frère de Marie Anne est né à Avreuil, dans l'Aube, vers 1759. Marie Anne y est peut-être née aussi, vers 1757. Son baptême et le mariage de ses parents y sont à chercher. Le site des archives de l'Aube demande une vérification du navigateur : ces registres ne sont pas lus.",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
   },
   {
    "sosa": 484,
@@ -17581,6 +17630,38 @@
    "dit": "Amand est laboureur, fils d'Amand Aussenard et d'Anne Bourassin, de la paroisse de La Neuville. Marie Anne est mineure. Elle est fille de feu Martin Prou et de feue Marie Anne Laguette. Pierre Laguette, son grand-père et tuteur, est là. Archives du Loiret, cote 400 O-SUPPL GG/4, images 129 et 130.",
    "fichier": "actes/1757-06-21-mariage-aussenard-prou-aulnay.png",
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+  },
+  {
+   "date": "10 janvier 1780",
+   "titre": "Mariage de Germain Dorbais et Marie Raimont",
+   "commune": "Bernay-Vilbert, Seine-et-Marne",
+   "dit": "Germain est maçon couvreur, fils mineur de Germain Dorbais, manouvrier, et de Marie Radegonde Maudier. Marie est fille mineure de Nicolas Raimont et de Marie Pirouelle. Les quatre parents sont là. Jacques Dorbais et Nicolas Raymond, frère de la mariée, signent. Archives de Seine-et-Marne, cote 5MI3690, pages 219 et 220.",
+   "fichier": "actes/1780-01-10-mariage-dorbais-raimont-bernay.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "date": "8 août 1783",
+   "titre": "Enterrement de Nicolas Rémond",
+   "commune": "Bernay-Vilbert, Seine-et-Marne",
+   "dit": "Il est mort la veille, à soixante ans environ. L'acte le dit époux de Marie Pirouelle. Son fils Nicolas, sa fille Marie et Charles Lhuillier, son beau-fils, sont présents. Le fils signe. Archives de Seine-et-Marne, cote 5MI3690, page 258.",
+   "fichier": "actes/1783-08-08-enterrement-nicolas-remond-bernay.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "date": "25 juillet 1786",
+   "titre": "Mariage de Nicolas Raymond et Marie Marguerite Blard",
+   "commune": "Bernay-Vilbert, Seine-et-Marne",
+   "dit": "Nicolas, le frère de Marie Anne, a vingt-sept ans. L'acte le dit natif d'Avreuil, au diocèse de Langres. Il est fils de feu Nicolas, manouvrier, et de Marie Pirouelle, présente. Germain Dorbais est là aussi. Archives de Seine-et-Marne, cote 5MI3690, pages 297 et 298.",
+   "fichier": "actes/1786-07-25-mariage-raymond-blard-bernay.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+  },
+  {
+   "date": "16 mars 1788",
+   "titre": "Enterrement de Marie Pirouelle",
+   "commune": "Bernay-Vilbert, Seine-et-Marne",
+   "dit": "Elle est morte la veille, à soixante-huit ans environ. L'acte la dit veuve de Nicolas Rémond. Son fils Nicolas et son gendre Germain Dorbais sont présents. Le curé écrit son nom Pirvelle. Archives de Seine-et-Marne, cote 5MI3690, page 316.",
+   "fichier": "actes/1788-03-16-enterrement-marie-pirouelle-bernay.png",
+   "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
   }
  ],
  "faits": [
@@ -24259,6 +24340,32 @@
      "legende": "Mariage de Charles Malbranche et Thérèse Boudard, 9 janvier 1770",
      "credit": "Archives départementales du Loiret, cote 345 O-SUPPL GG/3, image 117",
      "credit_url": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
+    },
+    {
+     "sosa": 438,
+     "titre": "Le village des Raimont s'appelle Avreuil",
+     "texte": "Le 25 juillet 1786, Nicolas Raymond se marie à Bernay. Il est le frère de Marie Anne, l'ancêtre de Cécile. L'acte le dit natif d'Avreuil, au diocèse de Langres, donc vers 1759. C'est un village de l'Aube, au sud de Troyes. L'acte de décès de Marie Anne parlait seulement de la Bourgogne.",
+     "confiance": 88,
+     "pourquoi": "L'acte nomme les mêmes parents que ceux de Marie Anne, et le mari de celle-ci est présent. Il donne le village du frère, pas celui de Marie Anne.",
+     "sources": [
+      {
+       "document": "Mariage de Nicolas Raymond et Marie Marguerite Blard",
+       "date": "1786-07-25",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3690, pages 297 et 298",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+      },
+      {
+       "document": "Mariage de Germain Dorbais et Marie Raimont",
+       "date": "1780-01-10",
+       "archives": "Archives départementales de Seine-et-Marne, cote 5MI3690, pages 219 et 220",
+       "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
+      }
+     ],
+     "cle": "le-village-des-raimont-s-appelle-avreuil",
+     "image": "actes/1786-07-25-mariage-raymond-blard-bernay.png",
+     "legende": "Mariage de Nicolas Raymond et Marie Marguerite Blard, 25 juillet 1786",
+     "credit": "Archives départementales de Seine-et-Marne, cote 5MI3690, pages 297 et 298",
+     "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/140351/870:991974:18031:140351/1080/1920"
     }
    ]
   },
