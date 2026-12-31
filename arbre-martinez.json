@@ -6343,6 +6343,10 @@
    "deces": "avant 1798",
    "sources": [
     {
+     "nom": "Baptême d'Antoine Patrice Blondeaux, Saint-Paul-aux-Bois, 13 juin 1741, 5Mi0189, vue 281",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/281"
+    },
+    {
      "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
     },
@@ -6355,7 +6359,9 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/29"
     }
    ],
-   "mariage": "19 janvier 1779 à Saint-Paul-aux-Bois"
+   "mariage": "19 janvier 1779 à Saint-Paul-aux-Bois",
+   "naissance": "13 juin 1741",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 345,
@@ -6381,12 +6387,16 @@
   },
   {
    "sosa": 346,
-   "prenoms": "François",
+   "prenoms": "François Michel",
    "nom": "Bayart",
    "preuve": "acte",
    "metier": "Manouvrier, puis cultivateur",
    "deces": "après 1798",
    "sources": [
+    {
+     "nom": "Baptême de François Michel Bayart, Saint-Paul-aux-Bois, 8 mai 1741, 5Mi0189, vue 280",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/280"
+    },
     {
      "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
@@ -6404,7 +6414,9 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/124"
     }
    ],
-   "mariage": "25 février 1772 à Saint-Paul-aux-Bois"
+   "mariage": "25 février 1772 à Saint-Paul-aux-Bois",
+   "naissance": "8 mai 1741",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 347,
@@ -6626,6 +6638,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 13 février 1737, 5Mi0189, vue 237",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/237"
+    },
+    {
      "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
     },
@@ -6638,7 +6654,9 @@
    "nom": "Laloue",
    "deces": "avant mai 1798",
    "mariage": "15 janvier 1771 à Saint-Paul-aux-Bois",
-   "note": "Marguerite Laloue, femme de Lucien Mouy et autre ancêtre de Cécile, est sa sœur."
+   "note": "Marguerite Laloue, femme de Lucien Mouy et autre ancêtre de Cécile, est sa sœur.",
+   "naissance": "13 février 1737",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 358,
@@ -10084,6 +10102,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mort de Pierre Blondeaux, Saint-Paul-aux-Bois, 28 décembre 1742, 5Mi0190, vue 15",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/15"
+    },
+    {
+     "nom": "Baptême d'Antoine Patrice Blondeaux, Saint-Paul-aux-Bois, 13 juin 1741, 5Mi0189, vue 281",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/281"
+    },
+    {
      "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
     }
@@ -10091,12 +10117,23 @@
    "prenoms": "Pierre",
    "nom": "Blondeaux",
    "metier": "Laboureur à Saint-Paul-aux-Bois",
-   "deces": "avant janvier 1779"
+   "deces": "28 décembre 1742",
+   "naissance": "vers 1692",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "note": "Sa première femme meurt en janvier 1731."
   },
   {
    "sosa": 689,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Remariage d'Anne Borgne avec Louis Poittevin, Saint-Paul-aux-Bois, 22 octobre 1743, 5Mi0190, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+    },
+    {
+     "nom": "Baptême d'Antoine Patrice Blondeaux, Saint-Paul-aux-Bois, 13 juin 1741, 5Mi0189, vue 281",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/281"
+    },
     {
      "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
@@ -10105,12 +10142,20 @@
    "prenoms": "Anne",
    "nom": "Borgne",
    "deces": "après janvier 1779",
-   "note": "Veuve, elle se remarie avec Louis Poittevin."
+   "note": "Veuve, elle se remarie le 22 octobre 1743 avec Louis Poittevin."
   },
   {
    "sosa": 690,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin, Saint-Paul-aux-Bois, 14 décembre 1756, 5Mi0190, vue 147",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+    },
+    {
+     "nom": "Baptême de Laurent Laloue, Saint-Paul-aux-Bois, 15 août 1734, 5Mi0189, vue 227",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/227"
+    },
     {
      "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
@@ -10123,24 +10168,48 @@
    "prenoms": "Laurent",
    "nom": "Laloue",
    "metier": "Laboureur à Saint-Paul-aux-Bois",
-   "deces": "après janvier 1779"
+   "deces": "après janvier 1779",
+   "naissance": "15 août 1734",
+   "lieu_naissance": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "14 décembre 1756 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 691,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin, Saint-Paul-aux-Bois, 14 décembre 1756, 5Mi0190, vue 147",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+    },
+    {
      "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
     }
    ],
    "prenoms": "Marie Josèphe",
-   "nom": "Gaujoin"
+   "nom": "Gaujoin",
+   "mariage": "14 décembre 1756 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 692,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mort de Pierre Bayart, Saint-Paul-aux-Bois, 10 octobre 1747, 5Mi0190, vue 57",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/57"
+    },
+    {
+     "nom": "Mariage de Pierre Bayart et Véronique Wilfroy, Bourguignon-sous-Coucy, 19 mai 1733, 5Mi0164, vue 60",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
+    },
+    {
+     "nom": "Premier mariage de Pierre Bayart, avec Anne Deprez, Saint-Paul-aux-Bois, 11 mai 1728, 5Mi0189, vue 190",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/190"
+    },
+    {
+     "nom": "Mort d'Anne Deprez, première femme de Pierre Bayart, Saint-Paul-aux-Bois, 14 avril 1729, 5Mi0189, vue 196",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/196"
+    },
     {
      "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
@@ -10149,24 +10218,48 @@
    "prenoms": "Pierre",
    "nom": "Bayart",
    "metier": "Laboureur à Saint-Paul-aux-Bois",
-   "deces": "avant février 1772"
+   "deces": "10 octobre 1747",
+   "mariage": "19 mai 1733 à Bourguignon-sous-Coucy",
+   "naissance": "vers 1697",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "note": "Véronique est sa troisième femme. Il a perdu Anne Deprez en 1729, puis Marie Hourdée."
   },
   {
    "sosa": 693,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Bayart et Véronique Wilfroy, Bourguignon-sous-Coucy, 19 mai 1733, 5Mi0164, vue 60",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
+    },
+    {
+     "nom": "Mariage d'Antoine Vignon et Véronique Wilfroy, Saint-Paul-aux-Bois, 28 mai 1748, 5Mi0190, vue 64",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/64"
+    },
+    {
+     "nom": "Mort de Véronique Wilfroy, Saint-Paul-aux-Bois, 5 novembre 1748, 5Mi0190, vue 67",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/67"
+    },
+    {
      "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
     }
    ],
    "prenoms": "Véronique",
-   "nom": "Wilfroy"
+   "nom": "Wilfroy",
+   "mariage": "19 mai 1733 à Bourguignon-sous-Coucy",
+   "deces": "5 novembre 1748",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "note": "Veuve, elle se remarie le 28 mai 1748 avec Antoine Vignon. Elle meurt cinq mois plus tard."
   },
   {
    "sosa": 694,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de François Raverdy et Cécile Pierrot, Saint-Paul-aux-Bois, 15 février 1729, 5Mi0189, vue 194",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+    },
     {
      "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
@@ -10175,12 +10268,21 @@
    "prenoms": "François",
    "nom": "Raverdy",
    "metier": "Berger à Saint-Paul-aux-Bois",
-   "deces": "avant février 1772"
+   "deces": "avant février 1772",
+   "mariage": "15 février 1729 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 695,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de François Raverdy et Cécile Pierrot, Saint-Paul-aux-Bois, 15 février 1729, 5Mi0189, vue 194",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+    },
+    {
+     "nom": "Mariage de Jean Baptiste Vignon et Cécile Pierrot, Saint-Paul-aux-Bois, 1er juillet 1755, 5Mi0190, vue 134",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/134"
+    },
     {
      "nom": "Mariage de François Bayart et Cécile Raverdy, Saint-Paul-aux-Bois, 25 février 1772, 5Mi0190, vue 112",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/112"
@@ -10188,7 +10290,8 @@
    ],
    "prenoms": "Cécile",
    "nom": "Pierrot",
-   "note": "Veuve, elle se remarie avec Jean Vignon."
+   "note": "Veuve, elle se remarie le 1er juillet 1755 avec Jean Baptiste Vignon.",
+   "mariage": "15 février 1729 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 696,
@@ -12955,6 +13058,50 @@
    "nom": "Berthault"
   },
   {
+   "sosa": 1310,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Vignon et Anne Rady, Saint-Paul-aux-Bois, 26 janvier 1723, 5Mi0189, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/157"
+    },
+    {
+     "nom": "Mariage de Marie Anne Rady, sœur d'Élisabeth, Saint-Paul-aux-Bois, 22 mai 1731, 5Mi0189, vue 212",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/212"
+    },
+    {
+     "nom": "Mariage de Brissette Rady, sœur d'Élisabeth, Saint-Paul-aux-Bois, 6 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Rady",
+   "deces": "avant janvier 1723",
+   "note": "Les mariages de ses filles Marie Anne et Brissette nomment les deux parents. Celui de Marie Anne dit que Claude Laloue, mari d'Élisabeth, est son beau-frère. Le mariage d'Élisabeth elle-même n'est pas retrouvé."
+  },
+  {
+   "sosa": 1311,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Vignon et Anne Rady, Saint-Paul-aux-Bois, 26 janvier 1723, 5Mi0189, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/157"
+    },
+    {
+     "nom": "Mariage de Marie Anne Rady, sœur d'Élisabeth, Saint-Paul-aux-Bois, 22 mai 1731, 5Mi0189, vue 212",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/212"
+    },
+    {
+     "nom": "Mariage de Brissette Rady, sœur d'Élisabeth, Saint-Paul-aux-Bois, 6 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Gloux",
+   "deces": "avant juin 1730",
+   "note": "Les mariages de ses filles Marie Anne et Brissette nomment les deux parents. Celui de Marie Anne dit que Claude Laloue, mari d'Élisabeth, est son beau-frère. Le mariage d'Élisabeth elle-même n'est pas retrouvé."
+  },
+  {
    "sosa": 1312,
    "preuve": "acte",
    "sources": [
@@ -13566,8 +13713,12 @@
   },
   {
    "sosa": 1380,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin, Saint-Paul-aux-Bois, 14 décembre 1756, 5Mi0190, vue 147",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+    },
     {
      "nom": "Mariage d'Antoine Patrice Blondeaux et Marie Anne Rose Laloue, Saint-Paul-aux-Bois, 19 janvier 1779, 5Mi0190, vue 182",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/182"
@@ -13581,12 +13732,16 @@
    "nom": "Laloue",
    "metier": "Tisserand à Saint-Paul-aux-Bois",
    "deces": "après janvier 1779",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy. Claude est au mariage de sa petite-fille en 1779, et Laurent est nommé frère de Victoire en 1771."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy."
   },
   {
    "sosa": 1381,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin, Saint-Paul-aux-Bois, 14 décembre 1756, 5Mi0190, vue 147",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+    },
     {
      "nom": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, Saint-Paul-aux-Bois, 15 janvier 1771, 5Mi0190, vue 100",
      "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
@@ -13594,7 +13749,190 @@
    ],
    "prenoms": "Élisabeth",
    "nom": "Rady",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy. Claude est au mariage de sa petite-fille en 1779, et Laurent est nommé frère de Victoire en 1771."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy."
+  },
+  {
+   "sosa": 1382,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin, Saint-Paul-aux-Bois, 14 décembre 1756, 5Mi0190, vue 147",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+    },
+    {
+     "nom": "Mariage d'Antoine Gaujoin et Élisabeth Pinson, Saint-Paul-aux-Bois, 5 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Gaujoin",
+   "metier": "Fermier du prieuré de Saint-Paul",
+   "mariage": "5 juin 1730 à Saint-Paul-aux-Bois",
+   "deces": "après décembre 1756",
+   "note": "Marie Marguerite Gaujoin, femme de Charles Baudry et autre ancêtre de Cécile, est sa demi-sœur."
+  },
+  {
+   "sosa": 1383,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Enterrement d'Élisabeth Pinson, Saint-Paul-aux-Bois, 24 avril 1756, 5Mi0190, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/149"
+    },
+    {
+     "nom": "Mariage d'Antoine Gaujoin et Élisabeth Pinson, Saint-Paul-aux-Bois, 5 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    },
+    {
+     "nom": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin, Saint-Paul-aux-Bois, 14 décembre 1756, 5Mi0190, vue 147",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+    },
+    {
+     "nom": "Enterrement de Simon Meresse, deuxième mari d'Élisabeth Pinson, Saint-Paul-aux-Bois, janvier 1730, 5Mi0189, vue 199",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/199"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Pinson",
+   "naissance": "vers 1700",
+   "deces": "23 avril 1756",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne",
+   "mariage": "5 juin 1730 à Saint-Paul-aux-Bois",
+   "note": "Elle épouse trois fermiers du prieuré à la suite : André Bayart, mort en 1728, Simon Meresse, mort en 1730, puis Antoine Gaujoin."
+  },
+  {
+   "sosa": 1384,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Premier mariage de Pierre Bayart, avec Anne Deprez, Saint-Paul-aux-Bois, 11 mai 1728, 5Mi0189, vue 190",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/190"
+    },
+    {
+     "nom": "Enterrement d'André Bayart, frère de Pierre, Saint-Paul-aux-Bois, 22 février 1728, 5Mi0189, vue 188",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/188"
+    },
+    {
+     "nom": "Mort de Pierre Bayart, Saint-Paul-aux-Bois, 10 octobre 1747, 5Mi0190, vue 57",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/57"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Bayart",
+   "deces": "avant mai 1728",
+   "note": "Le mariage de 1728 nomme les parents de Pierre Bayart, celui de 1733 ne les nomme pas. C'est le même homme : Amand et André Bayart, ses frères, et un neveu André reviennent dans les actes."
+  },
+  {
+   "sosa": 1385,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Premier mariage de Pierre Bayart, avec Anne Deprez, Saint-Paul-aux-Bois, 11 mai 1728, 5Mi0189, vue 190",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/190"
+    },
+    {
+     "nom": "Enterrement d'André Bayart, frère de Pierre, Saint-Paul-aux-Bois, 22 février 1728, 5Mi0189, vue 188",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/188"
+    },
+    {
+     "nom": "Mort de Pierre Bayart, Saint-Paul-aux-Bois, 10 octobre 1747, 5Mi0190, vue 57",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/57"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Billiot",
+   "note": "Le mariage de 1728 nomme les parents de Pierre Bayart, celui de 1733 ne les nomme pas. C'est le même homme : Amand et André Bayart, ses frères, et un neveu André reviennent dans les actes."
+  },
+  {
+   "sosa": 1386,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bayart et Véronique Wilfroy, Bourguignon-sous-Coucy, 19 mai 1733, 5Mi0164, vue 60",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
+    },
+    {
+     "nom": "Mort de Florent Wilfroy, Bourguignon-sous-Coucy, 11 décembre 1734, 5Mi0164, vue 62",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/62"
+    },
+    {
+     "nom": "Mariage d'Étienne Wilfroy, frère de Véronique, Bourguignon-sous-Coucy, 11 janvier 1729, 5Mi0164, vue 52",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/52"
+    }
+   ],
+   "prenoms": "Florent",
+   "nom": "Wilfroy",
+   "metier": "Laboureur à Bourguignon-sous-Coucy",
+   "naissance": "vers 1657",
+   "deces": "11 décembre 1734",
+   "lieu_deces": "Bourguignon-sous-Coucy, Aisne"
+  },
+  {
+   "sosa": 1387,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bayart et Véronique Wilfroy, Bourguignon-sous-Coucy, 19 mai 1733, 5Mi0164, vue 60",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
+    },
+    {
+     "nom": "Mariage d'Étienne Wilfroy, frère de Véronique, Bourguignon-sous-Coucy, 11 janvier 1729, 5Mi0164, vue 52",
+     "url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/52"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Menon",
+   "deces": "avant janvier 1729"
+  },
+  {
+   "sosa": 1388,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Raverdy et Cécile Pierrot, Saint-Paul-aux-Bois, 15 février 1729, 5Mi0189, vue 194",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Raverdy",
+   "deces": "avant février 1729"
+  },
+  {
+   "sosa": 1389,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Raverdy et Cécile Pierrot, Saint-Paul-aux-Bois, 15 février 1729, 5Mi0189, vue 194",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+    }
+   ],
+   "prenoms": "Anne",
+   "nom": "Charpentier"
+  },
+  {
+   "sosa": 1390,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Raverdy et Cécile Pierrot, Saint-Paul-aux-Bois, 15 février 1729, 5Mi0189, vue 194",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Pierrot",
+   "deces": "avant février 1729"
+  },
+  {
+   "sosa": 1391,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de François Raverdy et Cécile Pierrot, Saint-Paul-aux-Bois, 15 février 1729, 5Mi0189, vue 194",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Morelle"
   },
   {
    "sosa": 1404,
@@ -15572,6 +15910,94 @@
    "lieu_deces": "Manicamp, Aisne"
   },
   {
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Gaujoin et Élisabeth Pinson, Saint-Paul-aux-Bois, 5 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Gaujoin, Manicamp, 12 juin 1712, 5Mi0181, vue 221",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/221"
+    },
+    {
+     "nom": "Décès d'Huberte Pouvellet, première femme de Louis Gaujoin, Manicamp, 30 juin 1710, 5Mi0181, vue 213",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/213"
+    },
+    {
+     "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    },
+    {
+     "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 146",
+     "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/146"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Gaujoin",
+   "metier": "Fermier de Favette",
+   "naissance": "vers 1672",
+   "deces": "15 avril 1744",
+   "lieu_deces": "Manicamp, Aisne",
+   "sosa": 2764,
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le père de Marie Marguerite Gaujoin, née de son deuxième mariage avec Marguerite Obled."
+  },
+  {
+   "sosa": 2765,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Gaujoin et Élisabeth Pinson, Saint-Paul-aux-Bois, 5 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    },
+    {
+     "nom": "Décès d'Huberte Pouvellet, première femme de Louis Gaujoin, Manicamp, 30 juin 1710, 5Mi0181, vue 213",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/213"
+    }
+   ],
+   "prenoms": "Huberte",
+   "nom": "Pouvellet",
+   "deces": "30 juin 1710",
+   "note": "Première femme de Louis Gaujoin."
+  },
+  {
+   "sosa": 2766,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Gaujoin et Élisabeth Pinson, Saint-Paul-aux-Bois, 5 juin 1730, 5Mi0189, vue 202",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    },
+    {
+     "nom": "Enterrement de Louise de la Ville, Saint-Paul-aux-Bois, 9 octobre 1730, 5Mi0189, vue 204",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/204"
+    },
+    {
+     "nom": "Enterrement d'André Bayart, frère de Pierre, Saint-Paul-aux-Bois, 22 février 1728, 5Mi0189, vue 188",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/188"
+    }
+   ],
+   "prenoms": "Jacques",
+   "nom": "Pinson",
+   "metier": "Marchand",
+   "deces": "après octobre 1730"
+  },
+  {
+   "sosa": 2767,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Enterrement de Louise de la Ville, Saint-Paul-aux-Bois, 9 octobre 1730, 5Mi0189, vue 204",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/204"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "de la Ville",
+   "naissance": "vers 1660",
+   "deces": "8 octobre 1730",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
+  },
+  {
    "sosa": 3472,
    "prenoms": "Louis",
    "nom": "Pivert",
@@ -15941,6 +16367,24 @@
    "titre": "Le mariage d'Antoine Maria et Marie Lefebvre",
    "texte": "Leur fille Marguerite se marie en 1733 à Saint-Aubin. Leur mariage n'est pas dans le registre de 1700 à 1706, ni de 1717 à 1733. Il manque les années 1707 à 1716, et il est sans doute dedans. Antoine Marin, un voisin, est un autre homme.",
    "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/86"
+  },
+  {
+   "sosa": 655,
+   "titre": "Le mariage de Claude Laloue et Élisabeth Rady",
+   "texte": "Il a lieu entre décembre 1723, où Élisabeth est marraine, et novembre 1728, où naît leur fils Antoine. Il n'est pas à Saint-Paul-aux-Bois, lu page par page pour ces années. Claude vient sans doute d'un village voisin, et cet acte donnerait ses parents.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/162"
+  },
+  {
+   "sosa": 689,
+   "titre": "Le mariage de Pierre Blondeaux et Anne Borgne",
+   "texte": "Pierre est veuf en janvier 1731 et son fils Pierre naît en janvier 1733. Leur mariage n'est ni à Saint-Paul-aux-Bois ni à Bourguignon-sous-Coucy, où Jean Borgne est clerc. Il donnerait les parents d'Anne.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/220"
+  },
+  {
+   "sosa": 1359,
+   "titre": "Le mariage d'Étienne Clouet et Marie Élisabeth Baillet",
+   "texte": "Il faudrait le registre de Tartiers, qui n'apparaît pas en ligne avant 1762 sur le site des archives de l'Aisne.",
+   "lien": "https://archives.aisne.fr/archive/resultats/etatcivil/n:11?RECH_commune=Tartiers"
   },
   {
    "sosa": 484,
@@ -20904,6 +21348,166 @@
    "dit": "Tous deux sont de la paroisse. Le curé ne nomme pas leurs parents. Archives de l'Aisne, cote 1 E 751/1, vue 70.",
    "fichier": "actes/1702-11-28-mariage-fressart-juvigny-saint-aubin.png",
    "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/70"
+  },
+  {
+   "date": "15 février 1729",
+   "titre": "Mariage de François Raverdy et Cécile Pierrot",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "François est le fils de défunt François Raverdy et d'Anne Charpentier. Cécile est la fille de défunt François Pierrot et de Marguerite Morelle. Charles Vignon, lieutenant de la justice, et François Vignon sont parents de l'époux. Archives de l'Aisne, cote 5Mi0189, vue 194.",
+   "fichier": "actes/1729-02-15-mariage-raverdy-pierrot.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/194"
+  },
+  {
+   "date": "22 mai 1731",
+   "titre": "Mariage de Marie Anne Rady, sœur d'Élisabeth",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Marie Anne est la fille de feu Louis Rady et de feue Élisabeth Gloux. Antoine Vignon, Claude Laloue et Michel Durier sont ses beaux-frères. Claude Laloue est le mari d'Élisabeth Rady. Archives de l'Aisne, cote 5Mi0189, vue 212.",
+   "fichier": "actes/1731-05-22-mariage-lescot-rady.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/212"
+  },
+  {
+   "date": "6 juin 1730",
+   "titre": "Mariage de Brissette Rady, sœur d'Élisabeth",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Brissette épouse Michel Durier. Elle est la fille majeure de défunts Louis Rady et Élisabeth Gloux. Antoine Vignon, son beau-frère, est présent. Archives de l'Aisne, cote 5Mi0189, vue 202.",
+   "fichier": "actes/1730-06-06-mariage-durier-rady.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+  },
+  {
+   "date": "15 août 1734",
+   "titre": "Baptême de Laurent Laloue",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est le fils de Claude Laloue et d'Élisabeth Rady. Au-dessus, le 6 août, le baptême de Véronique, fille de Pierre Bayart et de Véronique Wilfroy, un autre couple d'ancêtres. Archives de l'Aisne, cote 5Mi0189, vue 227.",
+   "fichier": "actes/1734-08-15-bapteme-laurent-laloue.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/227"
+  },
+  {
+   "date": "13 février 1737",
+   "titre": "Baptême de Marguerite Victoire Laloue",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Elle est la fille de Claude Laloue, manouvrier, et d'Élisabeth Rady. Le parrain est Antoine Baraquin, fils du fermier de la Basse-Cour. Archives de l'Aisne, cote 5Mi0189, vue 237.",
+   "fichier": "actes/1737-02-13-bapteme-marguerite-victoire-laloue.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/237"
+  },
+  {
+   "date": "11 mai 1728",
+   "titre": "Premier mariage de Pierre Bayart, avec Anne Deprez",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Pierre est le fils de défunt François Bayart et de Marie Billiot. Anne Deprez est la veuve de Claude Vignon. Amand Bayart, frère de l'époux, est présent. Archives de l'Aisne, cote 5Mi0189, vue 190.",
+   "fichier": "actes/1728-05-11-mariage-bayart-deprez.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/190"
+  },
+  {
+   "date": "22 février 1728",
+   "titre": "Enterrement d'André Bayart, frère de Pierre",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "André est fermier du prieuré et meurt à environ quarante ans. Ses frères Amand et Pierre Bayart sont présents, avec Jacques Pinson, son beau-père. Archives de l'Aisne, cote 5Mi0189, vue 188.",
+   "fichier": "actes/1728-02-22-enterrement-andre-bayart.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/188"
+  },
+  {
+   "date": "14 avril 1729",
+   "titre": "Mort d'Anne Deprez, première femme de Pierre Bayart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Pierre Bayart, son mari, et Amand Bayart sont présents. Archives de l'Aisne, cote 5Mi0189, vue 196.",
+   "fichier": "actes/1729-04-14-deces-anne-deprez.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/196"
+  },
+  {
+   "date": "10 octobre 1747",
+   "titre": "Mort de Pierre Bayart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est laboureur au village et meurt à environ cinquante ans. Étienne et Augustin Wilfroy, ses beaux-frères, sont présents, avec André Bayart, laboureur à Besmé, son neveu. Archives de l'Aisne, cote 5Mi0190, vue 57.",
+   "fichier": "actes/1747-10-10-deces-pierre-bayart.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/57"
+  },
+  {
+   "date": "8 mai 1741",
+   "titre": "Baptême de François Michel Bayart",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est le fils de Pierre Bayart, laboureur au village, et de Véronique Wilfroy. Le parrain est Jean Charles Bayart, clerc séculier. Archives de l'Aisne, cote 5Mi0189, vue 280.",
+   "fichier": "actes/1741-05-08-bapteme-francois-michel-bayart.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/280"
+  },
+  {
+   "date": "19 mai 1733",
+   "titre": "Mariage de Pierre Bayart et Véronique Wilfroy",
+   "commune": "Bourguignon-sous-Coucy",
+   "dit": "Pierre est veuf en secondes noces de Marie Hourdée. Véronique est la fille mineure de Florent Wilfroy, laboureur de la paroisse, et de défunte Marie Menon. Archives de l'Aisne, cote 5Mi0164, vue 60.",
+   "fichier": "actes/1733-05-19-mariage-bayart-wilfroy.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
+  },
+  {
+   "date": "11 décembre 1734",
+   "titre": "Mort de Florent Wilfroy",
+   "commune": "Bourguignon-sous-Coucy",
+   "dit": "Il est laboureur, veuf de Marie Menon, et meurt à soixante-dix-sept ans. Archives de l'Aisne, cote 5Mi0164, vue 62.",
+   "fichier": "actes/1734-12-11-deces-florent-wilfroy.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/62"
+  },
+  {
+   "date": "11 janvier 1729",
+   "titre": "Mariage d'Étienne Wilfroy, frère de Véronique",
+   "commune": "Bourguignon-sous-Coucy",
+   "dit": "Étienne est le fils de Florent Wilfroy et de défunte Marie Menon. Charles Le Roux est son oncle. Pierre Bayart est là aussi, comme parrain, quatre ans avant d'épouser Véronique. Archives de l'Aisne, cote 5Mi0164, vue 52.",
+   "fichier": "actes/1729-01-11-mariage-etienne-wilfroy.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/52"
+  },
+  {
+   "date": "14 décembre 1756",
+   "titre": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Laurent est le fils mineur de Claude Laloue, tisserand, et d'Élisabeth Rady. Marie Josèphe est la fille mineure d'Antoine Gaujoin, fermier du prieuré, et de feue Élisabeth Pinson. Archives de l'Aisne, cote 5Mi0190, vue 147.",
+   "fichier": "actes/1756-12-14-mariage-laloue-gaujoin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+  },
+  {
+   "date": "24 avril 1756",
+   "titre": "Enterrement d'Élisabeth Pinson",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Femme en dernières noces d'Antoine Gaujoin, fermier du prieuré, elle est morte la veille à cinquante-six ans. Archives de l'Aisne, cote 5Mi0190, vue 149.",
+   "fichier": "actes/1756-04-24-enterrement-elisabeth-pinson.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/149"
+  },
+  {
+   "date": "5 juin 1730",
+   "titre": "Mariage d'Antoine Gaujoin et Élisabeth Pinson",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Antoine est le fils de Louis Gaujoin et de feue Huberte Pouvellet, de Manicamp. Élisabeth est la veuve de Simon Meresse, fermier du prieuré. Louis Gaujoin, père de l'époux, et Jacques Pinson, père de l'épouse, sont présents. Archives de l'Aisne, cote 5Mi0189, vue 202.",
+   "fichier": "actes/1730-06-05-mariage-gaujoin-pinson.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+  },
+  {
+   "date": "9 octobre 1730",
+   "titre": "Enterrement de Louise de la Ville",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Femme de Jacques Pinson, marchand, elle est morte la veille à environ soixante-dix ans. Son mari et Antoine Gaujoin, son gendre, sont présents. Archives de l'Aisne, cote 5Mi0189, vue 204.",
+   "fichier": "actes/1730-10-09-enterrement-louise-de-la-ville.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/204"
+  },
+  {
+   "date": "28 décembre 1742",
+   "titre": "Mort de Pierre Blondeaux",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il meurt à environ cinquante ans et il est enterré le lendemain dans le cimetière de la paroisse. Archives de l'Aisne, cote 5Mi0190, vue 15.",
+   "fichier": "actes/1742-12-28-deces-pierre-blondeaux.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/15"
+  },
+  {
+   "date": "22 octobre 1743",
+   "titre": "Remariage d'Anne Borgne avec Louis Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Anne est la veuve de Pierre Blondeaux. Elle signe. Pierre Fosset, de Camelin, est son beau-frère. Archives de l'Aisne, cote 5Mi0190, vue 23.",
+   "fichier": "actes/1743-10-22-mariage-poittevin-borgne.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+  },
+  {
+   "date": "13 juin 1741",
+   "titre": "Baptême d'Antoine Patrice Blondeaux",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est le fils de Pierre Blondeaux, laboureur, et d'Anne Borgne. Le parrain est Jean Borgne, clerc de la paroisse de Bourguignon. Archives de l'Aisne, cote 5Mi0189, vue 281.",
+   "fichier": "actes/1741-06-13-bapteme-antoine-patrice-blondeaux.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/281"
   }
  ],
  "faits": [
@@ -22925,6 +23529,90 @@
      "legende": "Mariage de Jean Mouy et Élisabeth Picot, 27 avril 1723",
      "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 99",
      "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
+     "sosa": 1383,
+     "titre": "Élisabeth Pinson épouse trois fermiers du prieuré de Saint-Paul",
+     "texte": "André Bayart meurt en février 1728, Simon Meresse en janvier 1730. Cinq mois plus tard, le 5 juin 1730, elle épouse Antoine Gaujoin. Elle meurt en 1756 à cinquante-six ans, toujours femme du fermier du prieuré.",
+     "confiance": 90,
+     "pourquoi": "Les registres nomment chaque fois le fermier et le beau-père, Jacques Pinson.",
+     "sources": [
+      {
+       "document": "Enterrement d'Élisabeth Pinson",
+       "date": "1756-04-24",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 149",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/149"
+      },
+      {
+       "document": "Mariage d'Antoine Gaujoin et Élisabeth Pinson",
+       "date": "1730-06-05",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 202",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+      },
+      {
+       "document": "Enterrement d'André Bayart, frère de Pierre",
+       "date": "1728-02-22",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 188",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/188"
+      }
+     ],
+     "cle": "elisabeth-pinson-epouse-trois-fermiers-du-prieure-de-saint-paul",
+     "image": "actes/1756-04-24-enterrement-elisabeth-pinson.png",
+     "legende": "Enterrement d'Élisabeth Pinson, 24 avril 1756",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 149",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/149"
+    },
+    {
+     "sosa": 1382,
+     "titre": "Cécile descend deux fois de Louis Gaujoin, par ses deux femmes",
+     "texte": "Antoine Gaujoin est né du premier mariage de Louis, avec Huberte Pouvellet. Marie Marguerite Gaujoin est née du deuxième, avec Marguerite Obled. Cécile descend des deux.",
+     "confiance": 93,
+     "pourquoi": "Le mariage d'Antoine en 1730 nomme son père et sa mère, et Louis Gaujoin y signe.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Gaujoin et Élisabeth Pinson",
+       "date": "1730-06-05",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0189, vue 202",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+      },
+      {
+       "document": "Mariage de Laurent Laloue et Marie Josèphe Gaujoin",
+       "date": "1756-12-14",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 147",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/147"
+      }
+     ],
+     "cle": "cecile-descend-deux-fois-de-louis-gaujoin-par-ses-deux-femmes",
+     "image": "actes/1730-06-05-mariage-gaujoin-pinson.png",
+     "legende": "Mariage d'Antoine Gaujoin et Élisabeth Pinson, 5 juin 1730",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0189, vue 202",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/202"
+    },
+    {
+     "sosa": 693,
+     "titre": "Véronique Wilfroy épouse le parrain de sa famille",
+     "texte": "En janvier 1729, Pierre Bayart est présent comme parrain au mariage d'Étienne Wilfroy. En mai 1733, veuf pour la deuxième fois, il épouse Véronique, la sœur mineure d'Étienne.",
+     "confiance": 85,
+     "pourquoi": "Les deux actes sont dans le même registre. Le mot parrain peut viser l'époux ou l'épouse de 1729.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Bayart et Véronique Wilfroy",
+       "date": "1733-05-19",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0164, vue 60",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
+      },
+      {
+       "document": "Mariage d'Étienne Wilfroy, frère de Véronique",
+       "date": "1729-01-11",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0164, vue 52",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/52"
+      }
+     ],
+     "cle": "veronique-wilfroy-epouse-le-parrain-de-sa-famille",
+     "image": "actes/1733-05-19-mariage-bayart-wilfroy.png",
+     "legende": "Mariage de Pierre Bayart et Véronique Wilfroy, 19 mai 1733",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0164, vue 60",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta98c0d538d2f8b61c/daogrp/0/60"
     }
    ]
   },
