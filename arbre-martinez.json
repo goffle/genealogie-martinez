@@ -9305,6 +9305,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Marguerite Hallade, Bichancourt, 6 juin 1719, 5Mi0158, vue 314",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/314"
+    },
+    {
      "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
     },
@@ -9325,7 +9329,9 @@
    "nom": "Hallade",
    "deces": "après février 1771",
    "mariage": "6 novembre 1742 à Bichancourt",
-   "naissance": "vers 1712"
+   "naissance": "6 juin 1719",
+   "lieu_naissance": "Bichancourt, Aisne",
+   "note": "Son acte de mariage, en 1742, lui donne trente ans. Elle en a vingt-trois : ses parents se marient en août 1718 et elle naît dix mois plus tard."
   },
   {
    "sosa": 682,
@@ -9390,6 +9396,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Duménil et Marguerite Duet, Bichancourt, 21 août 1726, 5Mi0158, vue 40",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+    },
+    {
+     "nom": "Baptême de Marie Madeleine Duménil, Bichancourt, 16 septembre 1741, 5Mi0158, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/149"
+    },
+    {
      "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
      "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
     },
@@ -9402,12 +9416,21 @@
    "nom": "Duménil",
    "metier": "Marchand chanvrier",
    "deces": "avant janvier 1769",
-   "lieu_deces": "Bichancourt, Aisne"
+   "lieu_deces": "Bichancourt, Aisne",
+   "mariage": "21 août 1726 à Bichancourt"
   },
   {
    "sosa": 685,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Duménil et Marguerite Duet, Bichancourt, 21 août 1726, 5Mi0158, vue 40",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+    },
+    {
+     "nom": "Baptême de Marie Madeleine Duménil, Bichancourt, 16 septembre 1741, 5Mi0158, vue 149",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/149"
+    },
     {
      "nom": "Mariage de Jean Louis Duménil et Marie Marguerite Benoîte Brochart, Autreville, 9 janvier 1769, 5Mi0239, vues 3 et 4",
      "url": "https://archives.aisne.fr/ark:/63271/vta3162a00a1dbf7ec0/daogrp/0/3"
@@ -9418,10 +9441,11 @@
     }
    ],
    "prenoms": "Marguerite",
-   "nom": "Duel",
+   "nom": "Duet",
    "deces": "entre janvier 1769 et septembre 1809",
    "lieu_deces": "Bichancourt, Aisne",
-   "note": "Son nom se lit mal. Le mariage de son fils en 1769 et le décès de celui-ci en 1809 donnent à peu près la même lecture."
+   "note": "Son nom se lisait mal dans les actes de son fils. Le mariage de 1726 et le baptême de 1741 écrivent « Duet ».",
+   "mariage": "21 août 1726 à Bichancourt"
   },
   {
    "sosa": 686,
@@ -11917,6 +11941,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Louis Leroy et Louise Decarsin, Bichancourt, 16 juillet 1697, 5Mi0158, vue 180",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/180"
+    },
+    {
      "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
     },
@@ -11928,12 +11956,18 @@
    "prenoms": "Louis",
    "nom": "Leroy",
    "metier": "Laboureur",
-   "deces": "avant novembre 1742"
+   "deces": "avant novembre 1742",
+   "mariage": "16 juillet 1697 à Bichancourt",
+   "note": "Un Louis Leroy naît à Bichancourt le 1er janvier 1673, fils de Paul Leroy et de Marguerite Guilbert. C'est sans doute lui, mais aucun acte ne l'écrit."
   },
   {
    "sosa": 1361,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Leroy et Louise Decarsin, Bichancourt, 16 juillet 1697, 5Mi0158, vue 180",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/180"
+    },
     {
      "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
@@ -11951,12 +11985,22 @@
    "nom": "Decarsin",
    "naissance": "vers 1678",
    "deces": "20 décembre 1744",
-   "lieu_deces": "Bichancourt, Aisne"
+   "lieu_deces": "Bichancourt, Aisne",
+   "mariage": "16 juillet 1697 à Bichancourt",
+   "note": "Une Louise Descarsin naît à Bichancourt le 15 avril 1679, fille de Louis Descarsin et de Madeleine Le Maire. C'est sans doute elle, mais aucun acte ne l'écrit."
   },
   {
    "sosa": 1362,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Hallade et Marguerite Cambrais, Bichancourt, 9 août 1718, 5Mi0158, vue 309",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+    },
+    {
+     "nom": "Baptême de Nicolas Hallade, Bichancourt, 28 avril 1698, 5Mi0158, vue 185",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/185"
+    },
     {
      "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
@@ -11969,12 +12013,23 @@
    "prenoms": "Nicolas",
    "nom": "Hallade",
    "metier": "Laboureur",
-   "deces": "avant novembre 1742"
+   "deces": "avant novembre 1742",
+   "naissance": "25 avril 1698",
+   "lieu_naissance": "Bichancourt, Aisne",
+   "mariage": "9 août 1718 à Bichancourt"
   },
   {
    "sosa": 1363,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Nicolas Hallade et Marguerite Cambrais, Bichancourt, 9 août 1718, 5Mi0158, vue 309",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+    },
+    {
+     "nom": "Baptême de Marguerite Cambrais, Bichancourt, 13 mars 1698, 5Mi0158, vue 184",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/184"
+    },
     {
      "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
@@ -11987,7 +12042,10 @@
    "prenoms": "Marguerite",
    "nom": "Cambrais",
    "deces": "après novembre 1742",
-   "note": "Veuve, elle se remarie avant novembre 1742 avec Nicolas Leroux."
+   "note": "Veuve, elle se remarie avant novembre 1742 avec Nicolas Leroux.",
+   "naissance": "13 mars 1698",
+   "lieu_naissance": "Bichancourt, Aisne",
+   "mariage": "9 août 1718 à Bichancourt"
   },
   {
    "sosa": 1364,
@@ -12064,6 +12122,59 @@
    "naissance": "vers 1682",
    "deces": "5 août 1742",
    "lieu_deces": "Manicamp, Aisne"
+  },
+  {
+   "sosa": 1368,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Duménil et Marguerite Duet, Bichancourt, 21 août 1726, 5Mi0158, vue 40",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Duménil",
+   "deces": "avant août 1726"
+  },
+  {
+   "sosa": 1369,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Duménil et Marguerite Duet, Bichancourt, 21 août 1726, 5Mi0158, vue 40",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Parcheminier"
+  },
+  {
+   "sosa": 1370,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Duménil et Marguerite Duet, Bichancourt, 21 août 1726, 5Mi0158, vue 40",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Duet",
+   "metier": "Laboureur",
+   "deces": "avant août 1726",
+   "note": "Un Nicolas Duet meurt à Marizelle le 25 novembre 1723, cinquante ans environ. C'est peut-être lui, mais l'acte ne nomme pas sa femme."
+  },
+  {
+   "sosa": 1371,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Duménil et Marguerite Duet, Bichancourt, 21 août 1726, 5Mi0158, vue 40",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Lamand",
+   "deces": "avant août 1726"
   },
   {
    "sosa": 1404,
@@ -13700,6 +13811,165 @@
    "deces": "après novembre 1721"
   },
   {
+   "sosa": 2720,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Sépulture de Paul Leroy, Bichancourt, 12 octobre 1721, 5Mi0158, vue 10",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/10"
+    },
+    {
+     "nom": "Mariage de Louis Leroy et Louise Decarsin, Bichancourt, 16 juillet 1697, 5Mi0158, vue 180",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/180"
+    },
+    {
+     "nom": "Baptême d'un Louis Leroy, Bichancourt, 1er janvier 1673, 5Mi0158, vue 65",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/65"
+    }
+   ],
+   "prenoms": "Paul",
+   "nom": "Leroy",
+   "metier": "Laboureur",
+   "note": "Paul Leroy et Marguerite Guilbert ont un fils Louis, baptisé en 1673, qui vit encore à Bichancourt en 1721. Un « P. Le Roy » signe le mariage de Louis Leroy et Louise Decarsin en 1697, et un Paul Leroy est l'oncle de leur fils Antoine. Mais aucun acte n'écrit que ce Louis est le mari de Louise.",
+   "naissance": "vers 1641",
+   "deces": "11 octobre 1721",
+   "lieu_deces": "Bichancourt, Aisne"
+  },
+  {
+   "sosa": 2721,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Sépulture de Marguerite Guilbert, Bichancourt, 20 décembre 1721, 5Mi0158, vue 8",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/8"
+    },
+    {
+     "nom": "Baptême d'un Louis Leroy, Bichancourt, 1er janvier 1673, 5Mi0158, vue 65",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/65"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Guilbert",
+   "note": "Paul Leroy et Marguerite Guilbert ont un fils Louis, baptisé en 1673, qui vit encore à Bichancourt en 1721. Un « P. Le Roy » signe le mariage de Louis Leroy et Louise Decarsin en 1697, et un Paul Leroy est l'oncle de leur fils Antoine. Mais aucun acte n'écrit que ce Louis est le mari de Louise.",
+   "deces": "19 décembre 1721",
+   "lieu_deces": "Bichancourt, Aisne"
+  },
+  {
+   "sosa": 2722,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Leroy et Louise Decarsin, Bichancourt, 16 juillet 1697, 5Mi0158, vue 180",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/180"
+    },
+    {
+     "nom": "Baptême d'une Louise Descarsin, Bichancourt, 16 avril 1679, 5Mi0158, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/119"
+    },
+    {
+     "nom": "Sépulture de Madeleine Le Maire, Bichancourt, 9 septembre 1714, 5Mi0158, vue 289",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/289"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Decarsin",
+   "metier": "Manouvrier",
+   "deces": "avant septembre 1714",
+   "note": "Les parents de Louise ne sont pas nommés à son mariage. Louis Descarsin signe l'acte, et aucune autre Louise Descarsin n'est baptisée à Bichancourt de 1676 à 1681."
+  },
+  {
+   "sosa": 2723,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Baptême d'une Louise Descarsin, Bichancourt, 16 avril 1679, 5Mi0158, vue 119",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/119"
+    },
+    {
+     "nom": "Sépulture de Madeleine Le Maire, Bichancourt, 9 septembre 1714, 5Mi0158, vue 289",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/289"
+    }
+   ],
+   "prenoms": "Madeleine",
+   "nom": "Le Maire",
+   "naissance": "vers 1651",
+   "deces": "septembre 1714",
+   "lieu_deces": "Bichancourt, Aisne",
+   "note": "Les parents de Louise ne sont pas nommés à son mariage. Louis Descarsin signe l'acte, et aucune autre Louise Descarsin n'est baptisée à Bichancourt de 1676 à 1681."
+  },
+  {
+   "sosa": 2724,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Hallade et Marguerite Cambrais, Bichancourt, 9 août 1718, 5Mi0158, vue 309",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Hallade",
+   "deces": "avant août 1718"
+  },
+  {
+   "sosa": 2725,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Hallade et Marguerite Cambrais, Bichancourt, 9 août 1718, 5Mi0158, vue 309",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Hallade, Bichancourt, 6 juin 1719, 5Mi0158, vue 314",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/314"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Grandin",
+   "deces": "après juin 1719",
+   "note": "Marraine de sa petite-fille Marie Marguerite en 1719."
+  },
+  {
+   "sosa": 2726,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Hallade et Marguerite Cambrais, Bichancourt, 9 août 1718, 5Mi0158, vue 309",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+    },
+    {
+     "nom": "Baptême de Marguerite Cambrais, Bichancourt, 13 mars 1698, 5Mi0158, vue 184",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/184"
+    },
+    {
+     "nom": "Sépulture de Nicaise Cambray, Bichancourt, 3 janvier 1716, 5Mi0158, vue 296",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/296"
+    }
+   ],
+   "prenoms": "Nicaise",
+   "nom": "Cambrais",
+   "metier": "Laboureur",
+   "deces": "2 janvier 1716",
+   "lieu_deces": "Bichancourt, Aisne",
+   "note": "Les actes écrivent « Cambray »."
+  },
+  {
+   "sosa": 2727,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Hallade et Marguerite Cambrais, Bichancourt, 9 août 1718, 5Mi0158, vue 309",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+    },
+    {
+     "nom": "Baptême de Marguerite Cambrais, Bichancourt, 13 mars 1698, 5Mi0158, vue 184",
+     "url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/184"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Baquet",
+   "note": "Son nom est écrit « Vaquet » en 1698 et « Baquet » en 1718."
+  },
+  {
    "sosa": 3472,
    "prenoms": "Louis",
    "nom": "Pivert",
@@ -14027,6 +14297,12 @@
    "titre": "Le mariage de Joachim Blitte et Marie Anne Langonet",
    "texte": "Il est attendu à Pont-Saint-Mard. Les registres de Pont-Saint-Mard en ligne commencent en 1775. Il faudrait lire les années plus anciennes aux archives de l'Aisne.",
    "lien": "https://archives.aisne.fr/archive/resultats/etatcivil/n:11?RECH_commune=Pont-Saint-Mard+%28Aisne%2C+France%29&RECH_dates_debut=1600&RECH_dates_fin=1792&type=etatcivil"
+  },
+  {
+   "sosa": 680,
+   "titre": "Le baptême d'Antoine Leroy",
+   "texte": "Antoine Leroy se marie en novembre 1742 à Bichancourt. Le baptême de plusieurs de ses frères et sœurs a été trouvé, pas le sien. Les registres de 1708 à 1725 ont été lus. Un Antoine Leroy est baptisé en juin 1717, mais il est fils de Paul Leroy et d'Anne Vallet : c'est un homonyme.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
   },
   {
    "sosa": 484,
@@ -18502,6 +18778,110 @@
    "dit": "Fermier de Favette, hameau de Manicamp, mort la veille, soixante-douze ans environ. Présents : Antoine, Pierre et Jean Gaujoin, ses fils, Charles Baudry, meunier de Manicamp, et Simon Bayart, laboureur, ses gendres. Archives de l'Aisne, cote 5Mi0181, vue 146, à droite.",
    "fichier": "actes/1744-04-16-sepulture-louis-gaujoin-manicamp.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/146"
+  },
+  {
+   "date": "1er janvier 1673",
+   "titre": "Baptême d'un Louis Leroy",
+   "commune": "Bichancourt",
+   "dit": "Louis, fils de Paul Leroy et de Marguerite Guilbert, naît le 1er janvier 1673 et est baptisé peu après. Parrain : Louis Descarsin. Marraine : Marie Leroy, femme de Pierre Dermigny, laboureur. L'acte est écrit aussi à la vue 63. Archives de l'Aisne, cote 5Mi0158, vue 65, à droite.",
+   "fichier": "actes/1673-01-01-bapteme-louis-leroy-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/65"
+  },
+  {
+   "date": "16 avril 1679",
+   "titre": "Baptême d'une Louise Descarsin",
+   "commune": "Bichancourt",
+   "dit": "Louise, fille de Louis Descarsin, manouvrier à Marizelle, et de Madeleine Le Maire, est née la veille. Archives de l'Aisne, cote 5Mi0158, vue 119, à gauche.",
+   "fichier": "actes/1679-04-16-bapteme-louise-descarsin-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/119"
+  },
+  {
+   "date": "16 juillet 1697",
+   "titre": "Mariage de Louis Leroy et Louise Decarsin",
+   "commune": "Bichancourt",
+   "dit": "Tous deux sont de la paroisse et se marient pour la première fois. L'acte ne nomme pas les parents. Louis signe, Louise fait sa marque. « P. Le Roy », Claude Guilbert et Louis Descarsin signent. Archives de l'Aisne, cote 5Mi0158, vue 180, à gauche.",
+   "fichier": "actes/1697-07-16-mariage-leroy-decarsin-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/180"
+  },
+  {
+   "date": "13 mars 1698",
+   "titre": "Baptême de Marguerite Cambrais",
+   "commune": "Bichancourt",
+   "dit": "Marguerite, fille de Nicaise Cambray et de Marie « Vaquet », est née le jour même. Marraine : Marguerite Le Roy. Archives de l'Aisne, cote 5Mi0158, vue 184, à droite.",
+   "fichier": "actes/1698-03-13-bapteme-marguerite-cambrais-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/184"
+  },
+  {
+   "date": "28 avril 1698",
+   "titre": "Baptême de Nicolas Hallade",
+   "commune": "Bichancourt",
+   "dit": "Nicolas est né le 25 avril. Parrain : Nicolas Vallet. Marraine : Marie Jury, femme de Pierre Becquet. Archives de l'Aisne, cote 5Mi0158, vue 185, à droite.",
+   "fichier": "actes/1698-04-28-bapteme-nicolas-hallade-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/185"
+  },
+  {
+   "date": "9 septembre 1714",
+   "titre": "Sépulture de Madeleine Le Maire",
+   "commune": "Bichancourt",
+   "dit": "Morte à Marizelle, soixante-trois ans environ, veuve de Louis Descarsin. Présents : Simon et Louis Descarsin, ses enfants. Archives de l'Aisne, cote 5Mi0158, vue 289, à gauche.",
+   "fichier": "actes/1714-09-09-sepulture-madeleine-le-maire-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/289"
+  },
+  {
+   "date": "3 janvier 1716",
+   "titre": "Sépulture de Nicaise Cambray",
+   "commune": "Bichancourt",
+   "dit": "Laboureur, mort la veille. Présents : François Cambray, son fils, et Louis Cambray, son frère. Archives de l'Aisne, cote 5Mi0158, vue 296, à gauche.",
+   "fichier": "actes/1716-01-03-sepulture-nicaise-cambray-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/296"
+  },
+  {
+   "date": "9 août 1718",
+   "titre": "Mariage de Nicolas Hallade et Marguerite Cambrais",
+   "commune": "Bichancourt",
+   "dit": "Nicolas est fils de défunt Jean Hallade et de Louise Grandin. Marguerite est fille de défunt Nicaise Cambray et de Marie Baquet. Présents : Valentin et Jean Hallade, frères du marié, Louis et Nicaise Cambray, frère et oncle de la mariée. Archives de l'Aisne, cote 5Mi0158, vue 309.",
+   "fichier": "actes/1718-08-09-mariage-hallade-cambrais-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+  },
+  {
+   "date": "6 juin 1719",
+   "titre": "Baptême de Marie Marguerite Hallade",
+   "commune": "Bichancourt",
+   "dit": "Marie Marguerite, fille de Nicolas Hallade et de Marguerite Cambray, est née le jour même. Parrain : François Cambray. Marraine : Louise Grandin. Archives de l'Aisne, cote 5Mi0158, vue 314, à droite.",
+   "fichier": "actes/1719-06-06-bapteme-marie-marguerite-hallade-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/314"
+  },
+  {
+   "date": "12 octobre 1721",
+   "titre": "Sépulture de Paul Leroy",
+   "commune": "Bichancourt",
+   "dit": "Mort la veille à Marizelle, quatre-vingts ans environ. Présents : Louis et Paul Leroy, ses enfants, qui signent. Archives de l'Aisne, cote 5Mi0158, vue 10, à gauche.",
+   "fichier": "actes/1721-10-12-sepulture-paul-leroy-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/10"
+  },
+  {
+   "date": "20 décembre 1721",
+   "titre": "Sépulture de Marguerite Guilbert",
+   "commune": "Bichancourt",
+   "dit": "Morte la veille à Marizelle, veuve de Paul Leroy, un peu plus de soixante-dix ans. Présents : Louis et Paul Leroy, ses enfants, qui signent. Archives de l'Aisne, cote 5Mi0158, vue 8, à droite.",
+   "fichier": "actes/1721-12-20-sepulture-marguerite-guilbert-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/8"
+  },
+  {
+   "date": "21 août 1726",
+   "titre": "Mariage de Jean Duménil et Marguerite Duet",
+   "commune": "Bichancourt",
+   "dit": "Jean est fils de défunt Jean Duménil et de Marie Parcheminier. Marguerite est fille de défunts Nicolas Duet et Marguerite Lamand. Archives de l'Aisne, cote 5Mi0158, vue 40, à gauche.",
+   "fichier": "actes/1726-08-21-mariage-dumenil-duet-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/40"
+  },
+  {
+   "date": "16 septembre 1741",
+   "titre": "Baptême de Marie Madeleine Duménil",
+   "commune": "Bichancourt",
+   "dit": "Fille de Jean Duménil, manouvrier, et de Marguerite Duet. Elle est née le 14 septembre. Son frère Jean Louis naît quelques années plus tard. Archives de l'Aisne, cote 5Mi0158, vue 149, à gauche.",
+   "fichier": "actes/1741-09-16-bapteme-marie-madeleine-dumenil-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/149"
   }
  ],
  "faits": [
@@ -20231,6 +20611,32 @@
      "legende": "Mariage de Charles Baudry et Marguerite Gaujoin, 18 juin 1737",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0189, vue 240",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
+    },
+    {
+     "sosa": 681,
+     "titre": "Trente ans à son mariage, vingt-trois en réalité",
+     "texte": "En novembre 1742, l'acte de mariage de Marie Marguerite Hallade lui donne trente ans. Son baptême dit autre chose : elle naît à Bichancourt le 6 juin 1719, dix mois après le mariage de ses parents. Elle a donc vingt-trois ans.",
+     "confiance": 93,
+     "pourquoi": "Le baptême nomme les mêmes parents que le mariage de 1742, et ceux-ci se marient en août 1718. Aucune autre Marie Marguerite Hallade née d'eux n'a été vue avant 1721.",
+     "sources": [
+      {
+       "document": "Baptême de Marie Marguerite Hallade",
+       "date": "1719-06-06",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 314, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/314"
+      },
+      {
+       "document": "Mariage de Nicolas Hallade et Marguerite Cambrais",
+       "date": "1718-08-09",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 309",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/309"
+      }
+     ],
+     "cle": "trente-ans-a-son-mariage-vingt-trois-en-realite",
+     "image": "actes/1719-06-06-bapteme-marie-marguerite-hallade-bichancourt.png",
+     "legende": "Baptême de Marie Marguerite Hallade, 6 juin 1719",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0158, vue 314, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtadda7e51040818fb8/daogrp/0/314"
     }
    ]
   },
