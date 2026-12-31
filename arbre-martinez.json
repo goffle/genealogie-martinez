@@ -9255,6 +9255,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Sépulture de Louis Poittevin, Saint-Paul-aux-Bois, 8 mai 1755, 5Mi0190, vue 140",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/140"
+    },
+    {
      "nom": "Sépulture de Marie Pottel, première femme de Louis Poittevin, Saint-Paul-aux-Bois, 3 février 1722, 5Mi0189, vue 151",
      "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/151"
     },
@@ -9283,13 +9287,19 @@
    "nom": "Poittevin",
    "metier": "Laboureur et marguillier",
    "mariage": "22 septembre 1722 à Saint-Paul-aux-Bois",
-   "deces": "après octobre 1743",
-   "note": "Veuf de Marie Pottel, morte le 2 février 1722, quand il épouse Marie Anne Tugault."
+   "deces": "7 mai 1755",
+   "note": "Veuf de Marie Pottel, morte le 2 février 1722, quand il épouse Marie Anne Tugault.",
+   "naissance": "vers 1692",
+   "lieu_deces": "Saint-Paul-aux-Bois, Aisne"
   },
   {
    "sosa": 673,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Louis Poittevin, Saint-Paul-aux-Bois, 8 mai 1755, 5Mi0190, vue 140",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/140"
+    },
     {
      "nom": "Baptême de Marie Bocquet, filleule de Marie Anne Tugault, Saint-Paul-aux-Bois, 22 octobre 1720, 5Mi0189, vue 142",
      "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/142"
@@ -9317,7 +9327,7 @@
    ],
    "prenoms": "Marie Anne",
    "nom": "Tugault",
-   "deces": "avant novembre 1802",
+   "deces": "entre mai 1755 et novembre 1802",
    "mariage": "22 septembre 1722 à Saint-Paul-aux-Bois",
    "note": "L'acte de décès de son fils, en 1802, écrit « Tugant »."
   },
@@ -9597,6 +9607,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Louis Desmajaux et Marie Marguerite Gaujoin, Manicamp, 26 novembre 1755, 5Mi0181, vue 61",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/61"
+    },
+    {
      "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
      "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
     },
@@ -9608,7 +9622,7 @@
    "prenoms": "Charles",
    "nom": "Baudry",
    "metier": "Meunier",
-   "deces": "entre mars 1746 et novembre 1756",
+   "deces": "entre mars 1746 et novembre 1755",
    "mariage": "18 juin 1737 à Saint-Paul-aux-Bois",
    "note": "Veuf d'Anne Bertaux quand il épouse Marguerite Gaujoin."
   },
@@ -9616,6 +9630,14 @@
    "sosa": 703,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Marguerite Gaujoin, Manicamp, 12 juin 1712, 5Mi0181, vue 221",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/221"
+    },
+    {
+     "nom": "Mariage de Louis Desmajaux et Marie Marguerite Gaujoin, Manicamp, 26 novembre 1755, 5Mi0181, vue 61",
+     "url": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/61"
+    },
     {
      "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
      "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
@@ -9629,16 +9651,22 @@
      "url": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/82"
     }
    ],
-   "prenoms": "Marguerite",
+   "prenoms": "Marie Marguerite",
    "nom": "Gaujoin",
    "deces": "après novembre 1756",
-   "note": "Remariée avant novembre 1756 à Louis Desmajaux, fermier du moulin. Son fils Pierre Baudry est alors parrain de sa demi-sœur.",
-   "mariage": "18 juin 1737 à Saint-Paul-aux-Bois"
+   "note": "Remariée le 26 novembre 1755 à Louis Desmajaux. L'acte la dit veuve de Charles « Bacquet », alors que le baptême de sa fille, en 1746, écrit « Baudry ». Son fils Pierre Baudry est parrain de sa demi-sœur en 1756.",
+   "mariage": "18 juin 1737 à Saint-Paul-aux-Bois",
+   "naissance": "juin 1712",
+   "lieu_naissance": "Manicamp, Aisne"
   },
   {
    "sosa": 750,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, Saint-Paul-aux-Bois, 25 novembre 1755, 5Mi0190, vue 135",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    },
     {
      "nom": "Baptême, Manicamp, 21 août 1758, 5Mi0181, vue 108",
      "url": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/108"
@@ -9651,12 +9679,18 @@
    "prenoms": "Antoine",
    "nom": "Landa",
    "deces": "avant janvier 1847",
-   "metier": "Berger"
+   "metier": "Berger",
+   "mariage": "25 novembre 1755 à Saint-Paul-aux-Bois",
+   "note": "Veuf d'Angélique Berthaud quand il épouse Marie Thérèse Lacroix. Il signe « LANDA » en capitales."
   },
   {
    "sosa": 751,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, Saint-Paul-aux-Bois, 25 novembre 1755, 5Mi0190, vue 135",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    },
     {
      "nom": "Baptême, Manicamp, 21 août 1758, 5Mi0181, vue 108",
      "url": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/108"
@@ -9669,7 +9703,8 @@
    "prenoms": "Marie Thérèse",
    "nom": "Lacroix",
    "deces": "avant janvier 1847",
-   "note": "Son prénom est Marie Thérèse au baptême de sa fille en 1758, Marie Anne au décès de sa fille en 1847."
+   "note": "Son prénom est Marie Thérèse au baptême de sa fille en 1758, Marie Anne au décès de sa fille en 1847.",
+   "mariage": "25 novembre 1755 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 758,
@@ -12210,6 +12245,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Chatelain et Marguerite Vitry, Manicamp, 13 juillet 1706, 5Mi0181, vue 205",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+    },
+    {
      "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 59",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/59"
     },
@@ -12223,12 +12262,17 @@
    "metier": "Laboureur",
    "naissance": "vers 1685",
    "deces": "22 août 1738",
-   "lieu_deces": "Manicamp, Aisne"
+   "lieu_deces": "Manicamp, Aisne",
+   "mariage": "13 juillet 1706 à Manicamp"
   },
   {
    "sosa": 1367,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Chatelain et Marguerite Vitry, Manicamp, 13 juillet 1706, 5Mi0181, vue 205",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+    },
     {
      "nom": "Registre paroissial de Manicamp, 5Mi0181, vue 59",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/59"
@@ -12239,10 +12283,11 @@
     }
    ],
    "prenoms": "Marguerite",
-   "nom": "Vitri",
+   "nom": "Vitry",
    "naissance": "vers 1682",
    "deces": "5 août 1742",
-   "lieu_deces": "Manicamp, Aisne"
+   "lieu_deces": "Manicamp, Aisne",
+   "mariage": "13 juillet 1706 à Manicamp"
   },
   {
    "sosa": 1368,
@@ -12397,6 +12442,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Baptême de Marie Marguerite Gaujoin, Manicamp, 12 juin 1712, 5Mi0181, vue 221",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/221"
+    },
+    {
+     "nom": "Décès d'Huberte Pouvellet, première femme de Louis Gaujoin, Manicamp, 30 juin 1710, 5Mi0181, vue 213",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/213"
+    },
+    {
      "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
      "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
     },
@@ -12410,12 +12463,17 @@
    "metier": "Fermier de Favette",
    "naissance": "vers 1672",
    "deces": "15 avril 1744",
-   "lieu_deces": "Manicamp, Aisne"
+   "lieu_deces": "Manicamp, Aisne",
+   "note": "Veuf d'Huberte Pouvellet, morte le 30 juin 1710, quand il épouse Marguerite Obled."
   },
   {
    "sosa": 1407,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Baptême de Marie Marguerite Gaujoin, Manicamp, 12 juin 1712, 5Mi0181, vue 221",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/221"
+    },
     {
      "nom": "Registre paroissial de Saint-Paul-aux-Bois, 5Mi0189, vue 240",
      "url": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
@@ -12424,6 +12482,59 @@
    "prenoms": "Marguerite",
    "nom": "Obled",
    "note": "L'acte écrit « Oblé »."
+  },
+  {
+   "sosa": 1500,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, Saint-Paul-aux-Bois, 25 novembre 1755, 5Mi0190, vue 135",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    }
+   ],
+   "prenoms": "Gilles",
+   "nom": "Landa",
+   "metier": "Berger"
+  },
+  {
+   "sosa": 1501,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, Saint-Paul-aux-Bois, 25 novembre 1755, 5Mi0190, vue 135",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Lorrée",
+   "note": "Lecture du nom incertaine : Lorrée ou Porrée."
+  },
+  {
+   "sosa": 1502,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, Saint-Paul-aux-Bois, 25 novembre 1755, 5Mi0190, vue 135",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Lacroix",
+   "metier": "Manouvrier",
+   "deces": "avant novembre 1755"
+  },
+  {
+   "sosa": 1503,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, Saint-Paul-aux-Bois, 25 novembre 1755, 5Mi0190, vue 135",
+     "url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+    }
+   ],
+   "prenoms": "Marianne",
+   "nom": "Sénéchal",
+   "deces": "après novembre 1755"
   },
   {
    "sosa": 1540,
@@ -14161,6 +14272,68 @@
    "note": "Son nom est écrit « Vaquet » en 1698 et « Baquet » en 1718."
   },
   {
+   "sosa": 2732,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Chatelain et Marguerite Vitry, Manicamp, 13 juillet 1706, 5Mi0181, vue 205",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Chatelain",
+   "metier": "Manouvrier"
+  },
+  {
+   "sosa": 2733,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Chatelain et Marguerite Vitry, Manicamp, 13 juillet 1706, 5Mi0181, vue 205",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Laloue",
+   "deces": "avant juillet 1706"
+  },
+  {
+   "sosa": 2734,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Chatelain et Marguerite Vitry, Manicamp, 13 juillet 1706, 5Mi0181, vue 205",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+    },
+    {
+     "nom": "Décès de Marie Le Tourneur, veuve de Barthélemy Vitry, Manicamp, 5 janvier 1712, 5Mi0181, vue 218",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/218"
+    }
+   ],
+   "prenoms": "Barthélemy",
+   "nom": "Vitry",
+   "deces": "avant juillet 1706"
+  },
+  {
+   "sosa": 2735,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Chatelain et Marguerite Vitry, Manicamp, 13 juillet 1706, 5Mi0181, vue 205",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+    },
+    {
+     "nom": "Décès de Marie Le Tourneur, veuve de Barthélemy Vitry, Manicamp, 5 janvier 1712, 5Mi0181, vue 218",
+     "url": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/218"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Le Tourneur",
+   "naissance": "vers 1652",
+   "deces": "5 janvier 1712",
+   "lieu_deces": "Manicamp, Aisne"
+  },
+  {
    "sosa": 3472,
    "prenoms": "Louis",
    "nom": "Pivert",
@@ -14494,6 +14667,18 @@
    "titre": "Le baptême d'Antoine Leroy",
    "texte": "Antoine Leroy se marie en novembre 1742 à Bichancourt. Le baptême de plusieurs de ses frères et sœurs a été trouvé, pas le sien. Les registres de 1708 à 1725 ont été lus. Un Antoine Leroy est baptisé en juin 1717, mais il est fils de Paul Leroy et d'Anne Vallet : c'est un homonyme.",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+  },
+  {
+   "sosa": 1406,
+   "titre": "Le mariage de Louis Gaujoin et Marguerite Obled",
+   "texte": "Louis Gaujoin perd sa première femme le 30 juin 1710. Le 12 juin 1712, il fait baptiser une fille née de Marguerite Obled. Le mariage n'est pas à Manicamp entre juillet et décembre 1710, ni entre janvier et juin 1712. Le registre de 1711 manque.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/217"
+  },
+  {
+   "sosa": 1404,
+   "titre": "Le mariage de Jacques Baudry et Jeanne Dupont",
+   "texte": "Leur fils Charles, meunier, se remarie à Saint-Paul-aux-Bois en 1737. L'acte nomme ses parents, sans dire leur paroisse. Il faudrait retrouver son premier mariage, avec Anne Bertaux.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
   },
   {
    "sosa": 484,
@@ -19145,6 +19330,62 @@
    "dit": "Louis est le frère aîné de Joseph. Il épouse Anne Borgne, veuve de Pierre Blondeaux. Son père Louis est présent, ainsi que son oncle Antoine Tugault, laboureur. Archives de l'Aisne, cote 5Mi0190, vue 23.",
    "fichier": "actes/1743-10-22-mariage-louis-poittevin-borgne-saint-paul.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+  },
+  {
+   "date": "25 novembre 1755",
+   "titre": "Mariage d'Antoine Landa et Marie Thérèse Lacroix",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Antoine est berger, habitant de Manicamp et veuf d'Angélique Berthaud. Il est fils de Gilles Landa, berger, et de Marie Lorrée. Marie Thérèse est mineure, fille de feu Claude Lacroix, manouvrier, et de Marianne Sénéchal, présente. Il signe en capitales, elle ne sait pas écrire. Archives de l'Aisne, cote 5Mi0190, vue 135.",
+   "fichier": "actes/1755-11-25-mariage-landa-lacroix-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+  },
+  {
+   "date": "8 mai 1755",
+   "titre": "Sépulture de Louis Poittevin",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Il est mort la veille, à quatre heures du matin, à soixante-trois ans. L'acte le dit époux de Marie Anne Tugault. Son fils Louis, son gendre Pierre Lorieux et son beau-frère Antoine Tugault sont présents. Archives de l'Aisne, cote 5Mi0190, vue 140.",
+   "fichier": "actes/1755-05-08-sepulture-louis-poittevin-saint-paul.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/140"
+  },
+  {
+   "date": "26 novembre 1755",
+   "titre": "Mariage de Louis Desmajaux et Marie Marguerite Gaujoin",
+   "commune": "Manicamp",
+   "dit": "Louis est veuf de Marguerite Le Moine, de Saint-Pierre de Camelin. L'acte dit Marie Marguerite veuve en secondes noces de Charles « Bacquet », fermier du moulin de Manicamp. Jean et Antoine Gaujoin sont témoins. Archives de l'Aisne, cote 5Mi0181, vue 61.",
+   "fichier": "actes/1755-11-26-mariage-desmajaux-gaujoin-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/61"
+  },
+  {
+   "date": "13 juillet 1706",
+   "titre": "Mariage d'Antoine Chatelain et Marguerite Vitry",
+   "commune": "Manicamp",
+   "dit": "Antoine est fils de Pierre Chastelain, manouvrier, et de feue Louise Laloue. Marguerite est fille de feu Barthélemy Vitry et de Marie Le Tourneur. Tous sont de la paroisse. Archives de l'Aisne, cote 5Mi0181, vue 205.",
+   "fichier": "actes/1706-07-13-mariage-chatelain-vitry-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/205"
+  },
+  {
+   "date": "5 janvier 1712",
+   "titre": "Décès de Marie Le Tourneur, veuve de Barthélemy Vitry",
+   "commune": "Manicamp",
+   "dit": "Elle meurt à environ soixante ans et elle est inhumée le lendemain dans le cimetière de Manicamp. Archives de l'Aisne, cote 5Mi0181, vue 218.",
+   "fichier": "actes/1712-01-05-deces-marie-le-tourneur-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/218"
+  },
+  {
+   "date": "30 juin 1710",
+   "titre": "Décès d'Huberte Pouvellet, première femme de Louis Gaujoin",
+   "commune": "Manicamp",
+   "dit": "Elle meurt à environ quarante ans et elle est inhumée le lendemain à Manicamp. Archives de l'Aisne, cote 5Mi0181, vue 213.",
+   "fichier": "actes/1710-06-30-deces-huberte-pouvellet-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/213"
+  },
+  {
+   "date": "12 juin 1712",
+   "titre": "Baptême de Marie Marguerite Gaujoin",
+   "commune": "Manicamp",
+   "dit": "Fille de Louis Gaujoin, laboureur, et de Marguerite Obled, mariés ensemble. Son parrain est Jean Pouvellet, sa marraine Catherine Obled. Archives de l'Aisne, cote 5Mi0181, vue 221.",
+   "fichier": "actes/1712-06-12-bapteme-marie-marguerite-gaujoin-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtacda27f2aaac9904f/daogrp/0/221"
   }
  ],
  "faits": [
@@ -20964,6 +21205,26 @@
      "legende": "Mariage de Louis Poittevin et Anne Borgne, 22 octobre 1743",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 23",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/23"
+    },
+    {
+     "sosa": 750,
+     "titre": "Le berger signe en capitales",
+     "texte": "Antoine Landa garde les moutons à Manicamp, comme son père Gilles avant lui. Veuf, il se remarie le 25 novembre 1755 à Saint-Paul-aux-Bois avec Marie Thérèse Lacroix, encore mineure. Au bas de l'acte, il trace LANDA en grandes lettres. Elle déclare ne pas savoir écrire.",
+     "confiance": 97,
+     "pourquoi": "L'acte de mariage nomme les parents des deux époux.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Landa et Marie Thérèse Lacroix",
+       "date": "1755-11-25",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0190, vue 135",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
+      }
+     ],
+     "cle": "le-berger-signe-en-capitales",
+     "image": "actes/1755-11-25-mariage-landa-lacroix-saint-paul.png",
+     "legende": "Mariage d'Antoine Landa et Marie Thérèse Lacroix, 25 novembre 1755",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 135",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta0713dfa8d7558c46/daogrp/0/135"
     }
    ]
   },
