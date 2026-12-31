@@ -6138,6 +6138,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême, Bichancourt, 24 janvier 1748, 5Mi0158, vue 201",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
+    },
+    {
      "nom": "Acte de mariage, Manicamp, 5 février 1771, 5Mi0181, vue 81",
      "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
     },
@@ -6162,7 +6166,7 @@
    "nom": "Leroy",
    "metier": "Cultivateur",
    "deces": "30 janvier 1808",
-   "naissance": "vers 1747",
+   "naissance": "23 janvier 1748",
    "lieu_naissance": "Bichancourt, Aisne",
    "lieu_deces": "Bichancourt, Aisne",
    "mariage": "5 février 1771 à Manicamp"
@@ -9227,6 +9231,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême de son fils Antoine, Bichancourt, 24 janvier 1748, 5Mi0158, vue 201",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
+    },
+    {
      "nom": "Acte de mariage de son fils Antoine, Manicamp, 5 février 1771, 5Mi0181, vue 81",
      "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
     }
@@ -9235,20 +9243,26 @@
    "nom": "Leroy",
    "metier": "Laboureur",
    "deces": "après février 1771",
-   "note": "Malade en février 1771, il donne par écrit son accord au mariage de son fils."
+   "note": "Malade en février 1771, il donne par écrit son accord au mariage de son fils.",
+   "mariage": "avant janvier 1748"
   },
   {
    "sosa": 681,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de baptême de son fils Antoine, Bichancourt, 24 janvier 1748, 5Mi0158, vue 201",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
+    },
+    {
      "nom": "Acte de mariage de son fils Antoine, Manicamp, 5 février 1771, 5Mi0181, vue 81",
      "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
     }
    ],
-   "prenoms": "Marguerite",
+   "prenoms": "Marie Marguerite",
    "nom": "Hallade",
-   "deces": "après février 1771"
+   "deces": "après février 1771",
+   "mariage": "avant janvier 1748"
   },
   {
    "sosa": 682,
@@ -13461,8 +13475,8 @@
   {
    "sosa": 680,
    "titre": "Le mariage d'Antoine Leroy et Marguerite Hallade",
-   "texte": "Il nommerait leurs quatre parents. Le couple vit à Bichancourt en 1771. Leur fils Antoine y est né vers 1747 : le mariage est donc plus ancien.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/1"
+   "texte": "Il nommerait leurs quatre parents. Le couple vit à Bichancourt. Leur fils Antoine y est baptisé le 24 janvier 1748 : le mariage est donc plus ancien. Les mariages de Bichancourt avant cette date ne sont pas lus.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/120"
   },
   {
    "sosa": 484,
@@ -17778,6 +17792,14 @@
    "dit": "Antoine a vingt-trois ans. Il est le fils mineur d'Antoine Leroy, laboureur, et de Marguerite Hallade, de Bichancourt. Marie Anne est la fille mineure de Pierre Dufour, laboureur, et d'Anne Chatelin, de Manicamp. Le père de l'époux est malade et donne son accord par écrit. Louis Leroy, frère de l'époux, Jean Hallade, son oncle, et Pierre Dufour, grand-père de l'épouse, sont témoins. Archives de l'Aisne, cote 5Mi0181, vue 81.",
    "fichier": "actes/1771-02-05-mariage-antoine-leroy-marie-anne-dufour-manicamp.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+  },
+  {
+   "date": "24 janvier 1748",
+   "titre": "Baptême d'Antoine Leroy",
+   "commune": "Bichancourt, Aisne",
+   "dit": "Il est né la veille. Il est le fils d'Antoine Leroy, laboureur, et de Marie Marguerite Hallade. Le parrain est Louis Carbon, la marraine Louise Thérèse Dupron. Ils ne savent pas écrire. Archives de l'Aisne, cote 5Mi0158, vue 201.",
+   "fichier": "actes/1748-01-24-bapteme-antoine-leroy-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
   }
  ],
  "faits": [
