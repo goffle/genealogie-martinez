@@ -9227,6 +9227,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+    },
+    {
+     "nom": "Sépulture de Louise Decarsin, Bichancourt, 21 décembre 1744, 5Mi0158, vue 175",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/175"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Leroy, Bichancourt, 9 décembre 1745, 5Mi0158, vue 183",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/183"
+    },
+    {
      "nom": "Acte de baptême de son fils Antoine, Bichancourt, 24 janvier 1748, 5Mi0158, vue 201",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
     },
@@ -9240,12 +9252,21 @@
    "metier": "Laboureur",
    "deces": "après février 1771",
    "note": "Malade en février 1771, il donne par écrit son accord au mariage de son fils.",
-   "mariage": "avant janvier 1748"
+   "mariage": "6 novembre 1742 à Bichancourt",
+   "naissance": "vers 1717"
   },
   {
    "sosa": 681,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+    },
+    {
+     "nom": "Baptême de Marie Marguerite Leroy, Bichancourt, 9 décembre 1745, 5Mi0158, vue 183",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/183"
+    },
     {
      "nom": "Acte de baptême de son fils Antoine, Bichancourt, 24 janvier 1748, 5Mi0158, vue 201",
      "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
@@ -9258,7 +9279,8 @@
    "prenoms": "Marie Marguerite",
    "nom": "Hallade",
    "deces": "après février 1771",
-   "mariage": "avant janvier 1748"
+   "mariage": "6 novembre 1742 à Bichancourt",
+   "naissance": "vers 1712"
   },
   {
    "sosa": 682,
@@ -11539,6 +11561,83 @@
    "deces": "après février 1761"
   },
   {
+   "sosa": 1360,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+    },
+    {
+     "nom": "Mariage de Jacques Trécat et Marie Marguerite Leroy, Bichancourt, 2 juillet 1743, 5Mi0158, vues 163 et 164",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/163"
+    }
+   ],
+   "prenoms": "Louis",
+   "nom": "Leroy",
+   "metier": "Laboureur",
+   "deces": "avant novembre 1742"
+  },
+  {
+   "sosa": 1361,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+    },
+    {
+     "nom": "Sépulture de Louise Decarsin, Bichancourt, 21 décembre 1744, 5Mi0158, vue 175",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/175"
+    },
+    {
+     "nom": "Mariage de Jacques Trécat et Marie Marguerite Leroy, Bichancourt, 2 juillet 1743, 5Mi0158, vues 163 et 164",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/163"
+    }
+   ],
+   "prenoms": "Louise",
+   "nom": "Decarsin",
+   "naissance": "vers 1678",
+   "deces": "20 décembre 1744",
+   "lieu_deces": "Bichancourt, Aisne"
+  },
+  {
+   "sosa": 1362,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+    },
+    {
+     "nom": "Mariage de Jean Hallade et Marguerite Bigand, Bichancourt, novembre 1743, 5Mi0158, vue 166",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/166"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Hallade",
+   "metier": "Laboureur",
+   "deces": "avant novembre 1742"
+  },
+  {
+   "sosa": 1363,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, Bichancourt, 6 novembre 1742, 5Mi0158, vue 157",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+    },
+    {
+     "nom": "Mariage de Jean Hallade et Marguerite Bigand, Bichancourt, novembre 1743, 5Mi0158, vue 166",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/166"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Cambrais",
+   "deces": "après novembre 1742",
+   "note": "Veuve, elle se remarie avant novembre 1742 avec Nicolas Leroux."
+  },
+  {
    "sosa": 1364,
    "preuve": "acte",
    "sources": [
@@ -13467,12 +13566,6 @@
    "titre": "Le mariage de Thomas Sarrazin et Marie Catherine Couesne",
    "texte": "Il donnerait les parents de Marie Catherine. Il est célébré avant juin 1758. Il n'est pas à Mortcerf de janvier 1752 à mai 1758. L'enterrement de Catherine Philippe, la femme d'un Thomas Sarrazin de Mortcerf, n'y est pas non plus sur ces années. Le mariage peut être dans la paroisse de la mariée.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
-  },
-  {
-   "sosa": 680,
-   "titre": "Le mariage d'Antoine Leroy et Marguerite Hallade",
-   "texte": "Il nommerait leurs quatre parents. Le couple vit à Bichancourt. Leur fils Antoine y est baptisé le 24 janvier 1748 : le mariage est donc plus ancien. Les mariages de Bichancourt avant cette date ne sont pas lus.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/120"
   },
   {
    "sosa": 484,
@@ -17796,6 +17889,22 @@
    "dit": "Il est né la veille. Il est le fils d'Antoine Leroy, laboureur, et de Marie Marguerite Hallade. Le parrain est Louis Carbon, la marraine Louise Thérèse Dupron. Ils ne savent pas écrire. Archives de l'Aisne, cote 5Mi0158, vue 201.",
    "fichier": "actes/1748-01-24-bapteme-antoine-leroy-bichancourt.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/201"
+  },
+  {
+   "date": "6 novembre 1742",
+   "titre": "Mariage d'Antoine Leroy et Marie Marguerite Hallade",
+   "commune": "Bichancourt",
+   "dit": "Antoine Leroy a environ vingt-cinq ans. Il est le fils de défunt Louis Leroy et de Louise Decarsin. Marie Marguerite Hallade a trente ans. Elle est la fille de défunt Nicolas Hallade, laboureur, et de Marguerite Cambrais. Les mariés sont parents du troisième au quatrième degré : l'évêque de Laon leur donne une dispense le 2 octobre. Paul Leroy est l'oncle du marié. Nicolas Leroux est le beau-père de la mariée, Jean Hallade son frère. Le marié signe, la mariée fait une croix. Archives de l'Aisne, cote 5Mi0158, vue 157, à droite.",
+   "fichier": "actes/1742-11-06-mariage-leroy-hallade-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+  },
+  {
+   "date": "21 décembre 1744",
+   "titre": "Sépulture de Louise Decarsin",
+   "commune": "Bichancourt",
+   "dit": "Louise Decarsin, veuve de Louis Leroy, est morte la veille, à soixante-six ans. Son fils Antoine Leroy, laboureur, et son gendre Jacques Trécat, laboureur à Champs, signent. Archives de l'Aisne, cote 5Mi0158, vue 175, à gauche.",
+   "fichier": "actes/1744-12-21-sepulture-decarsin-louise-bichancourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/175"
   }
  ],
  "faits": [
@@ -24566,6 +24675,32 @@
      "legende": "Mariage d'Antoine Leroy et Marie Anne Dufour, 5 février 1771",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0181, vue 81",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    },
+    {
+     "sosa": 680,
+     "titre": "En 1742, deux cousins demandent une dispense à l'évêque",
+     "texte": "Antoine Leroy et Marie Marguerite Hallade se marient à Bichancourt le 6 novembre 1742. Ils sont parents du troisième au quatrième degré. L'évêque de Laon doit donc donner son accord, le 2 octobre. Antoine sait signer. Marie Marguerite fait une croix.",
+     "confiance": 97,
+     "pourquoi": "L'acte cite la dispense et nomme les quatre parents. Leur fils Antoine est baptisé dans la même paroisse en janvier 1748.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Leroy et Marie Marguerite Hallade",
+       "date": "1742-11-06",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 157, à droite",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
+      },
+      {
+       "document": "Sépulture de Louise Decarsin",
+       "date": "1744-12-21",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0158, vue 175, à gauche",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/175"
+      }
+     ],
+     "cle": "en-1742-deux-cousins-demandent-une-dispense-a-l-eveque",
+     "image": "actes/1742-11-06-mariage-leroy-hallade-bichancourt.png",
+     "legende": "Mariage d'Antoine Leroy et Marie Marguerite Hallade, 6 novembre 1742",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0158, vue 157, à droite",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/157"
     }
    ]
   },
