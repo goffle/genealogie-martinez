@@ -5797,6 +5797,10 @@
    "metier": "Tisserand, puis manouvrier",
    "sources": [
     {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
     },
@@ -5804,15 +5808,25 @@
      "nom": "Baptême d'Antoine Coquelet, Saint-Aubin, 2 février 1767",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
     }
-   ]
+   ],
+   "naissance": "vers 1733",
+   "mariage": "15 janvier 1754 à Saint-Aubin"
   },
   {
    "sosa": 325,
-   "prenoms": "Barbe",
+   "prenoms": "Marie Barbe",
    "nom": "Fressart",
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "nom": "Baptême de Marie Barbe Fressart, Saint-Aubin, 8 mars 1734, 1 E 751/1, vue 125",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/125"
+    },
+    {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
     },
@@ -5820,7 +5834,11 @@
      "nom": "Baptême d'Antoine Coquelet, Saint-Aubin, 2 février 1767",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
     }
-   ]
+   ],
+   "naissance": "8 mars 1734",
+   "lieu_naissance": "Saint-Aubin, Aisne",
+   "mariage": "15 janvier 1754 à Saint-Aubin",
+   "note": "Orpheline, elle a son grand-père Joseph Fressart pour tuteur quand elle se marie."
   },
   {
    "sosa": 326,
@@ -5830,6 +5848,14 @@
    "metier": "Laboureur",
    "sources": [
     {
+     "nom": "Mariage de Lucien Mouy et Marguerite Laloue, Saint-Paul-aux-Bois, 21 avril 1766, 5Mi0190, vue 50",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
+    },
+    {
+     "nom": "Mariage de Lucien Mouy et Marie Cécile Maréchal, Saint-Aubin, 6 février 1759, 5Mi0188, vue 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
+    },
+    {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
     },
@@ -5837,7 +5863,10 @@
      "nom": "Naissance de Prudencienne Mouy, Saint-Aubin, 14 janvier 1767",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
     }
-   ]
+   ],
+   "naissance": "vers 1729",
+   "mariage": "21 avril 1766 à Saint-Paul-aux-Bois",
+   "note": "Il épouse d'abord Marie Cécile Maréchal, le 6 février 1759. Elle meurt en janvier 1766. Louis Mouy, un autre ancêtre de Cécile, est son frère."
   },
   {
    "sosa": 327,
@@ -5846,6 +5875,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Lucien Mouy et Marguerite Laloue, Saint-Paul-aux-Bois, 21 avril 1766, 5Mi0190, vue 50",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
+    },
+    {
      "nom": "Mariage de Gervais Coquelet et Prudencienne Mouy, Saint-Aubin, 23 avril 1793",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/105"
     },
@@ -5853,7 +5886,8 @@
      "nom": "Naissance de Prudencienne Mouy, Saint-Aubin, 14 janvier 1767",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/76"
     }
-   ]
+   ],
+   "mariage": "21 avril 1766 à Saint-Paul-aux-Bois"
   },
   {
    "sosa": 328,
@@ -6017,6 +6051,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    },
+    {
      "nom": "Acte de décès, Saint-Aubin, 4 juillet 1806, n° 26, 5Mi0188, vue 77",
      "url": "https://archives.aisne.fr/ark:/63271/vta3e1c97dad6922c36/daogrp/0/77"
     },
@@ -6031,15 +6069,21 @@
    ],
    "prenoms": "Louis",
    "nom": "Mouy",
-   "naissance": "vers 1736",
+   "naissance": "vers 1731",
    "metier": "Berger",
    "deces": "4 juillet 1806",
-   "lieu_deces": "Saint-Aubin, Aisne"
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "mariage": "10 janvier 1758 à Saint-Aubin",
+   "note": "Son mariage lui donne vingt-sept ans, son décès cinq ans de moins. Lucien Mouy, un autre ancêtre de Cécile, est son frère."
   },
   {
    "sosa": 335,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    },
     {
      "nom": "Acte de mariage, Saint-Aubin, 14 janvier 1793, 5Mi0188, vue 103",
      "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/103"
@@ -6047,7 +6091,10 @@
    ],
    "prenoms": "Marguerite",
    "nom": "Fressart",
-   "deces": "après janvier 1793"
+   "deces": "après janvier 1793",
+   "naissance": "vers 1735",
+   "mariage": "10 janvier 1758 à Saint-Aubin",
+   "note": "Pierre Fressart, un autre ancêtre de Cécile, est son frère."
   },
   {
    "sosa": 336,
@@ -9053,9 +9100,166 @@
    "mariage": "26 juillet 1729 à Saint-Aubin"
   },
   {
+   "sosa": 648,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "nom": "Sépulture d'Antoine Coquelet, Saint-Aubin, 20 mai 1759, 5Mi0188, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/22"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Coquelet",
+   "metier": "Manouvrier",
+   "naissance": "vers 1699",
+   "deces": "20 mai 1759",
+   "lieu_deces": "Saint-Aubin, Aisne"
+  },
+  {
+   "sosa": 649,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "nom": "Sépulture d'Antoine Coquelet, Saint-Aubin, 20 mai 1759, 5Mi0188, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/22"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Fontaine",
+   "metier": "Manouvrière",
+   "deces": "après mai 1759"
+  },
+  {
+   "sosa": 650,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "nom": "Baptême de Marie Barbe Fressart, Saint-Aubin, 8 mars 1734, 1 E 751/1, vue 125",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/125"
+    },
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Fressart",
+   "metier": "Manouvrier",
+   "deces": "avant janvier 1754",
+   "mariage": "2 juin 1733 à Saint-Aubin",
+   "note": "Le jour de son mariage se lit mal."
+  },
+  {
+   "sosa": 651,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "nom": "Baptême de Marie Barbe Fressart, Saint-Aubin, 8 mars 1734, 1 E 751/1, vue 125",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/125"
+    },
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Maria",
+   "metier": "Manouvrière",
+   "deces": "avant janvier 1754",
+   "mariage": "2 juin 1733 à Saint-Aubin"
+  },
+  {
+   "sosa": 652,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Lucien Mouy et Marie Cécile Maréchal, Saint-Aubin, 6 février 1759, 5Mi0188, vue 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
+    },
+    {
+     "nom": "Sépulture de Jean Mouy, Saint-Aubin, 12 août 1759, 5Mi0188, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Mouy",
+   "metier": "Laboureur",
+   "naissance": "vers 1695",
+   "deces": "12 août 1759",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Louis Mouy."
+  },
+  {
+   "sosa": 653,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Lucien Mouy et Marie Cécile Maréchal, Saint-Aubin, 6 février 1759, 5Mi0188, vue 14",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
+    },
+    {
+     "nom": "Sépulture d'Élisabeth Picot, Saint-Aubin, 30 avril 1759, 5Mi0188, vue 21",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/21"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Picot",
+   "naissance": "vers 1701",
+   "deces": "30 avril 1759",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Louis Mouy."
+  },
+  {
+   "sosa": 654,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Lucien Mouy et Marguerite Laloue, Saint-Paul-aux-Bois, 21 avril 1766, 5Mi0190, vue 50",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Laloue",
+   "metier": "Tisserand à Saint-Paul-aux-Bois",
+   "deces": "après avril 1766"
+  },
+  {
+   "sosa": 655,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Lucien Mouy et Marguerite Laloue, Saint-Paul-aux-Bois, 21 avril 1766, 5Mi0190, vue 50",
+     "url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Rady",
+   "note": "Appelée aussi Isabelle. Son nom s'écrit Rady ou Radier."
+  },
+  {
    "sosa": 656,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    },
     {
      "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
@@ -9081,13 +9285,17 @@
    "nom": "Fressart",
    "metier": "Sabotier",
    "deces": "après février 1772",
-   "note": "L'acte de 1800 l'appelle Antoine Joseph.",
+   "note": "L'acte de 1800 l'appelle Antoine Joseph. C'est aussi le père de Marguerite Fressart, une autre ancêtre de Cécile.",
    "mariage": "15 janvier 1732 à Saint-Aubin"
   },
   {
    "sosa": 657,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Marguerite Lefèvre, Saint-Aubin, 18 janvier 1754, 1 E 751/1, vue 226",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/226"
+    },
     {
      "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
@@ -9107,8 +9315,11 @@
    ],
    "prenoms": "Marguerite",
    "nom": "Lefèvre",
-   "deces": "avant novembre 1762",
-   "mariage": "15 janvier 1732 à Saint-Aubin"
+   "deces": "18 janvier 1754",
+   "mariage": "15 janvier 1732 à Saint-Aubin",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "naissance": "vers 1713",
+   "note": "C'est aussi la mère de Marguerite Fressart, une autre ancêtre de Cécile."
   },
   {
    "sosa": 658,
@@ -9255,6 +9466,84 @@
    "lieu_deces": "Saint-Aubin, Aisne",
    "note": "Elle est deux fois dans l'arbre, aux numéros 647 et 667.",
    "mariage": "26 juillet 1729 à Saint-Aubin"
+  },
+  {
+   "sosa": 668,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    },
+    {
+     "nom": "Sépulture de Jean Mouy, Saint-Aubin, 12 août 1759, 5Mi0188, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+    }
+   ],
+   "prenoms": "Jean",
+   "nom": "Mouy",
+   "metier": "Laboureur",
+   "naissance": "vers 1695",
+   "deces": "12 août 1759",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Lucien Mouy."
+  },
+  {
+   "sosa": 669,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    },
+    {
+     "nom": "Sépulture d'Élisabeth Picot, Saint-Aubin, 30 avril 1759, 5Mi0188, vue 21",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/21"
+    }
+   ],
+   "prenoms": "Élisabeth",
+   "nom": "Picot",
+   "naissance": "vers 1701",
+   "deces": "30 avril 1759",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Lucien Mouy."
+  },
+  {
+   "sosa": 670,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    }
+   ],
+   "prenoms": "Joseph Antoine",
+   "nom": "Fressart",
+   "metier": "Sabotier",
+   "deces": "après février 1772",
+   "mariage": "15 janvier 1732 à Saint-Aubin",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Pierre Fressart. Ses parents y sont."
+  },
+  {
+   "sosa": 671,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+    },
+    {
+     "nom": "Sépulture de Marguerite Lefèvre, Saint-Aubin, 18 janvier 1754, 1 E 751/1, vue 226",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/226"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Lefèvre",
+   "naissance": "vers 1713",
+   "deces": "18 janvier 1754",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "mariage": "15 janvier 1732 à Saint-Aubin",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Pierre Fressart."
   },
   {
    "sosa": 672,
@@ -11877,9 +12166,88 @@
    "note": "Le mariage de sa fille Jeanne ne garde que son prénom. Le nom vient des mariages de Marie, en 1723, et de Christophe, en 1728. Elle est deux fois dans l'arbre, aux numéros 1295 et 1335."
   },
   {
+   "sosa": 1300,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+    },
+    {
+     "nom": "Sépulture de Joseph Fressart, Saint-Aubin, 1er juillet 1759, 5Mi0188, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+    },
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    }
+   ],
+   "prenoms": "Joseph",
+   "nom": "Fressart",
+   "metier": "Manouvrier",
+   "naissance": "vers 1679",
+   "deces": "1er juillet 1759",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Joseph Antoine Fressart."
+  },
+  {
+   "sosa": 1301,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    }
+   ],
+   "prenoms": "Barbe",
+   "nom": "Juvigny",
+   "deces": "janvier 1729",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Joseph Antoine Fressart."
+  },
+  {
+   "sosa": 1302,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    },
+    {
+     "nom": "Baptême de Marie Barbe Fressart, Saint-Aubin, 8 mars 1734, 1 E 751/1, vue 125",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/125"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Maria",
+   "deces": "avant juin 1733",
+   "note": "Le mariage de sa fille rature son prénom. Il vient du baptême de sa petite-fille."
+  },
+  {
+   "sosa": 1303,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    },
+    {
+     "nom": "Baptême de Marie Barbe Fressart, Saint-Aubin, 8 mars 1734, 1 E 751/1, vue 125",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/125"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Lefebvre",
+   "deces": "après mars 1734"
+  },
+  {
    "sosa": 1312,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Sépulture de Joseph Fressart, Saint-Aubin, 1er juillet 1759, 5Mi0188, vue 23",
+     "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+    },
     {
      "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
@@ -11891,12 +12259,20 @@
    ],
    "prenoms": "Joseph",
    "nom": "Fressart",
-   "metier": "Manouvrier"
+   "metier": "Manouvrier",
+   "naissance": "vers 1679",
+   "deces": "1er juillet 1759",
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "note": "C'est aussi le père de Jean Fressart, un autre ancêtre de Cécile."
   },
   {
    "sosa": 1313,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+    },
     {
      "nom": "Registre paroissial de Saint-Aubin, 1 E 751/1, vue 119",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/119"
@@ -11910,7 +12286,7 @@
    "nom": "Juvigny",
    "deces": "janvier 1729",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Le mariage de son fils ne garde que son nom. Le prénom vient de sa sépulture."
+   "note": "Le mariage de son fils Joseph Antoine ne garde que son nom. Celui de son fils Jean donne son prénom."
   },
   {
    "sosa": 1314,
@@ -19482,6 +19858,94 @@
    "dit": "Fils de Jean Laire et de Geneviève Badier, manouvriers. Son parrain est Pierre Lefebvre, sa marraine Marguerite Badier. Le bord droit de la page est déchiré. Archives de l'Aisne, cote 1 E 751/1, vue 160.",
    "fichier": "actes/1743-09-15-bapteme-jean-laire-saint-aubin.png",
    "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/160"
+  },
+  {
+   "date": "2 juin 1733",
+   "titre": "Mariage de Jean Fressart et Marguerite Maria",
+   "commune": "Saint-Aubin",
+   "dit": "Jean est fils de Fressart et de défunte Barbe Juvigny. Marguerite est fille de défunt Maria et de Marie Lefebvre. Tous sont de la paroisse. Le bord de la page est déchiré, et le jour se lit mal. L'acte finit à la vue 124. Archives de l'Aisne, cote 1 E 751/1, vue 123.",
+   "fichier": "actes/1733-06-02-mariage-fressart-maria-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
+  },
+  {
+   "date": "8 mars 1734",
+   "titre": "Baptême de Marie Barbe Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Fille de Jean Fressart et de Maria, mariés ensemble. Son parrain est Joseph. Sa marraine est Marie Lefebvre, veuve d'Antoine Maria. Le bord droit de la page est déchiré. Archives de l'Aisne, cote 1 E 751/1, vue 125.",
+   "fichier": "actes/1734-03-08-bapteme-marie-barbe-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/125"
+  },
+  {
+   "date": "15 janvier 1754",
+   "titre": "Mariage de Laurent Coquelet et Marie Barbe Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Laurent a environ vingt et un ans. Il est fils d'Antoine Coquelet et de Geneviève Fontaine, manouvriers. Marie Barbe a environ vingt ans. Elle est fille des défunts Jean Fressart et Marguerite Maria. Joseph Fressart, son grand-père, est son tuteur. Laurent signe, Marie Barbe trace une croix. Archives de l'Aisne, cote 1 E 751/1, vue 220.",
+   "fichier": "actes/1754-01-15-mariage-coquelet-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+  },
+  {
+   "date": "18 janvier 1754",
+   "titre": "Sépulture de Marguerite Lefèvre",
+   "commune": "Saint-Aubin",
+   "dit": "Femme de Joseph Antoine Fressart, manouvrier. Elle a quarante et un ans. Augustin Lefèvre, son frère, et Antoine Fressart, son beau-frère, sont présents. Archives de l'Aisne, cote 1 E 751/1, vue 226.",
+   "fichier": "actes/1754-01-18-sepulture-marguerite-lefevre-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/226"
+  },
+  {
+   "date": "10 janvier 1758",
+   "titre": "Mariage de Louis Mouy et Marguerite Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Louis est berger, il a vingt-sept ans. Il est fils de Jean Mouy et d'Élisabeth Picot, laboureurs. Marguerite a vingt-trois ans. Elle est fille de Joseph Antoine Fressart, manouvrier, et de défunte Marguerite Lefèvre. Les mariés ne savent pas signer. L'acte finit à la vue 4. Archives de l'Aisne, cote 5Mi0188, vue 3.",
+   "fichier": "actes/1758-01-10-mariage-mouy-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+  },
+  {
+   "date": "6 février 1759",
+   "titre": "Mariage de Lucien Mouy et Marie Cécile Maréchal",
+   "commune": "Saint-Aubin",
+   "dit": "Lucien a trente ans. Il est fils de Jean Mouy et d'Élisabeth Picot, laboureurs. C'est sa première femme, fille de défunt Antoine Maréchal et de Madeleine Blin. L'acte finit à la vue 15. Archives de l'Aisne, cote 5Mi0188, vue 14.",
+   "fichier": "actes/1759-02-06-mariage-mouy-marechal-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
+  },
+  {
+   "date": "30 avril 1759",
+   "titre": "Sépulture d'Élisabeth Picot",
+   "commune": "Saint-Aubin",
+   "dit": "Femme de Jean Mouy, laboureur. Elle a environ cinquante-huit ans. Claude et Luc Picot, ses frères, sont présents. Archives de l'Aisne, cote 5Mi0188, vue 21.",
+   "fichier": "actes/1759-04-30-sepulture-elisabeth-picot-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/21"
+  },
+  {
+   "date": "20 mai 1759",
+   "titre": "Sépulture d'Antoine Coquelet",
+   "commune": "Saint-Aubin",
+   "dit": "Manouvrier, mari de Geneviève Fontaine. Il a environ soixante ans. Laurent, son fils, et Ambroise, son frère, sont présents. Archives de l'Aisne, cote 5Mi0188, vue 22.",
+   "fichier": "actes/1759-05-20-sepulture-antoine-coquelet-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/22"
+  },
+  {
+   "date": "1er juillet 1759",
+   "titre": "Sépulture de Joseph Fressart",
+   "commune": "Saint-Aubin",
+   "dit": "Manouvrier. Il a quatre-vingts ans. Antoine et Joseph Antoine Fressart, ses fils, et Laurent Coquelet, son petit-fils par alliance, sont présents. Archives de l'Aisne, cote 5Mi0188, vue 23.",
+   "fichier": "actes/1759-07-01-sepulture-joseph-fressart-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+  },
+  {
+   "date": "12 août 1759",
+   "titre": "Sépulture de Jean Mouy",
+   "commune": "Saint-Aubin",
+   "dit": "Laboureur, veuf d'Élisabeth Picot. Il a soixante-quatre ans. François, son frère, Claude Picot, son beau-frère, Louis et Lucien, ses fils, sont présents. L'acte finit à la vue 24. Archives de l'Aisne, cote 5Mi0188, vue 23.",
+   "fichier": "actes/1759-08-12-sepulture-jean-mouy-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+  },
+  {
+   "date": "21 avril 1766",
+   "titre": "Mariage de Lucien Mouy et Marguerite Laloue",
+   "commune": "Saint-Paul-aux-Bois",
+   "dit": "Lucien est laboureur à Saint-Aubin et veuf de Marie Cécile Maréchal. Marguerite est mineure. Elle est fille de Claude Laloue, tisserand, et d'Isabelle Rady. Luc Picot, oncle et parrain de Lucien, est témoin, avec le père et deux frères de Marguerite. Lucien signe, Marguerite ne sait pas. Archives de l'Aisne, cote 5Mi0190, vue 50.",
+   "fichier": "actes/1766-04-21-mariage-mouy-laloue-saint-paul-aux-bois.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/50"
   }
  ],
  "faits": [
@@ -21347,6 +21811,70 @@
      "legende": "Mariage de Jean Laire et Geneviève Badier, 20 novembre 1742",
      "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 155",
      "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/155"
+    },
+    {
+     "sosa": 334,
+     "titre": "Les Mouy enterrent leurs deux parents en 1759",
+     "texte": "Élisabeth Picot meurt le 30 avril 1759, à environ cinquante-huit ans. Son mari Jean Mouy, laboureur, la suit le 12 août. Il a soixante-quatre ans. Leurs fils Louis et Lucien sont là. Cécile descend des deux frères.",
+     "confiance": 97,
+     "pourquoi": "Les deux sépultures sont dans le même registre, à trois vues d'écart. Celle de Jean nomme ses fils.",
+     "sources": [
+      {
+       "document": "Sépulture de Jean Mouy",
+       "date": "1759-08-12",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 23",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+      },
+      {
+       "document": "Sépulture d'Élisabeth Picot",
+       "date": "1759-04-30",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 21",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/21"
+      },
+      {
+       "document": "Mariage de Louis Mouy et Marguerite Fressart",
+       "date": "1758-01-10",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 3",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
+      },
+      {
+       "document": "Mariage de Lucien Mouy et Marie Cécile Maréchal",
+       "date": "1759-02-06",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 14",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
+      }
+     ],
+     "cle": "les-mouy-enterrent-leurs-deux-parents-en-1759",
+     "image": "actes/1759-08-12-sepulture-jean-mouy-saint-aubin.png",
+     "legende": "Sépulture de Jean Mouy, 12 août 1759",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0188, vue 23",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+    },
+    {
+     "sosa": 325,
+     "titre": "Un grand-père tient lieu de père",
+     "texte": "Marie Barbe Fressart a perdu ses deux parents. Le 15 janvier 1754, elle épouse Laurent Coquelet à Saint-Aubin. Son grand-père Joseph Fressart est son tuteur. Il meurt cinq ans plus tard, à quatre-vingts ans.",
+     "confiance": 96,
+     "pourquoi": "Le mariage et la sépulture nomment Joseph Fressart. Laurent Coquelet est présent aux deux.",
+     "sources": [
+      {
+       "document": "Mariage de Laurent Coquelet et Marie Barbe Fressart",
+       "date": "1754-01-15",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 220",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
+      },
+      {
+       "document": "Sépulture de Joseph Fressart",
+       "date": "1759-07-01",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0188, vue 23",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
+      }
+     ],
+     "cle": "un-grand-pere-tient-lieu-de-pere",
+     "image": "actes/1754-01-15-mariage-coquelet-fressart-saint-aubin.png",
+     "legende": "Mariage de Laurent Coquelet et Marie Barbe Fressart, 15 janvier 1754",
+     "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 220",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
     }
    ]
   },
