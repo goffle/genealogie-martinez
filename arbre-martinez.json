@@ -6439,6 +6439,10 @@
    "metier": "Berger",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+    },
+    {
      "nom": "Décès d'Antoine Noël Hénon, Saint-Paul-aux-Bois, 27 janvier 1835",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
     },
@@ -6446,7 +6450,9 @@
      "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
     }
-   ]
+   ],
+   "mariage": "3 mars 1772 à Faucoucourt",
+   "naissance": "vers 1742"
   },
   {
    "sosa": 349,
@@ -6457,6 +6463,10 @@
    "lieu_deces": "Faucoucourt, Aisne",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+    },
+    {
      "nom": "Décès d'Antoine Noël Hénon, Saint-Paul-aux-Bois, 27 janvier 1835",
      "url": "https://archives.aisne.fr/ark:/63271/vta94d398b4a4121226/daogrp/0/40"
     },
@@ -6464,7 +6474,9 @@
      "nom": "Mariage d'Antoine Noël Hénon et Marie Thérèse Goudmant, Saint-Paul-aux-Bois, 6 juin 1813",
      "url": "https://archives.aisne.fr/ark:/63271/vta7405a86e2bb44f9f/daogrp/0/152"
     }
-   ]
+   ],
+   "mariage": "3 mars 1772 à Faucoucourt",
+   "naissance": "vers 1747"
   },
   {
    "sosa": 350,
@@ -6633,6 +6645,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Harlé et Marie Anne Prieur, Selens, 18 février 1772, 5Mi0192, vue 29",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+    },
+    {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
     }
@@ -6640,19 +6656,26 @@
    "prenoms": "Antoine",
    "nom": "Harlé",
    "metier": "Sabotier à Selens",
-   "deces": "avant mai 1798"
+   "deces": "avant mai 1798",
+   "mariage": "18 février 1772 à Selens"
   },
   {
    "sosa": 359,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Harlé et Marie Anne Prieur, Selens, 18 février 1772, 5Mi0192, vue 29",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+    },
+    {
      "nom": "Acte de mariage, Saint-Paul-aux-Bois, 19 floréal an VI (8 mai 1798), 5Mi0190, vue 30",
      "url": "https://archives.aisne.fr/ark:/63271/vtae9d9bf4e43df45a4/daogrp/0/30"
     }
    ],
    "prenoms": "Marie Anne",
-   "nom": "Prieur"
+   "nom": "Prieur",
+   "mariage": "18 février 1772 à Selens",
+   "note": "Elle est veuve de Pierre Desmay quand elle épouse Antoine Harlé."
   },
   {
    "sosa": 366,
@@ -6966,6 +6989,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Pierre Sellier et Marguerite Vignon, Selens, 1er juillet 1766, 5Mi0192, vue 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    },
+    {
      "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
     },
@@ -6982,12 +7009,17 @@
    "nom": "Sellier",
    "deces": "entre août 1795 et janvier 1850",
    "lieu_deces": "Selens, Aisne",
-   "metier": "Manouvrier"
+   "metier": "Charretier, puis manouvrier",
+   "mariage": "1er juillet 1766 à Selens"
   },
   {
    "sosa": 383,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Pierre Sellier et Marguerite Vignon, Selens, 1er juillet 1766, 5Mi0192, vue 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    },
     {
      "nom": "Mariage d'Étienne Maurice Laire et Élisabeth Sellier, Selens, 30 octobre 1794, 5Mi0192, vue 191",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/191"
@@ -7000,7 +7032,8 @@
    "prenoms": "Marguerite",
    "nom": "Vignon",
    "deces": "entre octobre 1794 et janvier 1850",
-   "lieu_deces": "Selens, Aisne"
+   "lieu_deces": "Selens, Aisne",
+   "mariage": "1er juillet 1766 à Selens"
   },
   {
    "sosa": 384,
@@ -10114,6 +10147,61 @@
    "note": "Veuve, elle se remarie avec Jean Vignon."
   },
   {
+   "sosa": 696,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Hénon",
+   "metier": "Berger",
+   "deces": "avant mars 1772"
+  },
+  {
+   "sosa": 697,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+    }
+   ],
+   "prenoms": "Marie Françoise",
+   "nom": "Lechat",
+   "deces": "avant mars 1772"
+  },
+  {
+   "sosa": 698,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Cuvereaux",
+   "metier": "Laboureur à Faucoucourt",
+   "deces": "après mars 1772",
+   "note": "Il est présent au mariage de sa fille et il signe."
+  },
+  {
+   "sosa": 699,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
+     "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+    }
+   ],
+   "prenoms": "Marie Anne",
+   "nom": "Derain",
+   "note": "Son frère Barthélemy Derain, laboureur à Faucoucourt, est témoin au mariage de sa fille."
+  },
+  {
    "sosa": 700,
    "preuve": "acte",
    "sources": [
@@ -10248,6 +10336,33 @@
    "prenoms": "Élisabeth",
    "nom": "Rady",
    "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Marguerite Laloue, femme de Lucien Mouy."
+  },
+  {
+   "sosa": 716,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Harlé et Marie Anne Prieur, Selens, 18 février 1772, 5Mi0192, vue 29",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Harlé",
+   "metier": "Sabotier à Saint-Aubin",
+   "deces": "après février 1772"
+  },
+  {
+   "sosa": 717,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Harlé et Marie Anne Prieur, Selens, 18 février 1772, 5Mi0192, vue 29",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+    }
+   ],
+   "prenoms": "Geneviève",
+   "nom": "Badier",
+   "note": "Son nom de famille se lit mal dans l'acte, à confirmer."
   },
   {
    "sosa": 750,
@@ -10485,6 +10600,60 @@
    "nom": "Langonet",
    "deces": "avant février 1764",
    "note": "Son nom se lit mal."
+  },
+  {
+   "sosa": 764,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sellier et Marguerite Vignon, Selens, 1er juillet 1766, 5Mi0192, vue 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Sellier",
+   "metier": "Manouvrier à Selens",
+   "deces": "avant juillet 1766"
+  },
+  {
+   "sosa": 765,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sellier et Marguerite Vignon, Selens, 1er juillet 1766, 5Mi0192, vue 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    }
+   ],
+   "prenoms": "Marie Louise",
+   "nom": "Descarin",
+   "deces": "avant juillet 1766"
+  },
+  {
+   "sosa": 766,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sellier et Marguerite Vignon, Selens, 1er juillet 1766, 5Mi0192, vue 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Vignon",
+   "metier": "Pâtre à Selens",
+   "deces": "avant juillet 1766"
+  },
+  {
+   "sosa": 767,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sellier et Marguerite Vignon, Selens, 1er juillet 1766, 5Mi0192, vue 5",
+     "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Fromentin",
+   "deces": "avant juillet 1766"
   },
   {
    "sosa": 768,
@@ -20459,6 +20628,30 @@
    "dit": "Il est né à Tracy-le-Mont. Il est le fils majeur de feu Antoine Boidart, manouvrier, et de Catherine Gentel. Elle est la fille majeure de Claude Laloue, tisserand, et d'Élisabeth Rady. Ses frères Claude et Laurent sont présents. Archives de l'Aisne, cote 5Mi0190, vue 100.",
    "fichier": "actes/1771-01-15-mariage-boidart-laloue-saint-paul-aux-bois.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+  },
+  {
+   "date": "3 mars 1772",
+   "titre": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux",
+   "commune": "Faucoucourt",
+   "dit": "Il est berger et il a vingt-neuf ans et demi. Il est le fils de feu Claude Hénon, berger, et de feu Marie Françoise Lechat. Elle a vingt-cinq ans. Elle est la fille de Nicolas Cuvereaux, laboureur, et de Marie Anne Derain. Les deux mariés signent. Archives de l'Aisne, cote 5Mi0127, vue 22.",
+   "fichier": "actes/1772-03-03-mariage-henon-cuvereaux-faucoucourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
+  },
+  {
+   "date": "18 février 1772",
+   "titre": "Mariage d'Antoine Harlé et Marie Anne Prieur",
+   "commune": "Selens",
+   "dit": "Le curé écrit Arlé. Il est le fils mineur d'Antoine Harlé, sabotier, et de Geneviève Badier, de Saint-Aubin. Elle est veuve de Pierre Desmay. L'acte ne nomme pas ses parents. Archives de l'Aisne, cote 5Mi0192, vue 29.",
+   "fichier": "actes/1772-02-18-mariage-harle-prieur-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+  },
+  {
+   "date": "1er juillet 1766",
+   "titre": "Mariage de Pierre Sellier et Marguerite Vignon",
+   "commune": "Selens",
+   "dit": "Il est charretier à Loire, dans la paroisse de Trosly. Il est le fils mineur de feu Pierre Sellier, manouvrier à Selens, et de feu Marie Louise Descarin. Elle est la fille mineure de feu Antoine Vignon, pâtre à Selens, et de feu Marie Fromentin. Archives de l'Aisne, cote 5Mi0192, vue 5.",
+   "fichier": "actes/1766-07-01-mariage-sellier-vignon-selens.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
   }
  ],
  "faits": [
@@ -22440,6 +22633,26 @@
      "legende": "Mariage de Nicolas Boidart et Marguerite Victoire Laloue, 15 janvier 1771",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0190, vue 100",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtae703b0e5e1b8576e/daogrp/0/100"
+    },
+    {
+     "sosa": 382,
+     "titre": "Quatre parents morts, et ils se marient encore mineurs",
+     "texte": "Le 1er juillet 1766, Pierre Sellier épouse Marguerite Vignon à Selens. Ils sont tous les deux mineurs, et leurs quatre parents sont déjà morts. Il conduit des charrettes à Loire. Le père de Marguerite gardait les troupeaux de Selens. Leurs parrains sont présents.",
+     "confiance": 97,
+     "pourquoi": "L'acte dit les deux mariés mineurs et leurs parents défunts.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Sellier et Marguerite Vignon",
+       "date": "1766-07-01",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0192, vue 5",
+       "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+      }
+     ],
+     "cle": "quatre-parents-morts-et-ils-se-marient-encore-mineurs",
+     "image": "actes/1766-07-01-mariage-sellier-vignon-selens.png",
+     "legende": "Mariage de Pierre Sellier et Marguerite Vignon, 1er juillet 1766",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 5",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
     }
    ]
   },
