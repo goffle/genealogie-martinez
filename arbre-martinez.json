@@ -6475,6 +6475,10 @@
    "lieu_deces": "Faucoucourt, Aisne",
    "sources": [
     {
+     "nom": "Naissance de Marie Françoise Cuvereaux, Faucoucourt, 20 novembre 1746, 2Mi0551, vue 163",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/163"
+    },
+    {
      "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
      "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
     },
@@ -6488,7 +6492,8 @@
     }
    ],
    "mariage": "3 mars 1772 à Faucoucourt",
-   "naissance": "vers 1747"
+   "naissance": "20 novembre 1746",
+   "lieu_naissance": "Faucoucourt, Aisne"
   },
   {
    "sosa": 350,
@@ -10325,6 +10330,18 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Nicolas Cuvereaux et Marie Anne Depain, Faucoucourt, 12 février 1743, 2Mi0551, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+    },
+    {
+     "nom": "Naissance de Marie Françoise Cuvereaux, Faucoucourt, 20 novembre 1746, 2Mi0551, vue 163",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/163"
+    },
+    {
+     "nom": "Mort de Nicolas Cuvereaux père, Faucoucourt, 13 mars 1740, 2Mi0551, vue 127",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/127"
+    },
+    {
      "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
      "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
     }
@@ -10333,20 +10350,30 @@
    "nom": "Cuvereaux",
    "metier": "Laboureur à Faucoucourt",
    "deces": "après mars 1772",
-   "note": "Il est présent au mariage de sa fille et il signe."
+   "note": "Il est présent au mariage de sa fille et il signe.",
+   "mariage": "12 février 1743 à Faucoucourt"
   },
   {
    "sosa": 699,
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Nicolas Cuvereaux et Marie Anne Depain, Faucoucourt, 12 février 1743, 2Mi0551, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+    },
+    {
+     "nom": "Naissance de Marie Françoise Cuvereaux, Faucoucourt, 20 novembre 1746, 2Mi0551, vue 163",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/163"
+    },
+    {
      "nom": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux, Faucoucourt, 3 mars 1772, 5Mi0127, vue 22",
      "url": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
     }
    ],
    "prenoms": "Marie Anne",
-   "nom": "Derain",
-   "note": "Son frère Barthélemy Derain, laboureur à Faucoucourt, est témoin au mariage de sa fille."
+   "nom": "Depain",
+   "note": "Son frère Barthélemy Depain, laboureur à Faucoucourt, est témoin au mariage de sa fille en 1772. Le nom avait d'abord été lu Derain.",
+   "mariage": "12 février 1743 à Faucoucourt"
   },
   {
    "sosa": 700,
@@ -13935,6 +13962,65 @@
    "nom": "Morelle"
   },
   {
+   "sosa": 1396,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mort de Nicolas Cuvereaux père, Faucoucourt, 13 mars 1740, 2Mi0551, vue 127",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/127"
+    },
+    {
+     "nom": "Mariage de Nicolas Cuvereaux et Marie Anne Depain, Faucoucourt, 12 février 1743, 2Mi0551, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+    }
+   ],
+   "prenoms": "Nicolas",
+   "nom": "Cuvereaux",
+   "metier": "Vigneron à Faucoucourt",
+   "naissance": "vers 1690",
+   "deces": "13 mars 1740",
+   "lieu_deces": "Faucoucourt, Aisne"
+  },
+  {
+   "sosa": 1397,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Cuvereaux et Marie Anne Depain, Faucoucourt, 12 février 1743, 2Mi0551, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+    }
+   ],
+   "prenoms": "Françoise",
+   "nom": "Gendeffroy",
+   "note": "Le curé écrit aussi Gandeffroy."
+  },
+  {
+   "sosa": 1398,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Cuvereaux et Marie Anne Depain, Faucoucourt, 12 février 1743, 2Mi0551, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+    }
+   ],
+   "prenoms": "Pierre",
+   "nom": "Depain",
+   "metier": "Laboureur à Faucoucourt",
+   "deces": "après février 1743"
+  },
+  {
+   "sosa": 1399,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Nicolas Cuvereaux et Marie Anne Depain, Faucoucourt, 12 février 1743, 2Mi0551, vue 144",
+     "url": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+    }
+   ],
+   "prenoms": "Catherine",
+   "nom": "Debordeaux"
+  },
+  {
    "sosa": 1404,
    "preuve": "acte",
    "sources": [
@@ -16385,6 +16471,12 @@
    "titre": "Le mariage d'Étienne Clouet et Marie Élisabeth Baillet",
    "texte": "Il faudrait le registre de Tartiers, qui n'apparaît pas en ligne avant 1762 sur le site des archives de l'Aisne.",
    "lien": "https://archives.aisne.fr/archive/resultats/etatcivil/n:11?RECH_commune=Tartiers"
+  },
+  {
+   "sosa": 696,
+   "titre": "Le mariage de Claude Hénon et Marie Françoise Lechat",
+   "texte": "Il n'est pas à Faucoucourt entre 1736 et 1743. Leur fils Antoine Noël, né vers septembre 1742, n'y est pas baptisé non plus. Claude est berger et change souvent de village. En 1772, les bans sont aussi publiés à Saint-Rémy d'Anizy, et un fils Claude vit à Sainte-Geneviève de Laon. Il faut chercher dans ces deux paroisses.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
   },
   {
    "sosa": 484,
@@ -21281,7 +21373,7 @@
    "date": "3 mars 1772",
    "titre": "Mariage d'Antoine Noël Hénon et Marie Françoise Cuvereaux",
    "commune": "Faucoucourt",
-   "dit": "Il est berger et il a vingt-neuf ans et demi. Il est le fils de feu Claude Hénon, berger, et de feu Marie Françoise Lechat. Elle a vingt-cinq ans. Elle est la fille de Nicolas Cuvereaux, laboureur, et de Marie Anne Derain. Les deux mariés signent. Archives de l'Aisne, cote 5Mi0127, vue 22.",
+   "dit": "Il est berger et il a vingt-neuf ans et demi. Il est le fils de feu Claude Hénon, berger, et de feu Marie Françoise Lechat. Elle a vingt-cinq ans. Elle est la fille de Nicolas Cuvereaux, laboureur, et de Marie Anne Depain. Les deux mariés signent. Archives de l'Aisne, cote 5Mi0127, vue 22.",
    "fichier": "actes/1772-03-03-mariage-henon-cuvereaux-faucoucourt.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta4640b71d9dde288b/daogrp/0/22"
   },
@@ -21508,6 +21600,30 @@
    "dit": "Il est le fils de Pierre Blondeaux, laboureur, et d'Anne Borgne. Le parrain est Jean Borgne, clerc de la paroisse de Bourguignon. Archives de l'Aisne, cote 5Mi0189, vue 281.",
    "fichier": "actes/1741-06-13-bapteme-antoine-patrice-blondeaux.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/281"
+  },
+  {
+   "date": "12 février 1743",
+   "titre": "Mariage de Nicolas Cuvereaux et Marie Anne Depain",
+   "commune": "Faucoucourt",
+   "dit": "Nicolas est le fils de défunt Nicolas Cuvereaux, vigneron, et de Françoise Gendeffroy. Marie Anne est la fille de Pierre Depain, laboureur, et de Catherine Debordeaux. Pierre Cuvereaux, laboureur à Montarcenne, et le père de la mariée sont présents. L'acte commence en bas de la vue 143. Archives de l'Aisne, cote 2Mi0551, vue 144.",
+   "fichier": "actes/1743-02-12-mariage-cuvereaux-depain-faucoucourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/144"
+  },
+  {
+   "date": "13 mars 1740",
+   "titre": "Mort de Nicolas Cuvereaux père",
+   "commune": "Faucoucourt",
+   "dit": "Il meurt dans sa maison à environ cinquante ans. Nicolas, son fils, et Charles Cuvereaux, de la paroisse Saint-Julien de Royaucourt, sont présents et signent. Archives de l'Aisne, cote 2Mi0551, vue 127.",
+   "fichier": "actes/1740-03-13-deces-nicolas-cuvereaux-pere-faucoucourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/127"
+  },
+  {
+   "date": "20 novembre 1746",
+   "titre": "Naissance de Marie Françoise Cuvereaux",
+   "commune": "Faucoucourt",
+   "dit": "Baptisée le lendemain, elle est la fille de Nicolas Cuvereaux, manouvrier, et de Marie Anne Depain. Pierre Rousselle est parrain, Marie Françoise Depain est marraine. Archives de l'Aisne, cote 2Mi0551, vue 163.",
+   "fichier": "actes/1746-11-20-naissance-marie-francoise-cuvereaux-faucoucourt.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtad6a950f6f423f458/daogrp/0/163"
   }
  ],
  "faits": [
