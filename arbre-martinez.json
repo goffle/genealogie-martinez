@@ -7131,10 +7131,6 @@
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
     },
     {
-     "nom": "Enterrement de son fils Claude, Mortcerf, 15 juillet 1759, 5MI3239, page 174",
-     "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
-    },
-    {
      "nom": "Acte de décès, Crèvecœur-en-Brie, 12 pluviôse an IX, 5MI2197, vue 165",
      "url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138996/870:991974:18152:138996/1080/1920"
     }
@@ -7143,7 +7139,7 @@
    "nom": "Sarrazin",
    "metier": "Manouvrier",
    "mariage": "avant juin 1758",
-   "note": "Marie Catherine Couesne est sa seconde femme. La première, Catherine Philippe, est morte avant juillet 1759. Il sait signer."
+   "note": "Un Thomas Sarrazin enterre à Mortcerf, en juillet 1759, un fils de sept ans né de Catherine Philippe, déjà morte. Si c'est le même homme, Catherine Philippe est sa première femme, morte avant juin 1758. Aucun acte lu ne le dit."
   },
   {
    "sosa": 415,
@@ -24528,9 +24524,9 @@
     {
      "sosa": 414,
      "titre": "Thomas Sarrazin enterre un fils de sept ans",
-     "texte": "Le 15 juillet 1759, Claude Sarrazin est enterré à Mortcerf, à environ sept ans. Il est né d'un premier mariage de Thomas, avec Catherine Philippe, déjà morte. Thomas est alors remarié avec Marie Catherine Couesne, qui lui a donné une fille en juin 1758.",
-     "confiance": 85,
-     "pourquoi": "Les deux actes se lisent bien et sont du même village. Le nom de Thomas Sarrazin est le même, mais aucun des deux actes ne parle de l'autre mariage.",
+     "texte": "Le 15 juillet 1759, Claude Sarrazin est enterré à Mortcerf, à environ sept ans. Il est le fils de Thomas Sarrazin et de Catherine Philippe, déjà morte. Un Thomas Sarrazin du même village a eu une fille de Marie Catherine Couesne en juin 1758. Si c'est le même homme, il s'est remarié avant cette date.",
+     "confiance": 60,
+     "pourquoi": "Les deux actes se lisent bien. Le nom et le village sont les mêmes, mais aucun des deux ne parle de l'autre femme. Il peut y avoir deux Thomas Sarrazin.",
      "sources": [
       {
        "document": "Enterrement de Claude Sarrazin",
