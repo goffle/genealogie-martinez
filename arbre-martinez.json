@@ -10342,19 +10342,27 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage d'Antoine Godart et Marie Anne Harlé, Saint-Aubin, 8 janvier 1782, 5Mi0188, vue 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/4"
+    },
+    {
      "nom": "Mariage d'Antoine Harlé et Marie Anne Prieur, Selens, 18 février 1772, 5Mi0192, vue 29",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
     }
    ],
    "prenoms": "Antoine",
    "nom": "Harlé",
-   "metier": "Sabotier à Saint-Aubin",
-   "deces": "après février 1772"
+   "metier": "Sabotier, puis manouvrier à Saint-Aubin",
+   "deces": "après janvier 1782"
   },
   {
    "sosa": 717,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Godart et Marie Anne Harlé, Saint-Aubin, 8 janvier 1782, 5Mi0188, vue 4",
+     "url": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/4"
+    },
     {
      "nom": "Mariage d'Antoine Harlé et Marie Anne Prieur, Selens, 18 février 1772, 5Mi0192, vue 29",
      "url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
@@ -10362,7 +10370,8 @@
    ],
    "prenoms": "Geneviève",
    "nom": "Badier",
-   "note": "Son nom de famille se lit mal dans l'acte, à confirmer."
+   "note": "Le mariage de sa fille Marie Anne, en 1782, écrit clairement Badier.",
+   "deces": "après janvier 1782"
   },
   {
    "sosa": 750,
@@ -15739,6 +15748,24 @@
    "lien": "https://archives.aisne.fr/ark:/63271/vtad15d80a5ed6901e7/daogrp/0/240"
   },
   {
+   "sosa": 370,
+   "titre": "Le mariage de François Boivin et Élisabeth Duchemin",
+   "texte": "Leur fille Élisabeth naît vers 1783. Leur mariage n'est ni à Saint-Paul-aux-Bois de 1762 à 1779, ni à Saint-Aubin de février 1772 à 1782, ni à Trosly-Loire de 1779 à 1782. À Saint-Paul-aux-Bois, le registre en ligne s'arrête en 1779. Une Élisabeth Duchemin, fille de Nicolas Duchemin et de Marie Louise Coquelet, vit à Saint-Aubin en 1771, mais rien ne prouve que c'est elle.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/4"
+  },
+  {
+   "sosa": 352,
+   "titre": "Le mariage de Jean Tardieu et Marie Françoise Lebessard",
+   "texte": "Leur fils Alexis naît vers 1772. À Trosly-Loire, il n'y a rien en ligne de 1760 à 1778, et leur mariage n'est pas en 1759. Leurs décès ne sont pas à Trosly-Loire de 1779 à 1781. Il reste à lire les décès de 1782 à 1794.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtabacad23787fa7322/daogrp/0/53"
+  },
+  {
+   "sosa": 359,
+   "titre": "Les parents de Marie Anne Prieur",
+   "texte": "Son mariage de 1772 à Selens la dit veuve de Pierre Desmay et ne nomme pas ses parents. Il faut trouver son premier mariage. Il n'est pas à Selens, où le registre en ligne commence en 1766.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+  },
+  {
    "sosa": 484,
    "titre": "Les derniers ancêtres connus seulement par un arbre",
    "texte": "Seize ancêtres ne sont encore donnés que par un arbre. Parmi eux : François Aubin et Marie Louise Gaurat, mariés à Boigneville en 1740, puis Gabriel Pochon et Étiennette Billard. Boigneville est dans l'Essonne. Le site de ces archives demande d'accepter des conditions qui interdisent de diffuser ses images. Les Pochon sont à Labrosse, dont les registres en ligne ne commencent qu'en 1750. Pour deux autres couples, les sépultures sont lues, mais pas l'acte qui nomme leur enfant : Denis Moreau et Thérèse Nochot, François Gauberville et Marie Denise. Le mariage de Charles Gauberville et Jeanne Beauvilliers le dirait pour les seconds. Il n'est pas dans les pages lues à Césarville, de 1711 à 1724 ; mais le registre passe d'octobre 1718 à 1720 : toute l'année 1719 y manque. Il n'est pas non plus à Orveau-Bellesauve, lu d'avril 1714 à décembre 1722. Gollainville n'est pas lu pour ces années-là. Les parents de Catherine Bouchet, Jean Bouchet et Claude Rouan, sont dans le même cas que les Pochon : Labrosse n'est pas en ligne avant 1750."
@@ -20652,6 +20679,14 @@
    "dit": "Il est charretier à Loire, dans la paroisse de Trosly. Il est le fils mineur de feu Pierre Sellier, manouvrier à Selens, et de feu Marie Louise Descarin. Elle est la fille mineure de feu Antoine Vignon, pâtre à Selens, et de feu Marie Fromentin. Archives de l'Aisne, cote 5Mi0192, vue 5.",
    "fichier": "actes/1766-07-01-mariage-sellier-vignon-selens.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+  },
+  {
+   "date": "8 janvier 1782",
+   "titre": "Mariage d'Antoine Godart et Marie Anne Harlé",
+   "commune": "Saint-Aubin",
+   "dit": "Marie Anne est la fille majeure d'Antoine Harlé, manouvrier, et de Geneviève Badier. Ses deux parents sont présents. Ils ne savent pas signer. Archives de l'Aisne, cote 5Mi0188, vues 4 et 5.",
+   "fichier": "actes/1782-01-08-mariage-godart-harle-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/4"
   }
  ],
  "faits": [
