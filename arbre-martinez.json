@@ -6138,6 +6138,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    },
+    {
      "nom": "Baptême de Marie Catherine Victoire Obled, Manicamp, 31 mars 1780, 5Mi0181, vue 212",
      "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/212"
     },
@@ -6160,12 +6164,17 @@
    "deces": "30 janvier 1808",
    "naissance": "vers 1747",
    "lieu_naissance": "Bichancourt, Aisne",
-   "lieu_deces": "Bichancourt, Aisne"
+   "lieu_deces": "Bichancourt, Aisne",
+   "mariage": "5 février 1771 à Manicamp"
   },
   {
    "sosa": 341,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    },
     {
      "nom": "Baptême, Manicamp, 26 mai 1752, 5Mi0181, vue 17",
      "url": "https://archives.aisne.fr/ark:/63271/vtabb9b84e12fc7a68d/daogrp/0/17"
@@ -6196,7 +6205,8 @@
    "deces": "23 décembre 1819",
    "naissance": "25 mai 1752",
    "lieu_naissance": "Manicamp, Aisne",
-   "lieu_deces": "Bichancourt, Aisne"
+   "lieu_deces": "Bichancourt, Aisne",
+   "mariage": "5 février 1771 à Manicamp"
   },
   {
    "sosa": 342,
@@ -9213,9 +9223,41 @@
    "deces": "avant novembre 1802"
   },
   {
+   "sosa": 680,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage de son fils Antoine, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Leroy",
+   "metier": "Laboureur",
+   "deces": "après février 1771",
+   "note": "Malade en février 1771, il donne par écrit son accord au mariage de son fils."
+  },
+  {
+   "sosa": 681,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Acte de mariage de son fils Antoine, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    }
+   ],
+   "prenoms": "Marguerite",
+   "nom": "Hallade",
+   "deces": "après février 1771"
+  },
+  {
    "sosa": 682,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille Marie Anne, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    },
     {
      "nom": "Mariage de Pierre Dufour et Anne Chatelain, Manicamp, 5 février 1750, 5Mi0181, vue 228",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/228"
@@ -9239,6 +9281,10 @@
    "sosa": 683,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Acte de mariage de sa fille Marie Anne, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    },
     {
      "nom": "Mariage de Pierre Dufour et Anne Chatelain, Manicamp, 5 février 1750, 5Mi0181, vue 228",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/228"
@@ -11487,6 +11533,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Acte de mariage de sa petite-fille Marie Anne, Manicamp, 5 février 1771, 5Mi0181, vue 81",
+     "url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+    },
+    {
      "nom": "Mariage de Pierre Dufour et Anne Chatelain, Manicamp, 5 février 1750, 5Mi0181, vue 228",
      "url": "https://archives.aisne.fr/ark:/63271/vtaeb67f185e305a925/daogrp/0/228"
     }
@@ -11494,7 +11544,7 @@
    "prenoms": "Pierre",
    "nom": "Dufour",
    "metier": "Boucher",
-   "deces": "après février 1750"
+   "deces": "après février 1771"
   },
   {
    "sosa": 1365,
@@ -13361,12 +13411,6 @@
    "lien": "https://www.archives-loiret.fr/faire-vos-recherches/archives-numerisees/etat-civil"
   },
   {
-   "sosa": 340,
-   "titre": "Les parents d'Antoine Leroy",
-   "texte": "Antoine Leroy est né à Bichancourt vers 1747. Son mariage avec Marie Anne Dufour nommerait ses parents. Il n'est pas à Manicamp en 1773, ni de 1775 à 1780. Les mariages de 1774 manquent dans le registre de Manicamp. Restent 1770, 1771 et la fin de 1772, et son baptême à Bichancourt.",
-   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/1"
-  },
-  {
    "sosa": 702,
    "titre": "Le mariage de Charles Baudry et Marguerite Gaujoin",
    "texte": "Charles Baudry est meunier à Manicamp en 1746. Leur fils Pierre signe déjà en 1754. Le mariage serait donc à Manicamp ou près de là, avant 1745. Il nommerait les quatre parents.",
@@ -13413,6 +13457,12 @@
    "titre": "Le mariage de Thomas Sarrazin et Marie Catherine Couesne",
    "texte": "Il donnerait les parents de Marie Catherine. Il est célébré avant juin 1758. Il n'est pas à Mortcerf de janvier 1757 à mai 1758. L'année 1756 y est à relire, et il peut être dans la paroisse de la mariée.",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "sosa": 680,
+   "titre": "Le mariage d'Antoine Leroy et Marguerite Hallade",
+   "texte": "Il nommerait leurs quatre parents. Le couple vit à Bichancourt en 1771. Leur fils Antoine y est né vers 1747 : le mariage est donc plus ancien.",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta3b9bf25794c9ca66/daogrp/0/1"
   },
   {
    "sosa": 484,
@@ -17720,6 +17770,14 @@
    "dit": "Il a environ sept ans. Il est le fils de Thomas Sarrazin et de feue Catherine Philippe. Son père signe. Archives de Seine-et-Marne, cote 5MI3239, page 174.",
    "fichier": "actes/1759-07-15-enterrement-claude-sarrazin-mortcerf.png",
    "lien": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+  },
+  {
+   "date": "5 février 1771",
+   "titre": "Mariage d'Antoine Leroy et Marie Anne Dufour",
+   "commune": "Manicamp, Aisne",
+   "dit": "Antoine a vingt-trois ans. Il est le fils mineur d'Antoine Leroy, laboureur, et de Marguerite Hallade, de Bichancourt. Marie Anne est la fille mineure de Pierre Dufour, laboureur, et d'Anne Chatelin, de Manicamp. Le père de l'époux est malade et donne son accord par écrit. Louis Leroy, frère de l'époux, Jean Hallade, son oncle, et Pierre Dufour, grand-père de l'épouse, sont témoins. Archives de l'Aisne, cote 5Mi0181, vue 81.",
+   "fichier": "actes/1771-02-05-mariage-antoine-leroy-marie-anne-dufour-manicamp.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
   }
  ],
  "faits": [
@@ -24470,6 +24528,26 @@
      "legende": "Enterrement de Claude Sarrazin, 15 juillet 1759",
      "credit": "Archives départementales de Seine-et-Marne, cote 5MI3239, page 174",
      "credit_url": "https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139900/870:991974:18339:139900/1080/1920"
+    },
+    {
+     "sosa": 340,
+     "titre": "Antoine Leroy et Marie Anne Dufour se marient à Manicamp",
+     "texte": "Le 5 février 1771, Antoine Leroy, vingt-trois ans, de Bichancourt, épouse Marie Anne Dufour, de Manicamp. Tous deux sont enfants de laboureurs. Le père d'Antoine est malade et envoie son accord par écrit. Pierre Dufour, grand-père de la mariée, assiste au mariage.",
+     "confiance": 95,
+     "pourquoi": "L'acte nomme les quatre parents. Ceux de la mariée sont ceux de son baptême de 1752.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Leroy et Marie Anne Dufour",
+       "date": "1771-02-05",
+       "archives": "Archives départementales de l'Aisne, cote 5Mi0181, vue 81",
+       "lien": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
+      }
+     ],
+     "cle": "antoine-leroy-et-marie-anne-dufour-se-marient-a-manicamp",
+     "image": "actes/1771-02-05-mariage-antoine-leroy-marie-anne-dufour-manicamp.png",
+     "legende": "Mariage d'Antoine Leroy et Marie Anne Dufour, 5 février 1771",
+     "credit": "Archives départementales de l'Aisne, cote 5Mi0181, vue 81",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/vta7ba04a9eae290854/daogrp/0/81"
     }
    ]
   },
