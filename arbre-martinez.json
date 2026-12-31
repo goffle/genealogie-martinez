@@ -9195,6 +9195,14 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Gervais Coquelet et Geneviève Fontaine, Saint-Aubin, 23 février 1724, 1 E 751/1, vue 102",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+    },
+    {
+     "nom": "Baptême d'Ambroise Coquelet, Saint-Aubin, 10 novembre 1724, 1 E 751/1, vue 102",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+    },
+    {
      "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
     },
@@ -9208,12 +9216,26 @@
    "metier": "Manouvrier",
    "naissance": "vers 1699",
    "deces": "20 mai 1759",
-   "lieu_deces": "Saint-Aubin, Aisne"
+   "lieu_deces": "Saint-Aubin, Aisne",
+   "mariage": "23 février 1724 à Saint-Aubin",
+   "note": "Son mariage du 23 février 1724 l'appelle Gervais. Neuf mois plus tard, le baptême de son premier fils l'appelle Antoine, comme tous les actes suivants."
   },
   {
    "sosa": 649,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Geneviève Fontaine, Saint-Aubin, 23 février 1724, 1 E 751/1, vue 102",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+    },
+    {
+     "nom": "Premier mariage de Geneviève Fontaine, avec François Lefeuvre, Saint-Aubin, 8 février 1717, 1 E 751/1, vue 87",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/87"
+    },
+    {
+     "nom": "Baptême d'Ambroise Coquelet, Saint-Aubin, 10 novembre 1724, 1 E 751/1, vue 102",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+    },
     {
      "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
@@ -9226,7 +9248,9 @@
    "prenoms": "Geneviève",
    "nom": "Fontaine",
    "metier": "Manouvrière",
-   "deces": "après mai 1759"
+   "deces": "après mai 1759",
+   "mariage": "23 février 1724 à Saint-Aubin",
+   "note": "Elle est veuve de François Lefeuvre, épousé le 8 février 1717."
   },
   {
    "sosa": 650,
@@ -9280,6 +9304,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
      "nom": "Mariage de Lucien Mouy et Marie Cécile Maréchal, Saint-Aubin, 6 février 1759, 5Mi0188, vue 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
     },
@@ -9294,12 +9322,17 @@
    "naissance": "vers 1695",
    "deces": "12 août 1759",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Louis Mouy."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Louis Mouy.",
+   "mariage": "27 avril 1723 à Saint-Aubin"
   },
   {
    "sosa": 653,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
     {
      "nom": "Mariage de Lucien Mouy et Marie Cécile Maréchal, Saint-Aubin, 6 février 1759, 5Mi0188, vue 14",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/14"
@@ -9314,7 +9347,8 @@
    "naissance": "vers 1701",
    "deces": "30 avril 1759",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Louis Mouy."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Louis Mouy.",
+   "mariage": "27 avril 1723 à Saint-Aubin"
   },
   {
    "sosa": 654,
@@ -9576,6 +9610,10 @@
    "preuve": "acte",
    "sources": [
     {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
+    {
      "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
     },
@@ -9590,12 +9628,17 @@
    "naissance": "vers 1695",
    "deces": "12 août 1759",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Lucien Mouy."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Lucien Mouy.",
+   "mariage": "27 avril 1723 à Saint-Aubin"
   },
   {
    "sosa": 669,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    },
     {
      "nom": "Mariage de Louis Mouy et Marguerite Fressart, Saint-Aubin, 10 janvier 1758, 5Mi0188, vue 3",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/3"
@@ -9610,7 +9653,8 @@
    "naissance": "vers 1701",
    "deces": "30 avril 1759",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Lucien Mouy."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Lucien Mouy.",
+   "mariage": "27 avril 1723 à Saint-Aubin"
   },
   {
    "sosa": 670,
@@ -12719,9 +12763,66 @@
    "note": "Le mariage de sa fille Jeanne ne garde que son prénom. Le nom vient des mariages de Marie, en 1723, et de Christophe, en 1728. Elle est deux fois dans l'arbre, aux numéros 1295 et 1335."
   },
   {
+   "sosa": 1296,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Geneviève Fontaine, Saint-Aubin, 23 février 1724, 1 E 751/1, vue 102",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+    }
+   ],
+   "prenoms": "Am…",
+   "nom": "Coquelet",
+   "deces": "avant février 1724",
+   "note": "La page est déchirée après « Am ». Un petit-fils s'appelle Ambroise. Le mariage de 1724 appelle le mari Gervais, et non Antoine. C'est très probablement le même homme : la femme est la même et le premier enfant naît neuf mois après."
+  },
+  {
+   "sosa": 1297,
+   "preuve": "recoupe",
+   "sources": [
+    {
+     "nom": "Mariage de Gervais Coquelet et Geneviève Fontaine, Saint-Aubin, 23 février 1724, 1 E 751/1, vue 102",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+    }
+   ],
+   "prenoms": "Anne",
+   "nom": "Hanon",
+   "deces": "avant février 1724",
+   "note": "Le mariage de 1724 appelle le mari Gervais, et non Antoine. C'est très probablement le même homme : la femme est la même et le premier enfant naît neuf mois après."
+  },
+  {
+   "sosa": 1298,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Premier mariage de Geneviève Fontaine, avec François Lefeuvre, Saint-Aubin, 8 février 1717, 1 E 751/1, vue 87",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/87"
+    }
+   ],
+   "prenoms": "Antoine",
+   "nom": "Fontaine"
+  },
+  {
+   "sosa": 1299,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Premier mariage de Geneviève Fontaine, avec François Lefeuvre, Saint-Aubin, 8 février 1717, 1 E 751/1, vue 87",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/87"
+    }
+   ],
+   "prenoms": "Jeanne",
+   "nom": "Couvenance",
+   "deces": "avant février 1717"
+  },
+  {
    "sosa": 1300,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Joseph Fressart et Barbe Juvigny, Saint-Aubin, 28 novembre 1702, 1 E 751/1, vue 70",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/70"
+    },
     {
      "nom": "Mariage de Laurent Coquelet et Marie Barbe Fressart, Saint-Aubin, 15 janvier 1754, 1 E 751/1, vue 220",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/220"
@@ -12741,12 +12842,17 @@
    "naissance": "vers 1679",
    "deces": "1er juillet 1759",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Joseph Antoine Fressart."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Joseph Antoine Fressart.",
+   "mariage": "28 novembre 1702 à Saint-Aubin"
   },
   {
    "sosa": 1301,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Joseph Fressart et Barbe Juvigny, Saint-Aubin, 28 novembre 1702, 1 E 751/1, vue 70",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/70"
+    },
     {
      "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
@@ -12756,7 +12862,8 @@
    "nom": "Juvigny",
    "deces": "janvier 1729",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Joseph Antoine Fressart."
+   "note": "Déjà dans l'arbre par une autre branche : c'est aussi le parent de Joseph Antoine Fressart.",
+   "mariage": "28 novembre 1702 à Saint-Aubin"
   },
   {
    "sosa": 1302,
@@ -12794,9 +12901,67 @@
    "deces": "après mars 1734"
   },
   {
+   "sosa": 1304,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "François",
+   "nom": "Mouy",
+   "metier": "Laboureur",
+   "deces": "enterré le 12 mai 1723",
+   "lieu_deces": "Saint-Aubin, Aisne"
+  },
+  {
+   "sosa": 1305,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Coquelet",
+   "deces": "avant avril 1723",
+   "note": "Son nom s'écrit Cocqueret ou Coquelet."
+  },
+  {
+   "sosa": 1306,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "Claude",
+   "nom": "Picot",
+   "deces": "avant avril 1723"
+  },
+  {
+   "sosa": 1307,
+   "preuve": "acte",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mouy et Élisabeth Picot, Saint-Aubin, 27 avril 1723, 1 E 751/1, vue 99",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+    }
+   ],
+   "prenoms": "Marie",
+   "nom": "Berthault"
+  },
+  {
    "sosa": 1312,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Joseph Fressart et Barbe Juvigny, Saint-Aubin, 28 novembre 1702, 1 E 751/1, vue 70",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/70"
+    },
     {
      "nom": "Sépulture de Joseph Fressart, Saint-Aubin, 1er juillet 1759, 5Mi0188, vue 23",
      "url": "https://archives.aisne.fr/ark:/63271/vta397236ed16f0033c/daogrp/0/23"
@@ -12816,12 +12981,17 @@
    "naissance": "vers 1679",
    "deces": "1er juillet 1759",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "C'est aussi le père de Jean Fressart, un autre ancêtre de Cécile."
+   "note": "C'est aussi le père de Jean Fressart, un autre ancêtre de Cécile.",
+   "mariage": "28 novembre 1702 à Saint-Aubin"
   },
   {
    "sosa": 1313,
    "preuve": "acte",
    "sources": [
+    {
+     "nom": "Mariage de Joseph Fressart et Barbe Juvigny, Saint-Aubin, 28 novembre 1702, 1 E 751/1, vue 70",
+     "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/70"
+    },
     {
      "nom": "Mariage de Jean Fressart et Marguerite Maria, Saint-Aubin, 2 juin 1733, 1 E 751/1, vue 123",
      "url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/123"
@@ -12839,7 +13009,8 @@
    "nom": "Juvigny",
    "deces": "janvier 1729",
    "lieu_deces": "Saint-Aubin, Aisne",
-   "note": "Le mariage de son fils Joseph Antoine ne garde que son nom. Celui de son fils Jean donne son prénom."
+   "note": "Le mariage de son fils Joseph Antoine ne garde que son nom. Celui de son fils Jean donne son prénom.",
+   "mariage": "28 novembre 1702 à Saint-Aubin"
   },
   {
    "sosa": 1314,
@@ -15764,6 +15935,12 @@
    "titre": "Les parents de Marie Anne Prieur",
    "texte": "Son mariage de 1772 à Selens la dit veuve de Pierre Desmay et ne nomme pas ses parents. Il faut trouver son premier mariage. Il n'est pas à Selens, où le registre en ligne commence en 1766.",
    "lien": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/29"
+  },
+  {
+   "sosa": 1302,
+   "titre": "Le mariage d'Antoine Maria et Marie Lefebvre",
+   "texte": "Leur fille Marguerite se marie en 1733 à Saint-Aubin. Leur mariage n'est pas dans le registre de 1700 à 1706, ni de 1717 à 1733. Il manque les années 1707 à 1716, et il est sans doute dedans. Antoine Marin, un voisin, est un autre homme.",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/86"
   },
   {
    "sosa": 484,
@@ -20687,6 +20864,46 @@
    "dit": "Marie Anne est la fille majeure d'Antoine Harlé, manouvrier, et de Geneviève Badier. Ses deux parents sont présents. Ils ne savent pas signer. Archives de l'Aisne, cote 5Mi0188, vues 4 et 5.",
    "fichier": "actes/1782-01-08-mariage-godart-harle-saint-aubin.png",
    "lien": "https://archives.aisne.fr/ark:/63271/vta3683b8ee246b62eb/daogrp/0/4"
+  },
+  {
+   "date": "27 avril 1723",
+   "titre": "Mariage de Jean Mouy et Élisabeth Picot",
+   "commune": "Saint-Aubin",
+   "dit": "Jean est le fils de François Mouy et de feue Marie Coquelet. Élisabeth est la fille de feu Claude Picot et de Marie Berthault. Tous sont natifs de la paroisse. Les époux sont parents au troisième degré, et le Saint-Siège leur donne une dispense. En bas, l'enterrement de François Mouy, laboureur, le 12 mai suivant, devant ses fils François et Jean. Archives de l'Aisne, cote 1 E 751/1, vue 99.",
+   "fichier": "actes/1723-04-27-mariage-mouy-picot-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+  },
+  {
+   "date": "23 février 1724",
+   "titre": "Mariage de Gervais Coquelet et Geneviève Fontaine",
+   "commune": "Saint-Aubin",
+   "dit": "L'époux est manouvrier, fils de feu Am… Coquelet (la page est déchirée) et de feue Anne Hanon. Geneviève est la veuve de François Lefeuvre. Le curé écrit Gervais, mais tous les actes suivants appellent le mari Antoine. Archives de l'Aisne, cote 1 E 751/1, vue 102.",
+   "fichier": "actes/1724-02-23-mariage-coquelet-fontaine-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+  },
+  {
+   "date": "10 novembre 1724",
+   "titre": "Baptême d'Ambroise Coquelet",
+   "commune": "Saint-Aubin",
+   "dit": "Neuf mois après le mariage, Ambroise est dit fils d'Antoine, manouvrier, et de Geneviève Fontaine. La marraine est Marguerite Fressart. Archives de l'Aisne, cote 1 E 751/1, vue 102.",
+   "fichier": "actes/1724-11-10-bapteme-ambroise-coquelet-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/102"
+  },
+  {
+   "date": "8 février 1717",
+   "titre": "Premier mariage de Geneviève Fontaine, avec François Lefeuvre",
+   "commune": "Saint-Aubin",
+   "dit": "Geneviève est la fille d'Antoine Fontaine et de feue Jeanne Couvenance. François Mouy est témoin. François Lefeuvre est le fils de feu Nicolas Lefeuvre et de Nicole Bacard. Archives de l'Aisne, cote 1 E 751/1, vue 87.",
+   "fichier": "actes/1717-02-08-mariage-lefeuvre-fontaine-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/87"
+  },
+  {
+   "date": "28 novembre 1702",
+   "titre": "Mariage de Joseph Fressart et Barbe Juvigny",
+   "commune": "Saint-Aubin",
+   "dit": "Tous deux sont de la paroisse. Le curé ne nomme pas leurs parents. Archives de l'Aisne, cote 1 E 751/1, vue 70.",
+   "fichier": "actes/1702-11-28-mariage-fressart-juvigny-saint-aubin.png",
+   "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/70"
   }
  ],
  "faits": [
@@ -22688,6 +22905,26 @@
      "legende": "Mariage de Pierre Sellier et Marguerite Vignon, 1er juillet 1766",
      "credit": "Archives départementales de l'Aisne, cote 5Mi0192, vue 5",
      "credit_url": "https://archives.aisne.fr/ark:/63271/vtac20b1cab3c3fd4ca/daogrp/0/5"
+    },
+    {
+     "sosa": 652,
+     "titre": "Jean Mouy et Élisabeth Picot, cousins, se marient avec la permission du pape",
+     "texte": "Jean Mouy et Élisabeth Picot sont parents au troisième degré. Pour se marier, le 27 avril 1723 à Saint-Aubin, il leur faut une dispense du Saint-Siège. Le père de Jean est enterré quinze jours plus tard.",
+     "confiance": 95,
+     "pourquoi": "Le registre donne la date, la dispense, le degré de parenté et l'enterrement.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Mouy et Élisabeth Picot",
+       "date": "1723-04-27",
+       "archives": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 99",
+       "lien": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
+      }
+     ],
+     "cle": "jean-mouy-et-elisabeth-picot-cousins-se-marient-avec-la-permission-du-pape",
+     "image": "actes/1723-04-27-mariage-mouy-picot-saint-aubin.png",
+     "legende": "Mariage de Jean Mouy et Élisabeth Picot, 27 avril 1723",
+     "credit": "Archives départementales de l'Aisne, cote 1 E 751/1, vue 99",
+     "credit_url": "https://archives.aisne.fr/ark:/63271/1803945.1901575/daogrp/0/99"
     }
    ]
   },
